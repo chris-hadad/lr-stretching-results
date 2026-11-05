@@ -1,0 +1,5 @@
+Classical stretching ancillary files
+
+Raw weights are in doubled orthonormal epsilon coordinates in witnesses.py, with an explicit scale of two. The default replay reconstructs Freudenthal/Weyl character counts and checks the exact all-n content of retained symbolic certificates. The --full route regenerates each Steinberg model from raw weights and runs an installed barvinok iscc. It then proves the resulting tail identities using syntax-derived degree and floor-period bounds, checking all finite exceptions. This relies on the classical formulas and the counting software, and is not Lean verification.
+
+The symbolic parser deliberately refuses output expressions or domains it does not understand. A different iscc version may require extending that reviewed parser; silence or a zero exit status is not accepted as a certificate.

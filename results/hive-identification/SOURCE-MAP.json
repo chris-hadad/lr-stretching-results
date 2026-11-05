@@ -1,0 +1,171 @@
+{
+  "schema": "curated-recent-mathematical-module/v1",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 10326,
+      "sha256": "584d3551b9383dca72acaae52f2b70d46aed6999fdf86d26ab6bd82b5c665f30",
+      "origin": {
+        "path": "results/hive-identification/README.md",
+        "source_path": "methods/astra100-2026-10-31/science/IC-DERIVATION-v1.md",
+        "source_sha256": "f667a66adfe7a27f5da75e3ce6d85464af3804ec22c496f1d96b9d874b1e779a",
+        "included_sha256": "584d3551b9383dca72acaae52f2b70d46aed6999fdf86d26ab6bd82b5c665f30",
+        "transformation": "Retain the complete algebra/pairing/lattice argument; replace private runtime descriptions with exact portable control scope."
+      }
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 738,
+      "sha256": "b6432b8754c4396c8765f32b9fd6109c1034aaabb8ec458dd35af8f5d4e30a84",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      },
+      "publication_review_metadata": [
+        {
+          "previous_public_sha256": "9d7966595fef58ba7912446394ab53c05d8f64359998669030767973de0dba15",
+          "current_public_sha256": "b6432b8754c4396c8765f32b9fd6109c1034aaabb8ec458dd35af8f5d4e30a84",
+          "change": "Separate computational status from independently recorded review; no mathematical change."
+        }
+      ]
+    },
+    {
+      "path": "data/FROZEN.json",
+      "bytes": 1721,
+      "sha256": "76571af7967491ef94391e904c71dc0b3f8c29459ea7e0c469c1238da992441c",
+      "origin": {
+        "path": "results/hive-identification/data/FROZEN.json",
+        "source_path": "methods/astra100-2026-10-31/science/FROZEN-v2.json",
+        "source_sha256": "655ca0aa8ed59a620d09898e2eafe9cbb519bce11924283b107aa087f2740ef3",
+        "included_sha256": "76571af7967491ef94391e904c71dc0b3f8c29459ea7e0c469c1238da992441c",
+        "transformation": "Replace private runtime/source dependencies with complete curated local mathematical records."
+      }
+    },
+    {
+      "path": "data/IC-RESULT.json",
+      "bytes": 878977,
+      "sha256": "d6657203b12e58597baf556a010169b6f794c33b713cb258c4fc36dd2b77400e",
+      "origin": {
+        "path": "results/hive-identification/data/IC-RESULT.json",
+        "source_path": "results/raw/SLR-ASTRA100-20261031-001/science/IC-RESULT-v2.json",
+        "source_sha256": "fc874bb5d5beb5f6ea206ba7cb200607c7249abdb17ae584e041001c923d8d62",
+        "included_sha256": "d6657203b12e58597baf556a010169b6f794c33b713cb258c4fc36dd2b77400e",
+        "transformation": "Change only source paths/hashes and the selected control line number to the curated complete data."
+      }
+    },
+    {
+      "path": "data/chart-158621.json",
+      "bytes": 5004,
+      "sha256": "e43d58c344e7e1b9d1f1230c7b390d07a35337809fa90c168750871146f8fbad",
+      "origin": {
+        "path": "results/hive-identification/data/chart-158621.json",
+        "source_path": "methods/astra099-2026-10-29/science/chart-158621-source.json",
+        "source_sha256": "ef9fbd3ae9816c9513b447cd6d85e03a8e07ae9652e58ce7b5395db4464c79c6",
+        "included_sha256": "e43d58c344e7e1b9d1f1230c7b390d07a35337809fa90c168750871146f8fbad",
+        "transformation": "Curated complete mathematical record; original source pin retained in map."
+      }
+    },
+    {
+      "path": "data/chart-322971.json",
+      "bytes": 4946,
+      "sha256": "183af989a2de96bc7aa483ca7e9c20ec2ff05aed55c18466f69586a8ea2a1350",
+      "origin": {
+        "path": "results/hive-identification/data/chart-322971.json",
+        "source_path": "methods/astra099-2026-10-29/science/chart-322971-source.json",
+        "source_sha256": "76013171e6f38b67844989cdd080c379df2b4488bed2b4ab1c1cf3fddcdf2472",
+        "included_sha256": "183af989a2de96bc7aa483ca7e9c20ec2ff05aed55c18466f69586a8ea2a1350",
+        "transformation": "Curated complete mathematical record; original source pin retained in map."
+      }
+    },
+    {
+      "path": "data/chart-355227.json",
+      "bytes": 4979,
+      "sha256": "86d792444dbadd360cce76e07a818e84a0f77c0cb5f183344689c2b1c1bcd263",
+      "origin": {
+        "path": "results/hive-identification/data/chart-355227.json",
+        "source_path": "methods/astra099-2026-10-29/science/chart-355227-source.json",
+        "source_sha256": "14764aa991c0590fc5f39a458a5a7386b472cf89012d6b1da8a0671ee962a284",
+        "included_sha256": "86d792444dbadd360cce76e07a818e84a0f77c0cb5f183344689c2b1c1bcd263",
+        "transformation": "Curated complete mathematical record; original source pin retained in map."
+      }
+    },
+    {
+      "path": "data/chart-355741.json",
+      "bytes": 4916,
+      "sha256": "91b46e3025c1c0a34e5bac04c820570b6f0923728ac76d49b555540d6e64adba",
+      "origin": {
+        "path": "results/hive-identification/data/chart-355741.json",
+        "source_path": "methods/astra099-2026-10-29/science/chart-355741-source.json",
+        "source_sha256": "22bda6357f57fe5e8efa77719807d6f218c85e4cdfedb6d839458d42feda2a80",
+        "included_sha256": "91b46e3025c1c0a34e5bac04c820570b6f0923728ac76d49b555540d6e64adba",
+        "transformation": "Curated complete mathematical record; original source pin retained in map."
+      }
+    },
+    {
+      "path": "data/chart-580341.json",
+      "bytes": 5023,
+      "sha256": "c2bc556ada91f91855a5cedf21334526bb73ae370a6ce913d9e30e8983263df1",
+      "origin": {
+        "path": "results/hive-identification/data/chart-580341.json",
+        "source_path": "methods/astra099-2026-10-29/science/chart-580341-source.json",
+        "source_sha256": "8632c2863984940f6a9812382021fbed89e65bec454e6acd8dd56f91002d7283",
+        "included_sha256": "c2bc556ada91f91855a5cedf21334526bb73ae370a6ce913d9e30e8983263df1",
+        "transformation": "Curated complete mathematical record; original source pin retained in map."
+      }
+    },
+    {
+      "path": "data/chart-617331.json",
+      "bytes": 5018,
+      "sha256": "278fb935332ed346a279763750cd1bee162f5d8e1d7284b2a0d70d4df2a253f1",
+      "origin": {
+        "path": "results/hive-identification/data/chart-617331.json",
+        "source_path": "methods/astra099-2026-10-29/science/chart-617331-source.json",
+        "source_sha256": "564a930f261e84d7fea2e3a5bd6fec4b07668a8a6be5dd7bf63a244764a0401d",
+        "included_sha256": "278fb935332ed346a279763750cd1bee162f5d8e1d7284b2a0d70d4df2a253f1",
+        "transformation": "Curated complete mathematical record; original source pin retained in map."
+      }
+    },
+    {
+      "path": "data/horn-control.jsonl",
+      "bytes": 413,
+      "sha256": "cc6d561c94d42dcf62d1d18ffe3f32a5b1a31a01ceae42433ec83ede56f57f76",
+      "origin": {
+        "path": "results/hive-identification/data/horn-control.jsonl",
+        "source_path": "lab:sessions/2026-10-19-S2072-phase8-x/wildcard/20261019-1634-ktt-realizability-frontier/E7/data/facet_control_r8.jsonl",
+        "source_sha256": "8bab4975c626437568b7c314888e255bc6077f5d7dc313dfaff3f491fc92713c",
+        "included_sha256": "cc6d561c94d42dcf62d1d18ffe3f32a5b1a31a01ceae42433ec83ede56f57f76",
+        "transformation": "Curated complete mathematical record; original source pin retained in map."
+      }
+    },
+    {
+      "path": "data/horn8.json",
+      "bytes": 656638,
+      "sha256": "1b9b779226aea54029269b46ec95d3ab6cc164eb51da3df2a0435ad3d38c320c",
+      "origin": {
+        "path": "results/hive-identification/data/horn8.json",
+        "source_path": "lab:sessions/2026-09-26-S2016-phase8-w/wildcard/20260926-0813-ktt-rank-seven-negative-realization/E5/data/horn8.json",
+        "source_sha256": "1b9b779226aea54029269b46ec95d3ab6cc164eb51da3df2a0435ad3d38c320c",
+        "included_sha256": "1b9b779226aea54029269b46ec95d3ab6cc164eb51da3df2a0435ad3d38c320c",
+        "transformation": "none"
+      }
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 23930,
+      "sha256": "12a2b52d9974391e70548b95c1d12906b2232a42b16ccba6c2ab524700cd70c5",
+      "origin": {
+        "path": "results/hive-identification/reproduce.py",
+        "source_path": "methods/astra100-2026-10-31/science-readback/check_ic_v3.py",
+        "source_sha256": "43e2770765f11f829068016f34f5c26d09af1908a3e4dd2ecc71a0124072679a",
+        "included_sha256": "12a2b52d9974391e70548b95c1d12906b2232a42b16ccba6c2ab524700cd70c5",
+        "transformation": "Port pin readers to package-relative contained inputs, select full mathematical data instead of private custody dependencies; mathematical checks and all 12 corruptions unchanged."
+      }
+    }
+  ],
+  "scope": "Complete module membership and byte hashes. Original source pins and transformations are distinct from mathematical validity.",
+  "prior_source_metadata": {
+    "source_cut": "66ed6ab04338211486114e970daa40bc6586b991",
+    "lab_source_pins": "Each named mathematical file authenticated to the frozen A100 pin before curation."
+  }
+}

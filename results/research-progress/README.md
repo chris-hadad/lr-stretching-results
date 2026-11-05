@@ -1,7 +1,6 @@
 # Progress, methods and compensated obstructions after rank six
 
-This dated mathematical record covers every material A55-A82 development and
-the stronger FR044 two-row-inner result. It preserves complete parents and
+This dated record preserves every material A55-A83 development and the stronger FR044 two-row-inner result, then adds the selected later results below. It preserves complete parents and
 separates family theorems, operation laws, components, bounded evidence and
 failed sufficient criteria. The earlier rank-six scientific release remains
 the same theorem and asset set. Whole rank seven and unrestricted KTT are open;
@@ -69,13 +68,7 @@ with corner-carrier debt and metric/cube/induction obstructions retain their
 hypotheses. Polytope-level Horn factorization and local period-control shortcuts
 are unresolved. These are not independently adopted whole-rank-seven results.
 
-[The formalization status](../rank-six-positivity/FORMALIZATION.md) now includes
-source-supported CLOSED G4 evidence as of 12 October 2026: kernel-checked support
-soundness, a c5 pilot conditional on complete coverage, and repaired coverage
-soundness still STATED. The c5 audit was partial. The complete rank-at-most-four
-formal result is unchanged; whole rank-six formalization still has explicit
-assembly placeholders. No native artifact export, build, certificate replay or
-new native mathematical adoption is part of this package.
+The [current formalization record](../rank-six-positivity/FORMALIZATION.md) distinguishes the native-reported KERNEL c5 result without CoverC5, wired KERNEL c6 with its 949/949 replay scope, and the four remaining STATED leaves hbeta_c1…hbeta_c4. The 5 November report of 53 KERNEL sparse infrastructure theorems is not root-imported and establishes no c1…c4 result. This update did not build or replay the native Lean repository; earlier G3/G4 accounts remain explicitly dated.
 
 
 A83 (12 October 2026) has a [complete low-overlap generator and three-factor boundary](../overlap-families/README.md#proposed-complete-original-generators-a83), accepted at the actual internal scientific/public review gate; no other active provider claim is promoted.
@@ -92,3 +85,18 @@ the whole cone, half-open triangulation and nine-term generating function.
 Each guide distinguishes original observations, arithmetic reproduction and
 mathematical proof. These routes are explicit additions; the old default
 `reproduce.py` does not run them.
+
+
+## Selected later contributions, 5 November 2026
+
+| Contribution | Exact scope and complete public route |
+| --- | --- |
+| A84 detached all heights | [Four-letter originals](../four-letter/README.md) for u≥s, with the distinct paid u≥2s height gain, complete finite fields, symbolic continuation and endpoint controls. |
+| A84–A86 original generators | [Unequal two-single subcover](../overlap-families/README.md) with all long/tail floors, occurrence ties, complete bases and every degree branch; full three-factor auxiliary/payment limits remain explicit. |
+| A85/A89 connected widths | [Connected/collar and first-three width bounds](../four-letter/README.md), with all 208 occurrences, natural m=3,4 scope and exact all-m sufficient collars. |
+| A89 complete content gain | [Negative full transfer gain](../compensation-examples/README.md) between strictly positive complete LR endpoints, independently reconstructed from all raw triples. |
+| A92 complete auxiliary negatives | [Integral Z4/Z7 examples](../compensation-examples/README.md), retaining determinant-five congruence, all coefficients, endpoints and outside mass; no hive/LR realization is claimed. |
+| A100 identification reduction | [Coordinatewise algebra and fixed-rhombus pairing](../hive-identification/README.md), with a complete seven-control checker. The universal Horn-strict lemma remains open. |
+| Numerator and classical stretching | [Rank-eight numerator](../numerator-counterexample/README.md) and [type-C3/B3 witnesses](../classical-stretching/README.md), with primary conjecture versions, raw-input independent models and exact degree/period certificates. |
+
+Broader new proof packages retain their own formal-verification and publication gates. This selected public update does not convert internal certificate compression, native research reports, provider hypotheses or finite samples into a new rank-seven or unrestricted KTT announcement. Further work remains directed at whole-rank mechanisms and complete counterexamples.

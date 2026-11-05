@@ -1,0 +1,1656 @@
+{
+  "schema": "public-ambient-roster/v1",
+  "command_count": 63,
+  "commands": [
+    {
+      "identity": "prepare",
+      "args": [
+        "prepare",
+        "--seconds",
+        "110"
+      ],
+      "needs_evidence": false,
+      "depends_on": [],
+      "expected": {
+        "status": "PASS",
+        "source_occurrences": 440532,
+        "dependent": 7095,
+        "parts": 45
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "dictionary",
+      "args": [
+        "dictionary",
+        "--seconds",
+        "110"
+      ],
+      "needs_evidence": false,
+      "depends_on": [],
+      "expected": {
+        "status": "PASS",
+        "classes": 5227,
+        "index_histogram": {
+          "1": 5133,
+          "2": 91,
+          "3": 3
+        }
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-000",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "0"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          0,
+          10000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-001",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "1"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          10000,
+          20000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-002",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "2"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          20000,
+          30000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-003",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "3"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          30000,
+          40000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-004",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "4"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          40000,
+          50000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-005",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "5"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          50000,
+          60000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-006",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "6"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          60000,
+          70000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-007",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "7"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          70000,
+          80000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-008",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "8"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          80000,
+          90000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-009",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "9"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          90000,
+          100000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-010",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "10"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          100000,
+          110000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-011",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "11"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          110000,
+          120000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-012",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "12"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          120000,
+          130000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-013",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "13"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          130000,
+          140000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-014",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "14"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          140000,
+          150000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-015",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "15"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          150000,
+          160000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-016",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "16"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          160000,
+          170000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-017",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "17"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          170000,
+          180000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-018",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "18"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          180000,
+          190000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-019",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "19"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          190000,
+          200000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-020",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "20"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          200000,
+          210000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-021",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "21"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          210000,
+          220000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-022",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "22"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          220000,
+          230000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-023",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "23"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          230000,
+          240000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-024",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "24"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          240000,
+          250000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-025",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "25"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          250000,
+          260000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-026",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "26"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          260000,
+          270000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-027",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "27"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          270000,
+          280000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-028",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "28"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          280000,
+          290000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-029",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "29"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          290000,
+          300000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-030",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "30"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          300000,
+          310000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-031",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "31"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          310000,
+          320000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-032",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "32"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          320000,
+          330000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-033",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "33"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          330000,
+          340000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-034",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "34"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          340000,
+          350000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-035",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "35"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          350000,
+          360000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-036",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "36"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          360000,
+          370000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-037",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "37"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          370000,
+          380000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-038",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "38"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          380000,
+          390000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-039",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "39"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          390000,
+          400000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-040",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "40"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          400000,
+          410000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-041",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "41"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          410000,
+          420000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-042",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "42"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          420000,
+          430000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-043",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "43"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          430000,
+          440000
+        ],
+        "count": 10000
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "source-044",
+      "args": [
+        "source",
+        "--seconds",
+        "110",
+        "--part",
+        "44"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "ordinal_interval": [
+          440000,
+          440532
+        ],
+        "count": 532
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "c13",
+      "args": [
+        "affected",
+        "--seconds",
+        "110",
+        "--rank",
+        "13"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 13,
+        "supports": 381,
+        "affected": 5808,
+        "connected": 5436,
+        "disconnected": 372,
+        "facet_incidences": 7377,
+        "minimum_corrected": "102306547/304687500000"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "c14",
+      "args": [
+        "affected",
+        "--seconds",
+        "110",
+        "--rank",
+        "14"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 14,
+        "supports": 381,
+        "affected": 5808,
+        "connected": 5436,
+        "disconnected": 372,
+        "facet_incidences": 7377,
+        "minimum_corrected": "102306547/304687500000"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b13-000-045",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "13",
+        "--low",
+        "0",
+        "--high",
+        "45"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c13"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 13,
+        "min_id_interval": [
+          0,
+          45
+        ],
+        "constructors": 244806,
+        "independent": 241062,
+        "dependent": 3744,
+        "binary_sha256": "25dfad569f01f4d531147938a936b5c94f866db6d546a8471d72276e543eaa9f"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b13-045-090",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "13",
+        "--low",
+        "45",
+        "--high",
+        "90"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c13"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 13,
+        "min_id_interval": [
+          45,
+          90
+        ],
+        "constructors": 203256,
+        "independent": 201541,
+        "dependent": 1715,
+        "binary_sha256": "2a6bf7351f1070bd5188ec39e4acc4baa315d2fb9600d0f9ede5a592edad4d45"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b13-090-135",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "13",
+        "--low",
+        "90",
+        "--high",
+        "135"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c13"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 13,
+        "min_id_interval": [
+          90,
+          135
+        ],
+        "constructors": 106134,
+        "independent": 103675,
+        "dependent": 2459,
+        "binary_sha256": "83fdbc27a874ff783ffa0a3a4ea292bd411bd9d36a213039c231f70e224081e5"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b13-135-180",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "13",
+        "--low",
+        "135",
+        "--high",
+        "180"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c13"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 13,
+        "min_id_interval": [
+          135,
+          180
+        ],
+        "constructors": 4878,
+        "independent": 4878,
+        "dependent": 0,
+        "binary_sha256": "f277610c72a348bea59920f79159969be157616a99c4a840da359de5c7889604"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b13-180-225",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "13",
+        "--low",
+        "180",
+        "--high",
+        "225"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c13"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 13,
+        "min_id_interval": [
+          180,
+          225
+        ],
+        "constructors": 5163,
+        "independent": 5149,
+        "dependent": 14,
+        "binary_sha256": "41e50f78ca3b7217d71889d5f2963c43e0cc85b0ba6717b4c75e9da04257f433"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b13-225-231",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "13",
+        "--low",
+        "225",
+        "--high",
+        "231"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c13"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 13,
+        "min_id_interval": [
+          225,
+          231
+        ],
+        "constructors": 15,
+        "independent": 9,
+        "dependent": 6,
+        "binary_sha256": "8776dfffc6b9be817e76d5a576ce7cebddc617b10371d97406db3c4ebfa869b2"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b14-000-045",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "14",
+        "--low",
+        "0",
+        "--high",
+        "45"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c14"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 14,
+        "min_id_interval": [
+          0,
+          45
+        ],
+        "constructors": 243552,
+        "independent": 239539,
+        "dependent": 4013,
+        "binary_sha256": "6b87a0203330055c26cdf8d4583f7990499108e7757e8a3af4e88e758e6e236f"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b14-045-090",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "14",
+        "--low",
+        "45",
+        "--high",
+        "90"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c14"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 14,
+        "min_id_interval": [
+          45,
+          90
+        ],
+        "constructors": 235819,
+        "independent": 234543,
+        "dependent": 1276,
+        "binary_sha256": "40cb86bc03fe74af38f8e7a50cd5864e9e4846921eb6fa415ce71cd4e06246a6"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b14-090-135",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "14",
+        "--low",
+        "90",
+        "--high",
+        "135"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c14"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 14,
+        "min_id_interval": [
+          90,
+          135
+        ],
+        "constructors": 170101,
+        "independent": 168008,
+        "dependent": 2093,
+        "binary_sha256": "754601b96628d3532c4e46dea07231a4826803e77948c9224f4a17e433d8101d"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b14-135-180",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "14",
+        "--low",
+        "135",
+        "--high",
+        "180"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c14"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 14,
+        "min_id_interval": [
+          135,
+          180
+        ],
+        "constructors": 35170,
+        "independent": 33789,
+        "dependent": 1381,
+        "binary_sha256": "6bebbf10e901c27c285069c36f68a5686a2f8f80d559efa5770c17428f971ae9"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b14-180-225",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "14",
+        "--low",
+        "180",
+        "--high",
+        "225"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c14"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 14,
+        "min_id_interval": [
+          180,
+          225
+        ],
+        "constructors": 6091,
+        "independent": 6091,
+        "dependent": 0,
+        "binary_sha256": "ed32e6ab818ddbbd5fa1f95d024df0d78d9dafeeaa9c053a5e6ef80e5891bab0"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "b14-225-270",
+      "args": [
+        "b",
+        "--seconds",
+        "110",
+        "--rank",
+        "14",
+        "--low",
+        "225",
+        "--high",
+        "270"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "dictionary",
+        "c14"
+      ],
+      "expected": {
+        "status": "PASS",
+        "rank": 14,
+        "min_id_interval": [
+          225,
+          270
+        ],
+        "constructors": 3644,
+        "independent": 3623,
+        "dependent": 21,
+        "binary_sha256": "ff99c0d963cc706faabdf4b15d63d4052e57a874daaaf227670593f72778a58a"
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "rank5",
+      "args": [
+        "rank5",
+        "--seconds",
+        "110"
+      ],
+      "needs_evidence": false,
+      "depends_on": [],
+      "expected": {
+        "status": "PASS",
+        "negative_source_tuples": 132,
+        "full_preimages": 192,
+        "maximum_gap": 1
+      },
+      "timeout_seconds": 120
+    },
+    {
+      "identity": "aggregate",
+      "args": [
+        "aggregate",
+        "--seconds",
+        "110"
+      ],
+      "needs_evidence": true,
+      "depends_on": [
+        "prepare",
+        "dictionary",
+        "source-000",
+        "source-001",
+        "source-002",
+        "source-003",
+        "source-004",
+        "source-005",
+        "source-006",
+        "source-007",
+        "source-008",
+        "source-009",
+        "source-010",
+        "source-011",
+        "source-012",
+        "source-013",
+        "source-014",
+        "source-015",
+        "source-016",
+        "source-017",
+        "source-018",
+        "source-019",
+        "source-020",
+        "source-021",
+        "source-022",
+        "source-023",
+        "source-024",
+        "source-025",
+        "source-026",
+        "source-027",
+        "source-028",
+        "source-029",
+        "source-030",
+        "source-031",
+        "source-032",
+        "source-033",
+        "source-034",
+        "source-035",
+        "source-036",
+        "source-037",
+        "source-038",
+        "source-039",
+        "source-040",
+        "source-041",
+        "source-042",
+        "source-043",
+        "source-044",
+        "c13",
+        "c14",
+        "b13-000-045",
+        "b13-045-090",
+        "b13-090-135",
+        "b13-135-180",
+        "b13-180-225",
+        "b13-225-231",
+        "b14-000-045",
+        "b14-045-090",
+        "b14-090-135",
+        "b14-135-180",
+        "b14-180-225",
+        "b14-225-270",
+        "rank5"
+      ],
+      "expected": {
+        "status": "PASS",
+        "finite_gate_predicates": "PASS",
+        "required_stages": 62,
+        "rank13_independent": 556314,
+        "rank14_independent": 685593,
+        "scope": "finite normal gate only"
+      },
+      "timeout_seconds": 120
+    }
+  ]
+}

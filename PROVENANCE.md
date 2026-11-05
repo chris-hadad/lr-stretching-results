@@ -239,13 +239,16 @@ curation changes and accepted scope references without publishing private return
 
 Claude/native work supplied closed-session formal components and further source
 research. The [formalization account](results/rank-six-positivity/FORMALIZATION.md)
-keeps KERNEL/NATIVE/STATED and MODULO(P) separate, reports rank<=4 formal completion, and names
-the remaining rank-six placeholders. Source reports about rank-seven fields,
-root cones, descent, cubes and period control retain unproved hypotheses and
-unrun complements. Frozen G4 closeout sources now report support soundness in
-the kernel, c5 conditional on CoverC5 and repaired coverage soundness STATED;
-the c5 audit was partial and whole rank-six formalization remains incomplete.
-No native build or wholesale native-library adoption is part of this curation.
+keeps KERNEL/NATIVE/STATED and MODULO(P) separate and pins the committed native
+record through 5 November 2026. It reports the rank-at-most-four LR/hive theorem,
+c₅ without `CoverC5`, and the wired `hbeta_c6_lib` as KERNEL, with the native c₆
+audit's 949/949 replay. The remaining coefficient leaves `hbeta_c1` through
+`hbeta_c4` are STATED. LAB-314's 53 KERNEL sparse infrastructure theorems are not
+root-imported and establish no c₁–c₄ result. The dated G3/G4 accounts retain their
+historical scope. Source reports about rank-seven fields, root cones, descent,
+cubes and period control retain unproved hypotheses and unrun complements.
+Whole rank-six formalization remains incomplete. No fresh native build, replay
+or wholesale native-library adoption is part of this curation.
 
 Internal AI review, implementation agreement, exact hash identity, human peer
 review, formal certification and worldwide novelty remain different claims.

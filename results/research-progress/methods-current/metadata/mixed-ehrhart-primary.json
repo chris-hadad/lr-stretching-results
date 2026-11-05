@@ -1,0 +1,19 @@
+{
+  "authors": [
+    "Christian Haase",
+    "Martina Juhnke-Kubitzke",
+    "Raman Sanyal",
+    "Thorsten Theobald"
+  ],
+  "claim_ceiling": "This supplies general lattice-polytope polynomiality only; actual-hive maps, saturation, legal cone and period-one transfer are separately proved/checked.",
+  "document_date": "2015-09-09",
+  "pin": {
+    "bytes": 519275,
+    "path": "source-record/stretched-lr-research/methods/astra099-2026-10-29/science/mixed-ehrhart-primary-2015.pdf",
+    "sha256": "d172eaa63bea21ab09a5efc046d00831bb0d828c4ac7fb8a0b417ead078144ad"
+  },
+  "read_at_utc": "2026-10-30T00:44:34.066458+00:00",
+  "title": "Mixed Ehrhart Polynomials",
+  "url": "https://www.math.uni-frankfurt.de/~theobald/publications/mixedehrhart1.pdf",
+  "used_statement": "Theorem 2.1 (Bernstein-McMullen), PDF page3, multivariate lattice-point polynomial valid at every nonnegative integer parameter, including zeros. The degree-one Minkowski-additivity implication is derived in DERIVATION-v1.md."
+}

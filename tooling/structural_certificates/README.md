@@ -24,3 +24,8 @@ The F025 rank-six and rank-seven forcing tables are a separate **finite forcing 
 `SOURCE-MAP.json` identifies accepted checker sources, repository-relative data provenance, unchanged source hashes and every wrapper or metadata transformation. The public manifest and job roster contain inert repository-relative provenance labels only; restoring the downloaded archive never requires the private captured packet. Fifteen refusal/cleanup fixtures in `public_controls.py` cover the ZIP, restored data, reader paths, optimization, resume identity and owned process groups.
 
 [Structural results](../../results/structural-positivity/README.md) · [All tools](../README.md) · [Result catalog](../../RESULTS.md)
+
+
+## Ambient-band scope correction, 5 November 2026
+
+The mathematical c_(D_n−4) bound holds for every n≥6 by the repaired rank-floor-preserving proof. This page's 34-roster rank-6…12 counts describe the historical adapter's actual execution. The additional [63-stage B13/B14 finite gate](../ambient_band/README.md) carries a complete small input bundle and checks lattice-valued reuse, all affected corrections and the untouched complement. Its accepted B12/C scalar inputs are inherited, not freshly recomputed Laurent values. No claim of a computation at every rank follows.

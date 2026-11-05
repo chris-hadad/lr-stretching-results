@@ -1,0 +1,9896 @@
+[
+  {
+    "id": 0,
+    "moment": 0,
+    "k": 0,
+    "l": 0,
+    "choices": [
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      0,
+      3,
+      3
+    ],
+    "raw_abc": [
+      3,
+      8,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      0,
+      3,
+      3
+    ],
+    "abc": [
+      3,
+      8,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 1,
+    "moment": 0,
+    "k": 0,
+    "l": 0,
+    "choices": [
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      0,
+      3,
+      3
+    ],
+    "raw_abc": [
+      3,
+      7,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      0,
+      3,
+      3
+    ],
+    "abc": [
+      3,
+      7,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 2,
+    "moment": 0,
+    "k": 0,
+    "l": 0,
+    "choices": [
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      0,
+      3,
+      3
+    ],
+    "raw_abc": [
+      4,
+      7,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      0,
+      3,
+      3
+    ],
+    "abc": [
+      4,
+      7,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 3,
+    "moment": 0,
+    "k": 0,
+    "l": 0,
+    "choices": [
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      0
+    ],
+    "raw_beta": [
+      0,
+      3,
+      3
+    ],
+    "raw_abc": [
+      4,
+      6,
+      4
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      0
+    ],
+    "beta": [
+      0,
+      3,
+      3
+    ],
+    "abc": [
+      4,
+      6,
+      4
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 4,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      0,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      8,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      4,
+      8,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 5,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      0,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      4,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 6,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      0,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 7,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      0,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      6,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 8,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      1,
+      0
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      4,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 9,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      1,
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      4,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 10,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      1,
+      2
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 11,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      1,
+      3
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      5,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 12,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      2,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 13,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      2,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 14,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      2,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      6,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      6,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 15,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      2,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -5,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      6,
+      5,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 16,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      3,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -3,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      6,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      0
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      6,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 17,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      3,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -3,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      5,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      0
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      5,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 18,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      3,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      6,
+      5,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      1,
+      0
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      6,
+      5,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 19,
+    "moment": 0,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      3,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -6,
+      0,
+      -1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      6,
+      4,
+      4
+    ],
+    "empty": true
+  },
+  {
+    "id": 20,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      0,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      8,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      8,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 21,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      0,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      7,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 22,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      0,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      7,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 23,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      0,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 24,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      1,
+      0
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      7,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 25,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      1,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 26,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      1,
+      2
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 27,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      1,
+      3
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 28,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      2,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      7,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 29,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      2,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 30,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      2,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 31,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      2,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 32,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      3,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 33,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      3,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 34,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      3,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 35,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      3,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -7,
+      -1,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 36,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      0,
+      0
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      7,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 37,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      0,
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 38,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      0,
+      2
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 39,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      0,
+      3
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 40,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      1,
+      0
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 41,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      1,
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      5,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 42,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      1,
+      2
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 43,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      1,
+      3
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      4,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 44,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      2,
+      0
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 45,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      2,
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 46,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      2,
+      2
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      5,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 47,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      2,
+      3
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 48,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      3,
+      0
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 49,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      3,
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      4,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 50,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      3,
+      2
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 51,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      3,
+      3
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -7,
+      -1,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 52,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      0,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      7,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 53,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      0,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 54,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      0,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 55,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      0,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 56,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      1,
+      0
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 57,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      1,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 58,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      1,
+      2
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      5,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 59,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      1,
+      3
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 60,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      2,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      6,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 61,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      2,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      5,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 62,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      2,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      8,
+      5,
+      1
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 63,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      2,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      4,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 64,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      3,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 65,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      3,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 66,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      3,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      4,
+      2
+    ],
+    "empty": true
+  },
+  {
+    "id": 67,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      3,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -8,
+      -1,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 68,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      0,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      0
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 69,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      0,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      0
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 70,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      0,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      1,
+      0
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 71,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      0,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 72,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      1,
+      0
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      0
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 73,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      1,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      0
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 74,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      1,
+      2
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      1,
+      0
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 75,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      1,
+      3
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 76,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      2,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      1,
+      0
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 77,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      2,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      1,
+      0
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 78,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      2,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -5,
+      1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      1,
+      0
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      8,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 79,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      2,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -7,
+      0,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 80,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      3,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 81,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      3,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 82,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      3,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -7,
+      0,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 83,
+    "moment": 0,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      3,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -9,
+      -1,
+      -2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      2,
+      4
+    ],
+    "empty": true
+  },
+  {
+    "id": 84,
+    "moment": 0,
+    "k": 0,
+    "l": 1,
+    "choices": [
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      3,
+      8,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      3,
+      8,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 85,
+    "moment": 0,
+    "k": 0,
+    "l": 1,
+    "choices": [
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      3,
+      7,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      3,
+      7,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 86,
+    "moment": 0,
+    "k": 0,
+    "l": 1,
+    "choices": [
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      7,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      4,
+      7,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 87,
+    "moment": 0,
+    "k": 0,
+    "l": 1,
+    "choices": [
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      0,
+      -1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      6,
+      4
+    ],
+    "empty": true
+  },
+  {
+    "id": 88,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      0,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      4,
+      8,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      4,
+      8,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 89,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      0,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      4,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      4,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 90,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      0,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 91,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      0,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 92,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      1,
+      0
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      4,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      4,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 93,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      1,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      4,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      4,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 94,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      1,
+      2
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 95,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      1,
+      3
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      5,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 96,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      2,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 97,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      2,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 98,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      2,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 99,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      2,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 100,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      3,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 101,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      3,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      5,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 102,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      3,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 103,
+    "moment": 0,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      3,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -7,
+      -1,
+      -2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      4,
+      4
+    ],
+    "empty": true
+  },
+  {
+    "id": 104,
+    "moment": 1,
+    "k": 0,
+    "l": 0,
+    "choices": [
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      0,
+      3,
+      3
+    ],
+    "raw_abc": [
+      3,
+      8,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      2
+    ],
+    "beta": [
+      0,
+      3,
+      3
+    ],
+    "abc": [
+      3,
+      8,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 105,
+    "moment": 1,
+    "k": 0,
+    "l": 0,
+    "choices": [
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      0,
+      3,
+      3
+    ],
+    "raw_abc": [
+      3,
+      7,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      2
+    ],
+    "beta": [
+      0,
+      3,
+      3
+    ],
+    "abc": [
+      3,
+      7,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 106,
+    "moment": 1,
+    "k": 0,
+    "l": 0,
+    "choices": [
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      0,
+      3,
+      3
+    ],
+    "raw_abc": [
+      4,
+      7,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      2
+    ],
+    "beta": [
+      0,
+      3,
+      3
+    ],
+    "abc": [
+      4,
+      7,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 107,
+    "moment": 1,
+    "k": 0,
+    "l": 0,
+    "choices": [
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      0,
+      3,
+      3
+    ],
+    "raw_abc": [
+      4,
+      6,
+      4
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      0,
+      3,
+      3
+    ],
+    "abc": [
+      4,
+      6,
+      4
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 108,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      0,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      8,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      4,
+      8,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 109,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      0,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      4,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 110,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      0,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 111,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      0,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      6,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      6,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 112,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      1,
+      0
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      4,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 113,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      1,
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      4,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 114,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      1,
+      2
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 115,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      1,
+      3
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      5,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      5,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 116,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      2,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      7,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 117,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      2,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 118,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      2,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -3,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      6,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      6,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 119,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      2,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -5,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      6,
+      5,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      0,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      6,
+      5,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 120,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      3,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      6,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      6,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 121,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      3,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      5,
+      5,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      5,
+      5,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 122,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      3,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      6,
+      5,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      6,
+      5,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 123,
+    "moment": 1,
+    "k": 1,
+    "l": 0,
+    "choices": [
+      3,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -6,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      6,
+      4,
+      4
+    ],
+    "empty": true
+  },
+  {
+    "id": 124,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      0,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      8,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      8,
+      5,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 125,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      0,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      7,
+      5,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 126,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      0,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      7,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 127,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      0,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 128,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      1,
+      0
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      7,
+      5,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 129,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      1,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      5,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 130,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      1,
+      2
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 131,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      1,
+      3
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 132,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      2,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      7,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 133,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      2,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 134,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      2,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -3,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      7,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 135,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      2,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 136,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      3,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 137,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      3,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 138,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      3,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 139,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      0,
+      3,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -7,
+      -1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 140,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      0,
+      0
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      7,
+      5,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 141,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      0,
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      5,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 142,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      0,
+      2
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 143,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      0,
+      3
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 144,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      1,
+      0
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      5,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 145,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      1,
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      5,
+      5,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 146,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      1,
+      2
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      5,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 147,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      1,
+      3
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 148,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      2,
+      0
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 149,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      2,
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      5,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 150,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      2,
+      2
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -3,
+      1,
+      2
+    ],
+    "abc": [
+      5,
+      7,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 151,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      2,
+      3
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 152,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      3,
+      0
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 153,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      3,
+      1
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 154,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      3,
+      2
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 155,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      1,
+      3,
+      3
+    ],
+    "pref": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -7,
+      -1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 156,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      0,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      7,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      7,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 157,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      0,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 158,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      0,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -3,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      7,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 159,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      0,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 160,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      1,
+      0
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 161,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      1,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      5,
+      6,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 162,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      1,
+      2
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -3,
+      1,
+      2
+    ],
+    "abc": [
+      5,
+      7,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 163,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      1,
+      3
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 164,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      2,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      6,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -3,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      7,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 165,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      2,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -3,
+      1,
+      2
+    ],
+    "abc": [
+      5,
+      7,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 166,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      2,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      5,
+      1
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -4,
+      1,
+      2
+    ],
+    "abc": [
+      5,
+      8,
+      1
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 167,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      2,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -6,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      8,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 168,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      3,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 169,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      3,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 170,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      3,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -6,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      8,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 171,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      2,
+      3,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -8,
+      -1,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 172,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      0,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      6,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 173,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      0,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 174,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      0,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 175,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      0,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 176,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      1,
+      0
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 177,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      1,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -3,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 178,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      1,
+      2
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 179,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      1,
+      3
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 180,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      2,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      5,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      5,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 181,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      2,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      7,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 182,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      2,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -5,
+      1,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      4,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      8,
+      4,
+      2
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 183,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      2,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -7,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 184,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      3,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      4,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 185,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      3,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -6,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      7,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 186,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      3,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -7,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      3,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 187,
+    "moment": 1,
+    "k": 2,
+    "l": 0,
+    "choices": [
+      3,
+      3,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -9,
+      -1,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      8,
+      2,
+      4
+    ],
+    "empty": true
+  },
+  {
+    "id": 188,
+    "moment": 1,
+    "k": 0,
+    "l": 1,
+    "choices": [
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      3,
+      8,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      3,
+      8,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 189,
+    "moment": 1,
+    "k": 0,
+    "l": 1,
+    "choices": [
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      3,
+      7,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -1,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      3,
+      7,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 190,
+    "moment": 1,
+    "k": 0,
+    "l": 1,
+    "choices": [
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      7,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      2
+    ],
+    "beta": [
+      -1,
+      2,
+      2
+    ],
+    "abc": [
+      4,
+      7,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 191,
+    "moment": 1,
+    "k": 0,
+    "l": 1,
+    "choices": [
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -1,
+      2,
+      2
+    ],
+    "raw_abc": [
+      4,
+      6,
+      4
+    ],
+    "empty": true
+  },
+  {
+    "id": 192,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      0,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      4,
+      8,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      8,
+      4,
+      2
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 193,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      0,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      4,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      7,
+      4,
+      2
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 194,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      0,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      7,
+      5,
+      2
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 195,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      0,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      6,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 196,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      1,
+      0
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      4,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      7,
+      4,
+      2
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 197,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      1,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -1,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      4,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -1,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      4,
+      2
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 198,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      1,
+      2
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      5,
+      2
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 199,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      1,
+      3
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      5,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -4,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      5,
+      5,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 200,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      2,
+      0
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      7,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      7,
+      5,
+      2
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 201,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      2,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": -1,
+    "raw_alpha": [
+      -2,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      5,
+      2
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 202,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      2,
+      2
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -3,
+      1,
+      2
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      6,
+      2
+    ],
+    "empty": false,
+    "alpha": [
+      -2,
+      1,
+      1
+    ],
+    "beta": [
+      -3,
+      1,
+      2
+    ],
+    "abc": [
+      6,
+      6,
+      2
+    ],
+    "slopes": [
+      2,
+      0,
+      1
+    ],
+    "swapped": true
+  },
+  {
+    "id": 203,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      2,
+      3
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      3
+    ],
+    "empty": false,
+    "alpha": [
+      -5,
+      0,
+      1
+    ],
+    "beta": [
+      -2,
+      1,
+      1
+    ],
+    "abc": [
+      6,
+      5,
+      3
+    ],
+    "slopes": [
+      0,
+      2,
+      1
+    ],
+    "swapped": false
+  },
+  {
+    "id": 204,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      3,
+      0
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      6,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 205,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      3,
+      1
+    ],
+    "pref": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "sign": 1,
+    "raw_alpha": [
+      -4,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      5,
+      5,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 206,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      3,
+      2
+    ],
+    "pref": [],
+    "sign": -1,
+    "raw_alpha": [
+      -5,
+      0,
+      0
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      5,
+      3
+    ],
+    "empty": true
+  },
+  {
+    "id": 207,
+    "moment": 1,
+    "k": 1,
+    "l": 1,
+    "choices": [
+      3,
+      3
+    ],
+    "pref": [],
+    "sign": 1,
+    "raw_alpha": [
+      -7,
+      -1,
+      -1
+    ],
+    "raw_beta": [
+      -2,
+      1,
+      1
+    ],
+    "raw_abc": [
+      6,
+      4,
+      4
+    ],
+    "empty": true
+  }
+]

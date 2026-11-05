@@ -1,0 +1,42 @@
+{
+  "controls": [
+    {
+      "correct_coefficient": "1/210",
+      "degree": 5,
+      "detected": true,
+      "m": 3,
+      "mutation": "Omit positive kernel denominator",
+      "p": 3,
+      "q": 0,
+      "upper": "1/36",
+      "wrong_coefficient": "1",
+      "wrong_upper_residual": "-35/36"
+    },
+    {
+      "correct_value": "0",
+      "detected": true,
+      "m": 3,
+      "mutation": "Replace strict v(v-1) by v^2",
+      "p": 1,
+      "q": 0,
+      "v": 1,
+      "wrong_value": "8/7"
+    },
+    {
+      "A": 0,
+      "B": 1,
+      "detected": true,
+      "k": 1,
+      "l": 1,
+      "linear_right_minus_left": "-1/6",
+      "mutation": "Drop A>=B in Eq16"
+    }
+  ],
+  "counts": {
+    "LR_calls": 0,
+    "Sage_calls": 0,
+    "new_originals": 0,
+    "table_calls": 0
+  },
+  "status": "PASS_DETECTS_MUTATIONS"
+}

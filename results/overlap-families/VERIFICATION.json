@@ -101,5 +101,405 @@
   "review_receipt_sha256": "da4dd1c7c065cacccad93353e079875ffb731681d23be78d2f1d78992e14a98a",
   "accepted_scope_sha256": "06484ba8fac8b719d860c32695d5055426cde36b587a53ad4d7b9a640eee2680",
   "A83_acceptance_sha256": "9f98323ffd70b75d718916357a210cfcb7f788067f4511be33e877bb4b89ae7f",
-  "A83_internal_gate_sha256": "da4dd1c7c065cacccad93353e079875ffb731681d23be78d2f1d78992e14a98a"
+  "A83_internal_gate_sha256": "da4dd1c7c065cacccad93353e079875ffb731681d23be78d2f1d78992e14a98a",
+  "current_family_update_2026_11_05": {
+    "status": "FRESH_EXPORT_FINAL_GUARDED_REPLAY_PASSED",
+    "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+    "scientific_replay_performed": true,
+    "command": "python3 -B results/overlap-families/code/reproduce_current.py --select overlap-families --output FRESH_OUTPUT --sage sage",
+    "static_preparation": "Frozen source and selected mathematical JSON authentication; mathematical function AST preservation; syntax, privacy, membership and whitespace checks recorded separately.",
+    "inherited_historical_checks_unchanged": true,
+    "claim_limit": "The complete selected finite arithmetic and reconstruction predicates passed from a fresh external export. Written proofs and inherited geometry supply unbounded scope; scientific adoption, human review, novelty and formal certification are separate root-owned gates.",
+    "complete_roster_steps": 26,
+    "module_steps": 11,
+    "fresh_export": {
+      "files": 253,
+      "bytes": 134718536,
+      "manifest_sha256": "399b209ca3a6a2d06b96ab6101e054ec92472e9260e924583671241fe90e494a",
+      "mapped_files_authenticated_before_execution": 251,
+      "all_staged_files_byte_identical_to_current_inputs_before_metadata_update": true
+    },
+    "source_counts": {
+      "P10": {
+        "fixed_HH_HD_fields": 14,
+        "whole_payment_identities": 44,
+        "finite_rectangle_cases": 420,
+        "whole_fields_joined": 50,
+        "primitive_slots": 8845,
+        "derivative_slots": 6665,
+        "whole_physical_prefix_fields": 70,
+        "finite_prefix_comparisons": 350,
+        "whole_gain_fields": 290,
+        "finite_gain_comparisons": 1160,
+        "mandatory_complete_sector_parents": 5
+      },
+      "P11": {
+        "full_rows": 588,
+        "primitive_nonzero_slots": 31545,
+        "derivative_nonzero_slots": 29532,
+        "unbounded_shift_polynomial_domains": 19,
+        "unbounded_shift_coefficients": 141,
+        "third_layer_formula_checks": 78,
+        "full_E_and_F_match": true,
+        "entire_band_d_le_12_nonnegative": true
+      }
+    },
+    "observed_execution": {
+      "elapsed_seconds_complete_roster": 116.418,
+      "cap_mib": 3800,
+      "threads": 1,
+      "wall_budget_seconds": 600,
+      "sampling_interval_seconds": 1,
+      "lifetime_peak_mib_observed": 230.3125,
+      "sampled_tree_peak_mib": null,
+      "peak_scope": "Largest per-process lifetime physical footprint observed while a process was alive at a watchdog sample; no complete summed-tree peak is asserted.",
+      "artifact_bytes_complete_fresh_export_and_run": 159565089,
+      "artifact_budget_bytes": 1073741824,
+      "launcher_exit": 0,
+      "watchdog_exit": 0,
+      "launcher_ok": true,
+      "owned_tree_survivors": 0,
+      "exact_pid_readback_quiescent": true,
+      "guard_source_sha256": "99ce5f4674df57d52cb5078cde127d9fe3f53c719742cf49988aca069d527a07"
+    },
+    "sage_version": "SageMath version 10.9, Release Date: 2026-05-04",
+    "python_version": "3.14.8 (main, Sep 30 2026, 17:55:09) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "driver_receipt_sha256": "e97530b51c32de081eff6de31d32d28a8da03ca8958b6ab52f7da1606093e3ab",
+    "capped_receipt_sha256": "c5caa12ad39a218f74fa2d1c4744d13feee684af2d52f1837793bfc2e17ffdc7",
+    "failure_or_scientific_rerun": false,
+    "provider_mathematical_programs_executed": false,
+    "native_formal_build_or_replay_run": false,
+    "shared_capped_runner_used": true,
+    "stage_receipts": [
+      {
+        "name": "P10-fixed-fields",
+        "returncode": 0,
+        "wall_seconds": 1.388594458810985,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-fixed-payment-v2",
+        "returncode": 0,
+        "wall_seconds": 3.740827000234276,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-fixed-controls",
+        "returncode": 0,
+        "wall_seconds": 0.08361416729167104,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-operation-primary_v1",
+        "returncode": 0,
+        "wall_seconds": 0.3008286249823868,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-operation-secondary_v1",
+        "returncode": 0,
+        "wall_seconds": 0.9319283333607018,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-operation-checks_v1",
+        "returncode": 0,
+        "wall_seconds": 0.7605701670981944,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-operation-endpoint_controls_v1",
+        "returncode": 0,
+        "wall_seconds": 2.0584658328443766,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P11-payment-full_fields_primary_v1",
+        "returncode": 0,
+        "wall_seconds": 2.6452489169314504,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P11-payment-full_fields_secondary_v1",
+        "returncode": 0,
+        "wall_seconds": 0.75594791630283,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P11-payment-join_and_proof_v1",
+        "returncode": 0,
+        "wall_seconds": 0.4870879161171615,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P11-payment-sector_obstruction_v1",
+        "returncode": 0,
+        "wall_seconds": 0.09041608311235905,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      }
+    ],
+    "v1_replay_status": "FRESH_EXPORT_TARGETED_REPLAY_PASSED",
+    "optimization_refusal_update": {
+      "guarded_files": 9,
+      "early_refusal": "Run without -O: exact verification requires assertions.",
+      "refusal_modes": [
+        "-O",
+        "PYTHONOPTIMIZE=1"
+      ],
+      "all_refusal_controls_passed": true,
+      "module_ast_except_guard_unchanged": true,
+      "mathematical_function_class_ast_unchanged": true,
+      "v1_exports_and_receipts_retained": true,
+      "current_candidate_scientific_replay_performed": true,
+      "final_fresh_export_replay": "PASS_FINAL_GUARDED_V2",
+      "final_driver_receipt_sha256": "e910e21d093712367d9a63b4fd7239e829fcdd5486ac01f4d21f9af035b58454",
+      "final_capped_receipt_sha256": "9fc7370fabc2c07e78007e019b007d9948f4251f6705d06d782ad1baa95a9fad"
+    },
+    "pre_v2_recorded_status": "V1_PASSED_OPTIMIZATION_REFUSAL_PENDING_FINAL_REPLAY",
+    "scientific_execution_performed": true,
+    "final_guarded_replay": {
+      "status": "PASS_COMPLETE_FINAL_GUARDED_39",
+      "route": "families",
+      "route_stages": 26,
+      "route_wall_seconds": 105.8628959171474,
+      "all_39_stages_passed": true,
+      "strictly_serial_routes": true,
+      "normal_mode_early_refusal_guards_present": true,
+      "module_function_ast_guard_comparison_retained": true,
+      "optimization_refusal_controls_retained": 62,
+      "fresh_export_manifest_sha256": "e0885deec7efd25511526a92a132ba24484cc6dd11a2b2e5f8e67895dd1459a3",
+      "combined_export_files": 309,
+      "combined_export_bytes": 139909334,
+      "all_current_input_bytes_match_executed_snapshot_before_metadata_update": true,
+      "driver_receipt_sha256": "e910e21d093712367d9a63b4fd7239e829fcdd5486ac01f4d21f9af035b58454",
+      "capped_receipt_sha256": "9fc7370fabc2c07e78007e019b007d9948f4251f6705d06d782ad1baa95a9fad",
+      "versions_receipt_sha256": "fb09841bb65082225c19ee4da9d6f88dafaa8295b915388075b9b015d63b4c96",
+      "observed_counts_equal_retained_v1_counts": true,
+      "v1_snapshots_and_receipts_retained": true
+    },
+    "final_observed_execution": {
+      "scope": "One strictly serial capped launch: versions, family26, then methods13.",
+      "combined_capped_elapsed_seconds": 266.555,
+      "cap_mib": 3800,
+      "threads": 1,
+      "outer_wall_budget_seconds": 600,
+      "sampling_interval_seconds": 1,
+      "largest_observed_process_lifetime_peak_mib": 300.0,
+      "sampled_summed_tree_peak_mib": null,
+      "peak_scope": "Largest per-process lifetime physical footprint observed while alive at a watchdog sample in the combined run; no complete summed-tree peak is asserted.",
+      "core_export_output_runtime_bytes": 173635702,
+      "export_output_budget_bytes": 1073741824,
+      "launcher_exit": 0,
+      "watchdog_exit": 0,
+      "launcher_ok": true,
+      "owned_tree_survivors": 0,
+      "exact_pid_readback_quiescent": true,
+      "claims_and_sage_slot_released": true,
+      "scientific_retries": 0,
+      "guard_source_sha256": "99ce5f4674df57d52cb5078cde127d9fe3f53c719742cf49988aca069d527a07"
+    },
+    "final_installed_versions": {
+      "SageMath": "10.9",
+      "SymPy": "1.14.0",
+      "NumPy": "2.4.4",
+      "SciPy": "1.17.1",
+      "NetworkX": "3.6.1",
+      "lrcalc": "2.1"
+    },
+    "final_stage_receipts": [
+      {
+        "name": "P09-primary",
+        "returncode": 0,
+        "wall_seconds": 5.467441416811198,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P09-secondary",
+        "returncode": 0,
+        "wall_seconds": 5.671451333910227,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P09-secondary-reserve",
+        "returncode": 0,
+        "wall_seconds": 0.13195675006136298,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P09-secondary-controls",
+        "returncode": 0,
+        "wall_seconds": 1.2039530002512038,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P09-full-support-controls",
+        "returncode": 0,
+        "wall_seconds": 13.363315958995372,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P09-endpoints",
+        "returncode": 0,
+        "wall_seconds": 0.31508920807391405,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P09-primary-readback",
+        "returncode": 0,
+        "wall_seconds": 0.1352352499961853,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P09-symbolic",
+        "returncode": 0,
+        "wall_seconds": 0.3078437503427267,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P09-peer-join",
+        "returncode": 0,
+        "wall_seconds": 0.42201820900663733,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P12-connected-finite",
+        "returncode": 0,
+        "wall_seconds": 9.83115854067728,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P12-connected-symbolic",
+        "returncode": 0,
+        "wall_seconds": 2.207714374642819,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P12-connected-third-and-guard",
+        "returncode": 0,
+        "wall_seconds": 18.849733541719615,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P12-connected-final",
+        "returncode": 0,
+        "wall_seconds": 0.19734641583636403,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P09-P12-complete-snapshot-join",
+        "returncode": 0,
+        "wall_seconds": 0.5945582501590252,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P12-central-low-three",
+        "returncode": 0,
+        "wall_seconds": 32.426802082918584,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-fixed-fields",
+        "returncode": 0,
+        "wall_seconds": 1.7367254588752985,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-fixed-payment-v2",
+        "returncode": 0,
+        "wall_seconds": 3.5699290833435953,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-fixed-controls",
+        "returncode": 0,
+        "wall_seconds": 0.14025095757097006,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-operation-primary_v1",
+        "returncode": 0,
+        "wall_seconds": 0.3887220830656588,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-operation-secondary_v1",
+        "returncode": 0,
+        "wall_seconds": 0.9302563751116395,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-operation-checks_v1",
+        "returncode": 0,
+        "wall_seconds": 0.7473661252297461,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P10-operation-endpoint_controls_v1",
+        "returncode": 0,
+        "wall_seconds": 1.705614082980901,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P11-payment-full_fields_primary_v1",
+        "returncode": 0,
+        "wall_seconds": 2.284446334000677,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P11-payment-full_fields_secondary_v1",
+        "returncode": 0,
+        "wall_seconds": 0.7857398330233991,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P11-payment-join_and_proof_v1",
+        "returncode": 0,
+        "wall_seconds": 0.48039241740480065,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      },
+      {
+        "name": "P11-payment-sector_obstruction_v1",
+        "returncode": 0,
+        "wall_seconds": 0.1360292499884963,
+        "child_exit_verified": true,
+        "owned_group_remaining": false
+      }
+    ]
+  }
 }

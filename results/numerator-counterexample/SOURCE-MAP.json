@@ -1,0 +1,129 @@
+{
+  "schema": "curated-recent-mathematical-module/v1",
+  "files": [
+    {
+      "path": "PROOF.md",
+      "bytes": 5093,
+      "sha256": "0e79b8b41abd94369541e11ac7b08f319ce20cfeeb7296969e29079a2020665c",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    },
+    {
+      "path": "README.md",
+      "bytes": 2603,
+      "sha256": "c9e6ea3d8032e28231191e5772426ce4135360694f82c61df0165eaf48814ee2",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 741,
+      "sha256": "1b3f2a1db7055e916c4833820e46396c07bfda6167faca34aaead0f0dcd61bad",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      },
+      "publication_review_metadata": [
+        {
+          "previous_public_sha256": "98cac887ba1fb21757c5b438f5ada55afa5cf081bc01b8614eb10b78b76d8f58",
+          "current_public_sha256": "1b3f2a1db7055e916c4833820e46396c07bfda6167faca34aaead0f0dcd61bad",
+          "change": "Separate computational status from independently recorded review; no mathematical change."
+        }
+      ]
+    },
+    {
+      "path": "anc/README.log",
+      "bytes": 1053,
+      "sha256": "a5d1a69d383c536facd9f8ad6b3ba223c0b136983bbc25bee9f54d06d51c4f88",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    },
+    {
+      "path": "anc/census-statement.log",
+      "bytes": 2385,
+      "sha256": "d0877f91cf5e2c20018d25db2fef907ad69a96448476b7121ad73223abb516cc",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    },
+    {
+      "path": "anc/check_r8_certificate.py",
+      "bytes": 14104,
+      "sha256": "7c468b9081f1c23a5bb0d12e9f800e89d75d536ada01355888182cbbf97e5f21",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/pub-hstar-2026-11-05/source/lab/sessions/2026-10-31-S2088-phase8-y/attacks/y55-note/anc/check_r8_certificate.py",
+        "source_sha256": "7c468b9081f1c23a5bb0d12e9f800e89d75d536ada01355888182cbbf97e5f21",
+        "transformation": "none"
+      }
+    },
+    {
+      "path": "anc/package/out/r8/engine1_lrcalc.json",
+      "bytes": 707,
+      "sha256": "c873c098f874670420b973ddcc07875a06d9623fdc42ec9aae28642b8805d38a",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/pub-hstar-2026-11-05/source/lab/sessions/2026-10-31-S2088-phase8-y/attacks/y55-note/anc/package/out/r8/engine1_lrcalc.json",
+        "source_sha256": "c873c098f874670420b973ddcc07875a06d9623fdc42ec9aae28642b8805d38a",
+        "transformation": "none"
+      }
+    },
+    {
+      "path": "anc/package/out/r8/lattice_points_t1.json",
+      "bytes": 953,
+      "sha256": "3099147ddabfa3e058715d1c4334e73e32e80049e11d7d910164b213e6c571ee",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/pub-hstar-2026-11-05/source/lab/sessions/2026-10-31-S2088-phase8-y/attacks/y55-note/anc/package/out/r8/lattice_points_t1.json",
+        "source_sha256": "3099147ddabfa3e058715d1c4334e73e32e80049e11d7d910164b213e6c571ee",
+        "transformation": "none"
+      }
+    },
+    {
+      "path": "anc/rank8-dimension-certificate.json",
+      "bytes": 964,
+      "sha256": "04e0aca9ea561969941239bbc709acf0313f5a47ddd2793e14940bdceb494905",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/pub-hstar-2026-11-05/science/rank8-dimension-certificate.json",
+        "source_sha256": "636a4d1a926d332f0a23e375030049f6ab33369dbfbfb55b23e1f9a97e1a7d84",
+        "transformation": "Remove unused floating-point diagnostic rank field; all exact certificate data unchanged."
+      }
+    },
+    {
+      "path": "anc/witnesses.py",
+      "bytes": 14645,
+      "sha256": "9a9d4306d98aa987ca29e942b041ee3dd0f0fb9b7996a7b288934696301845b2",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/pub-hstar-2026-11-05/tools/witnesses-v3.py",
+        "source_sha256": "9a9d4306d98aa987ca29e942b041ee3dd0f0fb9b7996a7b288934696301845b2",
+        "transformation": "none"
+      }
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 698,
+      "sha256": "8d5b43891efb77de2669bcaa7a11f4cc1f97ed69aa3d4acc1fdc0a40834f0260",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    }
+  ],
+  "scope": "Complete module membership and byte hashes. Original source pins and transformations are distinct from mathematical validity.",
+  "prior_source_metadata": {}
+}

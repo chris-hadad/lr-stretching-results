@@ -32,6 +32,16 @@ results. [Related work](results/rank-six-positivity/NOVELTY.md) and the
 [contribution map](results/rank-six-positivity/CONTRIBUTIONS.md) distinguish those
 inputs from the new mathematical and algorithmic steps.
 
+## Explicit stretching obstructions and current verification
+
+A [rank-eight LR witness](results/numerator-counterexample/README.md) has positive ordinary coefficients but reduced numerator **1−z+z²**, refuting the separate KTT numerator conjecture. Its degree-six certificate and two raw-input counting models run in the Python standard library. The numerator already appears in matrix invariant theory; the note's contribution and search limits distinguish that prior work from the LR identification.
+
+A separate [type-C3 stretching witness and type-B3 period-four example](results/classical-stretching/README.md) concern classical tensor multiplicities. They are accompanied by independent character and exact symbolic lattice-count models, with the published conjecture versions identified precisely.
+
+[Complete compensation examples](results/compensation-examples/README.md) retain positive LR endpoints around a negative transfer gain and the full lattice of auxiliary negative Ehrhart polynomials. The [hive-identification reduction](results/hive-identification/README.md) gives a one-rhombus test and seven complete controls; the universal Horn-strict pairing lemma remains open.
+
+The [ambient coefficient band](results/structural-positivity/proofs/A006-ALL-RANK-AMBIENT.md) holds for every n≥6, with a repaired rank-floor argument and a self-contained [finite-gate replay](tooling/ambient_band/README.md). Its historical 34-roster computation still covers ranks 6–12. The existing rank-six theorem's [Lean formalization](results/rank-six-positivity/FORMALIZATION.md) remains incomplete at c1–c4; native kernel evidence and current mathematical claims have separate scopes.
+
 ## Developments after the rank-six release
 
 The collection now includes [every two-row-inner LR family at arbitrary rank](results/two-row-inner/README.md),
@@ -40,15 +50,17 @@ higher-coefficient/overlap families](results/transportation-developments/README.
 [low-overlap originals and operations](results/overlap-families/README.md);
 [distinct root-square height and raw-index operations](results/root-square/README.md);
 and [an entire four-letter family and paid height cover](results/four-letter/README.md).
-The last family has physical rank m+4 and degree 3m+3 for every m>=3,s>0,u>=3s.
+The detached four-letter original has strictly positive coefficients through degree 3m+3, at physical rank m+4, for every m >= 3, s > 0, u >= s; its complete positive height gain starts at u >= 2s.
 These results extend complete positive families to unbounded ranks while retaining
 the open whole-rank-seven and unrestricted questions.
 
 [The dated progress and obstruction record](results/research-progress/README.md)
-accounts for every A55-A82 development, including qualified native/formal progress.
+preserves the A55-A83 history and adds the selected later family, obstruction and identification results, with qualified native/formal progress.
 Each new module states its complete proof dependencies and precise portable
 reproduction limits. The earlier scientific rank-six release/tag/assets retain
 their immutable identity.
+
+The [current methods supplement](results/research-progress/methods-current/README.md) supplies complete proof interfaces and small exact controls for full-codimension fields, correlated cosets, quotient maps, coefficient certificates and two closed fan cells. It states the retained classical premises and does not claim a full population replay or a whole-rank theorem.
 
 ## Start here
 
@@ -138,4 +150,4 @@ Research notes, proofs, documentation and data are available under
 for the scopes, release archives and credit information.
 
 
-The [complete low-overlap generator](results/overlap-families/README.md#proposed-complete-original-generators-a83) adds the union hg=0 OR b=c at the exact long/tail floors; its exact scope passed the actual internal scientific/public review gate.
+The [complete low-overlap generators](results/overlap-families/README.md) include the earlier union hg=0 OR b=c and the later unequal two-single subcover, each with its exact long/tail floors, complete fixed parents and whole gains.

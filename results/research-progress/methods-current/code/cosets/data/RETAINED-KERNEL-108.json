@@ -1,0 +1,102 @@
+{
+  "Gamma_numerator_points": 64,
+  "alpha": "2687/129600",
+  "blocks": [
+    {
+      "kernel": [
+        {
+          "coset": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "value": "2687/64800"
+        },
+        {
+          "coset": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "value": "331/32400"
+        }
+      ],
+      "mask": 31,
+      "numerator_points": 32,
+      "periods": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "kernel": [
+        {
+          "coset": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "value": "1/2"
+        },
+        {
+          "coset": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "value": "0"
+        }
+      ],
+      "mask": 32,
+      "numerator_points": 2,
+      "periods": [
+        2
+      ]
+    }
+  ],
+  "convolution": [
+    {
+      "coset": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "value": "2687/129600"
+    },
+    {
+      "coset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "value": "331/64800"
+    }
+  ],
+  "coupling_index": 2,
+  "difference": "-331/64800",
+  "full_numerator_points": 32,
+  "id": 108,
+  "index": 2,
+  "ordinary_product": "3349/129600"
+}

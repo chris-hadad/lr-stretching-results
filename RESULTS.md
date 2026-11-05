@@ -1,12 +1,13 @@
 # Results and open questions
 
-All coefficient signs here refer to ordinary powers of the stretching parameter.
+Unless an entry explicitly names a numerator or residue constituent, coefficient signs refer to ordinary powers of the stretching parameter.
 A negative local weight, auxiliary quotient, mixed parameter coefficient or
 root-location property is not, by itself, a counterexample to KTT positivity.
 
 Start with the [rank-six paper](papers/rank-six/README.md) or jump to a category:
 
 - [Main theorem and coefficient certificates](#main-theorem-and-complete-coefficient-certificates)
+- [Numerator and classical-type counterexamples](#numerator-and-classical-type-counterexamples)
 - [Positive families](#positive-families-at-arbitrary-size)
 - [Geometry and coefficient behavior](#geometric-reductions-and-coefficient-behavior)
 - [Examples and obstructions](#explicit-examples-and-realization-obstructions)
@@ -20,11 +21,20 @@ Start with the [rank-six paper](papers/rank-six/README.md) or jump to a category
 | [Original finite box](results/finite-box/README.md) | Every legal balanced triple with maximum trimmed length seven and outer area at most 30 is coefficient-nonnegative | Complete original cover, whole-count reductions and 624,314 accepted terminal identities; explicit external rank-five theorem premise. Whole rank six is settled by the separate theorem above; whole rank seven remains open. |
 | [Universal rank-six c2 and c3](results/rank-six-positivity/PROOF.md#4-the-exact-finite-premises) | Each has a lower bound of 1/200,000,000 times the complete actual two-/three-face lattice-volume sum | Complete finite fields and exact analytic inputs; coefficient-specific components of the whole rank-six theorem. |
 | [Rank-six c4/c5 and actual-degree consequences](results/rank-six-coefficients/README.md) | Universal nonnegative c4/c5 at every rank-six area and boundary; whole nonnegativity through actual degree five at rank six and degree four at rank seven | Complete independent reconstruction of both finite fields, all 333,769 local types and every incidence; standalone replay about 10.4 minutes on the recorded host. The later whole-rank theorem closes c1,c2,c3; this earlier module retains its exact standalone scope. |
-| [Ambient coefficient protection](results/structural-positivity/README.md#normal-corrections-and-boundary-classes) | With D_n=(n−1)(n−2)/2 and n=6,...,12, c_(D_n−4) has a positive complete face-volume lower bound whenever its actual degree reaches that index | All 34 normal-certificate rosters independently checked. Together with prior results this protects the top five ambient indices, not the top five actual coefficients of every degenerate hive. |
+| [Ambient coefficient protection](results/structural-positivity/README.md#normal-corrections-and-boundary-classes) | For every n≥6, with D_n=(n−1)(n−2)/2, c_(D_n−4) has a positive complete face-volume lower bound whenever its actual degree reaches that index | The repaired rank-floor proof and complete B13/B14 gate extend the historical 34-roster rank-6…12 evidence to all n. See the [proof](results/structural-positivity/proofs/A006-ALL-RANK-AMBIENT.md) and [replay](tooling/ambient_band/README.md). The protected indices are ambient, not the top five actual coefficients of every degeneration. |
 | [All actual cubics through rank seven](results/families-and-obstructions/README.md#positivity-at-arbitrary-size) | Every whole LR polynomial of ordinary rank at most seven and actual degree at most three is coefficient-nonnegative at every size | Complete 8,520-witness and orbit certificates included; distinct from the coordinate-bound sufficient classes. |
 | [Boundary-coordinate classes](results/structural-positivity/README.md#normal-corrections-and-boundary-classes) | At arbitrary size: rank at most seven with the specified coordinate bound at most four, and rank at most six with bound at most five after tensor symmetry | Complete boundary-aware finite certificates. These sufficient classes do not exhaust whole rank six or every actual quartic/quintic. |
 
-## Later complete families and operations, 26 September–12 October 2026
+## Numerator and classical-type counterexamples
+
+| Result | Exact claim | Verification and boundary |
+| --- | --- | --- |
+| [Rank-eight negative numerator](results/numerator-counterexample/README.md) | P(t)=C(t+4,4)(t²+5t+30)/30, degree 6, P(1)=6 and G(z)=1−z+z² | Hand degree/count certificate, independent tableau and hive reconstruction through t=12. All ordinary coefficients positive; no global minimum-rank or worldwide novelty claim. |
+| [Type C3 and type B3](results/classical-stretching/README.md) | C3 odd constituent (n²−1)/8; a distinct B3 witness has minimum quasiperiod 4 | Raw-weight character reconstruction and all-n symbolic lattice-count certificate, conditional on classical formulas and counting software. These are not type-A LR polynomials. |
+| [Complete transfer and auxiliary examples](results/compensation-examples/README.md) | A negative LR content gain between positive complete endpoints; whole integral Z4/Z7 Ehrhart negatives with full lattice and outside mass | Entire polynomials and independent counts; no LR identification of the auxiliary polytopes. |
+| [Hive-identification criterion](results/hive-identification/README.md) | Identification iff coordinatewise-product closure of the complete tangent kernel iff fixed pairings on every forced rhombus | Elementary function-algebra proof, saturated lattice argument, six positive controls and one Horn-tight failure. Uniform Horn-strict IC remains open. |
+
+## Selected complete families and operations
 
 | Result | Established complete scope | Proof and reproduction boundary |
 | --- | --- | --- |
@@ -34,7 +44,7 @@ Start with the [rank-six paper](papers/rank-six/README.md) or jump to a category
 | [Triangle-free / one triangle](results/transportation-developments/README.md#selected-width-overlap-families-at-arbitrary-column-count) | Three positive rows, specified 0<A<=B, every positive column>=A; triangle-free at arbitrary count, or exactly one triangle plus isolates N>=4; strict through actual degree | Every singleton/pair/triple and high tail kept; full A73-A79 chain and fixed certificates |
 | [Low/interacting overlap](results/overlap-families/README.md) | Exact FR044/A66/A71 width/overlap floors and ordered degree strata; paid effective-cap operations | Full proofs and interacting certificate; complete absorber/A71 numerical closure included |
 | [Root-square operations](results/root-square/README.md) | Height u>=max(3,m-2)s; separate fixed-u=2s raw-index law at m>=3; degree 2m+1, gains with their true degrees | Complete moments, masks, selected finite bridge and symbolic uniform tail; exceptional negative E gain paid by J |
-| [Four-letter original cover](results/four-letter/README.md) | m>=3,s>0,u>=3s; physical rank m+4, degree 3m+3; entire strict baseline and height gain | Full original chart, all ballot families/capacities, two arithmetic representations and complete finite/free-variable certificates |
+| [Four-letter original cover](results/four-letter/README.md) | m >= 3, s > 0, u >= s with every ordinary coefficient strictly positive, physical rank m+4 and degree 3m+3; complete positive height gains start at u >= 2s | Full original chart, all ballot families/capacities, two arithmetic representations and complete finite/free-variable certificates |
 
 The [dated record](results/research-progress/README.md) includes the restricted
 c2 results, stable quotient, affine/tournament constructions, complete normal
@@ -51,7 +61,7 @@ still stops short of the whole rank-six theorem.
 | [Five-capacity LR families](results/five-capacity/README.md) | All coefficients positive through actual degree for the complete family with at most five coupled capacities; whole LR lift of rank at most seven | Full original-lattice proof, 26,332 subsets, 961 freshly computed local types and complete rational fields; all walls and zero parameters included at their stated scopes. |
 | [Whole three-letter LR families through rank six](results/three-letter-rank-six/README.md) | Every coefficient through actual degree for every feasible rank<=6 triple with one inner partition of length<=3, all areas and walls; full stabilized quotients inside the family | Complete original lattice/model, 1,149,016 normal subsets, 395,657 independently reproduced local values and four exact fields; standalone reproduction. The separate whole-rank theorem now covers its complement; these family-specific tools and bounds remain useful. |
 | [Whole transportation and capped LR families](results/transport-capped/README.md) | Every ordinary coefficient for all balanced nonnegative 3-by-5 transportation margins and the stated family with at most four coupled capacities; all walls and degree drops | Complete 22,063-subset / 16,848-local-value proof, three rational fields and independent whole counts; includes positive whole stabilized quotients along every actual direction dimension r>=1 in these exact families. Ordinary rank seven and unrestricted KTT remain open; the separate theorem covers rank at most six. |
-| [Gap-three and two-row families](results/structural-positivity/README.md#whole-families) | Complete specified gap-three quadrant/cone; arbitrary positive weights in the slope-two and slope-three two-row channels | Whole-count identities and sign proofs, with finite numerical premises checked. General gap three and higher slopes remain open. |
+| [Gap-three and two-row families](results/structural-positivity/README.md#whole-families) | Complete specified gap-three quadrant/cone; arbitrary positive weights in the slope-two and slope-three two-row channels | Whole-count identities and sign proofs, with finite numerical premises checked. General gap three remains open. Higher-slope coefficient positivity is covered by the separate [all-two-row-inner theorem](results/two-row-inner/README.md); the older replay retains its narrower formulas. |
 | [Two-bank families](results/structural-positivity/README.md#whole-families) | All ordinary coefficients for the g=1, h=0 family at every m≥2; a positive linear coefficient throughout the full stated capped g domain | Exact whole formulas including walls. Other gaps and h>0 retain their open coefficient ranges. |
 | [Transportation family and cone](results/structural-positivity/README.md#whole-families) | Every integer-h endpoint family is positive; the complete homogeneous nonnegative-parameter cone has c1≥5279u/360 and positive c16,c17,c18 | Seven endpoint polynomials and unused checks verified. Middle coefficients c2,...,c15 at noninteger v/u remain open. |
 | [Uniform central two-row tensors](results/families-and-obstructions/README.md#positivity-at-arbitrary-size) | All n≥3, g≥1 with ng even, at the exact displayed ordinary triple | Symbolic all-parameter proof, both parities and independent finite controls. The later [FR044 theorem](results/two-row-inner/README.md) covers unequal feasible two-row-inner originals with complete degree/point classification. |
@@ -61,6 +71,8 @@ still stops short of the whole rank-six theorem.
 | [Transportation c1 and near-corner theorems](results/families-and-obstructions/README.md#transportation-coefficient-theorems) | Small sides, 4-by-4 and 4-by-5 c1; unbounded cut regions; all coefficients in the near-corner family | Complete mathematical domains, source and independent 154-chamber 4-by-5 certificates included. |
 | [Coupled-simplex cones and sparse constructor census](results/families-and-obstructions/README.md#positive-geometric-models-and-a-complete-constructor-census) | Two entire positive lattice models; all 5,861 original-box keys in the specified positive-R two-support grammar | Complete ray/maps and all 614 positive vectors included; the constructor census retains its finite scope. |
 | [Three local rank-six cones](results/families-and-obstructions/README.md#three-earlier-local-rank-six-cones-with-their-full-domains) | Complete positive whole-count formulas and negative-real roots on their exact closed ray cones | All three 17-ray domains, parameter forms and integer lattice certificates supplied. |
+
+The [current methods supplement](results/research-progress/methods-current/README.md) gives complete conditional field, lattice/coset, quotient-map, strict-margin and diagonal-BV interfaces, plus exactly two closed fan systems with twenty independent raw-triple controls. Its [reproduction guide](results/research-progress/methods-current/REPRODUCING.md) separates the checked small controls from unexported populations and inherited analytic premises.
 
 ## Geometric reductions and coefficient behavior
 
@@ -137,8 +149,7 @@ the entire count and its cancellation: genuine parameter wings, irreducible
 rank-seven domains beyond area 30, higher-rank couplings and legal whole
 realizations of local defects remain serious routes.
 
-The whole-rank-six result and its reusable mechanisms are the present preprint
-focus. The finite-box theorem and the other families remain accessible as
+The rank-six journal/preprint continuation waits for its formalization gate. The current separate note candidates concern numerator and classical-type stretching obstructions. The finite-box theorem and the other families remain accessible as
 independent supporting work. Journal suitability and novelty require external
 assessment; neither follows from a benchmark consequence or internal review.
 

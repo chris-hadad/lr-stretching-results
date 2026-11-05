@@ -1,0 +1,5 @@
+Numerator witness ancillary files
+
+The complete raw-input reconstruction uses witnesses.py; its two models share only the literal partitions. The positive-multiplier certificate proves dimension six and the full saturated affine counting lattice. check_r8_certificate.py is the separately retained historical certificate checker; its two recorded comparison inputs are included. It does not prove completeness of the vertex list or check the fifteen hand-proof pairings.
+
+The census-statement.log is copied verbatim from the corrected v-j4 statement, lab commit 1bc99d3e94226eb2fbcbeca711ed33041ca88b33, sessions/2026-11-03-S2091-phase8-z/verify/v-j4/v-j4-report.md. It is reported finite computational context, not a premise of the witness. The large census spools are not included or rerun here. The raw shards were independently retallied twice, but not independently recomputed at scale; much of the LR coverage uses one implementation. Bounds apply to reduced forms and to the inner parts exactly as written. No global minimal-rank result follows.

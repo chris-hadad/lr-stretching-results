@@ -1,0 +1,3011 @@
+{
+  "schema": "public-family-documentation-adaptations/v1",
+  "date": "2026-11-05",
+  "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+  "public_baseline": "0677a8b4bda0db770ad690824c236222783eeb95",
+  "mathematical_formula_changes": false,
+  "scientific_replay_performed": true,
+  "historical_proof_bytes_changed": false,
+  "files": [
+    {
+      "module": "four-letter",
+      "path": "proofs/A84-FOUR-LETTER-ALL-HEIGHT-v1.md",
+      "bytes": 19201,
+      "sha256": "00d4f74fab55136e5febd32eaf91b72af568481a3ded3388beb0a047c83b4376",
+      "transformation": "Retain the indicated contiguous mathematical body; replace the operating introduction with a dated public preamble and omit the named evidence/cost/ownership tail. Only prose cross-references are adapted; displayed mathematical formulas are unchanged.",
+      "source": "methods/astra084-2026-10-12/root-science/FOUR-LETTER-ALL-HEIGHT-v1.md",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 21269,
+        "sha256": "bfb11e36729401b00d2083ea1ec9d1cfc2af18051abd7af73205cabc54352a0e"
+      },
+      "details": {
+        "retained_source_lines": [
+          9,
+          415
+        ],
+        "first_omitted_tail_heading": "## 9."
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "proofs/A84-ALGEBRA-AND-SCOPE-v1.md",
+      "bytes": 7139,
+      "sha256": "4190c6197eeb64b0a47ad45c08fc30d581a6d5b674e0027e0f7db7082b54ce9b",
+      "transformation": "Retain the indicated contiguous mathematical body; replace the operating introduction with a dated public preamble and omit the named evidence/cost/ownership tail. Only prose cross-references are adapted; displayed mathematical formulas are unchanged.",
+      "source": "methods/astra084-2026-10-12/verification/four-letter-symbolic/ALGEBRA-AND-SCOPE-v1.md",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 8425,
+        "sha256": "58f69f3235e02a5563b71e2ceec3d271a587e0bb0a899c8794d94cbfd2d94574"
+      },
+      "details": {
+        "retained_source_lines": [
+          12,
+          146
+        ],
+        "first_omitted_tail_heading": "## Negative controls, cost and frozen evidence"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "proofs/A85-CONNECTED-COLLARS-v2.md",
+      "bytes": 27521,
+      "sha256": "5d2fc28e5903f964875808ccc01904ba45b173612d5d74130b2bba746bab89b0",
+      "transformation": "Retain the indicated contiguous mathematical body; replace the operating introduction with a dated public preamble and omit the named evidence/cost/ownership tail. Only prose cross-references are adapted; displayed mathematical formulas are unchanged.",
+      "source": "methods/astra085-2026-10-13/connected/CONNECTED-COLLARS-v2.md",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 32252,
+        "sha256": "bd0ccd82f9c90dc99a65a3141bf5f63202ee43e859eb295e04525bb785849fa2"
+      },
+      "details": {
+        "retained_source_lines": [
+          15,
+          627
+        ],
+        "first_omitted_tail_heading": "## 11."
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "proofs/A89-CENTRAL-LOW-THREE-v1.md",
+      "bytes": 20413,
+      "sha256": "c3197dc36c221884f580d742684550461c6baf25f889fb2fa177ae8efd188bbb",
+      "transformation": "Retain the indicated contiguous mathematical body; replace the operating introduction with a dated public preamble and omit the named evidence/cost/ownership tail. Only prose cross-references are adapted; displayed mathematical formulas are unchanged.",
+      "source": "methods/astra089-2026-10-16/pro058-verification/DERIVATION-v1.md",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 23104,
+        "sha256": "67c1c4a3c9802b3c4c6b3ac6476d4c7ef62133eda5d57bfb9b3c9509e42e2197"
+      },
+      "details": {
+        "retained_source_lines": [
+          5,
+          281
+        ],
+        "first_omitted_tail_heading": "## 10."
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/primary/reconstruct_v1.py",
+      "bytes": 20391,
+      "sha256": "eda903fae4ce7ea9c60ebc8a9880d8720f33d6ee9ece9ddf7069112b5ad19e68",
+      "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+      "source": "methods/astra084-2026-10-12/verification/four-letter-primary/reconstruct_v1.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 20608,
+        "sha256": "b84c659c28ceeb9b04f2c475c8f257946582340e88d3c45333759015d7c4fbc5"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [
+          "main"
+        ],
+        "retained_function_ast_sha256": {
+          "umul_linear": "1fb45775eaced3e7e983830e501692b055bc4890610bdbb2349e4132d6eae84b",
+          "umul": "92dc99fec45db7107960b53e98f299b03030c9346e12fbf3da45d46b02ebc16d",
+          "uproduct": "2624bd3667e905ba4188c6380bb2e22f6c6c376af130d0b8aaee1ebf68c241f3",
+          "bin_factors": "053ce8e16a25872d231fb4d465323ffd51c2d9394f45093b4332fddf58846f5e",
+          "uadd_scaled": "addc62310ba1bb3b2f24bc4a4f73511fc219ee1f74c5b7a6a4515fee794b409a",
+          "padded_uni": "55291c414b7b8f02b53421eae5be854fafbc70159e12364333683ab6ebbd1c66",
+          "zeros": "fb2efdde0cd4eda9cbaf4c3f89b48fb6920e680315d19fbb8399ec4e160ed7af",
+          "bmul_linear": "3eed71b18372688c5a442dcdfabdb5b0efd6dd415dc5cb75c891ce36f23daba8",
+          "bproduct": "3d97a16fc00b51fd9e3ddb30cd152036887e7ca52afba05071d2173f22c51af3",
+          "bbin_factors": "be5d65c986ef30eb516d950a93d4a4dc95fc3d3745f7e88c3c37f91a3834c5cc",
+          "badd_scaled": "b2bda7c23a6e2648b1351d5b0e25ee2d7013a82d79efa663dd858c873b1038c9",
+          "badd": "df5fc106a65d693e9cf413dfec7be8615f32a604952092e8339aa8b65368d889",
+          "embed_univariate": "f9973960ced997ec2ec5471713cb9c1caa3e50edc1b76faef1118cc318504362",
+          "beval": "09cee74c76a08ce5c5ed039976dd9b8cc9224d2dd38ced5e5664af2f9e77fbe8",
+          "ray": "17474c93884e2adc7ca7682a6aac82c43e3e69f37dc584ea23bab45745512fcf",
+          "ueval": "88940c5f0c24e04f3f074b016e3d9acf0fd2259107586be064b84392df6abd46",
+          "reduced_uni": "f612fc123919c280b882513605b8d048d85feb7144426d72c5f5c86a4e56de70",
+          "reduced_bi": "0b3db643007121d26a7d4e557d3547959ea99fc19d8459b0c01a0877703fa14a",
+          "strict_report": "288480f72d4bad3e46ba1b75a60906d71882c1c7c1dbcd5b38600a1720e7588e",
+          "c_factors": "4a8b6ee9cfdec1a18673d83038e372c8d94a2c782978ff097ffacb571e0711fe",
+          "cap_moments": "0e7682657ae1714095ae7fec40e9c8a09afbae62cf11e9c24025e617d4f2ea16",
+          "forward_phi": "111f51558c5c71c16ccf8ea8345941b4891a0c3493c08d2bdd2866823d4d0c68",
+          "cone_field": "65e8a7811dabb375d905b74123eff6023ca34dac5b5bdb68f37ecab2511f57f5",
+          "choose_integer": "696c3edaab8593f6902cb5952fd486fc2c9eabdb80cb997e80b88c47ec87c788",
+          "moment_sum": "466156b3b79b13e943a3e46fd48737db2040df437103dcc107d182a761b42155",
+          "local_controls": "a224fe07cba795e597226a66ca921ffaf52f3a26169eefa262d549692736aec5",
+          "fraction_poly_product": "68e0f3db2a94d3c7c3f405c94ded8f8add6bd87f52709909a1a1bf9d078d8f0a",
+          "a_poly": "b6e0f3bc474dd35480283fa40adb70321d4b9e1ed0cec7df8ea14080d8d3c9c9",
+          "fadd": "a67757e14633bcbcfe1abc2accdb07d74558bd4ba28be167fdb2e20441338d9d",
+          "reserve": "25bb96a92cbb8bb62f5458bccec756c3da4a4e1a7477665df69234fd037cc575",
+          "fraction_array": "e9a45053cc38417db76aa830272c7894a2f3660f1d449af1982bdb17b37247c0",
+          "file_pin": "da86aa3378bc4650fa9ae9b345bf342e6246ba8a04ecbb00152046f3dda46240",
+          "write_json": "f83d39c6675331a6450fb4d15618495b654067488dd6efdca2a804c0bb8d0ea2"
+        },
+        "omitted_functions": []
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/primary/reconstruct_v1.py",
+        "assert_nodes": 42,
+        "guard_line": 10,
+        "before_public_pin": {
+          "bytes": 20292,
+          "sha256": "603ccce99eb23190b4c9a57db6c2db3341e95f7d788d7f4e5b81e958292a5ef1"
+        },
+        "after_public_pin": {
+          "bytes": 20391,
+          "sha256": "eda903fae4ce7ea9c60ebc8a9880d8720f33d6ee9ece9ddf7069112b5ad19e68"
+        },
+        "module_ast_without_guard_sha256": "93c486451eaa1444236d4f368368866ee90ec5d0e0a0e7d2bb637aafb36d1b7b",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "umul_linear": "1fb45775eaced3e7e983830e501692b055bc4890610bdbb2349e4132d6eae84b",
+          "umul": "92dc99fec45db7107960b53e98f299b03030c9346e12fbf3da45d46b02ebc16d",
+          "uproduct": "2624bd3667e905ba4188c6380bb2e22f6c6c376af130d0b8aaee1ebf68c241f3",
+          "bin_factors": "053ce8e16a25872d231fb4d465323ffd51c2d9394f45093b4332fddf58846f5e",
+          "uadd_scaled": "addc62310ba1bb3b2f24bc4a4f73511fc219ee1f74c5b7a6a4515fee794b409a",
+          "padded_uni": "55291c414b7b8f02b53421eae5be854fafbc70159e12364333683ab6ebbd1c66",
+          "zeros": "fb2efdde0cd4eda9cbaf4c3f89b48fb6920e680315d19fbb8399ec4e160ed7af",
+          "bmul_linear": "3eed71b18372688c5a442dcdfabdb5b0efd6dd415dc5cb75c891ce36f23daba8",
+          "bproduct": "3d97a16fc00b51fd9e3ddb30cd152036887e7ca52afba05071d2173f22c51af3",
+          "bbin_factors": "be5d65c986ef30eb516d950a93d4a4dc95fc3d3745f7e88c3c37f91a3834c5cc",
+          "badd_scaled": "b2bda7c23a6e2648b1351d5b0e25ee2d7013a82d79efa663dd858c873b1038c9",
+          "badd": "df5fc106a65d693e9cf413dfec7be8615f32a604952092e8339aa8b65368d889",
+          "embed_univariate": "f9973960ced997ec2ec5471713cb9c1caa3e50edc1b76faef1118cc318504362",
+          "beval": "09cee74c76a08ce5c5ed039976dd9b8cc9224d2dd38ced5e5664af2f9e77fbe8",
+          "ray": "17474c93884e2adc7ca7682a6aac82c43e3e69f37dc584ea23bab45745512fcf",
+          "ueval": "88940c5f0c24e04f3f074b016e3d9acf0fd2259107586be064b84392df6abd46",
+          "reduced_uni": "f612fc123919c280b882513605b8d048d85feb7144426d72c5f5c86a4e56de70",
+          "reduced_bi": "0b3db643007121d26a7d4e557d3547959ea99fc19d8459b0c01a0877703fa14a",
+          "strict_report": "288480f72d4bad3e46ba1b75a60906d71882c1c7c1dbcd5b38600a1720e7588e",
+          "c_factors": "4a8b6ee9cfdec1a18673d83038e372c8d94a2c782978ff097ffacb571e0711fe",
+          "cap_moments": "0e7682657ae1714095ae7fec40e9c8a09afbae62cf11e9c24025e617d4f2ea16",
+          "forward_phi": "111f51558c5c71c16ccf8ea8345941b4891a0c3493c08d2bdd2866823d4d0c68",
+          "cone_field": "65e8a7811dabb375d905b74123eff6023ca34dac5b5bdb68f37ecab2511f57f5",
+          "choose_integer": "696c3edaab8593f6902cb5952fd486fc2c9eabdb80cb997e80b88c47ec87c788",
+          "moment_sum": "466156b3b79b13e943a3e46fd48737db2040df437103dcc107d182a761b42155",
+          "local_controls": "a224fe07cba795e597226a66ca921ffaf52f3a26169eefa262d549692736aec5",
+          "fraction_poly_product": "68e0f3db2a94d3c7c3f405c94ded8f8add6bd87f52709909a1a1bf9d078d8f0a",
+          "a_poly": "b6e0f3bc474dd35480283fa40adb70321d4b9e1ed0cec7df8ea14080d8d3c9c9",
+          "fadd": "a67757e14633bcbcfe1abc2accdb07d74558bd4ba28be167fdb2e20441338d9d",
+          "reserve": "25bb96a92cbb8bb62f5458bccec756c3da4a4e1a7477665df69234fd037cc575",
+          "fraction_array": "e9a45053cc38417db76aa830272c7894a2f3660f1d449af1982bdb17b37247c0",
+          "file_pin": "da86aa3378bc4650fa9ae9b345bf342e6246ba8a04ecbb00152046f3dda46240",
+          "write_json": "f83d39c6675331a6450fb4d15618495b654067488dd6efdca2a804c0bb8d0ea2",
+          "main": "9f93a45d7c767af8b1948dc47286a128e44c6fd0bcb46b716142aedcb49ff253"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/primary/endpoint_v2.py",
+      "bytes": 6996,
+      "sha256": "37de9c2d97ef39cc08a390fea91fbf549ece08cafc24db598c1931174266ca10",
+      "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+      "source": "methods/astra084-2026-10-12/verification/four-letter-primary/endpoint_v2.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 7075,
+        "sha256": "06999fdbd7f4052a347ba68c7eb30643197ddff888f57af9afced7aec9ac7dd5"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [
+          "main"
+        ],
+        "retained_function_ast_sha256": {
+          "derivative_U": "b2dffe2bdd157eae42b3fa56aa98ff3607055d8afe697e9f55e82bb555f3dd51",
+          "scaled_numerators": "33ccb9cf4083687126e45bace8f1597274ec0f9e312f22779ae4717b64d9b126",
+          "middle": "36d012d0f9ebddb45361bbbc8d11a5893003a741c43a3d8006ce09cc964d6f0e",
+          "derivative_formula": "b2ce5fb76e784a7f7e85a57aedaa88e08541fd762c1de1b365cab21a263fdc76",
+          "write_json": "0493b6e54a2950503b0dbcf6d8189ebf35cc856e26a4074afcca89ea816e8816",
+          "run_m": "5e8f86fbfbf3ca86c0b8b7a8375863af4e271ff1a16867cd06835a412badcc62"
+        },
+        "omitted_functions": []
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/primary/endpoint_v2.py",
+        "assert_nodes": 14,
+        "guard_line": 6,
+        "before_public_pin": {
+          "bytes": 6897,
+          "sha256": "fd74b4f6de65073dfd3f9c4c3920581b649b929af787dc5fe472e062b4857948"
+        },
+        "after_public_pin": {
+          "bytes": 6996,
+          "sha256": "37de9c2d97ef39cc08a390fea91fbf549ece08cafc24db598c1931174266ca10"
+        },
+        "module_ast_without_guard_sha256": "b7c187f8a9a4e7954c4d6f4c3576bc216dc4535a15fbbaba5b5420646cf1edcf",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "derivative_U": "b2dffe2bdd157eae42b3fa56aa98ff3607055d8afe697e9f55e82bb555f3dd51",
+          "scaled_numerators": "33ccb9cf4083687126e45bace8f1597274ec0f9e312f22779ae4717b64d9b126",
+          "middle": "36d012d0f9ebddb45361bbbc8d11a5893003a741c43a3d8006ce09cc964d6f0e",
+          "derivative_formula": "b2ce5fb76e784a7f7e85a57aedaa88e08541fd762c1de1b365cab21a263fdc76",
+          "write_json": "0493b6e54a2950503b0dbcf6d8189ebf35cc856e26a4074afcca89ea816e8816",
+          "run_m": "5e8f86fbfbf3ca86c0b8b7a8375863af4e271ff1a16867cd06835a412badcc62",
+          "main": "40b0a8414928e15981350c8feb619c600bcf0ff501cea394b7665f1b1c394a15"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/primary/verify_frozen_v1.py",
+      "bytes": 4881,
+      "sha256": "760137cdfda14cb609f88171e1542d13d0bc8c87cd1e22aac5adce4228f15b91",
+      "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+      "source": "methods/astra084-2026-10-12/verification/four-letter-primary/verify_frozen_v1.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 5947,
+        "sha256": "48c73ba6adb3a3440b4b99e5fa7e7dbb719c92f90707c38f44c4c13e6e30e2b6"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [
+          "read",
+          "main"
+        ],
+        "retained_function_ast_sha256": {
+          "pin": "c620cc6f1860abf2b662182c074bf7e5b6d061ac4d2e7f2ac560892de9f35c84",
+          "expand_bi": "86ae4665412ce8dc68c185a784e7366fc6479af374e28016408f8b0e725358eb",
+          "expand_uni": "e68e12e45cc63f4ad1416ba1f44f3255e5f1e64ccdefcbf2a531d1bf214dd0b8"
+        },
+        "omitted_functions": []
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/primary/verify_frozen_v1.py",
+        "assert_nodes": 29,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 4782,
+          "sha256": "b62d5e31830b19c9a9cd03cf2d55c7aaa7573bde7ea808fddb4c3e15797d0c35"
+        },
+        "after_public_pin": {
+          "bytes": 4881,
+          "sha256": "760137cdfda14cb609f88171e1542d13d0bc8c87cd1e22aac5adce4228f15b91"
+        },
+        "module_ast_without_guard_sha256": "4fb8fe1cc225c45906c7bfd6c430a4e6cc387d7fdcf0193855b47ae361e0b157",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "read": "873943d820e94f52db0116768bed3f3edf5514250366b81cf1a46e20ac555711",
+          "pin": "c620cc6f1860abf2b662182c074bf7e5b6d061ac4d2e7f2ac560892de9f35c84",
+          "expand_bi": "86ae4665412ce8dc68c185a784e7366fc6479af374e28016408f8b0e725358eb",
+          "expand_uni": "e68e12e45cc63f4ad1416ba1f44f3255e5f1e64ccdefcbf2a531d1bf214dd0b8",
+          "main": "9b1e5067f564d84700bd6976b22876327b04438c4cd05c5986026944193809eb"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/secondary/helper_v1.py",
+      "bytes": 21271,
+      "sha256": "81dece4359eab6b014f5a4e2b150385ae438d3aabd6b37da832e1de693070c22",
+      "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+      "source": "methods/astra084-2026-10-12/verification/four-letter-secondary/helper-v1.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 21695,
+        "sha256": "747bc39efeb23ae42e972ce92a16e1aed1c7e3af63679c323508dd84ddd0c41e"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [
+          "new_out",
+          "controls"
+        ],
+        "retained_function_ast_sha256": {
+          "trimmed": "10be23db99f62766227bffd0b6cd0a0f0386d4f48d583a99cddf4da79ebe5c20",
+          "ua": "970c0523a39b2377eaedb51df22c4f05459e9c0ab0540610e8809c67dbe25602",
+          "um": "7b827742e4f7314f032b9b5bdcb47d8e77f5cdc1c41ef15df5d5f35e3b5d8b7e",
+          "up": "01f972eb82338ecfb8651c0a0776612dbd7dc9129bbf64a100751ec2e48cddc0",
+          "uc": "48c5e227ef150f669e9ecd75dfe3cd2888838ff24d6b0a557284d10d1a28fe97",
+          "ak": "1133d473986c7f37bf3eace9aaaa1b4718482791ed42d087d132b7add4d2e18d",
+          "ueval": "f6bf1355fa040837ee164308d65b825ba3a3fb63d7ab76b468dacd790e40e45a",
+          "bclean": "9e2767d933bb1d6acafb4d540c75419d257d938e1aab6dd9f028e91b551f7ab9",
+          "ba": "f45753455947d70fd36bf2d1daf8d7f6893f7196752e975da043a451f36fc1b0",
+          "bm": "0bb9545abd9a2173e7d6691eb145ec58d73b27cb034145a3ac47468ab0baeebb",
+          "bs": "b23f975df00af8afc8fde5c4cbd510a4814bd4a903d5cd11ef7892be8049a06e",
+          "bv": "3c8b1725aa2ae9c5ac6c3bdf1ed4816e78de675f1dd6131225db30a65716bdb7",
+          "bc": "69db69af0fd111d8efc24a3c14500165b001c4138cd01a36a3a86dd9dd0b42ee",
+          "beval": "5650c5421409321757e5ede0fe21db806ba14b0e6b952b63393c09a89f5dcb42",
+          "degree": "2b2fc1687618dce211ae2a1535c7f629f6ee25a42861bc668a70ce705ce76f28",
+          "rows": "12c1a20f64f3691a7b6152fc3ddbaa394740218d60fe025ad41d5665c1926d0c",
+          "univ_slots": "4014522ce7aa021a4b1eb8a124d55054791e9d9ab6f24e4b01ece8ef3ecd2724",
+          "cone_basis": "b7892b02f3926b25263668381e4c0127b196f9cc336c2c070fa0cd78094128d1",
+          "chamber": "97095713655dc5938b1c5d34322d6b734afa096c70a95eedeab4eb5297f77187",
+          "w_numerator": "86d640813c1602d2815c06cf0ae63bf9844829fe3e1d1d13f67b4c85c73d2b33",
+          "j_telescopers": "d2c9a7b5e963f34a74953fc3bc505d3ef26cef8603974b635598e193de13bf01",
+          "phi_inverse": "4ab9bff44623fd0bad7db6b593be673f62c2b90bd6e6dc4f91ec38e5ad91452d",
+          "make_fields": "aff8d103dcd296eb89d057d59016e1a5762a8e218dd0ba1a901fa3693da316fd",
+          "reserve": "cccad564c4b30ec3e2036b4c7b6379c6f724c7d6e64a8170e0cf285be45d1772",
+          "write_json": "c1c2feca882885ed4af496c96dfbc3bb2b3d775dc9ed34035b96b24b8f038163",
+          "digest": "98fca5b3b2b9ba9a524e732b7f6ab24fed908ad76eb690d462687dca3bb236cb",
+          "metadata": "fb86d5fbfd52a74ab49156331aea4354fea59061c99da846efb3c7592eb7884f",
+          "freeze": "c7f3f0b7304f6591613feff60660007b5513fe630f40be6320bc39bb961aeecd",
+          "read_frozen": "357a8fbeceb606fd2cef8ad34cf00578053710808d5c617ab9fea031dd35fa80",
+          "build": "50ab7cc940e28d4b832ee15625d0daedbaea01416a9b5a92de36658ced4e6569",
+          "build_reserve": "d2c06e691cc8f94d6e17a8a9988ecd41c1f8331bc504387299252238ccda8cf1",
+          "nncomb": "0750176b8a548ca5fb7e0d1999d8fcabe761a3d467fa4fd326b31034e3ca88c4",
+          "defining_phi": "9233ef66132ad2a1459ae372d81f407cf96a569d85374dddcff11402c0b3ede3",
+          "capped_auxiliary": "b609d574c6ada0f9e3f28a0f27af4a1b5266507a1ae7e180fb8bb30f48bca31a",
+          "get_poly": "4100a10c7afe5cfd96aeceaf8d46aafdde00eceb0488f373c81fd4e496c8b7e9",
+          "main": "469457fcbe5d355c489367a63526b115af7ecae978a50854649b7196ea0e661c"
+        },
+        "omitted_functions": []
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/secondary/full_support_controls_v1.py",
+      "bytes": 6151,
+      "sha256": "a3f57757a5f26ab6de55ba07e786885eb020ab3a0a51130e3d299f95a9248395",
+      "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+      "source": "methods/astra084-2026-10-12/verification/four-letter-secondary/full-support-controls-v1.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 5982,
+        "sha256": "5b5071a4b9ee002adc7493b72cc85430ad59a5eb5ee9ebe6f4299aef7057b694"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [
+          "main"
+        ],
+        "retained_function_ast_sha256": {
+          "pin": "fc4e6f6181fa3badbcdc99885b76bf30eb76be3fedfa81d65aaad646468abedd",
+          "write": "6a69ca4995c50919917fadb3d600fbf6c4c3b4c69b96e26957d45b99ec29b7dc",
+          "parse_rows": "52df1ab1f97f10075b95bc51087b828c7ea48de5cffabccab2e07fb0033ee356",
+          "clean": "95a45b03d36863bc925b0a9316dfd7ba4832e9a8a8ba1e22e5ff13734f29627b",
+          "add": "45226917e8f75f2a92991133b9a14f976e78b01a18c2c9ade3c68bcffaec9d5e",
+          "v_restriction": "d0d9c54e5fd6593faf81f4cd47a80e1cc45dfff234e2ef47718e300e98a21d5b",
+          "w_restriction": "a85d39cb4c5053be182432fc400602ebb837400e673c07994e7fcfdee83f9bbf",
+          "substitute": "1f3ad4d93fb89adff9579077f1912b1aff312e850989f9dfca3e9f466f4c15df",
+          "up_value": "cefd136b7195f52b03176ff8592ea8fdad2265c91cd8dc9f9c09cf1d1d7259b8"
+        },
+        "omitted_functions": []
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/secondary/full_support_controls_v1.py",
+        "assert_nodes": 22,
+        "guard_line": 6,
+        "before_public_pin": {
+          "bytes": 6052,
+          "sha256": "b39f7bb37281d46ec77396e119bdc595232818e283514123572581240340ff5d"
+        },
+        "after_public_pin": {
+          "bytes": 6151,
+          "sha256": "a3f57757a5f26ab6de55ba07e786885eb020ab3a0a51130e3d299f95a9248395"
+        },
+        "module_ast_without_guard_sha256": "93c2e5dc2a10cc2256f5bbd3fa1f36e941bf263763d63916a8797d3f7ca96021",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "pin": "fc4e6f6181fa3badbcdc99885b76bf30eb76be3fedfa81d65aaad646468abedd",
+          "write": "6a69ca4995c50919917fadb3d600fbf6c4c3b4c69b96e26957d45b99ec29b7dc",
+          "parse_rows": "52df1ab1f97f10075b95bc51087b828c7ea48de5cffabccab2e07fb0033ee356",
+          "clean": "95a45b03d36863bc925b0a9316dfd7ba4832e9a8a8ba1e22e5ff13734f29627b",
+          "add": "45226917e8f75f2a92991133b9a14f976e78b01a18c2c9ade3c68bcffaec9d5e",
+          "v_restriction": "d0d9c54e5fd6593faf81f4cd47a80e1cc45dfff234e2ef47718e300e98a21d5b",
+          "w_restriction": "a85d39cb4c5053be182432fc400602ebb837400e673c07994e7fcfdee83f9bbf",
+          "substitute": "1f3ad4d93fb89adff9579077f1912b1aff312e850989f9dfca3e9f466f4c15df",
+          "up_value": "cefd136b7195f52b03176ff8592ea8fdad2265c91cd8dc9f9c09cf1d1d7259b8",
+          "main": "6d60328ea8e80bfbb6ea8bfb986ca4e98b25dc8f05953871e8224f75c7dd994b"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/symbolic/exact_polynomial_v1.py",
+      "bytes": 4782,
+      "sha256": "0873f55b4b5265b66289df00197ec0bb797a21264e8d8f41ae752948d2f1c34b",
+      "transformation": "Byte-identical trusted root mathematical helper.",
+      "source": "methods/astra084-2026-10-12/verification/four-letter-symbolic/exact_polynomial_v1.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 4683,
+        "sha256": "045e946cf25a85d511040a1e574edc56edfec0201a20b8faca19ce453f170a80"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [],
+        "retained_function_ast_sha256": {
+          "Poly": "e73f759fb5410bcc5ded46b8ae94e1498d685f763f85b401678652f69f73b01b",
+          "product": "8b4beb5f02b33aefbff2496937587352b2ee109874f03db62eb636e4b1b81fab",
+          "rising": "b749e11b4c3ca2b63bfabc2cd3d3ec247b53df1e97302cb57469cfa22c34d4c0",
+          "falling": "02b22a68018f89f8998100caf891d20cdf6c41ff1cba574b9a85dca660d950fa",
+          "choose_polynomial": "f07298b2d4751434f343364dd71d98a819019fe7f7d54785e66ed37fbd68d816",
+          "exact_univariate_quotient": "a39a2182b9cddfa578562ab886949476b66e1679d822fe9fdd0fed893ec1cc1d",
+          "self_check": "b7218da676ae2aebb4bc134c46cca27e720a68d4fb7fc2ed44aa264667aef139"
+        },
+        "omitted_functions": []
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/symbolic/exact_polynomial_v1.py",
+        "assert_nodes": 13,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 4683,
+          "sha256": "045e946cf25a85d511040a1e574edc56edfec0201a20b8faca19ce453f170a80"
+        },
+        "after_public_pin": {
+          "bytes": 4782,
+          "sha256": "0873f55b4b5265b66289df00197ec0bb797a21264e8d8f41ae752948d2f1c34b"
+        },
+        "module_ast_without_guard_sha256": "e04b1d852921a0d44db4115f1c48c8e0e285bed983cc253438726b03767d3ff1",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "Poly": "e73f759fb5410bcc5ded46b8ae94e1498d685f763f85b401678652f69f73b01b",
+          "product": "8b4beb5f02b33aefbff2496937587352b2ee109874f03db62eb636e4b1b81fab",
+          "rising": "b749e11b4c3ca2b63bfabc2cd3d3ec247b53df1e97302cb57469cfa22c34d4c0",
+          "falling": "02b22a68018f89f8998100caf891d20cdf6c41ff1cba574b9a85dca660d950fa",
+          "choose_polynomial": "f07298b2d4751434f343364dd71d98a819019fe7f7d54785e66ed37fbd68d816",
+          "exact_univariate_quotient": "a39a2182b9cddfa578562ab886949476b66e1679d822fe9fdd0fed893ec1cc1d",
+          "self_check": "b7218da676ae2aebb4bc134c46cca27e720a68d4fb7fc2ed44aa264667aef139"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/symbolic/four_letter_symbolic_v1.py",
+      "bytes": 21745,
+      "sha256": "943ec7b2b3385d05e81f2ab82839ab7220de7ba9e360b676ef2f1363cc26c143",
+      "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+      "source": "methods/astra084-2026-10-12/verification/four-letter-symbolic/four_letter_symbolic_v1.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 22064,
+        "sha256": "5ec77f751042d9a781ba2d9e40039891b292881f60b73e3c9d089553cc45269d"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [
+          "put",
+          "main"
+        ],
+        "retained_function_ast_sha256": {
+          "utc": "39d6dad3fd1a18d0effe82508098c22d123d370265f4322e48f90ad0459f30c3",
+          "zero": "ab13fce7befa044693fdb84555a21f28851a8e307039534196e22f0ebdd41e02",
+          "positive": "a9153d57de8f360b9b56e8eadb548dbfb815b5c060871865ea490bcc206d8b0a",
+          "shifted": "bf5d07fb770432b6b104adfc1c82d1b0b1b8c645be86f9cffd9f2eccd7f1efbf",
+          "kernel_numerator": "152fdb3e25f5ca992cc624b4864d0966b3a8c13f66d67070e82b479f315d18a4",
+          "kernel_case": "e54486e96cc02882f709639a7be12686efb4be945ce4a653d88d4424dd543f65",
+          "kernels": "c62e065aeb9a09d27e3884ef34b07ba5dc67f2d5a15b8cdd4ad4ca1d68fb19dd",
+          "h1": "6b58f13cab6ccf540b89a02b83ca5b957bcf0d9eac0f5f15547d232508481938",
+          "telescopes": "f6598fd872572e842d0cfecd8b01450cce24f9984d63777087cfe093a05af9b8",
+          "ratios": "ab93a8d716d6ef9c7db2cdd14a9f226cf88982f5c7c44b0c71801ee5db7b6923",
+          "caps": "04ae37a25c648c3f0c06b89b882c5c51a79ba2e7d4458e7ee9ec30806ec42c78",
+          "shapes": "1b6bcc1d4b48933d1de60710d90287a172d089f5864c7d988e23744401f0c339",
+          "negative_controls": "15347ba84477eaf28ca46529a167840074f4a46e3a9a4d31e9087f33a38fe60e",
+          "price": "0aed20ae12228252111c2e89e7eb63019279f3dad6a53506f0120f41867f7b90"
+        },
+        "omitted_functions": []
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/symbolic/four_letter_symbolic_v1.py",
+        "assert_nodes": 18,
+        "guard_line": 3,
+        "before_public_pin": {
+          "bytes": 21646,
+          "sha256": "2e2b843077927bcfe88520222956c9775da9fafda3ca51953a94dce5a592651d"
+        },
+        "after_public_pin": {
+          "bytes": 21745,
+          "sha256": "943ec7b2b3385d05e81f2ab82839ab7220de7ba9e360b676ef2f1363cc26c143"
+        },
+        "module_ast_without_guard_sha256": "384766d0f04367d8bd8de391ddf168df9576cd4ee5a186dfee6b506134e2b307",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "utc": "39d6dad3fd1a18d0effe82508098c22d123d370265f4322e48f90ad0459f30c3",
+          "put": "e53435f87f645ba4eade366ef1e9ebd6b3bb0a997fd6a2d820a02384bf76a865",
+          "zero": "ab13fce7befa044693fdb84555a21f28851a8e307039534196e22f0ebdd41e02",
+          "positive": "a9153d57de8f360b9b56e8eadb548dbfb815b5c060871865ea490bcc206d8b0a",
+          "shifted": "bf5d07fb770432b6b104adfc1c82d1b0b1b8c645be86f9cffd9f2eccd7f1efbf",
+          "kernel_numerator": "152fdb3e25f5ca992cc624b4864d0966b3a8c13f66d67070e82b479f315d18a4",
+          "kernel_case": "e54486e96cc02882f709639a7be12686efb4be945ce4a653d88d4424dd543f65",
+          "kernels": "c62e065aeb9a09d27e3884ef34b07ba5dc67f2d5a15b8cdd4ad4ca1d68fb19dd",
+          "h1": "6b58f13cab6ccf540b89a02b83ca5b957bcf0d9eac0f5f15547d232508481938",
+          "telescopes": "f6598fd872572e842d0cfecd8b01450cce24f9984d63777087cfe093a05af9b8",
+          "ratios": "ab93a8d716d6ef9c7db2cdd14a9f226cf88982f5c7c44b0c71801ee5db7b6923",
+          "caps": "04ae37a25c648c3f0c06b89b882c5c51a79ba2e7d4458e7ee9ec30806ec42c78",
+          "shapes": "1b6bcc1d4b48933d1de60710d90287a172d089f5864c7d988e23744401f0c339",
+          "negative_controls": "15347ba84477eaf28ca46529a167840074f4a46e3a9a4d31e9087f33a38fe60e",
+          "price": "0aed20ae12228252111c2e89e7eb63019279f3dad6a53506f0120f41867f7b90",
+          "main": "6856d9aaf31bc5734dedd29ebfc83ab3591b0dec8fd789a593c20634d870b8d2"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/joins/join_v1.py",
+      "bytes": 5613,
+      "sha256": "380eb4fb83c0a9d98b970e66fe569e187a56cea45aeca3e7bbd7890296dd57c8",
+      "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+      "source": "methods/astra084-2026-10-12/verification/four-letter-joins/join-v1.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 12905,
+        "sha256": "9bdbbde2d159a3254ced5036c169fbd028e9fa24efa95bcc0dace8ddac81640f"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [
+          "main"
+        ],
+        "retained_function_ast_sha256": {
+          "pin": "3d00b675ae65a47cb1caf2272e693bebec7ec3b94828189a8b2076653b589611",
+          "load_pinned": "f02a1abbb349cb762cc9e1185d92c438eb7657668a9509e74ea2349ebc79dc9a",
+          "integer": "b8270e028ffad6efbe91ae301ea33ab931882e76ad8ac6391875db1e6747b51c",
+          "rational": "35fc4b176435ebc35414f3f684151cba492626a3dda48449bcdbda3983fab96d",
+          "rows": "805e71a390034d9aa7a83ac805b9df8bba31d030bb697f8c68e1075cb8b466fc",
+          "vector": "669716e34b9b3bfd7bfa845c9f65cfb8a1730d318bb7d444378aa303b9df8342",
+          "compare_rows": "38183d677e64df3b0a471bee278cf79995f754fbfd00742bfd5576ab006a0a0a",
+          "compare_vector": "a48d69549cecd5a5af48336007bc506aa69cd8b923f082010a8b04374b87b1f5",
+          "describe": "33f4e73b5b17819f93ac263755356a577d4911233e25c303eac10eb4dacf4003",
+          "nested": "856fbd17f90e8c25121f139e283bd91583f30916199b255034c2715e9a40f760"
+        },
+        "omitted_functions": []
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/joins/join_v1.py",
+        "assert_nodes": 24,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 5514,
+          "sha256": "1699e7ac2bc83af6f47fbd7b89174b2d29bc4c7a6a628703a65d48c49cd9b5d2"
+        },
+        "after_public_pin": {
+          "bytes": 5613,
+          "sha256": "380eb4fb83c0a9d98b970e66fe569e187a56cea45aeca3e7bbd7890296dd57c8"
+        },
+        "module_ast_without_guard_sha256": "60c4bd1695a96f63a94ea9e1bd990cf56dfae3a92e4326dc037e2c9819d6acfe",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "pin": "3d00b675ae65a47cb1caf2272e693bebec7ec3b94828189a8b2076653b589611",
+          "load_pinned": "f02a1abbb349cb762cc9e1185d92c438eb7657668a9509e74ea2349ebc79dc9a",
+          "integer": "b8270e028ffad6efbe91ae301ea33ab931882e76ad8ac6391875db1e6747b51c",
+          "rational": "35fc4b176435ebc35414f3f684151cba492626a3dda48449bcdbda3983fab96d",
+          "rows": "805e71a390034d9aa7a83ac805b9df8bba31d030bb697f8c68e1075cb8b466fc",
+          "vector": "669716e34b9b3bfd7bfa845c9f65cfb8a1730d318bb7d444378aa303b9df8342",
+          "compare_rows": "38183d677e64df3b0a471bee278cf79995f754fbfd00742bfd5576ab006a0a0a",
+          "compare_vector": "a48d69549cecd5a5af48336007bc506aa69cd8b923f082010a8b04374b87b1f5",
+          "describe": "33f4e73b5b17819f93ac263755356a577d4911233e25c303eac10eb4dacf4003",
+          "nested": "856fbd17f90e8c25121f139e283bd91583f30916199b255034c2715e9a40f760",
+          "main": "edd0e1d2877288fa45f0b40f2b560d11c3b1bff72d7bcf1949592e88d8ac8617"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/connected/exact_polynomial_v1.py",
+      "bytes": 4782,
+      "sha256": "0873f55b4b5265b66289df00197ec0bb797a21264e8d8f41ae752948d2f1c34b",
+      "transformation": "Byte-identical trusted root mathematical helper.",
+      "source": "methods/astra085-2026-10-13/connected/exact_polynomial_v1.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 4683,
+        "sha256": "045e946cf25a85d511040a1e574edc56edfec0201a20b8faca19ce453f170a80"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [],
+        "retained_function_ast_sha256": {
+          "Poly": "e73f759fb5410bcc5ded46b8ae94e1498d685f763f85b401678652f69f73b01b",
+          "product": "8b4beb5f02b33aefbff2496937587352b2ee109874f03db62eb636e4b1b81fab",
+          "rising": "b749e11b4c3ca2b63bfabc2cd3d3ec247b53df1e97302cb57469cfa22c34d4c0",
+          "falling": "02b22a68018f89f8998100caf891d20cdf6c41ff1cba574b9a85dca660d950fa",
+          "choose_polynomial": "f07298b2d4751434f343364dd71d98a819019fe7f7d54785e66ed37fbd68d816",
+          "exact_univariate_quotient": "a39a2182b9cddfa578562ab886949476b66e1679d822fe9fdd0fed893ec1cc1d",
+          "self_check": "b7218da676ae2aebb4bc134c46cca27e720a68d4fb7fc2ed44aa264667aef139"
+        },
+        "omitted_functions": []
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/connected/exact_polynomial_v1.py",
+        "assert_nodes": 13,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 4683,
+          "sha256": "045e946cf25a85d511040a1e574edc56edfec0201a20b8faca19ce453f170a80"
+        },
+        "after_public_pin": {
+          "bytes": 4782,
+          "sha256": "0873f55b4b5265b66289df00197ec0bb797a21264e8d8f41ae752948d2f1c34b"
+        },
+        "module_ast_without_guard_sha256": "e04b1d852921a0d44db4115f1c48c8e0e285bed983cc253438726b03767d3ff1",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "Poly": "e73f759fb5410bcc5ded46b8ae94e1498d685f763f85b401678652f69f73b01b",
+          "product": "8b4beb5f02b33aefbff2496937587352b2ee109874f03db62eb636e4b1b81fab",
+          "rising": "b749e11b4c3ca2b63bfabc2cd3d3ec247b53df1e97302cb57469cfa22c34d4c0",
+          "falling": "02b22a68018f89f8998100caf891d20cdf6c41ff1cba574b9a85dca660d950fa",
+          "choose_polynomial": "f07298b2d4751434f343364dd71d98a819019fe7f7d54785e66ed37fbd68d816",
+          "exact_univariate_quotient": "a39a2182b9cddfa578562ab886949476b66e1679d822fe9fdd0fed893ec1cc1d",
+          "self_check": "b7218da676ae2aebb4bc134c46cca27e720a68d4fb7fc2ed44aa264667aef139"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/connected/reconstruct_v1.py",
+      "bytes": 14166,
+      "sha256": "3f05767a401341987eb098bde22554ada00ca1147fbf7bd1e75f5619be6e27e1",
+      "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+      "source": "methods/astra085-2026-10-13/connected/reconstruct_v1.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 14163,
+        "sha256": "b41a844fee545d7159bc8b9659dee6748ae5739257be0b5be47127dc3902c408"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [
+          "main"
+        ],
+        "retained_function_ast_sha256": {
+          "put": "cfa2a6a27a900ee1604e421149c6beceaa4025a95e5dd3ef7d71e3a83503c3f3",
+          "encode": "b228bacd153c1b46777bf07063409d0966de0a8ce0fe8b67ce60b3eba410b4db",
+          "decode": "2dd55272333b92e7002236e5ea4e5b3306d4725f4b857b4bb7043dcd79424009",
+          "affine": "4731d7fe0271a5a818791cfb15b513e6971ff6db198ef96768cd8f894069b890",
+          "sub": "54a40e859681016ac5580486ff041b0eebbe1502b44105f635ccc02a4d852b13",
+          "deriv": "b262c8ff4094cfb84f39c855a89a671b5080f47b1d15f50c8c9ac2dda7902575",
+          "layouts": "7d38f3aa854c3a9c9db2a68fa022541ebd625ca536546be734b773269fb3ed0a",
+          "kernel": "5c2aaaf1755014489a3e6b59f2d720cdd90102ca68f7e7cc37ad90495bd47abc",
+          "finite_moment": "816c0a55180db88455ea260d5e0551576bbb42ddfb67891f7a5d99ff5a334f0c",
+          "mixed": "59006c390c49d97a3979b5703b7a1e026f662709bcb2044bd0e4d0bc5a38c662",
+          "direct_kernel": "04dd44a86abc9831f015da7be9ef5a4fb6cb547278f31fa1b77c0f4d5ec3eed3",
+          "direct_moments": "cf1860fe38461c70a3bf7c491eb2238f474800a7af6bcb6a5aa86ff63bc97d48",
+          "trim": "d51a94c59ab09b5bb072b1e66ac129e236d79b7043dfbdb8257f585123adaf6c",
+          "ua": "3464a0756fdfbad17dd5cfa3245a2b2b5f56f76f63fb50f1c138f80080f6194f",
+          "um": "7b15871061f9f9a578d5d3095483904f35d132dc0f497591cfe55da80832ff25",
+          "ud": "7ee911d0c1042a26d8212194bd267611d4619121a38bf07d9ce328fbbf2b554f",
+          "ugcd": "140ac7a90463e51612cec7e26e8967823278b6438372a62a71fc5ee543dcddfe",
+          "RF": "2e4b5d7048c132e2e3e89716e1f99442d7a525f79c47392d11aee990a457a9dc",
+          "rprod": "12c20b0cf6ab0eba2301d2774fd906a50302708738a79599850c3f284e9605c1",
+          "rfchoose": "8f632e7b63d1aa0869cd91a04ae56c8b984f1495b208d8d2a6e94cff6c05da47",
+          "rfup": "a5515ad0418d205b18829ed1b78685a447d584f2db4ec82dc3cf71b4ec87aaba",
+          "rfbeta": "e3fd8e2915aa8cb8e5ff37bb5ec62e5b8e52a4a8cec6f66d15a30b036ba14d07",
+          "shifted": "10413d3e1e237fe45161a23283d48fe3b6a5144db79d96523cf6b04dba61b376",
+          "certificate": "e10c2c5541dce52a09f3151b707ab46f48e028a6e5387163b5174a830ad2a47c",
+          "symbolic": "a017a73a59963fd6c7fb9d96e476f2462f2688aea3cf4aaa927f14a093506e5f",
+          "interpolation_rf": "cc41a9e4a3d9e35ae0bc4ae2343804131391d52132536731a5e50d726061050c",
+          "mixed_symbolic": "d8e5bffdbd8303dcbdf64b11b1737ee0d8ba2426c606c95eec63414e2333d74a"
+        },
+        "omitted_functions": []
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/connected/reconstruct_v1.py",
+        "assert_nodes": 23,
+        "guard_line": 5,
+        "before_public_pin": {
+          "bytes": 14067,
+          "sha256": "9cdb304131177d056d99995c3be3fd7bc0a0e69f3c8f9e660cb0148dd7c08097"
+        },
+        "after_public_pin": {
+          "bytes": 14166,
+          "sha256": "3f05767a401341987eb098bde22554ada00ca1147fbf7bd1e75f5619be6e27e1"
+        },
+        "module_ast_without_guard_sha256": "2449528a48d6be3869f8bd108d93bde6fa5adb4b35e50506d109aceb7ca9d41c",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "put": "cfa2a6a27a900ee1604e421149c6beceaa4025a95e5dd3ef7d71e3a83503c3f3",
+          "encode": "b228bacd153c1b46777bf07063409d0966de0a8ce0fe8b67ce60b3eba410b4db",
+          "decode": "2dd55272333b92e7002236e5ea4e5b3306d4725f4b857b4bb7043dcd79424009",
+          "affine": "4731d7fe0271a5a818791cfb15b513e6971ff6db198ef96768cd8f894069b890",
+          "sub": "54a40e859681016ac5580486ff041b0eebbe1502b44105f635ccc02a4d852b13",
+          "deriv": "b262c8ff4094cfb84f39c855a89a671b5080f47b1d15f50c8c9ac2dda7902575",
+          "layouts": "7d38f3aa854c3a9c9db2a68fa022541ebd625ca536546be734b773269fb3ed0a",
+          "kernel": "5c2aaaf1755014489a3e6b59f2d720cdd90102ca68f7e7cc37ad90495bd47abc",
+          "finite_moment": "816c0a55180db88455ea260d5e0551576bbb42ddfb67891f7a5d99ff5a334f0c",
+          "mixed": "59006c390c49d97a3979b5703b7a1e026f662709bcb2044bd0e4d0bc5a38c662",
+          "direct_kernel": "04dd44a86abc9831f015da7be9ef5a4fb6cb547278f31fa1b77c0f4d5ec3eed3",
+          "direct_moments": "cf1860fe38461c70a3bf7c491eb2238f474800a7af6bcb6a5aa86ff63bc97d48",
+          "trim": "d51a94c59ab09b5bb072b1e66ac129e236d79b7043dfbdb8257f585123adaf6c",
+          "ua": "3464a0756fdfbad17dd5cfa3245a2b2b5f56f76f63fb50f1c138f80080f6194f",
+          "um": "7b15871061f9f9a578d5d3095483904f35d132dc0f497591cfe55da80832ff25",
+          "ud": "7ee911d0c1042a26d8212194bd267611d4619121a38bf07d9ce328fbbf2b554f",
+          "ugcd": "140ac7a90463e51612cec7e26e8967823278b6438372a62a71fc5ee543dcddfe",
+          "RF": "2e4b5d7048c132e2e3e89716e1f99442d7a525f79c47392d11aee990a457a9dc",
+          "rprod": "12c20b0cf6ab0eba2301d2774fd906a50302708738a79599850c3f284e9605c1",
+          "rfchoose": "8f632e7b63d1aa0869cd91a04ae56c8b984f1495b208d8d2a6e94cff6c05da47",
+          "rfup": "a5515ad0418d205b18829ed1b78685a447d584f2db4ec82dc3cf71b4ec87aaba",
+          "rfbeta": "e3fd8e2915aa8cb8e5ff37bb5ec62e5b8e52a4a8cec6f66d15a30b036ba14d07",
+          "shifted": "10413d3e1e237fe45161a23283d48fe3b6a5144db79d96523cf6b04dba61b376",
+          "certificate": "e10c2c5541dce52a09f3151b707ab46f48e028a6e5387163b5174a830ad2a47c",
+          "symbolic": "a017a73a59963fd6c7fb9d96e476f2462f2688aea3cf4aaa927f14a093506e5f",
+          "interpolation_rf": "cc41a9e4a3d9e35ae0bc4ae2343804131391d52132536731a5e50d726061050c",
+          "mixed_symbolic": "d8e5bffdbd8303dcbdf64b11b1737ee0d8ba2426c606c95eec63414e2333d74a",
+          "main": "9a8f60121c262d7b31ad648d0a5c7b2372c06b43bfe3b0eb4f4777dd582317a3"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/connected/final_checks_v1.py",
+      "bytes": 3681,
+      "sha256": "e0461d503abb46de747cff2ed177c886ce12a71554a8b896b679859354d0b221",
+      "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+      "source": "methods/astra085-2026-10-13/connected/final_checks_v1.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 3384,
+        "sha256": "a9a4ffd4ef6f1d0040c82e9c370c5de5193a361d4e1bf57d34e0691ae53cb682"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [
+          "main"
+        ],
+        "retained_function_ast_sha256": {
+          "loadrf": "fc52edafdd6e64c9a88a069b0f2e37b1b2aef497285a939cc561467e7f5621b0"
+        },
+        "omitted_functions": []
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/connected/final_checks_v1.py",
+        "assert_nodes": 9,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 3582,
+          "sha256": "e9c1216d9d29a9bc7b9bea94882a9ff04d2b174533db9558e8076a2397958729"
+        },
+        "after_public_pin": {
+          "bytes": 3681,
+          "sha256": "e0461d503abb46de747cff2ed177c886ce12a71554a8b896b679859354d0b221"
+        },
+        "module_ast_without_guard_sha256": "dfb43a8ef449cbcfaf6f70b0e2a922dbb7f5a8c0a7cfabe1364bfe6988d1ddd7",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "loadrf": "fc52edafdd6e64c9a88a069b0f2e37b1b2aef497285a939cc561467e7f5621b0",
+          "main": "84002d9c11c8489af4b31f39ee2602f64160e0d94a4e2d1565fc304a67471c3b"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/connected/verify_controls_v1.py",
+      "bytes": 4502,
+      "sha256": "759c094691f6deab7379020651a1e9d522c20eb1d42453a9157f39aca20bb6fc",
+      "transformation": "Retain source check_literal, rfload, lines 108-131 (third complete construction/direct convolution/linear controls), and 140-143 (complete guard-failure object). Replace path orchestration; omit only private SOURCE corroborations at 74-107 and 132-139 and their unused parsing helpers.",
+      "source": "methods/astra085-2026-10-13/connected/verify_v1.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 11329,
+        "sha256": "39564d8ca62332413048eb8fdf351fb0f8fe0c3ea47f7765461bcd47859e2a0a"
+      },
+      "details": {
+        "retained_source_math_lines": [
+          [
+            49,
+            68
+          ],
+          [
+            108,
+            131
+          ],
+          [
+            140,
+            143
+          ]
+        ],
+        "retained_function_ast_sha256": {
+          "rfload": "3ef08ac64914d6016fc121dbd47ccb1b9ad7b4784798f83239f739c83b6bece8",
+          "check_literal": "6c09b3ef1ae11ec41955af5924bcec9d0b495b03fd81e4fdf75bf9b7827c905f"
+        }
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/connected/verify_controls_v1.py",
+        "assert_nodes": 9,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 4403,
+          "sha256": "b84d9ad43d589bc37b3ddfc898eec9af308c6c2312c97fc3eb0010f8536c6067"
+        },
+        "after_public_pin": {
+          "bytes": 4502,
+          "sha256": "759c094691f6deab7379020651a1e9d522c20eb1d42453a9157f39aca20bb6fc"
+        },
+        "module_ast_without_guard_sha256": "e89286c434996c2ecf9edb74764752e75d309c0967eaf0f76c76e08cb7d2b0f9",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "rfload": "3ef08ac64914d6016fc121dbd47ccb1b9ad7b4784798f83239f739c83b6bece8",
+          "check_literal": "6c09b3ef1ae11ec41955af5924bcec9d0b495b03fd81e4fdf75bf9b7827c905f",
+          "main": "b600aa6f92c9cfb9f1de0c22cfb819b0c510f20fcd86067478fa23a4e7253d04"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/current/central/reconstruct_v9.py",
+      "bytes": 24529,
+      "sha256": "5e371092e4e5540e78b08e038547d3fe997639d67c0ab4cca327f085017178fd",
+      "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+      "source": "methods/astra089-2026-10-16/pro058-verification/reconstruct_v9.py",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 24109,
+        "sha256": "e962d91dcf8fded2a35217980a45e7eb350323bdd8d18f65fd5dc2f278d91a42"
+      },
+      "details": {
+        "wrapper_functions_changed_or_omitted": [
+          "read"
+        ],
+        "retained_function_ast_sha256": {
+          "write": "bbc4e14b22733dd3ba4a3466a304cde9fc4a26c767eee2f0a2bf2ed0d7b931e2",
+          "log": "36060452d091b04522017cbf6f1915b6b4268df4c45d65a5cee2651ba7264a21",
+          "rf": "91a955345a2f2cab34bff0d2b68b45f2a72839b6e88d9809c135c0f5f97dfc1e",
+          "harmonic_data": "6ff479213e51587f49f62daae4ba144a432bf17330c5da93e593e6b4b6000ffd",
+          "field": "00633cd0c35aba26af9ae1048cfa7b7ec5e96183dc41a038fc97f10c871422aa",
+          "slots": "9a96ff0110a2897aed7d973c9d04ba4e42fff00e1d3c3fbf258c938252c86bfa",
+          "trunc": "02688296e5693ca62e5ea9d6c7611662263f781210abba433739d3c5e37aab50",
+          "homogeneous": "a44512b5badb979280f8f59436cd7c0e107aae0d6aa33c6a6d92493d177978a8",
+          "choose_poly": "139a32cb75a784580d634e05bd9a94f3d2f97c3f79cc89f7f6a7d733d6ca3188",
+          "organizer": "a934dd7d1c1481e4783ca29dfc5915538e3094a281a20d5be46791d30fc5aad4",
+          "compare_row": "930cbf2fad65b251995047e25f9538333128a8eb588b8546953742aec87541d6",
+          "kernel_finite": "6dbaafd814b0881bc99fdd0213dd1e7d9f3aeefc7e41e9376c31f1933a5422ab",
+          "rowpoly": "eab515bce244d2a27bd440c20f4a3308cd26ff5d0b6583f303adef9750ddfd59",
+          "shell_finite": "96c38145663c0b5c75fed55929e84558fd9b02258f9dd430f9f69449adbdc4e0",
+          "finite_bridge": "1109a9e32a36458f0c36057942ab1b6e1810d5d91519e9ccac783f6833d2f62d",
+          "symbolic_join": "a05c905d740535081f4405a5926f60f32ab620c6cc8b966a6f9f14698a4cf640",
+          "reverse_cert": "3cf7fac0a5702a3c51b7ec57faff1c25111a6976310f909709b04dc0d55e0350",
+          "certificate": "dd1e74f5630617c5ff57758de98b631f28da284843baffc67c56aca7d852cb3e",
+          "affine": "cad3fd7ac47a2ab5f1a8b484f8c121855c98be396f5b0ff517edbe82c12ca65a",
+          "H": "42d988eb8069e09e3daf871abf506dc5fc213e15a32d65edc7e8b1f53ffa5c0e",
+          "positive_aff": "d1b75cad03e60b8b333680b4f99d0bc9ced1ad82aae7dc8179c6224f7dadb2cb",
+          "recip_sum": "6f0ae19c9d3cfe1a6652b1304b6fcbef495b433d57cdde3577fa8eb344d24d95",
+          "partials": "040e2acff210326e5123500816ea0e7ce8d04328ae388b56ba98f066a3633f35",
+          "sumrat": "e4cfe0e2d3233fdb09e0dc2b450f446b985b38184639e7f8ae6f13590cdadec3",
+          "Tshift": "b2ad9d64bb4eac2c1e441eac83400c1f99093d53f623a9d1521fba16f109d33d",
+          "weighted_pole": "e6d359e899212233957847051e93a0d495f93d9a628daaf183ee3ac8492d6240",
+          "sumH": "6a0443068254c4867febae1755b699803a389940956cc53e318f21d1369785ef",
+          "rise": "a11d1343b1f4052a37a4ffa72881fb5d7e0a0f2d8023da8c0aa3de3b460b8557",
+          "beta": "fc08925d41ce4b12870cd5339f4c0a9699e23f2775e9f5c2237cef6b22e5c3b8",
+          "kernel_derived": "1645925c61b3d2136101d628c45fd114902644d5eb5fe4b3f4187172e5789ab7",
+          "verify_derived_kernels": "1cfbe2496c46e5886eb7149ea4ac52d25e2bb881a5c832a90925784a0aaacceb",
+          "shell_symbolic": "e774c81e21b0ad8804be36c9b9f13218e784d89a8e3e40b5dbcf684ae53ddfdf",
+          "master_proof": "fa018e144768eb4efe5af2bc9c38cba248a413b59d713903fc615c9b14abce3c",
+          "lower_orders": "b505ee36565c1b1384be79210df12074af111f1e257611c848d2bdbd1c80cd94",
+          "omission_controls": "60575e3265c9a3a096e2dcfaed20ee73edaa124c692d8a6b84da0e169229fc68"
+        },
+        "omitted_functions": []
+      },
+      "optimization_refusal_update": {
+        "path": "code/current/central/reconstruct_v9.py",
+        "assert_nodes": 71,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 24430,
+          "sha256": "126240c5932621c39f07dedf53a7db9c4889cec480f0afafb253971f15167ae0"
+        },
+        "after_public_pin": {
+          "bytes": 24529,
+          "sha256": "5e371092e4e5540e78b08e038547d3fe997639d67c0ab4cca327f085017178fd"
+        },
+        "module_ast_without_guard_sha256": "e0860960f909b3f9d4fbd97605d6371ddf19456ba9bfbc7086a08730000bfd43",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "read": "2636fa87b466bc4f45d7b6183d85fb7689e19b3d302ebbe29c25e599125f53cd",
+          "write": "bbc4e14b22733dd3ba4a3466a304cde9fc4a26c767eee2f0a2bf2ed0d7b931e2",
+          "log": "36060452d091b04522017cbf6f1915b6b4268df4c45d65a5cee2651ba7264a21",
+          "rf": "91a955345a2f2cab34bff0d2b68b45f2a72839b6e88d9809c135c0f5f97dfc1e",
+          "harmonic_data": "6ff479213e51587f49f62daae4ba144a432bf17330c5da93e593e6b4b6000ffd",
+          "field": "00633cd0c35aba26af9ae1048cfa7b7ec5e96183dc41a038fc97f10c871422aa",
+          "slots": "9a96ff0110a2897aed7d973c9d04ba4e42fff00e1d3c3fbf258c938252c86bfa",
+          "trunc": "02688296e5693ca62e5ea9d6c7611662263f781210abba433739d3c5e37aab50",
+          "homogeneous": "a44512b5badb979280f8f59436cd7c0e107aae0d6aa33c6a6d92493d177978a8",
+          "choose_poly": "139a32cb75a784580d634e05bd9a94f3d2f97c3f79cc89f7f6a7d733d6ca3188",
+          "organizer": "a934dd7d1c1481e4783ca29dfc5915538e3094a281a20d5be46791d30fc5aad4",
+          "compare_row": "930cbf2fad65b251995047e25f9538333128a8eb588b8546953742aec87541d6",
+          "kernel_finite": "6dbaafd814b0881bc99fdd0213dd1e7d9f3aeefc7e41e9376c31f1933a5422ab",
+          "rowpoly": "eab515bce244d2a27bd440c20f4a3308cd26ff5d0b6583f303adef9750ddfd59",
+          "shell_finite": "96c38145663c0b5c75fed55929e84558fd9b02258f9dd430f9f69449adbdc4e0",
+          "finite_bridge": "1109a9e32a36458f0c36057942ab1b6e1810d5d91519e9ccac783f6833d2f62d",
+          "symbolic_join": "a05c905d740535081f4405a5926f60f32ab620c6cc8b966a6f9f14698a4cf640",
+          "reverse_cert": "3cf7fac0a5702a3c51b7ec57faff1c25111a6976310f909709b04dc0d55e0350",
+          "certificate": "dd1e74f5630617c5ff57758de98b631f28da284843baffc67c56aca7d852cb3e",
+          "affine": "cad3fd7ac47a2ab5f1a8b484f8c121855c98be396f5b0ff517edbe82c12ca65a",
+          "H": "42d988eb8069e09e3daf871abf506dc5fc213e15a32d65edc7e8b1f53ffa5c0e",
+          "positive_aff": "d1b75cad03e60b8b333680b4f99d0bc9ced1ad82aae7dc8179c6224f7dadb2cb",
+          "recip_sum": "6f0ae19c9d3cfe1a6652b1304b6fcbef495b433d57cdde3577fa8eb344d24d95",
+          "partials": "040e2acff210326e5123500816ea0e7ce8d04328ae388b56ba98f066a3633f35",
+          "sumrat": "e4cfe0e2d3233fdb09e0dc2b450f446b985b38184639e7f8ae6f13590cdadec3",
+          "Tshift": "b2ad9d64bb4eac2c1e441eac83400c1f99093d53f623a9d1521fba16f109d33d",
+          "weighted_pole": "e6d359e899212233957847051e93a0d495f93d9a628daaf183ee3ac8492d6240",
+          "sumH": "6a0443068254c4867febae1755b699803a389940956cc53e318f21d1369785ef",
+          "rise": "a11d1343b1f4052a37a4ffa72881fb5d7e0a0f2d8023da8c0aa3de3b460b8557",
+          "beta": "fc08925d41ce4b12870cd5339f4c0a9699e23f2775e9f5c2237cef6b22e5c3b8",
+          "kernel_derived": "1645925c61b3d2136101d628c45fd114902644d5eb5fe4b3f4187172e5789ab7",
+          "verify_derived_kernels": "1cfbe2496c46e5886eb7149ea4ac52d25e2bb881a5c832a90925784a0aaacceb",
+          "shell_symbolic": "e774c81e21b0ad8804be36c9b9f13218e784d89a8e3e40b5dbcf684ae53ddfdf",
+          "master_proof": "fa018e144768eb4efe5af2bc9c38cba248a413b59d713903fc615c9b14abce3c",
+          "lower_orders": "b505ee36565c1b1384be79210df12074af111f1e257611c848d2bdbd1c80cd94",
+          "omission_controls": "60575e3265c9a3a096e2dcfaed20ee73edaa124c692d8a6b84da0e169229fc68"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m03.json",
+      "bytes": 17522,
+      "sha256": "c13cf94a9d6ef9e2c3e027d6b15c17a5143c4f52557439550f756f14e4a5efa5",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m03.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 17522,
+        "sha256": "c13cf94a9d6ef9e2c3e027d6b15c17a5143c4f52557439550f756f14e4a5efa5"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-components-m03.json",
+      "bytes": 57477,
+      "sha256": "eabff16d8b78a1bf6982aeca7ab33ea5468a0a276d247b66a594e5d67b390245",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-components-m03.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 57477,
+        "sha256": "eabff16d8b78a1bf6982aeca7ab33ea5468a0a276d247b66a594e5d67b390245"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m04.json",
+      "bytes": 22959,
+      "sha256": "7b3d45ece02d0762644433560d2140b491ff4b974e05f8917a73ff33e1a3b10b",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m04.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 22959,
+        "sha256": "7b3d45ece02d0762644433560d2140b491ff4b974e05f8917a73ff33e1a3b10b"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m05.json",
+      "bytes": 29687,
+      "sha256": "22e8283613eb7324ff007962d449f8cc8b91a2f99451c92841f45aa22ea9c722",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m05.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 29687,
+        "sha256": "22e8283613eb7324ff007962d449f8cc8b91a2f99451c92841f45aa22ea9c722"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m06.json",
+      "bytes": 37848,
+      "sha256": "3e0f2f96007ba5baca92c1ff040991c8e773f6d851576f2e474b6a97fea54e87",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m06.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 37848,
+        "sha256": "3e0f2f96007ba5baca92c1ff040991c8e773f6d851576f2e474b6a97fea54e87"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-components-m06.json",
+      "bytes": 188013,
+      "sha256": "c286ac0dbcfe73edb53adb2ce09efcb5dd21a274ad742e9969efb03087e0c368",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-components-m06.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 188013,
+        "sha256": "c286ac0dbcfe73edb53adb2ce09efcb5dd21a274ad742e9969efb03087e0c368"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m07.json",
+      "bytes": 48451,
+      "sha256": "55ed6844b775227305b0f5509f968e70431add3d459ef41a723ea0c875d9100c",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m07.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 48451,
+        "sha256": "55ed6844b775227305b0f5509f968e70431add3d459ef41a723ea0c875d9100c"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m08.json",
+      "bytes": 61812,
+      "sha256": "3414ea485a5f9df19f6ad6d9aa5ef107aa59685d7027019fa49afcfe67a5075b",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m08.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 61812,
+        "sha256": "3414ea485a5f9df19f6ad6d9aa5ef107aa59685d7027019fa49afcfe67a5075b"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m09.json",
+      "bytes": 77556,
+      "sha256": "a69509d606d15fe6501f7516706794d200ff52f5ea01032bb7187ddfee3a38e8",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m09.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 77556,
+        "sha256": "a69509d606d15fe6501f7516706794d200ff52f5ea01032bb7187ddfee3a38e8"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m10.json",
+      "bytes": 94775,
+      "sha256": "8222fa61fb87ec765bd0369507497396266d1b126306d4d458bfbc6208329cd1",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m10.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 94775,
+        "sha256": "8222fa61fb87ec765bd0369507497396266d1b126306d4d458bfbc6208329cd1"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m11.json",
+      "bytes": 116580,
+      "sha256": "e1e84d9cf6f46de20c18a73273cbce0e3a85b5a2da137a2e86f36c25bbc4c38b",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m11.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 116580,
+        "sha256": "e1e84d9cf6f46de20c18a73273cbce0e3a85b5a2da137a2e86f36c25bbc4c38b"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m12.json",
+      "bytes": 140084,
+      "sha256": "ee283a53d202e2055821761f038e8e29d46c2fadb8f1174fe4a934da435d682c",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m12.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 140084,
+        "sha256": "ee283a53d202e2055821761f038e8e29d46c2fadb8f1174fe4a934da435d682c"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m13.json",
+      "bytes": 167846,
+      "sha256": "8703ff171f7659a84947c01dd3ea7e7ffe9d20da98ea3d3c1b2732322972435d",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m13.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 167846,
+        "sha256": "8703ff171f7659a84947c01dd3ea7e7ffe9d20da98ea3d3c1b2732322972435d"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m14.json",
+      "bytes": 201993,
+      "sha256": "21748d7b2208b2a52960688d0de53e1a321a1ed5c85aad1363496ed4434a8513",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m14.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 201993,
+        "sha256": "21748d7b2208b2a52960688d0de53e1a321a1ed5c85aad1363496ed4434a8513"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m15.json",
+      "bytes": 234560,
+      "sha256": "922eb60d691d87c3719b1881eb7b928bd9f06481dc61065b5358457879748445",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m15.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 234560,
+        "sha256": "922eb60d691d87c3719b1881eb7b928bd9f06481dc61065b5358457879748445"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m16.json",
+      "bytes": 274010,
+      "sha256": "ab8496ef840ad04ba321f420cd46d84d9c73bb87f0b0039d5a73faa3fffd3f63",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m16.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 274010,
+        "sha256": "ab8496ef840ad04ba321f420cd46d84d9c73bb87f0b0039d5a73faa3fffd3f63"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m17.json",
+      "bytes": 319822,
+      "sha256": "5cecf2428faa01566666aa1a5a0f6aae92cba0622a5185d1d92ebf275da7c645",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m17.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 319822,
+        "sha256": "5cecf2428faa01566666aa1a5a0f6aae92cba0622a5185d1d92ebf275da7c645"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-fields-m18.json",
+      "bytes": 366643,
+      "sha256": "7fe0c1d0a6944c8c5c91f18f3f454aacff260162b88e4ded89f8a35f2c84c028",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-fields-m18.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 366643,
+        "sha256": "7fe0c1d0a6944c8c5c91f18f3f454aacff260162b88e4ded89f8a35f2c84c028"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-G19.json",
+      "bytes": 13406,
+      "sha256": "6df169f129e3537191ecc5c0dcba155d2064d5a3cacf776ab0910ee04ea4bfeb",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-G19.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 13406,
+        "sha256": "6df169f129e3537191ecc5c0dcba155d2064d5a3cacf776ab0910ee04ea4bfeb"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/full-G3-negative-control.json",
+      "bytes": 2436,
+      "sha256": "d96c74682ebd661502e9e5e1742d3017296e5e61dd319348e06ca26eb9d55d20",
+      "transformation": "Byte-identical complete root mathematical JSON; original frozen hash authenticated.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-primary/full-v1-m3to18-g19-001/full-G3-negative-control.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 2436,
+        "sha256": "d96c74682ebd661502e9e5e1742d3017296e5e61dd319348e06ca26eb9d55d20"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/primary/FROZEN.json",
+      "bytes": 3449,
+      "sha256": "5d36c841b928389ea9fc6fabf8e3d122cbe7d0e4b3fd6cbd7f69dfe683b6a089",
+      "transformation": "Public relative-path subset of the historical freeze; runtime fields and private paths omitted. Each original source file hash is retained in SOURCE-MAP.json."
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/symbolic/CAPS.json",
+      "bytes": 20342,
+      "sha256": "e871fade94bbb49164c5ff589fc15935430b4b448db05d3c746aa27299505274",
+      "transformation": "Exact mathematical JSON projection; omit only suite_wall_seconds and suite_cpu_seconds, recursively; preserve every other key, exact scalar and array slot.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-symbolic/full-algebra-v1-001/CAPS.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 20435,
+        "sha256": "f036a2c85692449896dd2232b40bf134bc2f03daacbdd237ee394001cbbff943"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/symbolic/H1.json",
+      "bytes": 179976,
+      "sha256": "7bc24446088c05ce09675ade9ca3cda5294fdfe079b648610c7fe71172506aed",
+      "transformation": "Exact mathematical JSON projection; omit only suite_wall_seconds and suite_cpu_seconds, recursively; preserve every other key, exact scalar and array slot.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-symbolic/full-algebra-v1-001/H1.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 180066,
+        "sha256": "a5f92b1609fe9e72c41ae0a6385cab4e09ecf6ffab32770f33656be4d906a8ba"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/symbolic/KERNELS.json",
+      "bytes": 335614,
+      "sha256": "d21087ac13e932e37d9bc3104c40c344ec89baabcf2e526aaaf6defe46bad026",
+      "transformation": "Exact mathematical JSON projection; omit only suite_wall_seconds and suite_cpu_seconds, recursively; preserve every other key, exact scalar and array slot.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-symbolic/full-algebra-v1-001/KERNELS.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 335704,
+        "sha256": "db35c4bf12aafde14fbd5bff10d1091f324cdb56a0e9bd305fe586c11346e74b"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/symbolic/NEGATIVE-CONTROLS.json",
+      "bytes": 819,
+      "sha256": "aa05af5f76d946beffe8ab11a90eb0f8c10046d581ab1a76adc4408d041fc8ae",
+      "transformation": "Exact mathematical JSON projection; omit only suite_wall_seconds and suite_cpu_seconds, recursively; preserve every other key, exact scalar and array slot.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-symbolic/full-algebra-v1-001/NEGATIVE-CONTROLS.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 912,
+        "sha256": "a120d33c093ae774b459a4a2f08cbc2665855db4f02b4d44942249112742de4e"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/symbolic/RATIOS.json",
+      "bytes": 107676,
+      "sha256": "9bd4583045264369105b6df60b2f2cec7dcbbf4d18f093969755224e4ce79f73",
+      "transformation": "Exact mathematical JSON projection; omit only suite_wall_seconds and suite_cpu_seconds, recursively; preserve every other key, exact scalar and array slot.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-symbolic/full-algebra-v1-001/RATIOS.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 107767,
+        "sha256": "2eb5380b3eb3253c72221a64de0ee912f6df10b8beafa1d41c8c4e5fae3363e3"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/symbolic/SHAPES.json",
+      "bytes": 15251,
+      "sha256": "9259573848cfaedb9b1ef4f3d09b273a71884e30f92b1c332ebde335f3d58108",
+      "transformation": "Exact mathematical JSON projection; omit only suite_wall_seconds and suite_cpu_seconds, recursively; preserve every other key, exact scalar and array slot.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-symbolic/full-algebra-v1-001/SHAPES.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15344,
+        "sha256": "e44a51b03195af783aa38d65074bd09e50409d3f05da17ec3893bc1cfc2395c1"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/symbolic/TELESCOPES.json",
+      "bytes": 6058,
+      "sha256": "8a31a1d78d7fbba40fbc67c8e15ce64994ff18c3a7dc85c9b3d5a2225020aa94",
+      "transformation": "Exact mathematical JSON projection; omit only suite_wall_seconds and suite_cpu_seconds, recursively; preserve every other key, exact scalar and array slot.",
+      "source": "results/raw/SLR-ASTRA084-20261012-001/verification/four-letter-symbolic/full-algebra-v1-001/TELESCOPES.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 6151,
+        "sha256": "d6820ef5c04941d28da86238f7df5d025783c39765579ded8ed0fd2b6b636b53"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/symbolic/FROZEN.json",
+      "bytes": 1188,
+      "sha256": "8663d6743a6f4393d2d119cbea16d610178f3d6664a348dae48a7248dc20feff",
+      "transformation": "Public relative-path mathematical certificate membership and hashes; original hashes remain in SOURCE-MAP.json."
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/connected/finite/FIELDS.json",
+      "bytes": 120469,
+      "sha256": "e2e0bc60fcbfe27c8f17aa266bed05f6521b45811b3c57bfdc229b15715ac732",
+      "transformation": "Byte-identical selected root mathematical JSON; no runtime records or duplicated symbolic SUPPORT exported.",
+      "source": "results/raw/SLR-ASTRA085-20261013-001/connected/finite-v1-001/FIELDS.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 120469,
+        "sha256": "e2e0bc60fcbfe27c8f17aa266bed05f6521b45811b3c57bfdc229b15715ac732"
+      },
+      "details": {
+        "authentication_manifest": {
+          "source": "methods/astra085-2026-10-13/connected/MANIFEST-v1.json",
+          "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+          "bytes": 8083,
+          "sha256": "f127a28345e528509a52b21cf924cca8d3beff4979775bbbca63d2aaa9beeced"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/connected/finite/SUPPORT.json",
+      "bytes": 105025,
+      "sha256": "68eed4dff80fdbf3e51189c28d5238e2d98c829b21ba1281a4c023d53199f23b",
+      "transformation": "Byte-identical selected root mathematical JSON; no runtime records or duplicated symbolic SUPPORT exported.",
+      "source": "results/raw/SLR-ASTRA085-20261013-001/connected/finite-v1-001/SUPPORT.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 105025,
+        "sha256": "68eed4dff80fdbf3e51189c28d5238e2d98c829b21ba1281a4c023d53199f23b"
+      },
+      "details": {
+        "authentication_manifest": {
+          "source": "methods/astra085-2026-10-13/connected/MANIFEST-v1.json",
+          "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+          "bytes": 8083,
+          "sha256": "f127a28345e528509a52b21cf924cca8d3beff4979775bbbca63d2aaa9beeced"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/connected/symbolic/SYMBOLIC.json",
+      "bytes": 148612,
+      "sha256": "103f760855c6175627c999260f55c12173b2296abffaaae33d4dfae10d53c03f",
+      "transformation": "Byte-identical selected root mathematical JSON; no runtime records or duplicated symbolic SUPPORT exported.",
+      "source": "results/raw/SLR-ASTRA085-20261013-001/connected/symbolic-v1-001/SYMBOLIC.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 148612,
+        "sha256": "103f760855c6175627c999260f55c12173b2296abffaaae33d4dfae10d53c03f"
+      },
+      "details": {
+        "authentication_manifest": {
+          "source": "methods/astra085-2026-10-13/connected/MANIFEST-v1.json",
+          "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+          "bytes": 8083,
+          "sha256": "f127a28345e528509a52b21cf924cca8d3beff4979775bbbca63d2aaa9beeced"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/connected/controls/MAP-NEGATIVE-CONTROL.json",
+      "bytes": 8119,
+      "sha256": "fc24938a2277115e9f5d8d477a712b684c75539a76bac94a78450f18d4a66323",
+      "transformation": "Byte-identical selected root mathematical JSON; no runtime records or duplicated symbolic SUPPORT exported.",
+      "source": "results/raw/SLR-ASTRA085-20261013-001/connected/verification-v1-001/MAP-NEGATIVE-CONTROL.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 8119,
+        "sha256": "fc24938a2277115e9f5d8d477a712b684c75539a76bac94a78450f18d4a66323"
+      },
+      "details": {
+        "authentication_manifest": {
+          "source": "methods/astra085-2026-10-13/connected/MANIFEST-v1.json",
+          "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+          "bytes": 8083,
+          "sha256": "f127a28345e528509a52b21cf924cca8d3beff4979775bbbca63d2aaa9beeced"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT10/DATA/CENTRAL-QUADRATIC-SIGN-CERTIFICATE.json",
+      "bytes": 18724,
+      "sha256": "ac35f8c882c669d42e04296aa478284fd7345fd1d2ab04c400b9b4277a35a5ce",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT10/DATA/CENTRAL-QUADRATIC-SIGN-CERTIFICATE.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 18724,
+        "sha256": "ac35f8c882c669d42e04296aa478284fd7345fd1d2ab04c400b9b4277a35a5ce"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT10/DATA/COMPLETE-SYMBOLIC-SUPPORT.json",
+      "bytes": 149304,
+      "sha256": "8094cbd91fa7404e86b0ca122e92eea06c739815bb02070391d2c1c690e2723c",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT10/DATA/COMPLETE-SYMBOLIC-SUPPORT.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 149304,
+        "sha256": "8094cbd91fa7404e86b0ca122e92eea06c739815bb02070391d2c1c690e2723c"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/ALL-SIGNED-CUBIC-OCCURRENCES.json",
+      "bytes": 3030247,
+      "sha256": "88f8aa28dfbaa557f6740b7489b466b0edf72e56e8ec3015f9bd9e953734d9d9",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/ALL-SIGNED-CUBIC-OCCURRENCES.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 3030247,
+        "sha256": "88f8aa28dfbaa557f6740b7489b466b0edf72e56e8ec3015f9bd9e953734d9d9"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/CENTRAL-CUBIC-SIGN-v1.json",
+      "bytes": 1887263,
+      "sha256": "67baf160221fa0406bef1ba66653faa14212e5e70d43de7fc268531f72d064e2",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/CENTRAL-CUBIC-SIGN-v1.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 1887263,
+        "sha256": "67baf160221fa0406bef1ba66653faa14212e5e70d43de7fc268531f72d064e2"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/COMPLETE-SHELL-DERIVATIVE-LINEAR-BOUND.json",
+      "bytes": 1565,
+      "sha256": "3ee5d3dfbda1245891c03d660e1e152e800ea9f637a9d9e05cb64c71df4a4839",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/COMPLETE-SHELL-DERIVATIVE-LINEAR-BOUND.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 1565,
+        "sha256": "3ee5d3dfbda1245891c03d660e1e152e800ea9f637a9d9e05cb64c71df4a4839"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/ENTIRE-CENTRAL-CUBIC-FIELD.json",
+      "bytes": 198290,
+      "sha256": "362193f4e09216eb014d16af4111e0451805348c78bf55b0221431f94573c1f6",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/ENTIRE-CENTRAL-CUBIC-FIELD.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 198290,
+        "sha256": "362193f4e09216eb014d16af4111e0451805348c78bf55b0221431f94573c1f6"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/FINITE-BRIDGE/m03.json",
+      "bytes": 425091,
+      "sha256": "5a28b0bed1dc4e31e0d154f26850daf6812e8890f3dfeef8a72ac51dd7359bed",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/FINITE-BRIDGE/m03.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 425091,
+        "sha256": "5a28b0bed1dc4e31e0d154f26850daf6812e8890f3dfeef8a72ac51dd7359bed"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/FINITE-BRIDGE/m04.json",
+      "bytes": 429292,
+      "sha256": "12ddfdebc7653b7ecb8102f79805684807a6b73ace723bb3c4be5dab41704b0e",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/FINITE-BRIDGE/m04.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 429292,
+        "sha256": "12ddfdebc7653b7ecb8102f79805684807a6b73ace723bb3c4be5dab41704b0e"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/FINITE-BRIDGE/m05.json",
+      "bytes": 431479,
+      "sha256": "959c6bc651ec3ae980d72851ba1930a2528b3c0a67010e073747596ee08ab994",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/FINITE-BRIDGE/m05.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 431479,
+        "sha256": "959c6bc651ec3ae980d72851ba1930a2528b3c0a67010e073747596ee08ab994"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/FINITE-BRIDGE/m06.json",
+      "bytes": 435245,
+      "sha256": "afe86ff9d897357040a27366ed24b4f0b68b2bdf05a6deece613149bd42b57a0",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/FINITE-BRIDGE/m06.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 435245,
+        "sha256": "afe86ff9d897357040a27366ed24b4f0b68b2bdf05a6deece613149bd42b57a0"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/FINITE-BRIDGE/m07.json",
+      "bytes": 437239,
+      "sha256": "49a05bff8922f6c14d97c3b2acaa5486297621037d385f5887326734c33e9574",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/FINITE-BRIDGE/m07.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 437239,
+        "sha256": "49a05bff8922f6c14d97c3b2acaa5486297621037d385f5887326734c33e9574"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/FINITE-BRIDGE/m08.json",
+      "bytes": 441031,
+      "sha256": "4a2e5a26a15279c47985ccb1cd8717e317d5bb4ee14db2d90ab04e56bda16573",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/FINITE-BRIDGE/m08.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 441031,
+        "sha256": "4a2e5a26a15279c47985ccb1cd8717e317d5bb4ee14db2d90ab04e56bda16573"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/FINITE-BRIDGE/m09.json",
+      "bytes": 442777,
+      "sha256": "1c54f1f328779a6a1b99f8b1fe137179a285e9e69cbd4e9d109b7fac7c747f69",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/FINITE-BRIDGE/m09.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 442777,
+        "sha256": "1c54f1f328779a6a1b99f8b1fe137179a285e9e69cbd4e9d109b7fac7c747f69"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/FINITE-BRIDGE/m10.json",
+      "bytes": 447894,
+      "sha256": "9792c6be6b3e2b6bad8e83e9f01c580af4afe88e8ec64e7600626b22daf653fd",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/FINITE-BRIDGE/m10.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 447894,
+        "sha256": "9792c6be6b3e2b6bad8e83e9f01c580af4afe88e8ec64e7600626b22daf653fd"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-001.json",
+      "bytes": 15300,
+      "sha256": "5ea50da86245cef511d3517a0f3b919bd0d6d213ba76a1212769a42a6f9c4159",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-001.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15300,
+        "sha256": "5ea50da86245cef511d3517a0f3b919bd0d6d213ba76a1212769a42a6f9c4159"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-002.json",
+      "bytes": 14341,
+      "sha256": "b8b854810dfdd0d00af1f6faab847f025bbbfdc967043db7bcf4c71b1e60a188",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-002.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 14341,
+        "sha256": "b8b854810dfdd0d00af1f6faab847f025bbbfdc967043db7bcf4c71b1e60a188"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-003.json",
+      "bytes": 15851,
+      "sha256": "d793e46457ed1b9bb07247cbc54667e95432f6962819c51ddb5c55795f1261da",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-003.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15851,
+        "sha256": "d793e46457ed1b9bb07247cbc54667e95432f6962819c51ddb5c55795f1261da"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-004.json",
+      "bytes": 16036,
+      "sha256": "43a0a5742af8b0f7195154f37fce3df3fda9cbd4635a5e3fd9177a70f206d4ca",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-004.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 16036,
+        "sha256": "43a0a5742af8b0f7195154f37fce3df3fda9cbd4635a5e3fd9177a70f206d4ca"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-005.json",
+      "bytes": 14405,
+      "sha256": "aea8dd50464db953f4905c49771c3fa5db6f87c443d42b6269bab9ec5677000b",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-005.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 14405,
+        "sha256": "aea8dd50464db953f4905c49771c3fa5db6f87c443d42b6269bab9ec5677000b"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-006.json",
+      "bytes": 14405,
+      "sha256": "78a3f7febf5ff0742a83aa630b9a49800ab147bc77f1bf6f5373cc72cc19580e",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-006.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 14405,
+        "sha256": "78a3f7febf5ff0742a83aa630b9a49800ab147bc77f1bf6f5373cc72cc19580e"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-007.json",
+      "bytes": 15746,
+      "sha256": "3b84e9ccafae124b625535419dc2ef8ff2e3e5141952175a156e0ed0bc0f6e3a",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-007.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15746,
+        "sha256": "3b84e9ccafae124b625535419dc2ef8ff2e3e5141952175a156e0ed0bc0f6e3a"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-008.json",
+      "bytes": 15183,
+      "sha256": "11098b33ded87395daf4801ef5535455a405d0ca9e35c1e85e906eeefd173075",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-008.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15183,
+        "sha256": "11098b33ded87395daf4801ef5535455a405d0ca9e35c1e85e906eeefd173075"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-009.json",
+      "bytes": 15152,
+      "sha256": "5565e3d6ecf572613cf3818605c89481f5bbbc282d080f31ca0e855483156a17",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-009.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15152,
+        "sha256": "5565e3d6ecf572613cf3818605c89481f5bbbc282d080f31ca0e855483156a17"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-010.json",
+      "bytes": 16711,
+      "sha256": "95bdf5c3d00d289010ae1423bf30a29954cd5eca14a61ae27cc6472862d03663",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-010.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 16711,
+        "sha256": "95bdf5c3d00d289010ae1423bf30a29954cd5eca14a61ae27cc6472862d03663"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-011.json",
+      "bytes": 15408,
+      "sha256": "49c30dc5759dc6c9c1554e3a76b58d7ca94c236238cd588a9336ab89d8062333",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-011.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15408,
+        "sha256": "49c30dc5759dc6c9c1554e3a76b58d7ca94c236238cd588a9336ab89d8062333"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-012.json",
+      "bytes": 15490,
+      "sha256": "2ceff1aff122cc4540ff99ee46262a77172261e06a31374d18b4f5eecf5fff5a",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-012.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15490,
+        "sha256": "2ceff1aff122cc4540ff99ee46262a77172261e06a31374d18b4f5eecf5fff5a"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-013.json",
+      "bytes": 16403,
+      "sha256": "6e7c8c5cc6f2a210cf17b90b76f4ba72101da947fa3810d97a9769823707e80e",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-013.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 16403,
+        "sha256": "6e7c8c5cc6f2a210cf17b90b76f4ba72101da947fa3810d97a9769823707e80e"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-014.json",
+      "bytes": 17291,
+      "sha256": "a7353abb2d5fa807b564c325d5e7147a9dbfb1a9d146fa2179910e2efcafd84f",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-014.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 17291,
+        "sha256": "a7353abb2d5fa807b564c325d5e7147a9dbfb1a9d146fa2179910e2efcafd84f"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-015.json",
+      "bytes": 16676,
+      "sha256": "40568b91165e86652c361f32f3ca1da819e93630959e2a650f6fc3fb8cbd41ff",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-015.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 16676,
+        "sha256": "40568b91165e86652c361f32f3ca1da819e93630959e2a650f6fc3fb8cbd41ff"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-016.json",
+      "bytes": 17233,
+      "sha256": "0104dec9fa31b5890db0fd633cc795ad57f47b442dcf9a1f88a07bf94c4a8ad7",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-016.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 17233,
+        "sha256": "0104dec9fa31b5890db0fd633cc795ad57f47b442dcf9a1f88a07bf94c4a8ad7"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-017.json",
+      "bytes": 18937,
+      "sha256": "efd01eee19db137149a2b24a2887c7573d01e542d4e9833f86c6c9428be27e36",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-017.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 18937,
+        "sha256": "efd01eee19db137149a2b24a2887c7573d01e542d4e9833f86c6c9428be27e36"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-018.json",
+      "bytes": 20392,
+      "sha256": "61dfe0e3a2d0e24613349f6f2c1ca13c2cfad0a38fd75540a0153c439a8cf8c1",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-018.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 20392,
+        "sha256": "61dfe0e3a2d0e24613349f6f2c1ca13c2cfad0a38fd75540a0153c439a8cf8c1"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-019.json",
+      "bytes": 20636,
+      "sha256": "c98aa2afd0f6e00eae9eda39bc2ae716968f661909645f542a38790d51e5a9d4",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-019.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 20636,
+        "sha256": "c98aa2afd0f6e00eae9eda39bc2ae716968f661909645f542a38790d51e5a9d4"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-020.json",
+      "bytes": 20980,
+      "sha256": "47550fd385bd2c295918d3d84ec0644d5d262c974834b541420924f7965e8be5",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-020.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 20980,
+        "sha256": "47550fd385bd2c295918d3d84ec0644d5d262c974834b541420924f7965e8be5"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-021.json",
+      "bytes": 22201,
+      "sha256": "affd8a1e8566edc3828fd398e1ff8b8a7b445da6182c9f6993a0d8f82e5aa36c",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-021.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 22201,
+        "sha256": "affd8a1e8566edc3828fd398e1ff8b8a7b445da6182c9f6993a0d8f82e5aa36c"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-022.json",
+      "bytes": 23059,
+      "sha256": "af3ad1787f872d9e25a2f19ec725bd21598fa83af352699691604456d2f03e44",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-022.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 23059,
+        "sha256": "af3ad1787f872d9e25a2f19ec725bd21598fa83af352699691604456d2f03e44"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-023.json",
+      "bytes": 24047,
+      "sha256": "e5b31dc589a25264aa1ef00711dbcbf097b0abf7c7cb919fd74774cec76bfd0a",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-023.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 24047,
+        "sha256": "e5b31dc589a25264aa1ef00711dbcbf097b0abf7c7cb919fd74774cec76bfd0a"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-024.json",
+      "bytes": 16631,
+      "sha256": "0957b7ce4199ab17b00bf63600d854056f1a5151ef4f6b0345db199666f614fe",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-024.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 16631,
+        "sha256": "0957b7ce4199ab17b00bf63600d854056f1a5151ef4f6b0345db199666f614fe"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-025.json",
+      "bytes": 18526,
+      "sha256": "c6050c2313420625b7bef6733f744ef3bb98186249d9ae4cdd4fd030fbf247d6",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-025.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 18526,
+        "sha256": "c6050c2313420625b7bef6733f744ef3bb98186249d9ae4cdd4fd030fbf247d6"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-026.json",
+      "bytes": 20580,
+      "sha256": "f190aad57299d3f6c86b3c5c351572d1b18415908415a7495565d0e22a02356a",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-026.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 20580,
+        "sha256": "f190aad57299d3f6c86b3c5c351572d1b18415908415a7495565d0e22a02356a"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-027.json",
+      "bytes": 19233,
+      "sha256": "ad6f2caefc7a620d108553928727568613e183ca9680fee50cddb9b59f453677",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-027.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 19233,
+        "sha256": "ad6f2caefc7a620d108553928727568613e183ca9680fee50cddb9b59f453677"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-028.json",
+      "bytes": 22438,
+      "sha256": "0ae66e8d4c2c2eaf7dff33aaccf852e787fb6ebe4d81e31197a627ad8d411c92",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-028.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 22438,
+        "sha256": "0ae66e8d4c2c2eaf7dff33aaccf852e787fb6ebe4d81e31197a627ad8d411c92"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-029.json",
+      "bytes": 23297,
+      "sha256": "f4f8743188b0503e06db2b658ee786ff6ed6e3054090dd57dfa22a419536d56c",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-029.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 23297,
+        "sha256": "f4f8743188b0503e06db2b658ee786ff6ed6e3054090dd57dfa22a419536d56c"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-030.json",
+      "bytes": 13684,
+      "sha256": "9a84527405e87b968d01083195bd15b76ca448c3b5e3c33ae6df2efa42e69bc2",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-030.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 13684,
+        "sha256": "9a84527405e87b968d01083195bd15b76ca448c3b5e3c33ae6df2efa42e69bc2"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-031.json",
+      "bytes": 13064,
+      "sha256": "095881b9503592cfcf3cfcc85ccf89acce604648bf76788f0264e148937fe2cd",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-031.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 13064,
+        "sha256": "095881b9503592cfcf3cfcc85ccf89acce604648bf76788f0264e148937fe2cd"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-032.json",
+      "bytes": 14108,
+      "sha256": "1915a07b8d2ab4c32d7d1c237b584d802b4aa711ec2dfb8a14c2468854eb37f0",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-032.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 14108,
+        "sha256": "1915a07b8d2ab4c32d7d1c237b584d802b4aa711ec2dfb8a14c2468854eb37f0"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-033.json",
+      "bytes": 15629,
+      "sha256": "a46c90a4fc623dd372cf15f11965a9cc9f81ac1beecf895fb2fea26da170cc43",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-033.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15629,
+        "sha256": "a46c90a4fc623dd372cf15f11965a9cc9f81ac1beecf895fb2fea26da170cc43"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-034.json",
+      "bytes": 15600,
+      "sha256": "19a09e9086ae59fc298b26d9f39bfe26e3a142f25cdecdf1fc2ac85a397f3831",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-034.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15600,
+        "sha256": "19a09e9086ae59fc298b26d9f39bfe26e3a142f25cdecdf1fc2ac85a397f3831"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-035.json",
+      "bytes": 16536,
+      "sha256": "ac280d5121f2436268a0f2b436063f2f5fb59812ce9517eabed5d488246fceaf",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-035.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 16536,
+        "sha256": "ac280d5121f2436268a0f2b436063f2f5fb59812ce9517eabed5d488246fceaf"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-036.json",
+      "bytes": 16315,
+      "sha256": "f22ce0067a67e063e80ccf525eb678b7a3cc4955361b6c5fcf2d4f77aa2bf3a8",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-036.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 16315,
+        "sha256": "f22ce0067a67e063e80ccf525eb678b7a3cc4955361b6c5fcf2d4f77aa2bf3a8"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-037.json",
+      "bytes": 16530,
+      "sha256": "f713efa875b746f39fddbaabf6f613893e3c218af04753e52d5e896b27e93710",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-037.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 16530,
+        "sha256": "f713efa875b746f39fddbaabf6f613893e3c218af04753e52d5e896b27e93710"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-038.json",
+      "bytes": 15413,
+      "sha256": "01541ade3571370796f4670fc915909d100b48914049215d99fe1600240cf317",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-038.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15413,
+        "sha256": "01541ade3571370796f4670fc915909d100b48914049215d99fe1600240cf317"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-039.json",
+      "bytes": 15191,
+      "sha256": "a1e945ea5f760cd2f931664006e29be09542dd76e53a327db50f831b2ffd9986",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-039.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15191,
+        "sha256": "a1e945ea5f760cd2f931664006e29be09542dd76e53a327db50f831b2ffd9986"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-040.json",
+      "bytes": 16432,
+      "sha256": "1bde631e759c63d74e56e339cd2d30e59e44c76b9cdeff6d65c2383cae0774bf",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-040.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 16432,
+        "sha256": "1bde631e759c63d74e56e339cd2d30e59e44c76b9cdeff6d65c2383cae0774bf"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-041.json",
+      "bytes": 8504,
+      "sha256": "7c99278640e6a2a811af3104b9a39d2ad3768f6827153670365ba0c71478ccee",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-041.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 8504,
+        "sha256": "7c99278640e6a2a811af3104b9a39d2ad3768f6827153670365ba0c71478ccee"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-042.json",
+      "bytes": 8578,
+      "sha256": "3fffb26f8968ca30756edffee2761dc6f8ca2d77dbac8dc90593ac7b900361ea",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-042.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 8578,
+        "sha256": "3fffb26f8968ca30756edffee2761dc6f8ca2d77dbac8dc90593ac7b900361ea"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-043.json",
+      "bytes": 9013,
+      "sha256": "8dcd2a73334fbfdc20ff22b4abdeff3d407e72198d6114dedeb9dd7e33c5f580",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-043.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 9013,
+        "sha256": "8dcd2a73334fbfdc20ff22b4abdeff3d407e72198d6114dedeb9dd7e33c5f580"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-044.json",
+      "bytes": 17003,
+      "sha256": "826972dc8ad04d4ac3aa26cf19c18a33f2a2411a497b629a34fc5d28828e9dcf",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-044.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 17003,
+        "sha256": "826972dc8ad04d4ac3aa26cf19c18a33f2a2411a497b629a34fc5d28828e9dcf"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-045.json",
+      "bytes": 9165,
+      "sha256": "4619a7ea64e4c4e6595d0da4fbb7c9f5d8c86e405f307df9a154951441525f9f",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-045.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 9165,
+        "sha256": "4619a7ea64e4c4e6595d0da4fbb7c9f5d8c86e405f307df9a154951441525f9f"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-046.json",
+      "bytes": 9827,
+      "sha256": "23aa6591d2c591229b1f552752a6d78c9f2bbcf8e7c9298978844eea540be176",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-046.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 9827,
+        "sha256": "23aa6591d2c591229b1f552752a6d78c9f2bbcf8e7c9298978844eea540be176"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-047.json",
+      "bytes": 18309,
+      "sha256": "62d58a02354937d111cd7de5b7f67d651a83eea974750f7ea5e1336ec28b979d",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-047.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 18309,
+        "sha256": "62d58a02354937d111cd7de5b7f67d651a83eea974750f7ea5e1336ec28b979d"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-048.json",
+      "bytes": 10379,
+      "sha256": "98d9bfbf8ccb9dd29845b9c32f0aa1dda19ef27635e7e09d92ec360fa27fadd6",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-048.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 10379,
+        "sha256": "98d9bfbf8ccb9dd29845b9c32f0aa1dda19ef27635e7e09d92ec360fa27fadd6"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-049.json",
+      "bytes": 20241,
+      "sha256": "1c983a2b9c1ab14c774400aa7d9b995c8fe8a95121f99767f9d84edb516f55d4",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-049.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 20241,
+        "sha256": "1c983a2b9c1ab14c774400aa7d9b995c8fe8a95121f99767f9d84edb516f55d4"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-050.json",
+      "bytes": 10103,
+      "sha256": "f8c150b3cf4397345452e53f40c810574abc8d765e5678293120465f3f1e1bda",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-050.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 10103,
+        "sha256": "f8c150b3cf4397345452e53f40c810574abc8d765e5678293120465f3f1e1bda"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-051.json",
+      "bytes": 10550,
+      "sha256": "33f6d1a8540d8a206ccc5a8289ae667cabdd107f83d9714875f949eeb67f77e9",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-051.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 10550,
+        "sha256": "33f6d1a8540d8a206ccc5a8289ae667cabdd107f83d9714875f949eeb67f77e9"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-052.json",
+      "bytes": 20136,
+      "sha256": "03754b629fbc390e715e1106e61123a69f330e65cbae0dd56fd85cfebea1f4a2",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-052.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 20136,
+        "sha256": "03754b629fbc390e715e1106e61123a69f330e65cbae0dd56fd85cfebea1f4a2"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-053.json",
+      "bytes": 11109,
+      "sha256": "d0cce8dd42201d7ab162b242ee0aed76e019cd52d7bd301da39dacc1d447d44d",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-053.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 11109,
+        "sha256": "d0cce8dd42201d7ab162b242ee0aed76e019cd52d7bd301da39dacc1d447d44d"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-054.json",
+      "bytes": 21033,
+      "sha256": "d072e7fbb7f6b1d80be8bae002548351f72b14c0ea06b05bd9f20c5fd743c0ee",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-054.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 21033,
+        "sha256": "d072e7fbb7f6b1d80be8bae002548351f72b14c0ea06b05bd9f20c5fd743c0ee"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-055.json",
+      "bytes": 11859,
+      "sha256": "96e2ebf3afd9ef8986df8984b8a7d01ca5287ff668d4974d4381e2fbb120e949",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-055.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 11859,
+        "sha256": "96e2ebf3afd9ef8986df8984b8a7d01ca5287ff668d4974d4381e2fbb120e949"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-056.json",
+      "bytes": 23040,
+      "sha256": "7862ca123b963d381bd065ed47e82d842051fb12cd63b9298555d924be6940da",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-056.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 23040,
+        "sha256": "7862ca123b963d381bd065ed47e82d842051fb12cd63b9298555d924be6940da"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-057.json",
+      "bytes": 7559,
+      "sha256": "ef45349713d90f10ec6463bd990324a6d05199ef4bc52ab60303442f58be009b",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-057.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 7559,
+        "sha256": "ef45349713d90f10ec6463bd990324a6d05199ef4bc52ab60303442f58be009b"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-058.json",
+      "bytes": 7908,
+      "sha256": "d24105477c453a903f7f6db25cdde23b400f788416cbbc2fe80ac958b4ab4728",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-058.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 7908,
+        "sha256": "d24105477c453a903f7f6db25cdde23b400f788416cbbc2fe80ac958b4ab4728"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-059.json",
+      "bytes": 8393,
+      "sha256": "7f680b21709fd8d1a964b05e88ce319c267344bbfd1f97354a7278df2408aab4",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-059.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 8393,
+        "sha256": "7f680b21709fd8d1a964b05e88ce319c267344bbfd1f97354a7278df2408aab4"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-060.json",
+      "bytes": 15995,
+      "sha256": "b6c167632f633e2022f877151dc0a88a172f688e1e213ebfa6087bcc9e822a9e",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-060.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15995,
+        "sha256": "b6c167632f633e2022f877151dc0a88a172f688e1e213ebfa6087bcc9e822a9e"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-061.json",
+      "bytes": 8005,
+      "sha256": "7ceeb19b9a2b6a4861bca8808a5db7bd75789cf7fd941ddb32eea76dedc19a36",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-061.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 8005,
+        "sha256": "7ceeb19b9a2b6a4861bca8808a5db7bd75789cf7fd941ddb32eea76dedc19a36"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-062.json",
+      "bytes": 8422,
+      "sha256": "9c22dc05613f4d5433fba1a50b605509dd1da3fd79822a046a6d774b182d3434",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-062.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 8422,
+        "sha256": "9c22dc05613f4d5433fba1a50b605509dd1da3fd79822a046a6d774b182d3434"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-063.json",
+      "bytes": 15679,
+      "sha256": "657c77051d51a107734ee1c75ddb562b61b0fd6db1358088ba91cc8fbfe2385c",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-063.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 15679,
+        "sha256": "657c77051d51a107734ee1c75ddb562b61b0fd6db1358088ba91cc8fbfe2385c"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-064.json",
+      "bytes": 8715,
+      "sha256": "e78d8c9cab04c42d0b5eb91ab81024fde472634da11a91d1fe0d92c2922445a6",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-064.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 8715,
+        "sha256": "e78d8c9cab04c42d0b5eb91ab81024fde472634da11a91d1fe0d92c2922445a6"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/UNIT11/DATA/MASTER-KERNELS/kernel-065.json",
+      "bytes": 9310,
+      "sha256": "0a062803121c7fec822551b732daaecf5d7e507b24020d63db6e21f2af921927",
+      "transformation": "Byte-identical selected mathematical JSON only, authenticated against the root v9 79-file SOURCE-PINS manifest; no provider program copied.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/intake/N004/source/UNIT11/DATA/MASTER-KERNELS/kernel-065.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 9310,
+        "sha256": "0a062803121c7fec822551b732daaecf5d7e507b24020d63db6e21f2af921927"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "data/current/central/SOURCE-PINS.json",
+      "bytes": 12286,
+      "sha256": "4651113ff495f28079ecf09307ee8211eaeb21746badb71b1506e92a61eae7bf",
+      "transformation": "Byte-identical root authentication manifest for all 79 selected arithmetic inputs; paths are relative identifiers.",
+      "source": "results/raw/SLR-ASTRA089-20261016-001/pro058-verification/reconstruct-v9/SOURCE-PINS.json",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_pin": {
+        "bytes": 12286,
+        "sha256": "4651113ff495f28079ecf09307ee8211eaeb21746badb71b1506e92a61eae7bf"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "code/compare_current_exports.py",
+      "bytes": 2120,
+      "sha256": "4886c065b86bf0ac4c7a43581d5816471e68b1159a9a6d0ebbe5fb9bd49d41fe",
+      "transformation": "New portable comparison wrapper: compare all 20 primary, seven symbolic and four connected mathematical snapshots; ignore only the two named suite timing keys.",
+      "origin_kind": "PUBLIC_EXPOSITION_OR_PORTABLE_WRAPPER",
+      "optimization_refusal_update": {
+        "path": "code/compare_current_exports.py",
+        "assert_nodes": 2,
+        "guard_line": 3,
+        "before_public_pin": {
+          "bytes": 2021,
+          "sha256": "6f59dd8ef662a37359d8ce65ffb63f5dda8493acf7fc0b97d85347952b07c6b4"
+        },
+        "after_public_pin": {
+          "bytes": 2120,
+          "sha256": "4886c065b86bf0ac4c7a43581d5816471e68b1159a9a6d0ebbe5fb9bd49d41fe"
+        },
+        "module_ast_without_guard_sha256": "1b618b61dfbad1733e9d1faa44ffb3121b776dda7c7a57c56c484ac0753e9741",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "mathematical": "35b1fa1fbb459929c5ca91a5f1b8a180b9e6e6ef2a4b98b07a76dc178631cc80",
+          "main": "7cdb35bb1c41c4308c2448fbee9bdc05334b3e31f10c06685f9b4e4e719d8e50"
+        }
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "README.md",
+      "bytes": 5738,
+      "sha256": "d81b40dae135cb5ebb76390584469e51b5a763daabb145103e766851b6ba099f",
+      "transformation": "Dated current exposition of detached u>=s originals, gain u>=2s, connected collars and all-m low-three bounds; retain exact hypotheses, literal constructors, inherited A82 premises and open complements.",
+      "origin_kind": "PUBLIC_EXPOSITION_OR_PORTABLE_WRAPPER",
+      "before_public_pin": {
+        "bytes": 3619,
+        "sha256": "addc20da28eebec0a21d8516886a3cedfa6813c2c9189d930b1e6e027bbbf798"
+      },
+      "post_replay_update": {
+        "before_public_pin": {
+          "bytes": 5429,
+          "sha256": "0522ac373ce1c0dfc71f20c8995b30011dea62d8b97c484af1e5eb47a1f6f6b3"
+        },
+        "transformation": "Update the replay-status sentence after the observed pass; no mathematical formula or scope changes."
+      },
+      "final_v2_metadata_update": {
+        "path": "results/four-letter/README.md",
+        "before_public_pin": {
+          "bytes": 5771,
+          "sha256": "bb954677054c078b3c3448d27d94af81db77fd601b639def35b4a2735e54623c"
+        },
+        "after_public_pin": {
+          "bytes": 5738,
+          "sha256": "d81b40dae135cb5ebb76390584469e51b5a763daabb145103e766851b6ba099f"
+        },
+        "reason": "Final replay-status sentence only; explicit strictly-positive coefficient language, height heading and original mathematical scope retained."
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "PROOF-INDEX.md",
+      "bytes": 643,
+      "sha256": "c3be7b8fd612982d20262e8976280f746eab8ba1d8253704461fe7bc195c6eff",
+      "transformation": "Append links to every selected complete current proof; historical proof index entries remain.",
+      "origin_kind": "PUBLIC_EXPOSITION_OR_PORTABLE_WRAPPER",
+      "before_public_pin": {
+        "bytes": 333,
+        "sha256": "bb63ba3075a45dd3f81a966422ae86f7322322f0169596e3609b34ed6dc4ace7"
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "REPRODUCING-CURRENT.md",
+      "bytes": 5187,
+      "sha256": "ae0bab936fbe886ba332437253d98e4dba554ec387178c2c88baa7e84379df14",
+      "transformation": "New public exact replay/dependency/cost guide for the selected current family additions; historical runtimes are explicitly qualified and no fresh result is claimed.",
+      "origin_kind": "PUBLIC_EXPOSITION_OR_PORTABLE_WRAPPER",
+      "post_replay_update": {
+        "before_public_pin": {
+          "bytes": 4940,
+          "sha256": "d1eefd156a5ffee3e89931183b86197819832b8dc4f6c7542a8f1e8b2c75db2c"
+        },
+        "transformation": "Record the observed successful complete targeted replay while preserving exact commands, inherited premises and historical cost qualifications."
+      },
+      "final_v2_metadata_update": {
+        "path": "results/four-letter/REPRODUCING-CURRENT.md",
+        "before_public_pin": {
+          "bytes": 5244,
+          "sha256": "8b4e78c8b57b839cc88483dff32f10f316ebea71f21037dfbced2b30ec15723e"
+        },
+        "after_public_pin": {
+          "bytes": 5187,
+          "sha256": "ae0bab936fbe886ba332437253d98e4dba554ec387178c2c88baa7e84379df14"
+        },
+        "reason": "Update final actual guarded replay costs/status; exact commands, API scope and historical cost qualifications retained."
+      }
+    },
+    {
+      "module": "four-letter",
+      "path": "VERIFICATION.json",
+      "bytes": 17843,
+      "sha256": "9d56e4e42eb7014139c89b4044fd5e78c04612ee537eb57fa29789a59af1b1af",
+      "transformation": "Preserve historical verification entries and add an explicitly pending current targeted-replay record.",
+      "origin_kind": "PUBLIC_EXPOSITION_OR_PORTABLE_WRAPPER",
+      "before_public_pin": {
+        "bytes": 2356,
+        "sha256": "ab91345bf8e658462894617e791c33dd28112b3183ccf859314894b0e0f38f6e"
+      },
+      "post_replay_update": {
+        "before_public_pin": {
+          "bytes": 3113,
+          "sha256": "8d2ad6880fc917eca1b601ac4a8805b04902d8610821cbef333f2e9e2ad4d326"
+        },
+        "transformation": "Replace the explicitly pending current replay status with observed full fresh-export results, exact module counts, resource/peak limitations and receipt hashes; historical checks and mathematical claims are unchanged."
+      },
+      "final_v2_metadata_update": {
+        "path": "results/four-letter/VERIFICATION.json",
+        "before_public_pin": {
+          "bytes": 9927,
+          "sha256": "e7c1f18eef8e7d60d3102745fe74298485c1044d28a90e02ab3c773645490fc8"
+        },
+        "after_public_pin": {
+          "bytes": 17843,
+          "sha256": "9d56e4e42eb7014139c89b4044fd5e78c04612ee537eb57fa29789a59af1b1af"
+        },
+        "reason": "Record the complete corrected v2 normal-mode replay and retain all v1 counts/receipts and guard failure-mode evidence; no mathematical scope or final-review promotion."
+      }
+    }
+  ],
+  "exclusions": [
+    "Provider programs and private proof text",
+    "Runtime logs, process censuses and historical guarded receipts",
+    "P09 endpoint_v1",
+    "P10 fixed-base proof v1 and payment v1",
+    "P11 failed layer_symbolic_v1 and redundant v2",
+    "P12 central reconstruct_v1 through reconstruct_v8"
+  ],
+  "fresh_export_replay": {
+    "status": "PASS_COMPLETE_26_STEP_FRESH_EXPORT",
+    "complete_steps": 26,
+    "driver_receipt_sha256": "e97530b51c32de081eff6de31d32d28a8da03ca8958b6ab52f7da1606093e3ab",
+    "capped_receipt_sha256": "c5caa12ad39a218f74fa2d1c4744d13feee684af2d52f1837793bfc2e17ffdc7",
+    "mathematical_source_code_changed_after_replay": false
+  },
+  "optimization_refusal_update": {
+    "message": "Run without -O: exact verification requires assertions.",
+    "files": [
+      {
+        "path": "code/compare_current_exports.py",
+        "assert_nodes": 2,
+        "guard_line": 3,
+        "before_public_pin": {
+          "bytes": 2021,
+          "sha256": "6f59dd8ef662a37359d8ce65ffb63f5dda8493acf7fc0b97d85347952b07c6b4"
+        },
+        "after_public_pin": {
+          "bytes": 2120,
+          "sha256": "4886c065b86bf0ac4c7a43581d5816471e68b1159a9a6d0ebbe5fb9bd49d41fe"
+        },
+        "module_ast_without_guard_sha256": "1b618b61dfbad1733e9d1faa44ffb3121b776dda7c7a57c56c484ac0753e9741",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "mathematical": "35b1fa1fbb459929c5ca91a5f1b8a180b9e6e6ef2a4b98b07a76dc178631cc80",
+          "main": "7cdb35bb1c41c4308c2448fbee9bdc05334b3e31f10c06685f9b4e4e719d8e50"
+        }
+      },
+      {
+        "path": "code/current/central/reconstruct_v9.py",
+        "assert_nodes": 71,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 24430,
+          "sha256": "126240c5932621c39f07dedf53a7db9c4889cec480f0afafb253971f15167ae0"
+        },
+        "after_public_pin": {
+          "bytes": 24529,
+          "sha256": "5e371092e4e5540e78b08e038547d3fe997639d67c0ab4cca327f085017178fd"
+        },
+        "module_ast_without_guard_sha256": "e0860960f909b3f9d4fbd97605d6371ddf19456ba9bfbc7086a08730000bfd43",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "read": "2636fa87b466bc4f45d7b6183d85fb7689e19b3d302ebbe29c25e599125f53cd",
+          "write": "bbc4e14b22733dd3ba4a3466a304cde9fc4a26c767eee2f0a2bf2ed0d7b931e2",
+          "log": "36060452d091b04522017cbf6f1915b6b4268df4c45d65a5cee2651ba7264a21",
+          "rf": "91a955345a2f2cab34bff0d2b68b45f2a72839b6e88d9809c135c0f5f97dfc1e",
+          "harmonic_data": "6ff479213e51587f49f62daae4ba144a432bf17330c5da93e593e6b4b6000ffd",
+          "field": "00633cd0c35aba26af9ae1048cfa7b7ec5e96183dc41a038fc97f10c871422aa",
+          "slots": "9a96ff0110a2897aed7d973c9d04ba4e42fff00e1d3c3fbf258c938252c86bfa",
+          "trunc": "02688296e5693ca62e5ea9d6c7611662263f781210abba433739d3c5e37aab50",
+          "homogeneous": "a44512b5badb979280f8f59436cd7c0e107aae0d6aa33c6a6d92493d177978a8",
+          "choose_poly": "139a32cb75a784580d634e05bd9a94f3d2f97c3f79cc89f7f6a7d733d6ca3188",
+          "organizer": "a934dd7d1c1481e4783ca29dfc5915538e3094a281a20d5be46791d30fc5aad4",
+          "compare_row": "930cbf2fad65b251995047e25f9538333128a8eb588b8546953742aec87541d6",
+          "kernel_finite": "6dbaafd814b0881bc99fdd0213dd1e7d9f3aeefc7e41e9376c31f1933a5422ab",
+          "rowpoly": "eab515bce244d2a27bd440c20f4a3308cd26ff5d0b6583f303adef9750ddfd59",
+          "shell_finite": "96c38145663c0b5c75fed55929e84558fd9b02258f9dd430f9f69449adbdc4e0",
+          "finite_bridge": "1109a9e32a36458f0c36057942ab1b6e1810d5d91519e9ccac783f6833d2f62d",
+          "symbolic_join": "a05c905d740535081f4405a5926f60f32ab620c6cc8b966a6f9f14698a4cf640",
+          "reverse_cert": "3cf7fac0a5702a3c51b7ec57faff1c25111a6976310f909709b04dc0d55e0350",
+          "certificate": "dd1e74f5630617c5ff57758de98b631f28da284843baffc67c56aca7d852cb3e",
+          "affine": "cad3fd7ac47a2ab5f1a8b484f8c121855c98be396f5b0ff517edbe82c12ca65a",
+          "H": "42d988eb8069e09e3daf871abf506dc5fc213e15a32d65edc7e8b1f53ffa5c0e",
+          "positive_aff": "d1b75cad03e60b8b333680b4f99d0bc9ced1ad82aae7dc8179c6224f7dadb2cb",
+          "recip_sum": "6f0ae19c9d3cfe1a6652b1304b6fcbef495b433d57cdde3577fa8eb344d24d95",
+          "partials": "040e2acff210326e5123500816ea0e7ce8d04328ae388b56ba98f066a3633f35",
+          "sumrat": "e4cfe0e2d3233fdb09e0dc2b450f446b985b38184639e7f8ae6f13590cdadec3",
+          "Tshift": "b2ad9d64bb4eac2c1e441eac83400c1f99093d53f623a9d1521fba16f109d33d",
+          "weighted_pole": "e6d359e899212233957847051e93a0d495f93d9a628daaf183ee3ac8492d6240",
+          "sumH": "6a0443068254c4867febae1755b699803a389940956cc53e318f21d1369785ef",
+          "rise": "a11d1343b1f4052a37a4ffa72881fb5d7e0a0f2d8023da8c0aa3de3b460b8557",
+          "beta": "fc08925d41ce4b12870cd5339f4c0a9699e23f2775e9f5c2237cef6b22e5c3b8",
+          "kernel_derived": "1645925c61b3d2136101d628c45fd114902644d5eb5fe4b3f4187172e5789ab7",
+          "verify_derived_kernels": "1cfbe2496c46e5886eb7149ea4ac52d25e2bb881a5c832a90925784a0aaacceb",
+          "shell_symbolic": "e774c81e21b0ad8804be36c9b9f13218e784d89a8e3e40b5dbcf684ae53ddfdf",
+          "master_proof": "fa018e144768eb4efe5af2bc9c38cba248a413b59d713903fc615c9b14abce3c",
+          "lower_orders": "b505ee36565c1b1384be79210df12074af111f1e257611c848d2bdbd1c80cd94",
+          "omission_controls": "60575e3265c9a3a096e2dcfaed20ee73edaa124c692d8a6b84da0e169229fc68"
+        }
+      },
+      {
+        "path": "code/current/connected/exact_polynomial_v1.py",
+        "assert_nodes": 13,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 4683,
+          "sha256": "045e946cf25a85d511040a1e574edc56edfec0201a20b8faca19ce453f170a80"
+        },
+        "after_public_pin": {
+          "bytes": 4782,
+          "sha256": "0873f55b4b5265b66289df00197ec0bb797a21264e8d8f41ae752948d2f1c34b"
+        },
+        "module_ast_without_guard_sha256": "e04b1d852921a0d44db4115f1c48c8e0e285bed983cc253438726b03767d3ff1",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "Poly": "e73f759fb5410bcc5ded46b8ae94e1498d685f763f85b401678652f69f73b01b",
+          "product": "8b4beb5f02b33aefbff2496937587352b2ee109874f03db62eb636e4b1b81fab",
+          "rising": "b749e11b4c3ca2b63bfabc2cd3d3ec247b53df1e97302cb57469cfa22c34d4c0",
+          "falling": "02b22a68018f89f8998100caf891d20cdf6c41ff1cba574b9a85dca660d950fa",
+          "choose_polynomial": "f07298b2d4751434f343364dd71d98a819019fe7f7d54785e66ed37fbd68d816",
+          "exact_univariate_quotient": "a39a2182b9cddfa578562ab886949476b66e1679d822fe9fdd0fed893ec1cc1d",
+          "self_check": "b7218da676ae2aebb4bc134c46cca27e720a68d4fb7fc2ed44aa264667aef139"
+        }
+      },
+      {
+        "path": "code/current/connected/final_checks_v1.py",
+        "assert_nodes": 9,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 3582,
+          "sha256": "e9c1216d9d29a9bc7b9bea94882a9ff04d2b174533db9558e8076a2397958729"
+        },
+        "after_public_pin": {
+          "bytes": 3681,
+          "sha256": "e0461d503abb46de747cff2ed177c886ce12a71554a8b896b679859354d0b221"
+        },
+        "module_ast_without_guard_sha256": "dfb43a8ef449cbcfaf6f70b0e2a922dbb7f5a8c0a7cfabe1364bfe6988d1ddd7",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "loadrf": "fc52edafdd6e64c9a88a069b0f2e37b1b2aef497285a939cc561467e7f5621b0",
+          "main": "84002d9c11c8489af4b31f39ee2602f64160e0d94a4e2d1565fc304a67471c3b"
+        }
+      },
+      {
+        "path": "code/current/connected/reconstruct_v1.py",
+        "assert_nodes": 23,
+        "guard_line": 5,
+        "before_public_pin": {
+          "bytes": 14067,
+          "sha256": "9cdb304131177d056d99995c3be3fd7bc0a0e69f3c8f9e660cb0148dd7c08097"
+        },
+        "after_public_pin": {
+          "bytes": 14166,
+          "sha256": "3f05767a401341987eb098bde22554ada00ca1147fbf7bd1e75f5619be6e27e1"
+        },
+        "module_ast_without_guard_sha256": "2449528a48d6be3869f8bd108d93bde6fa5adb4b35e50506d109aceb7ca9d41c",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "put": "cfa2a6a27a900ee1604e421149c6beceaa4025a95e5dd3ef7d71e3a83503c3f3",
+          "encode": "b228bacd153c1b46777bf07063409d0966de0a8ce0fe8b67ce60b3eba410b4db",
+          "decode": "2dd55272333b92e7002236e5ea4e5b3306d4725f4b857b4bb7043dcd79424009",
+          "affine": "4731d7fe0271a5a818791cfb15b513e6971ff6db198ef96768cd8f894069b890",
+          "sub": "54a40e859681016ac5580486ff041b0eebbe1502b44105f635ccc02a4d852b13",
+          "deriv": "b262c8ff4094cfb84f39c855a89a671b5080f47b1d15f50c8c9ac2dda7902575",
+          "layouts": "7d38f3aa854c3a9c9db2a68fa022541ebd625ca536546be734b773269fb3ed0a",
+          "kernel": "5c2aaaf1755014489a3e6b59f2d720cdd90102ca68f7e7cc37ad90495bd47abc",
+          "finite_moment": "816c0a55180db88455ea260d5e0551576bbb42ddfb67891f7a5d99ff5a334f0c",
+          "mixed": "59006c390c49d97a3979b5703b7a1e026f662709bcb2044bd0e4d0bc5a38c662",
+          "direct_kernel": "04dd44a86abc9831f015da7be9ef5a4fb6cb547278f31fa1b77c0f4d5ec3eed3",
+          "direct_moments": "cf1860fe38461c70a3bf7c491eb2238f474800a7af6bcb6a5aa86ff63bc97d48",
+          "trim": "d51a94c59ab09b5bb072b1e66ac129e236d79b7043dfbdb8257f585123adaf6c",
+          "ua": "3464a0756fdfbad17dd5cfa3245a2b2b5f56f76f63fb50f1c138f80080f6194f",
+          "um": "7b15871061f9f9a578d5d3095483904f35d132dc0f497591cfe55da80832ff25",
+          "ud": "7ee911d0c1042a26d8212194bd267611d4619121a38bf07d9ce328fbbf2b554f",
+          "ugcd": "140ac7a90463e51612cec7e26e8967823278b6438372a62a71fc5ee543dcddfe",
+          "RF": "2e4b5d7048c132e2e3e89716e1f99442d7a525f79c47392d11aee990a457a9dc",
+          "rprod": "12c20b0cf6ab0eba2301d2774fd906a50302708738a79599850c3f284e9605c1",
+          "rfchoose": "8f632e7b63d1aa0869cd91a04ae56c8b984f1495b208d8d2a6e94cff6c05da47",
+          "rfup": "a5515ad0418d205b18829ed1b78685a447d584f2db4ec82dc3cf71b4ec87aaba",
+          "rfbeta": "e3fd8e2915aa8cb8e5ff37bb5ec62e5b8e52a4a8cec6f66d15a30b036ba14d07",
+          "shifted": "10413d3e1e237fe45161a23283d48fe3b6a5144db79d96523cf6b04dba61b376",
+          "certificate": "e10c2c5541dce52a09f3151b707ab46f48e028a6e5387163b5174a830ad2a47c",
+          "symbolic": "a017a73a59963fd6c7fb9d96e476f2462f2688aea3cf4aaa927f14a093506e5f",
+          "interpolation_rf": "cc41a9e4a3d9e35ae0bc4ae2343804131391d52132536731a5e50d726061050c",
+          "mixed_symbolic": "d8e5bffdbd8303dcbdf64b11b1737ee0d8ba2426c606c95eec63414e2333d74a",
+          "main": "9a8f60121c262d7b31ad648d0a5c7b2372c06b43bfe3b0eb4f4777dd582317a3"
+        }
+      },
+      {
+        "path": "code/current/connected/verify_controls_v1.py",
+        "assert_nodes": 9,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 4403,
+          "sha256": "b84d9ad43d589bc37b3ddfc898eec9af308c6c2312c97fc3eb0010f8536c6067"
+        },
+        "after_public_pin": {
+          "bytes": 4502,
+          "sha256": "759c094691f6deab7379020651a1e9d522c20eb1d42453a9157f39aca20bb6fc"
+        },
+        "module_ast_without_guard_sha256": "e89286c434996c2ecf9edb74764752e75d309c0967eaf0f76c76e08cb7d2b0f9",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "rfload": "3ef08ac64914d6016fc121dbd47ccb1b9ad7b4784798f83239f739c83b6bece8",
+          "check_literal": "6c09b3ef1ae11ec41955af5924bcec9d0b495b03fd81e4fdf75bf9b7827c905f",
+          "main": "b600aa6f92c9cfb9f1de0c22cfb819b0c510f20fcd86067478fa23a4e7253d04"
+        }
+      },
+      {
+        "path": "code/current/joins/join_v1.py",
+        "assert_nodes": 24,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 5514,
+          "sha256": "1699e7ac2bc83af6f47fbd7b89174b2d29bc4c7a6a628703a65d48c49cd9b5d2"
+        },
+        "after_public_pin": {
+          "bytes": 5613,
+          "sha256": "380eb4fb83c0a9d98b970e66fe569e187a56cea45aeca3e7bbd7890296dd57c8"
+        },
+        "module_ast_without_guard_sha256": "60c4bd1695a96f63a94ea9e1bd990cf56dfae3a92e4326dc037e2c9819d6acfe",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "pin": "3d00b675ae65a47cb1caf2272e693bebec7ec3b94828189a8b2076653b589611",
+          "load_pinned": "f02a1abbb349cb762cc9e1185d92c438eb7657668a9509e74ea2349ebc79dc9a",
+          "integer": "b8270e028ffad6efbe91ae301ea33ab931882e76ad8ac6391875db1e6747b51c",
+          "rational": "35fc4b176435ebc35414f3f684151cba492626a3dda48449bcdbda3983fab96d",
+          "rows": "805e71a390034d9aa7a83ac805b9df8bba31d030bb697f8c68e1075cb8b466fc",
+          "vector": "669716e34b9b3bfd7bfa845c9f65cfb8a1730d318bb7d444378aa303b9df8342",
+          "compare_rows": "38183d677e64df3b0a471bee278cf79995f754fbfd00742bfd5576ab006a0a0a",
+          "compare_vector": "a48d69549cecd5a5af48336007bc506aa69cd8b923f082010a8b04374b87b1f5",
+          "describe": "33f4e73b5b17819f93ac263755356a577d4911233e25c303eac10eb4dacf4003",
+          "nested": "856fbd17f90e8c25121f139e283bd91583f30916199b255034c2715e9a40f760",
+          "main": "edd0e1d2877288fa45f0b40f2b560d11c3b1bff72d7bcf1949592e88d8ac8617"
+        }
+      },
+      {
+        "path": "code/current/primary/endpoint_v2.py",
+        "assert_nodes": 14,
+        "guard_line": 6,
+        "before_public_pin": {
+          "bytes": 6897,
+          "sha256": "fd74b4f6de65073dfd3f9c4c3920581b649b929af787dc5fe472e062b4857948"
+        },
+        "after_public_pin": {
+          "bytes": 6996,
+          "sha256": "37de9c2d97ef39cc08a390fea91fbf549ece08cafc24db598c1931174266ca10"
+        },
+        "module_ast_without_guard_sha256": "b7c187f8a9a4e7954c4d6f4c3576bc216dc4535a15fbbaba5b5420646cf1edcf",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "derivative_U": "b2dffe2bdd157eae42b3fa56aa98ff3607055d8afe697e9f55e82bb555f3dd51",
+          "scaled_numerators": "33ccb9cf4083687126e45bace8f1597274ec0f9e312f22779ae4717b64d9b126",
+          "middle": "36d012d0f9ebddb45361bbbc8d11a5893003a741c43a3d8006ce09cc964d6f0e",
+          "derivative_formula": "b2ce5fb76e784a7f7e85a57aedaa88e08541fd762c1de1b365cab21a263fdc76",
+          "write_json": "0493b6e54a2950503b0dbcf6d8189ebf35cc856e26a4074afcca89ea816e8816",
+          "run_m": "5e8f86fbfbf3ca86c0b8b7a8375863af4e271ff1a16867cd06835a412badcc62",
+          "main": "40b0a8414928e15981350c8feb619c600bcf0ff501cea394b7665f1b1c394a15"
+        }
+      },
+      {
+        "path": "code/current/primary/reconstruct_v1.py",
+        "assert_nodes": 42,
+        "guard_line": 10,
+        "before_public_pin": {
+          "bytes": 20292,
+          "sha256": "603ccce99eb23190b4c9a57db6c2db3341e95f7d788d7f4e5b81e958292a5ef1"
+        },
+        "after_public_pin": {
+          "bytes": 20391,
+          "sha256": "eda903fae4ce7ea9c60ebc8a9880d8720f33d6ee9ece9ddf7069112b5ad19e68"
+        },
+        "module_ast_without_guard_sha256": "93c486451eaa1444236d4f368368866ee90ec5d0e0a0e7d2bb637aafb36d1b7b",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "umul_linear": "1fb45775eaced3e7e983830e501692b055bc4890610bdbb2349e4132d6eae84b",
+          "umul": "92dc99fec45db7107960b53e98f299b03030c9346e12fbf3da45d46b02ebc16d",
+          "uproduct": "2624bd3667e905ba4188c6380bb2e22f6c6c376af130d0b8aaee1ebf68c241f3",
+          "bin_factors": "053ce8e16a25872d231fb4d465323ffd51c2d9394f45093b4332fddf58846f5e",
+          "uadd_scaled": "addc62310ba1bb3b2f24bc4a4f73511fc219ee1f74c5b7a6a4515fee794b409a",
+          "padded_uni": "55291c414b7b8f02b53421eae5be854fafbc70159e12364333683ab6ebbd1c66",
+          "zeros": "fb2efdde0cd4eda9cbaf4c3f89b48fb6920e680315d19fbb8399ec4e160ed7af",
+          "bmul_linear": "3eed71b18372688c5a442dcdfabdb5b0efd6dd415dc5cb75c891ce36f23daba8",
+          "bproduct": "3d97a16fc00b51fd9e3ddb30cd152036887e7ca52afba05071d2173f22c51af3",
+          "bbin_factors": "be5d65c986ef30eb516d950a93d4a4dc95fc3d3745f7e88c3c37f91a3834c5cc",
+          "badd_scaled": "b2bda7c23a6e2648b1351d5b0e25ee2d7013a82d79efa663dd858c873b1038c9",
+          "badd": "df5fc106a65d693e9cf413dfec7be8615f32a604952092e8339aa8b65368d889",
+          "embed_univariate": "f9973960ced997ec2ec5471713cb9c1caa3e50edc1b76faef1118cc318504362",
+          "beval": "09cee74c76a08ce5c5ed039976dd9b8cc9224d2dd38ced5e5664af2f9e77fbe8",
+          "ray": "17474c93884e2adc7ca7682a6aac82c43e3e69f37dc584ea23bab45745512fcf",
+          "ueval": "88940c5f0c24e04f3f074b016e3d9acf0fd2259107586be064b84392df6abd46",
+          "reduced_uni": "f612fc123919c280b882513605b8d048d85feb7144426d72c5f5c86a4e56de70",
+          "reduced_bi": "0b3db643007121d26a7d4e557d3547959ea99fc19d8459b0c01a0877703fa14a",
+          "strict_report": "288480f72d4bad3e46ba1b75a60906d71882c1c7c1dbcd5b38600a1720e7588e",
+          "c_factors": "4a8b6ee9cfdec1a18673d83038e372c8d94a2c782978ff097ffacb571e0711fe",
+          "cap_moments": "0e7682657ae1714095ae7fec40e9c8a09afbae62cf11e9c24025e617d4f2ea16",
+          "forward_phi": "111f51558c5c71c16ccf8ea8345941b4891a0c3493c08d2bdd2866823d4d0c68",
+          "cone_field": "65e8a7811dabb375d905b74123eff6023ca34dac5b5bdb68f37ecab2511f57f5",
+          "choose_integer": "696c3edaab8593f6902cb5952fd486fc2c9eabdb80cb997e80b88c47ec87c788",
+          "moment_sum": "466156b3b79b13e943a3e46fd48737db2040df437103dcc107d182a761b42155",
+          "local_controls": "a224fe07cba795e597226a66ca921ffaf52f3a26169eefa262d549692736aec5",
+          "fraction_poly_product": "68e0f3db2a94d3c7c3f405c94ded8f8add6bd87f52709909a1a1bf9d078d8f0a",
+          "a_poly": "b6e0f3bc474dd35480283fa40adb70321d4b9e1ed0cec7df8ea14080d8d3c9c9",
+          "fadd": "a67757e14633bcbcfe1abc2accdb07d74558bd4ba28be167fdb2e20441338d9d",
+          "reserve": "25bb96a92cbb8bb62f5458bccec756c3da4a4e1a7477665df69234fd037cc575",
+          "fraction_array": "e9a45053cc38417db76aa830272c7894a2f3660f1d449af1982bdb17b37247c0",
+          "file_pin": "da86aa3378bc4650fa9ae9b345bf342e6246ba8a04ecbb00152046f3dda46240",
+          "write_json": "f83d39c6675331a6450fb4d15618495b654067488dd6efdca2a804c0bb8d0ea2",
+          "main": "9f93a45d7c767af8b1948dc47286a128e44c6fd0bcb46b716142aedcb49ff253"
+        }
+      },
+      {
+        "path": "code/current/primary/verify_frozen_v1.py",
+        "assert_nodes": 29,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 4782,
+          "sha256": "b62d5e31830b19c9a9cd03cf2d55c7aaa7573bde7ea808fddb4c3e15797d0c35"
+        },
+        "after_public_pin": {
+          "bytes": 4881,
+          "sha256": "760137cdfda14cb609f88171e1542d13d0bc8c87cd1e22aac5adce4228f15b91"
+        },
+        "module_ast_without_guard_sha256": "4fb8fe1cc225c45906c7bfd6c430a4e6cc387d7fdcf0193855b47ae361e0b157",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "read": "873943d820e94f52db0116768bed3f3edf5514250366b81cf1a46e20ac555711",
+          "pin": "c620cc6f1860abf2b662182c074bf7e5b6d061ac4d2e7f2ac560892de9f35c84",
+          "expand_bi": "86ae4665412ce8dc68c185a784e7366fc6479af374e28016408f8b0e725358eb",
+          "expand_uni": "e68e12e45cc63f4ad1416ba1f44f3255e5f1e64ccdefcbf2a531d1bf214dd0b8",
+          "main": "9b1e5067f564d84700bd6976b22876327b04438c4cd05c5986026944193809eb"
+        }
+      },
+      {
+        "path": "code/current/secondary/full_support_controls_v1.py",
+        "assert_nodes": 22,
+        "guard_line": 6,
+        "before_public_pin": {
+          "bytes": 6052,
+          "sha256": "b39f7bb37281d46ec77396e119bdc595232818e283514123572581240340ff5d"
+        },
+        "after_public_pin": {
+          "bytes": 6151,
+          "sha256": "a3f57757a5f26ab6de55ba07e786885eb020ab3a0a51130e3d299f95a9248395"
+        },
+        "module_ast_without_guard_sha256": "93c2e5dc2a10cc2256f5bbd3fa1f36e941bf263763d63916a8797d3f7ca96021",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "pin": "fc4e6f6181fa3badbcdc99885b76bf30eb76be3fedfa81d65aaad646468abedd",
+          "write": "6a69ca4995c50919917fadb3d600fbf6c4c3b4c69b96e26957d45b99ec29b7dc",
+          "parse_rows": "52df1ab1f97f10075b95bc51087b828c7ea48de5cffabccab2e07fb0033ee356",
+          "clean": "95a45b03d36863bc925b0a9316dfd7ba4832e9a8a8ba1e22e5ff13734f29627b",
+          "add": "45226917e8f75f2a92991133b9a14f976e78b01a18c2c9ade3c68bcffaec9d5e",
+          "v_restriction": "d0d9c54e5fd6593faf81f4cd47a80e1cc45dfff234e2ef47718e300e98a21d5b",
+          "w_restriction": "a85d39cb4c5053be182432fc400602ebb837400e673c07994e7fcfdee83f9bbf",
+          "substitute": "1f3ad4d93fb89adff9579077f1912b1aff312e850989f9dfca3e9f466f4c15df",
+          "up_value": "cefd136b7195f52b03176ff8592ea8fdad2265c91cd8dc9f9c09cf1d1d7259b8",
+          "main": "6d60328ea8e80bfbb6ea8bfb986ca4e98b25dc8f05953871e8224f75c7dd994b"
+        }
+      },
+      {
+        "path": "code/current/symbolic/exact_polynomial_v1.py",
+        "assert_nodes": 13,
+        "guard_line": 2,
+        "before_public_pin": {
+          "bytes": 4683,
+          "sha256": "045e946cf25a85d511040a1e574edc56edfec0201a20b8faca19ce453f170a80"
+        },
+        "after_public_pin": {
+          "bytes": 4782,
+          "sha256": "0873f55b4b5265b66289df00197ec0bb797a21264e8d8f41ae752948d2f1c34b"
+        },
+        "module_ast_without_guard_sha256": "e04b1d852921a0d44db4115f1c48c8e0e285bed983cc253438726b03767d3ff1",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "Poly": "e73f759fb5410bcc5ded46b8ae94e1498d685f763f85b401678652f69f73b01b",
+          "product": "8b4beb5f02b33aefbff2496937587352b2ee109874f03db62eb636e4b1b81fab",
+          "rising": "b749e11b4c3ca2b63bfabc2cd3d3ec247b53df1e97302cb57469cfa22c34d4c0",
+          "falling": "02b22a68018f89f8998100caf891d20cdf6c41ff1cba574b9a85dca660d950fa",
+          "choose_polynomial": "f07298b2d4751434f343364dd71d98a819019fe7f7d54785e66ed37fbd68d816",
+          "exact_univariate_quotient": "a39a2182b9cddfa578562ab886949476b66e1679d822fe9fdd0fed893ec1cc1d",
+          "self_check": "b7218da676ae2aebb4bc134c46cca27e720a68d4fb7fc2ed44aa264667aef139"
+        }
+      },
+      {
+        "path": "code/current/symbolic/four_letter_symbolic_v1.py",
+        "assert_nodes": 18,
+        "guard_line": 3,
+        "before_public_pin": {
+          "bytes": 21646,
+          "sha256": "2e2b843077927bcfe88520222956c9775da9fafda3ca51953a94dce5a592651d"
+        },
+        "after_public_pin": {
+          "bytes": 21745,
+          "sha256": "943ec7b2b3385d05e81f2ab82839ab7220de7ba9e360b676ef2f1363cc26c143"
+        },
+        "module_ast_without_guard_sha256": "384766d0f04367d8bd8de391ddf168df9576cd4ee5a186dfee6b506134e2b307",
+        "all_function_and_class_ast_unchanged": true,
+        "before_guard_ast_equals_v1_module_ast": true,
+        "function_ast_sha256": {
+          "utc": "39d6dad3fd1a18d0effe82508098c22d123d370265f4322e48f90ad0459f30c3",
+          "put": "e53435f87f645ba4eade366ef1e9ebd6b3bb0a997fd6a2d820a02384bf76a865",
+          "zero": "ab13fce7befa044693fdb84555a21f28851a8e307039534196e22f0ebdd41e02",
+          "positive": "a9153d57de8f360b9b56e8eadb548dbfb815b5c060871865ea490bcc206d8b0a",
+          "shifted": "bf5d07fb770432b6b104adfc1c82d1b0b1b8c645be86f9cffd9f2eccd7f1efbf",
+          "kernel_numerator": "152fdb3e25f5ca992cc624b4864d0966b3a8c13f66d67070e82b479f315d18a4",
+          "kernel_case": "e54486e96cc02882f709639a7be12686efb4be945ce4a653d88d4424dd543f65",
+          "kernels": "c62e065aeb9a09d27e3884ef34b07ba5dc67f2d5a15b8cdd4ad4ca1d68fb19dd",
+          "h1": "6b58f13cab6ccf540b89a02b83ca5b957bcf0d9eac0f5f15547d232508481938",
+          "telescopes": "f6598fd872572e842d0cfecd8b01450cce24f9984d63777087cfe093a05af9b8",
+          "ratios": "ab93a8d716d6ef9c7db2cdd14a9f226cf88982f5c7c44b0c71801ee5db7b6923",
+          "caps": "04ae37a25c648c3f0c06b89b882c5c51a79ba2e7d4458e7ee9ec30806ec42c78",
+          "shapes": "1b6bcc1d4b48933d1de60710d90287a172d089f5864c7d988e23744401f0c339",
+          "negative_controls": "15347ba84477eaf28ca46529a167840074f4a46e3a9a4d31e9087f33a38fe60e",
+          "price": "0aed20ae12228252111c2e89e7eb63019279f3dad6a53506f0120f41867f7b90",
+          "main": "6856d9aaf31bc5734dedd29ebfc83ab3591b0dec8fd789a593c20634d870b8d2"
+        }
+      }
+    ],
+    "presentation": [
+      {
+        "path": "README.md",
+        "before_public_pin": {
+          "bytes": 5447,
+          "sha256": "a813d04d62301e3a5396640f2300e08da95ad667748d065ae9ca2e57a6bb2b9b"
+        },
+        "after_public_pin": {
+          "bytes": 5771,
+          "sha256": "bb954677054c078b3c3448d27d94af81db77fd601b639def35b4a2735e54623c"
+        },
+        "scope": "Current exposition only; coefficient language explicit, height heading renamed with old anchor retained, actual2s coefficient proof stated. Mathematical fences unchanged."
+      }
+    ],
+    "failure_behavior_controls_passed": true,
+    "scientific_replay_after_patch_performed": true,
+    "original_source_hashes_unchanged": true,
+    "final_guarded_replay": "PASS_FINAL_GUARDED_V2",
+    "final_capped_receipt_sha256": "9fc7370fabc2c07e78007e019b007d9948f4251f6705d06d782ad1baa95a9fad"
+  },
+  "final_guarded_replay": {
+    "all_39_stages_passed": true,
+    "strictly_serial": true,
+    "current_code_proof_data_equal_executed_v2": true,
+    "capped_receipt_sha256": "9fc7370fabc2c07e78007e019b007d9948f4251f6705d06d782ad1baa95a9fad",
+    "driver_receipt_sha256": "e910e21d093712367d9a63b4fd7239e829fcdd5486ac01f4d21f9af035b58454"
+  }
+}

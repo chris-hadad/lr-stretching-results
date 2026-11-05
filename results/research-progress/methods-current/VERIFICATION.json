@@ -1,0 +1,504 @@
+{
+  "schema": "public-selected-methods-verification/v1",
+  "date": "2026-11-05",
+  "status": "FRESH_EXPORT_FINAL_GUARDED_REPLAY_PASSED",
+  "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+  "scientific_execution_performed": true,
+  "selected_candidates": [
+    "P16",
+    "P18",
+    "P19",
+    "P21",
+    "P23"
+  ],
+  "planned_serial_stages": 13,
+  "raw_provider_programs_exported_or_executed": false,
+  "whole_population_or_full_suite_run": false,
+  "novelty_or_formal_claim": false,
+  "proof_or_source_labels_owner": "Root retains source/scientific review and final labels.",
+  "omissions": {
+    "P16": "No isolated negative dual; complete terminal/product control selected instead.",
+    "P18": "No full chart census, no replay of all 467 provider classes and no global c9/c10 adoption.",
+    "P19": "No full 1,158-chart/853-obligation census/map population, arbitrary-GL minimality or field-feasibility claim.",
+    "P21": "No four historical production-tail or full-population claim; shared analytic and full-geometry premises remain.",
+    "P23": "Only two complete closed cells, all 20 whole boundary controls; no coefficient theorem for their entire strata or uniform rank mechanism."
+  },
+  "required_installed_mathematical_tools": [
+    "SageMath",
+    "Buch lrcalc",
+    "SymPy",
+    "NumPy",
+    "SciPy",
+    "NetworkX"
+  ],
+  "current_installed_versions_observed": true,
+  "listing_only_check": {
+    "returncode": 0,
+    "scientific_children_started": 0,
+    "planned_stages": 13,
+    "output_directory_created": false
+  },
+  "executed_serial_stages": 13,
+  "installed_versions": {
+    "SageMath": "10.9",
+    "SymPy": "1.14.0",
+    "NumPy": "2.4.4",
+    "SciPy": "1.17.1",
+    "NetworkX": "3.6.1",
+    "lrcalc": "2.1"
+  },
+  "fresh_export": {
+    "files": 56,
+    "bytes": 4990575,
+    "manifest_sha256": "5dd07ec28ab457395e27a0da1032c68fc91852f2e7faeefc2eb87eaead72d651",
+    "source_files_authenticated": 55,
+    "all_staged_input_bytes_equal_current_before_status_update": true
+  },
+  "observed_execution": {
+    "elapsed_seconds": 153.621,
+    "cap_mib": 3800,
+    "threads": 1,
+    "wall_budget_seconds": 600,
+    "sampling_interval_seconds": 1,
+    "largest_observed_process_lifetime_peak_mib": 292.578125,
+    "sampled_summed_tree_peak_mib": null,
+    "peak_scope": "Largest per-process lifetime physical footprint observed while alive at a watchdog sample; no complete summed-tree peak is asserted.",
+    "artifact_bytes": 13874788,
+    "artifact_budget_bytes": 1073741824,
+    "launcher_exit": 0,
+    "watchdog_exit": 0,
+    "launcher_ok": true,
+    "owned_tree_survivors": 0,
+    "exact_pid_readback_quiescent": true,
+    "claims_and_sage_slot_released": true,
+    "guard_source_sha256": "99ce5f4674df57d52cb5078cde127d9fe3f53c719742cf49988aca069d527a07"
+  },
+  "observed_counts": {
+    "P16": {
+      "q3_independent_rows": 8,
+      "q3_dependent_rows": 12,
+      "q3_supports": 12,
+      "q3_dependent_supports": 3,
+      "q4_independent_rows": 16,
+      "q4_dependent_rows": 54,
+      "q4_supports": 32,
+      "q4_dependent_supports": 24,
+      "negative_controls": 7,
+      "all_negative_controls_refused": true
+    },
+    "P18_mass": {
+      "literal_N24": 24,
+      "literal_N30": 30,
+      "primitive_alphabet": 812,
+      "full_alphabet_including_zero": 869,
+      "integer_spanning_identities": 4,
+      "primitive_nonzero_divisible_pairs": 0,
+      "full_nonzero_divisible_pairs": 56
+    },
+    "P18_cosets": {
+      "full_image_index": 2,
+      "all_maximal_minors_checked": 5005,
+      "nonzero_maximal_minors": 1,
+      "complete_scalar_traces": [
+        {
+          "alpha": "2687/129600",
+          "characters": 64,
+          "factors": 198,
+          "id": "selected-full",
+          "partial_products": 198,
+          "pole_coefficients": 192,
+          "status": "COMPLETE_SEPARATE_EXACT_TRACE_CHECK",
+          "subsets": 63,
+          "subtractions": 665
+        },
+        {
+          "alpha": "3349/64800",
+          "characters": 31,
+          "factors": 80,
+          "id": "selected-five",
+          "partial_products": 80,
+          "pole_coefficients": 80,
+          "status": "COMPLETE_SEPARATE_EXACT_TRACE_CHECK",
+          "subsets": 31,
+          "subtractions": 211
+        },
+        {
+          "alpha": "1/2",
+          "characters": 1,
+          "factors": 1,
+          "id": "selected-line",
+          "partial_products": 1,
+          "pole_coefficients": 1,
+          "status": "COMPLETE_SEPARATE_EXACT_TRACE_CHECK",
+          "subsets": 1,
+          "subtractions": 1
+        }
+      ],
+      "complete_convolution": {
+        "0": "2687/129600",
+        "1": "331/64800"
+      },
+      "ordinary_product": "3349/129600",
+      "difference": "-331/64800",
+      "semantic_mutation_refusals": 9,
+      "one_physical_class_only": true,
+      "global_c9_c10_adopted": false
+    },
+    "P19": {
+      "source_chart_mask": 87,
+      "complete_normal_rows": 30,
+      "whole_map_and_both_integer_lattice_checks": true,
+      "nonsaturated_control_index": 2,
+      "source_method_checks": {
+        "existing_removed_row_implication_positive": true,
+        "unimodular_shear_full_GL_positive": true,
+        "nonsaturated_scaling_refused": true,
+        "synthetic_controls_are_not_ordinary_originals": true
+      },
+      "full_census_or_field_claim": false
+    },
+    "P21_sign": {
+      "complete_main_populations": 40,
+      "complete_main_coefficients": 1780,
+      "complete_main_source_contributions": 17800,
+      "elementary_complete_domains": 5,
+      "zero_source_slot_mutation_refused": true
+    },
+    "P21_diagonal": {
+      "dimensions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "orthogonal_child_values": 120,
+      "signed_shifted_phase_cases": 28,
+      "zero_pairing_refused": true,
+      "scientific_population_credit": false
+    },
+    "P23": {
+      "cases": [
+        {
+          "mask": 158621,
+          "vertices": 28,
+          "edges": 58,
+          "whole_boundary_generators": 11,
+          "normalized_c1_minimum": "5/63",
+          "legal_deformation_lifts": 7,
+          "point_polynomial_one_controls": 4,
+          "geometric_degrees": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "all_raw_triple_two_model_counts_match": true,
+          "degree_bound_from_exact_geometry": true,
+          "two_unused_stretches_per_generator": true
+        },
+        {
+          "mask": 580341,
+          "vertices": 23,
+          "edges": 48,
+          "whole_boundary_generators": 9,
+          "normalized_c1_minimum": "5/57",
+          "legal_deformation_lifts": 5,
+          "point_polynomial_one_controls": 4,
+          "geometric_degrees": [
+            1,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            4,
+            4
+          ],
+          "all_raw_triple_two_model_counts_match": true,
+          "degree_bound_from_exact_geometry": true,
+          "two_unused_stretches_per_generator": true
+        }
+      ],
+      "fresh_and_frozen_readbacks_passed": true,
+      "original_rhombi_rebuilt": 84
+    }
+  },
+  "driver_receipt_sha256": "66ef74b3d3f47cd98920ed3f3c1dca4b7b44a4a4999dcc103344ed6d3e30e110",
+  "capped_receipt_sha256": "d2a780881cf0375622beb13098c32cb928e6c88b39f1effbd0c2e4552c4c31cf",
+  "versions_receipt_sha256": "858010e9e55f53653fc4a189533a75cd43d102efebd3ab4091a4b95d70165204",
+  "failure_or_scientific_retry": false,
+  "source_acceptance_boundary": "Existing source proof acceptance is preserved. This finite reconstruction/control pass does not broaden it; final independent package/scientific review remains with root.",
+  "final_independent_review": "PENDING_ROOT_GATE",
+  "stage_receipts": [
+    {
+      "name": "P16-complete-terminal-product",
+      "returncode": 0,
+      "wall_seconds": 0.1316833752207458,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P18-literal-mass",
+      "returncode": 0,
+      "wall_seconds": 0.2339805420488119,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P18-correlated-coset-producer",
+      "returncode": 0,
+      "wall_seconds": 4.3799871248193085,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P18-complete-coset-independent",
+      "returncode": 0,
+      "wall_seconds": 10.715951084159315,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P19-complete-single-chart-map-api",
+      "returncode": 0,
+      "wall_seconds": 2.5908639999106526,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P21-closed-margin-sign-controls",
+      "returncode": 0,
+      "wall_seconds": 0.2970578749664128,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P21-diagonal-d0-through6",
+      "returncode": 0,
+      "wall_seconds": 0.13034558296203613,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-fan-158621",
+      "returncode": 0,
+      "wall_seconds": 9.786731916945428,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-whole-boundary-controls-158621",
+      "returncode": 0,
+      "wall_seconds": 7.3300612503662705,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-fan-580341",
+      "returncode": 0,
+      "wall_seconds": 8.182987332809716,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-whole-boundary-controls-580341",
+      "returncode": 0,
+      "wall_seconds": 100.22304204199463,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-regenerated-exact-readback",
+      "returncode": 0,
+      "wall_seconds": 0.8367960001341999,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-frozen-complete-certificate-readback",
+      "returncode": 0,
+      "wall_seconds": 0.7117168330587447,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    }
+  ],
+  "v1_replay_status": "FRESH_EXPORT_TARGETED_REPLAY_PASSED",
+  "optimization_refusal_update": {
+    "guarded_files": 9,
+    "early_refusal": "Run without -O: exact verification requires assertions.",
+    "refusal_modes": [
+      "-O",
+      "PYTHONOPTIMIZE=1"
+    ],
+    "all_refusal_controls_passed": true,
+    "module_ast_except_guard_unchanged": true,
+    "mathematical_function_class_ast_unchanged": true,
+    "v1_exports_and_receipts_retained": true,
+    "current_candidate_scientific_replay_performed": true,
+    "final_fresh_export_replay": "PASS_FINAL_GUARDED_V2",
+    "final_driver_receipt_sha256": "96130133665cf3f6769e84cb573d15e73e7a0690d80e31f4d771533dec66ca63",
+    "final_capped_receipt_sha256": "9fc7370fabc2c07e78007e019b007d9948f4251f6705d06d782ad1baa95a9fad"
+  },
+  "pre_v2_recorded_status": "V1_PASSED_OPTIMIZATION_REFUSAL_PENDING_FINAL_REPLAY",
+  "scientific_replay_performed": true,
+  "final_guarded_replay": {
+    "status": "PASS_COMPLETE_FINAL_GUARDED_39",
+    "route": "methods",
+    "route_stages": 13,
+    "route_wall_seconds": 154.94253129092976,
+    "all_39_stages_passed": true,
+    "strictly_serial_routes": true,
+    "normal_mode_early_refusal_guards_present": true,
+    "module_function_ast_guard_comparison_retained": true,
+    "optimization_refusal_controls_retained": 62,
+    "fresh_export_manifest_sha256": "e0885deec7efd25511526a92a132ba24484cc6dd11a2b2e5f8e67895dd1459a3",
+    "combined_export_files": 309,
+    "combined_export_bytes": 139909334,
+    "all_current_input_bytes_match_executed_snapshot_before_metadata_update": true,
+    "driver_receipt_sha256": "96130133665cf3f6769e84cb573d15e73e7a0690d80e31f4d771533dec66ca63",
+    "capped_receipt_sha256": "9fc7370fabc2c07e78007e019b007d9948f4251f6705d06d782ad1baa95a9fad",
+    "versions_receipt_sha256": "fb09841bb65082225c19ee4da9d6f88dafaa8295b915388075b9b015d63b4c96",
+    "observed_counts_equal_retained_v1_counts": true,
+    "v1_snapshots_and_receipts_retained": true
+  },
+  "final_observed_execution": {
+    "scope": "One strictly serial capped launch: versions, family26, then methods13.",
+    "combined_capped_elapsed_seconds": 266.555,
+    "cap_mib": 3800,
+    "threads": 1,
+    "outer_wall_budget_seconds": 600,
+    "sampling_interval_seconds": 1,
+    "largest_observed_process_lifetime_peak_mib": 300.0,
+    "sampled_summed_tree_peak_mib": null,
+    "peak_scope": "Largest per-process lifetime physical footprint observed while alive at a watchdog sample in the combined run; no complete summed-tree peak is asserted.",
+    "core_export_output_runtime_bytes": 173635702,
+    "export_output_budget_bytes": 1073741824,
+    "launcher_exit": 0,
+    "watchdog_exit": 0,
+    "launcher_ok": true,
+    "owned_tree_survivors": 0,
+    "exact_pid_readback_quiescent": true,
+    "claims_and_sage_slot_released": true,
+    "scientific_retries": 0,
+    "guard_source_sha256": "99ce5f4674df57d52cb5078cde127d9fe3f53c719742cf49988aca069d527a07"
+  },
+  "final_installed_versions": {
+    "SageMath": "10.9",
+    "SymPy": "1.14.0",
+    "NumPy": "2.4.4",
+    "SciPy": "1.17.1",
+    "NetworkX": "3.6.1",
+    "lrcalc": "2.1"
+  },
+  "final_stage_receipts": [
+    {
+      "name": "P16-complete-terminal-product",
+      "returncode": 0,
+      "wall_seconds": 0.14018541714176536,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P18-literal-mass",
+      "returncode": 0,
+      "wall_seconds": 0.2606822089292109,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P18-correlated-coset-producer",
+      "returncode": 0,
+      "wall_seconds": 4.173402541317046,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P18-complete-coset-independent",
+      "returncode": 0,
+      "wall_seconds": 9.861336540896446,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P19-complete-single-chart-map-api",
+      "returncode": 0,
+      "wall_seconds": 3.3509197500534356,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P21-closed-margin-sign-controls",
+      "returncode": 0,
+      "wall_seconds": 0.29644887475296855,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P21-diagonal-d0-through6",
+      "returncode": 0,
+      "wall_seconds": 0.13765199994668365,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-fan-158621",
+      "returncode": 0,
+      "wall_seconds": 11.831264874897897,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-whole-boundary-controls-158621",
+      "returncode": 0,
+      "wall_seconds": 10.35442441701889,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-fan-580341",
+      "returncode": 0,
+      "wall_seconds": 11.567525832913816,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-whole-boundary-controls-580341",
+      "returncode": 0,
+      "wall_seconds": 101.24146241694689,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-regenerated-exact-readback",
+      "returncode": 0,
+      "wall_seconds": 0.6473492910154164,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    },
+    {
+      "name": "P23-frozen-complete-certificate-readback",
+      "returncode": 0,
+      "wall_seconds": 0.5422895001247525,
+      "child_exit_verified": true,
+      "owned_group_remaining": false
+    }
+  ],
+  "post_execution_publication_review": {
+    "finding": "R1-P1",
+    "changed_proof": "proofs/original-preserving-row-reduction.md",
+    "bytes": 5832,
+    "sha256": "4fefc195b9b1286352dcdde01aa73b6d78b50b2b7de6b03e14def1e0305c7673",
+    "change": "Qualify held theorem dependency and separate the unasserted conditional application. Executed code/data and all displayed formulas are unchanged; full 13-stage receipt remains evidence at its original input scope."
+  }
+}

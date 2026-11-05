@@ -181,3 +181,23 @@ and the complete summed moment; finite telescopers, rational majorants and
 consecutive-factor recurrences extend actual paid bases uniformly in m.
 Each [module guide](REPRODUCING.md#later-complete-family-packages) separates a
 complete argument, indispensable certificate, fresh export and supporting sample.
+
+
+## Raw witnesses, full lattices and dependency joins
+
+The [numerator witness](results/numerator-counterexample/PROOF.md) reconstructs the same raw triple through tableaux and a full original hive, with an exact dimension certificate and an explicitly saturated chart. The [classical-type witnesses](results/classical-stretching/PROOF.md) use character recursion and a separate vector-partition model; their symbolic expressions prove the period and degree used in all-n checking.
+
+The [complete compensation examples](results/compensation-examples/README.md) show why a negative difference or an auxiliary polynomial requires its actual whole-parent interface. The determinant-five example keeps every residue; dividing an ambient count by an index loses endpoint contributions. The [IC test](results/hive-identification/README.md) keeps every forced row and checks the entire tangent kernel, then exhibits a legal one-rhombus obstruction when identification fails.
+
+Certificate components must also be joined by their actual mathematical keys. A complete scalar table and a complete field table can each pass while sharing no required types. Every field row must resolve to the appropriate literal lattice/metric/scalar dependency; zero-valued rows and coincident or canceling incidences remain in that join. Hashes authenticate inputs and do not replace this semantic coverage check.
+
+
+## Credited mixed-volume background
+
+For a full-dimensional rational polytope P in R^d, d≥2, with integer facet offsets and primitive normals in a fixed positively spanning set S⊂{0,±1}^d excluding zero, let L_S={x: <u,x>≤1 for every u∈S}. Then h_(L_S)(u)=1 on S: the defining inequality gives the upper bound, and a signed coordinate vector attains it. The second-leading Ehrhart coefficient is constant because the facet index is one, and the classical surface-measure identity gives
+
+```math
+2c_{d-1}(P)=d\,V(P[d-1],L_S).
+```
+
+Here V is mixed volume normalized by V(P,...,P)=vol(P). This explains monotonicity within the fixed-normal class and the standard Minkowski lower bound; it is credited background, not a new positivity mechanism. [Beck–Sam–Woods, Proposition 8](https://arxiv.org/pdf/math/0702242v3) identifies the exact facet-index condition. [Tsukerman–Veomett, Theorem 1 and equation (6)](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v24i1p26/pdf) supplies the related zonotope boundary inequality and equality case. An alcoved or hive application must still check its own normalization, actual dimension and normal set; relative normals of a degenerate hive need not retain this alphabet. No new Hilding or all-rank hive-floor announcement is made here.

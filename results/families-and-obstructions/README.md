@@ -260,3 +260,8 @@ overlap families](../transportation-developments/README.md),
 [low overlap](../overlap-families/README.md), [root-square operations](../root-square/README.md)
 and [four-letter positivity](../four-letter/README.md) retain their own exact
 floors and open complements. See the [dated record](../research-progress/README.md).
+
+
+## Current selected additions, 5 November 2026
+
+The [current reproduction index](../../REPRODUCING.md#current-witness-and-corrected-scope-packages) links the complete all-height/connected four-letter and unequal-overlap extensions, corrected all-n ambient proof, explicit numerator/type-C/B witnesses, complete compensation examples and IC reduction. Each route retains its own raw object, exact lattice, finite/analytic premises and open complement. Historical proof files and prior execution populations remain unchanged; no broader theorem follows from these links alone.

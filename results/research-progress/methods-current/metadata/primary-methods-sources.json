@@ -1,0 +1,64 @@
+{
+  "schema": "root-reviewed-methods-primary-source-pins/v1",
+  "review_date": "2026-11-05",
+  "root_review_record": {
+    "repository": "stretched-lr-research",
+    "path": "methods/pub-hstar-2026-11-05/publication/LITERATURE-AND-VENUE.md",
+    "bytes": 9217,
+    "sha256": "4fc14e8070b2612bcac6ba601a38837b4a2672336bc42c13f6e0ab3e77933618",
+    "commit_pin": "Current root-reviewed publication record; separate from frozen scientific source commit."
+  },
+  "entries": [
+    {
+      "id": "powers-reznick-2006",
+      "authors": "Powers and Reznick",
+      "url": "https://www.math.emory.edu/~vicki/pub/polya2.pdf",
+      "locations": "Theorem 1, PDF p. 2; pp. 3-4",
+      "used_scope": "Classical quantitative strict-positive P\u00f3lya bound and interior-zero limitation."
+    },
+    {
+      "id": "li-tan-2026",
+      "authors": "Li and Tan",
+      "url": "https://arxiv.org/abs/2610.14535v1",
+      "version_date": "2026-10-10",
+      "locations": "pp. 2-5",
+      "used_scope": "Hypergeometric versus multinomial sampling; credits de Klerk-Laurent-Sun. No new sampling mechanism is claimed."
+    },
+    {
+      "id": "de-klerk-laurent-sun-2015",
+      "authors": "de Klerk, Laurent and Sun",
+      "url": "https://homepages.cwi.nl/~monique/files/SIOPT_dKLS_Simplex_Hypergeometric.pdf",
+      "locations": "Published 2015 framework, source-reviewed as the antecedent credited by Li-Tan.",
+      "used_scope": "Classical simplex/hypergeometric approximation framework."
+    },
+    {
+      "id": "heath-brown-2001",
+      "authors": "Heath-Brown",
+      "url": "https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6604-11511_2006_Article_BF02392715.pdf",
+      "locations": "Acta Mathematica 186 (2001), Lemma 8.1, p. 47",
+      "used_scope": "The displayed cubic is a classical norm form. The precise conical-cover/multiplier formulation was not located in this bounded source set; that is not a novelty conclusion."
+    },
+    {
+      "id": "handelman-1988",
+      "authors": "Handelman",
+      "url": "https://msp.org/pjm/1988/132-1/pjm-v132-n1-p04-s.pdf",
+      "locations": "Theorem I.3, p. 39",
+      "used_scope": "Strict-positive compact full-dimensional polyhedral contrast."
+    },
+    {
+      "id": "berline-vergne",
+      "authors": "Berline and Vergne",
+      "url": "https://arxiv.org/abs/math/0507256v3",
+      "locations": "Proposition 12, pp. 14-15; Proposition 18, pp. 22-23; Theorems 19-20, pp. 23-24; quotient/intersection warning p. 13",
+      "used_scope": "Shared BV recurrence/analyticity and exact quotient-lattice/metric convention."
+    },
+    {
+      "id": "bayad-beck",
+      "authors": "Bayad and Beck",
+      "url": "https://arxiv.org/abs/1301.7097v2",
+      "locations": "Equation (8), p. 3",
+      "used_scope": "Bernoulli-Barnes kernels; exact coefficient-retention implementation is a scoped method, not a new kernel identity."
+    }
+  ],
+  "limits": "Specific primary locations from the root source lane. This supplement does not assert independent exhaustive literature access or worldwide novelty."
+}

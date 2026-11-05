@@ -26,3 +26,8 @@ A short stored-data accounting check is distinct from regenerating every large e
 Analytic proof supplies its unbounded quantifier; finite controls check their exact
 recorded domains. No private research path, provider program, conversation, raw archive,
 internal review transcript or operator log is needed to inspect or run these modules.
+
+
+## Current selected additions, 5 November 2026
+
+The [current reproduction index](../../REPRODUCING.md#current-witness-and-corrected-scope-packages) links the complete all-height/connected four-letter and unequal-overlap extensions, corrected all-n ambient proof, explicit numerator/type-C/B witnesses, complete compensation examples and IC reduction. Each route retains its own raw object, exact lattice, finite/analytic premises and open complement. Historical proof files and prior execution populations remain unchanged; no broader theorem follows from these links alone.

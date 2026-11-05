@@ -1,0 +1,41 @@
+{
+  "schema": "public-four-letter-symbolic-mathematical-freeze/v1",
+  "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+  "files": [
+    {
+      "path": "CAPS.json",
+      "bytes": 20342,
+      "sha256": "e871fade94bbb49164c5ff589fc15935430b4b448db05d3c746aa27299505274"
+    },
+    {
+      "path": "H1.json",
+      "bytes": 179976,
+      "sha256": "7bc24446088c05ce09675ade9ca3cda5294fdfe079b648610c7fe71172506aed"
+    },
+    {
+      "path": "KERNELS.json",
+      "bytes": 335614,
+      "sha256": "d21087ac13e932e37d9bc3104c40c344ec89baabcf2e526aaaf6defe46bad026"
+    },
+    {
+      "path": "NEGATIVE-CONTROLS.json",
+      "bytes": 819,
+      "sha256": "aa05af5f76d946beffe8ab11a90eb0f8c10046d581ab1a76adc4408d041fc8ae"
+    },
+    {
+      "path": "RATIOS.json",
+      "bytes": 107676,
+      "sha256": "9bd4583045264369105b6df60b2f2cec7dcbbf4d18f093969755224e4ce79f73"
+    },
+    {
+      "path": "SHAPES.json",
+      "bytes": 15251,
+      "sha256": "9259573848cfaedb9b1ef4f3d09b273a71884e30f92b1c332ebde335f3d58108"
+    },
+    {
+      "path": "TELESCOPES.json",
+      "bytes": 6058,
+      "sha256": "8a31a1d78d7fbba40fbc67c8e15ce64994ff18c3a7dc85c9b3d5a2225020aa94"
+    }
+  ]
+}

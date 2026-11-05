@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "DEPENDENCIES.md",
-      "bytes": 2007,
-      "sha256": "81832e50c137ed81373b03829019a778328a6a909d4485162ba4a4031e67c4ed",
+      "bytes": 2584,
+      "sha256": "8ab9f79d3059f2d26965a048b1731cbfa990fd9c2bfe6cfb1ae92519c5a17d11",
       "origin": {
         "repository": "lr-stretching-results",
         "source": "A83 curated explanatory update from accepted proofs",
@@ -23,7 +23,15 @@
             "transformation": "Current actual GitHub GFM presentation; mathematical TeX sequence is exactly unchanged, all ASCII displays checked in full."
           }
         ]
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "81832e50c137ed81373b03829019a778328a6a909d4485162ba4a4031e67c4ed",
+          "current_included_sha256": "8ab9f79d3059f2d26965a048b1731cbfa990fd9c2bfe6cfb1ae92519c5a17d11",
+          "transformation": "Current publication scope, source, status or reproduction correction; original mathematical/source pins retained."
+        }
+      ]
     },
     {
       "path": "PROOF-INDEX.md",
@@ -1259,7 +1267,7 @@
           ],
           "mathematical_formulas_changed": false,
           "path_only_replacements": {
-            "FIRST-WALL-PROOF \u00a71": "A58-FIRST-WALL-PROOF.md \u00a71",
+            "FIRST-WALL-PROOF §1": "A58-FIRST-WALL-PROOF.md §1",
             "balancing-probe-v1.json": "../certificates/a60-a61/balancing-probe-v1.json",
             "chambers-v1.json": "../certificates/a60-a61/chambers-v1.json",
             "chambers_v1.py": "../certificates/a60-a61/a61_chambers.py"

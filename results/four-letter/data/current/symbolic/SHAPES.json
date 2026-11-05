@@ -1,0 +1,729 @@
+{
+  "additional_dependency_limits": [
+    "Complete geometry/actual degree and the Eq1 character/cap derivation are root analytic dependencies.",
+    "All-index ordinary positivity of W is inherited.",
+    "G19 and the finite two-chamber bridge belong to the numerical lanes and are not read here."
+  ],
+  "finite_index_sampling": false,
+  "nonnegative_shape_parameters": [
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 2,
+      "label": "N=n-6>=m",
+      "polynomial": {
+        "degrees": [
+          1,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "2",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 2,
+      "label": "minimum p5 L at q=0 nonnegative",
+      "polynomial": {
+        "degrees": [
+          1,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "2",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 6,
+      "label": "Hbar all coefficients",
+      "polynomial": {
+        "degrees": [
+          0,
+          0,
+          5
+        ],
+        "terms": [
+          {
+            "coefficient": "409/1458",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "603/1540",
+            "powers": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "37207/110880",
+            "powers": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "22387/110880",
+            "powers": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "2599/36960",
+            "powers": [
+              0,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "367/36960",
+            "powers": [
+              0,
+              0,
+              5
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 3,
+      "label": "pbar all coefficients",
+      "polynomial": {
+        "degrees": [
+          0,
+          0,
+          2
+        ],
+        "terms": [
+          {
+            "coefficient": "2",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2",
+            "powers": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1/2",
+            "powers": [
+              0,
+              0,
+              2
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 5,
+      "label": "U3 all coefficients",
+      "polynomial": {
+        "degrees": [
+          0,
+          0,
+          5
+        ],
+        "terms": [
+          {
+            "coefficient": "7/30",
+            "powers": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1",
+            "powers": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "4/9",
+            "powers": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "2/9",
+            "powers": [
+              0,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1/36",
+            "powers": [
+              0,
+              0,
+              5
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 3,
+      "label": "N5 all coefficients",
+      "polynomial": {
+        "degrees": [
+          0,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "1",
+            "powers": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1361/1680",
+            "powers": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "427/1080",
+            "powers": [
+              0,
+              0,
+              3
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    }
+  ],
+  "onecap_Q_R_numerator_checks": [
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 4,
+      "label": "displayed J1 positive Q/R numerator",
+      "polynomial": {
+        "degrees": [
+          3,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "250",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "183",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "46",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "4",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 4,
+      "label": "displayed J1 positive Q/R numerator",
+      "polynomial": {
+        "degrees": [
+          3,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "1680",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1271",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "317",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "26",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 4,
+      "label": "displayed J1 positive Q/R numerator",
+      "polynomial": {
+        "degrees": [
+          3,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "2426",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2011",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "555",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "51",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 3,
+      "label": "displayed J1 positive Q/R numerator",
+      "polynomial": {
+        "degrees": [
+          2,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "126",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "78",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "12",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 3,
+      "label": "displayed J1 positive Q/R numerator",
+      "polynomial": {
+        "degrees": [
+          2,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "543",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "317",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "46",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 3,
+      "label": "displayed J1 positive Q/R numerator",
+      "polynomial": {
+        "degrees": [
+          2,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "360",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "177",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "21",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 3,
+      "label": "displayed J1 positive Q/R numerator",
+      "polynomial": {
+        "degrees": [
+          2,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "60",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "22",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    }
+  ],
+  "onecap_scope_limit": "Positivity of the displayed Q/R factors is checked. Their equality to the complete J1 is an inherited Unit4 dependency, not independently reconstructed by this restricted lane.",
+  "product_length_identities": [
+    {
+      "label": "X0/E0 full product length",
+      "status": "PASS",
+      "zero_residual": {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "terms": [],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": true
+      }
+    },
+    {
+      "label": "E1 full product length",
+      "status": "PASS",
+      "zero_residual": {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "terms": [],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": true
+      }
+    },
+    {
+      "label": "X1 surviving q=m length",
+      "status": "PASS",
+      "zero_residual": {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "terms": [],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": true
+      }
+    },
+    {
+      "label": "E2 full Vandermonde length",
+      "status": "PASS",
+      "zero_residual": {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "terms": [],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": true
+      }
+    }
+  ],
+  "status": "PASS",
+  "universal_factor_proofs": [
+    "Eq15: For each z>0, the number of slopes >=z in a_l(A)a_k(B) is min(l,floor(A/z))+min(k,floor(B/z)). It is <=min(l+k,floor((A+B)/z)), the right count. Hence each sorted left slope is <= its sorted right partner; multiply all nonnegative linear factors.",
+    "Eq16: Assume A>=B>=0. If A<z both left counts vanish. Otherwise the shifted A count plus unshifted B count is <=floor(A/z)-1+floor(B/z)<=floor((A+B)/z)-1 and <=l+k. This is the shifted right count. Sorted matching proves full coefficient dominance, including zeros and empty products.",
+    "On the lower homogeneous band put U=S+zeta and v=S-zeta with 0<=zeta<=S. Thus S+v<=2S, U+v=2S, A=U-S=zeta>=0, S+U>=v, and A+v=S.",
+    "X0 uses a_l(S), E1 uses a_l(U), and X1 has A=0 so every l>0 rising prefactor vanishes; l=0 remains 1. E0 uses (l+1) times the shifted product starting at r=2, through r=n-1 after Eq16; R_m has one additional nonnegative factor through r=n.",
+    "E2: for N=n-6>=m, [z^N](1-z)^(-A)(1-z)^(-v-1) gives sum(l=0..N)(A)_rise_l/l!*a_(N-l)(v)=a_N(A+v). Every omitted l>m term has nonnegative ordinary coefficients for A,v>=0. This establishes the full truncated-sum bound without finite m samples.",
+    "For w>=0, 0<=w<=S and A2=w(w-1)a_(n-2)(w)/[n(n-1)], so only the linear part needs the lower reserve. For w<0 A2 is identically zero; the same nonpositive reserve remains a valid lower bound."
+  ]
+}

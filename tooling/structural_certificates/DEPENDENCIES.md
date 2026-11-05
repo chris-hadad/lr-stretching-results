@@ -15,3 +15,8 @@ F025 forcing is a separate finite prerequisite. The [complete sibling recheck](f
 All three scopes also use hive/LR correspondence, period collapse, actual-degree and lattice statements, Berline–Vergne's local formula and valuation, normal-cycle cancellation against actual face-volume weights, and the accepted lower-coordinate/rank-at-most-five results. P06 uses hidden-stratum dual valuation and the compact three-cone constant formula; P07/P08 use exact isometry and tensor-word transport of the whole polynomial. Read `results/structural-positivity/README.md`, `results/structural-positivity/replay/DEPENDENCIES.md`, and `results/structural-positivity/ACCEPTED-SCOPES.json` for the public claim boundaries.
 
 The numerical certificates are local geometry and correction data, not LR triples. A negative raw local weight is not a negative whole LR coefficient. This replay gives no unrestricted rank-seven, all-rank `c_(D_n-4)`, KTT or generic rank-six `c_1` claim.
+
+
+## Ambient-band scope correction, 5 November 2026
+
+The mathematical c_(D_n−4) bound holds for every n≥6 by the repaired rank-floor-preserving proof. This page's 34-roster rank-6…12 counts describe the historical adapter's actual execution. The additional [63-stage B13/B14 finite gate](../ambient_band/README.md) carries a complete small input bundle and checks lattice-valued reuse, all affected corrections and the untouched complement. Its accepted B12/C scalar inputs are inherited, not freshly recomputed Laurent values. No claim of a computation at every rank follows.

@@ -1,0 +1,1773 @@
+{
+  "schema": "curated-complete-methods-source-map/v1",
+  "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+  "scope": "Complete selected current proof/code/data/metadata hashes, original/source credit and observed finite replay; analytic/source acceptance and final independent review remain separate.",
+  "files": [
+    {
+      "path": "DOCUMENTATION-ADAPTATIONS.json",
+      "bytes": 91975,
+      "sha256": "d5f2db2d79f8184f5fb18bf17a8c9f08ffd469053ec56bf68c47a18717d47dda",
+      "origin": {
+        "path": "DOCUMENTATION-ADAPTATIONS.json",
+        "bytes": 61195,
+        "sha256": "ecbf0aacca6bc374b8709770816e31f7b3d9794947395267dac168982c2f446c",
+        "transformation": "Complete original hashes, retained source lines/functions and exact public transformations; self-hash excluded from its own contents.",
+        "origin_kind": "PUBLIC_WRAPPER_OR_EXPOSITION",
+        "additional_transformations": [
+          "Final exact source/function/range/hash transformations with actual installed-tool requirements and no science claim."
+        ],
+        "post_replay_update": {
+          "previous_public_pin": {
+            "bytes": 59633,
+            "sha256": "dd216de0403de85fb3c58ac3dc026b2c23f06b1bf50b315db3c3344ccdeccfe8"
+          },
+          "transformation": "Add truthful observed fresh replay receipt/version identities and status metadata hashes; original mathematical source hashes remain unchanged."
+        },
+        "final_v2_metadata_update": {
+          "path": "results/research-progress/methods-current/DOCUMENTATION-ADAPTATIONS.json",
+          "before_public_pin": {
+            "bytes": 88720,
+            "sha256": "02d311d5bc43c7ea7fb73dcb4f9ab4ddeb4956ae8daae992bc649d06bbf9de9b"
+          },
+          "after_public_pin": {
+            "bytes": 91075,
+            "sha256": "97ee11e4544451e61e3bb1776ec34315dc456ae0319767b241bd251161470f0b"
+          },
+          "reason": "Refresh final v2 status/reader hashes while preserving source originals, guard AST proof and exact executed mathematical bytes."
+        }
+      },
+      "publication_review_history": [
+        {
+          "finding": "R1-P1",
+          "previous_public_sha256": "02120ca8ba16b65231000eb032d4efb47e0c17ffa5c8deeee8760b1ed2cab269",
+          "current_public_sha256": "d5f2db2d79f8184f5fb18bf17a8c9f08ffd469053ec56bf68c47a18717d47dda",
+          "change": "Held-premise qualification and its exact metadata; original source pins retained."
+        }
+      ]
+    },
+    {
+      "path": "LITERATURE.md",
+      "bytes": 3121,
+      "sha256": "d7270a04a4bc870835f45963992d02592ddd937f400a2f2ac75bbe96df97014e",
+      "origin": {
+        "path": "LITERATURE.md",
+        "bytes": 3121,
+        "sha256": "d7270a04a4bc870835f45963992d02592ddd937f400a2f2ac75bbe96df97014e",
+        "transformation": "Root-directed classical credit and primary-source references; no new-mechanism, priority or mathematical adoption claim from a runtime pass.",
+        "origin_kind": "PUBLIC_WRAPPER_OR_EXPOSITION",
+        "additional_transformations": [
+          "Replace preliminary credit with the root source lane's final exact primary references and bounded-not-found qualification; no priority claim."
+        ]
+      }
+    },
+    {
+      "path": "README.md",
+      "bytes": 6979,
+      "sha256": "84e18ae42595f3e4507f11a8ae2edbbd6ac6ca5d1f8489c3ae92438bc9d3388e",
+      "origin": {
+        "path": "README.md",
+        "bytes": 6688,
+        "sha256": "e411150067c409a9195da98a9cd1a7e49500798d9eeb6e3e73de9f060a770c6f",
+        "transformation": "Dated reusable-methods exposition with exact domains, complete small consumers, analytic and original-lattice dependencies, source/novelty boundaries and all actual omissions.",
+        "origin_kind": "PUBLIC_WRAPPER_OR_EXPOSITION",
+        "additional_transformations": [
+          "Correct the actual complete installed mathematical-tool dependency list found by static import tracing; no installation or scientific scope change."
+        ],
+        "post_replay_update": {
+          "previous_public_pin": {
+            "bytes": 6626,
+            "sha256": "6c0fc24c05691d4b4e770d56748ce8a6b60e1e8932f98c62c8e7c18cb7243c7b"
+          },
+          "transformation": "Update only the observed replay-status/version sentences; mathematical domains, credit, dependencies and omissions unchanged."
+        },
+        "final_v2_metadata_update": {
+          "path": "results/research-progress/methods-current/README.md",
+          "before_public_pin": {
+            "bytes": 6688,
+            "sha256": "e411150067c409a9195da98a9cd1a7e49500798d9eeb6e3e73de9f060a770c6f"
+          },
+          "after_public_pin": {
+            "bytes": 6985,
+            "sha256": "0203aec2460f09f3b0986074d30b56403aa6ba1e37fc269e55a2171f27eb386a"
+          },
+          "reason": "Root-requested descriptive part/paragraph names and positive package description; remove unexplained candidate exclusion, retain whole-rank/KTT/formal/novelty and all exact mathematical limits. Fenced content unchanged."
+        }
+      }
+    },
+    {
+      "path": "REPRODUCING.md",
+      "bytes": 4619,
+      "sha256": "226db9aae0c89002abe3181ce035b8d76eabc2102aa9a05eb76ce44a5b7b6ee9",
+      "origin": {
+        "path": "REPRODUCING.md",
+        "bytes": 4513,
+        "sha256": "34843d5bacb794f410c67f23ef989957ecfd78b3840d95439a6b01d3f5c71113",
+        "transformation": "Exact 13-stage portable order, usable API signatures, complete dependency/geometry joins, quick-certificate distinction, known historical costs and explicit unexecuted current status.",
+        "origin_kind": "PUBLIC_WRAPPER_OR_EXPOSITION",
+        "additional_transformations": [
+          "Record the actual SymPy dependency and Sage-Python command route for complete character/lattice reconstruction."
+        ],
+        "post_replay_update": {
+          "previous_public_pin": {
+            "bytes": 4177,
+            "sha256": "ebc15755838de3989b3d4c741fba02ed15e2b02c870098f6651ad7545fb6d46a"
+          },
+          "transformation": "Update only actual replay status/costs and action flags; retain exact command/API semantics and historical cost qualifications."
+        },
+        "final_v2_metadata_update": {
+          "path": "results/research-progress/methods-current/REPRODUCING.md",
+          "before_public_pin": {
+            "bytes": 4513,
+            "sha256": "34843d5bacb794f410c67f23ef989957ecfd78b3840d95439a6b01d3f5c71113"
+          },
+          "after_public_pin": {
+            "bytes": 4619,
+            "sha256": "226db9aae0c89002abe3181ce035b8d76eabc2102aa9a05eb76ce44a5b7b6ee9"
+          },
+          "reason": "Record final v2 route/combined costs without changing commands, controls, API contracts, historical costs or source limits."
+        }
+      }
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 16566,
+      "sha256": "d3bb070cd3dbe471a2867fde4b28b9c9533807a911d48fc808060f8eb7183960",
+      "origin": {
+        "path": "VERIFICATION.json",
+        "bytes": 10408,
+        "sha256": "a511626eed3283dd270430d0df69d2fc541e901add9fe00bc0cec902ff088506",
+        "transformation": "Truthful prepared-only status, complete planned stage count and every important scope/novelty/geometry omission.",
+        "origin_kind": "PUBLIC_WRAPPER_OR_EXPOSITION",
+        "additional_transformations": [
+          "Record complete actual static import closure and non-executing 13-stage listing; installed versions/current science remain unobserved."
+        ],
+        "post_replay_update": {
+          "previous_public_pin": {
+            "bytes": 1532,
+            "sha256": "d6278616161b57d2ce8a964cf4c340a71796e600b34699f0496f9ae1e4f035de"
+          },
+          "transformation": "Record the observed complete single fresh 13-stage replay, exact counts/versions/cost/limits and pending independent gate; all scientific source claims and omissions remain."
+        },
+        "final_v2_metadata_update": {
+          "path": "results/research-progress/methods-current/VERIFICATION.json",
+          "before_public_pin": {
+            "bytes": 11067,
+            "sha256": "8ba39643ae52a5263cbf18b4ea6acaa07a5b154bf133170344cef7db9597e2c5"
+          },
+          "after_public_pin": {
+            "bytes": 16097,
+            "sha256": "2f8055479b4e6547e8142fabeeab655b46d4a73bdd0eb0e876625b3c57aae16b"
+          },
+          "reason": "Record the complete corrected v2 normal-mode replay and retain all v1 counts/receipts and guard failure-mode evidence; no mathematical scope or final-review promotion."
+        }
+      },
+      "publication_review_history": [
+        {
+          "finding": "R1-P1",
+          "previous_public_sha256": "2f8055479b4e6547e8142fabeeab655b46d4a73bdd0eb0e876625b3c57aae16b",
+          "current_public_sha256": "d3bb070cd3dbe471a2867fde4b28b9c9533807a911d48fc808060f8eb7183960",
+          "change": "Held-premise qualification and its exact metadata; original source pins retained."
+        }
+      ]
+    },
+    {
+      "path": "code/affine/affine_api.py",
+      "bytes": 9420,
+      "sha256": "654e35539b6e632bac06893dbfd157e687ab3aeed11e4d64b532631d65f4d06c",
+      "origin": {
+        "path": "code/affine/affine_api.py",
+        "bytes": 9321,
+        "sha256": "7e56a71dc4f5ee2ad4001a0a932c23d3c6e9a1955566e66e3681a4a090f4c694",
+        "transformation": "Retain every exact source mathematical/API function, TRACE and identity constants; only replace the local transport-module name and omit old private-root census main.",
+        "source": "methods/astra092-2026-10-17/structure/full_affine_gl_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 15521,
+          "sha256": "cfb7982a1c247f0c0d312e91ff7cba5ebe345652a1ce591612e5eefe95704983"
+        },
+        "details": {
+          "retained_function_ast_sha256": {
+            "encoded": "c73eff602c962731b9a3d41d9a2f64814474a0d9600a612b98284ba5fc41c88b",
+            "pin": "04dd50fd7a11474bbb045b71a0bda114deef19041ba32c46f326015d8b88170f",
+            "dump": "de638d2c6ca7cb6f604f21a1f4523094bad009b9fb59a37d24a55d18f1385dd8",
+            "dot": "3baf61f10608d43d31a93b2b3f83da91c2207c447bf46e4ba965776d1c1d59df",
+            "prefix": "48b9f7438f5564c011b1a6b371fde8202b34e77950d71c4e72f51e26d20deddb",
+            "full_vector": "4f4a023bb2a7c5e227dd016dc8788644996aa89d0e7c22b80dbce09bb7144d46",
+            "vector_fraction": "5d92101e6d8976cf1cd1bc0672be05d5a95eba27141e774446be234187594ca6",
+            "problem": "432bfab93f48051dc09c5d2195b7175c7db6621f834b73fec2952c90ba6a5fdb",
+            "implication": "153df101dd02842359b119a91b847abc40e77cb4704dc4885f53a05989acdbfe",
+            "separation": "68a7e50d626acf3a8eec9380c2e725604b85682c6ac51f8da919d68873fab800",
+            "classify": "cfd261cc45f3ff86bcbe9d4c314f8544232a0e24c6d2feba14c74afaeb0e3e2c",
+            "as_transport": "3d44a44a6b664c3b4f81e3358a27387311ef58572d4ebe9c3beef941166e1477",
+            "graph_from": "4824cc4f85e2578d6b7f3fd4a0164ce1d07cc2f84a6d31c212969f907f8907e7",
+            "equality_classes": "bcfa6676c9284201a14c0a93118014aee114f614cfea16c0aa09e3490a394684",
+            "invariants": "4217e6a42ff31317e48a3688a4d2798d67d2dda55b80d8b4128e03995f9e825c",
+            "deficit": "3d7141a698aba1ae98f911b3adb4e3aaad7c8be0b567f9e78e1f37395f1d8f35",
+            "candidate_filter": "3aece66cd338003dd155cfc13084f60f39648ac0b583d837902dbf4bd0d1976a",
+            "controls": "7cffaa7c02b853e1252e518fc220bdae3674842aef2c010b21f19e7992ac0b22"
+          }
+        },
+        "additional_transformations": [
+          "Normalize final newline after AST extraction only; complete mathematical AST unchanged."
+        ],
+        "optimization_refusal_update": {
+          "path": "code/affine/affine_api.py",
+          "assert_nodes": 8,
+          "guard_line": 2,
+          "before_public_pin": {
+            "bytes": 9321,
+            "sha256": "7e56a71dc4f5ee2ad4001a0a932c23d3c6e9a1955566e66e3681a4a090f4c694"
+          },
+          "after_public_pin": {
+            "bytes": 9420,
+            "sha256": "654e35539b6e632bac06893dbfd157e687ab3aeed11e4d64b532631d65f4d06c"
+          },
+          "module_ast_without_guard_sha256": "05bc3fa1d5023c7a60229942462a44428289e5685075c94d271a06f09f8b52d3",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "encoded": "c73eff602c962731b9a3d41d9a2f64814474a0d9600a612b98284ba5fc41c88b",
+            "pin": "04dd50fd7a11474bbb045b71a0bda114deef19041ba32c46f326015d8b88170f",
+            "dump": "de638d2c6ca7cb6f604f21a1f4523094bad009b9fb59a37d24a55d18f1385dd8",
+            "dot": "3baf61f10608d43d31a93b2b3f83da91c2207c447bf46e4ba965776d1c1d59df",
+            "prefix": "48b9f7438f5564c011b1a6b371fde8202b34e77950d71c4e72f51e26d20deddb",
+            "full_vector": "4f4a023bb2a7c5e227dd016dc8788644996aa89d0e7c22b80dbce09bb7144d46",
+            "vector_fraction": "5d92101e6d8976cf1cd1bc0672be05d5a95eba27141e774446be234187594ca6",
+            "problem": "432bfab93f48051dc09c5d2195b7175c7db6621f834b73fec2952c90ba6a5fdb",
+            "implication": "153df101dd02842359b119a91b847abc40e77cb4704dc4885f53a05989acdbfe",
+            "separation": "68a7e50d626acf3a8eec9380c2e725604b85682c6ac51f8da919d68873fab800",
+            "classify": "cfd261cc45f3ff86bcbe9d4c314f8544232a0e24c6d2feba14c74afaeb0e3e2c",
+            "as_transport": "3d44a44a6b664c3b4f81e3358a27387311ef58572d4ebe9c3beef941166e1477",
+            "graph_from": "4824cc4f85e2578d6b7f3fd4a0164ce1d07cc2f84a6d31c212969f907f8907e7",
+            "equality_classes": "bcfa6676c9284201a14c0a93118014aee114f614cfea16c0aa09e3490a394684",
+            "invariants": "4217e6a42ff31317e48a3688a4d2798d67d2dda55b80d8b4128e03995f9e825c",
+            "deficit": "3d7141a698aba1ae98f911b3adb4e3aaad7c8be0b567f9e78e1f37395f1d8f35",
+            "candidate_filter": "3aece66cd338003dd155cfc13084f60f39648ac0b583d837902dbf4bd0d1976a",
+            "controls": "7cffaa7c02b853e1252e518fc220bdae3674842aef2c010b21f19e7992ac0b22"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/affine/data/complete-chart-87.json",
+      "bytes": 92389,
+      "sha256": "9498195fe6098a63cfc596f04745380da12dc8ccd65b192121421958ffbdd7c0",
+      "origin": {
+        "path": "code/affine/data/complete-chart-87.json",
+        "bytes": 92389,
+        "sha256": "9498195fe6098a63cfc596f04745380da12dc8ccd65b192121421958ffbdd7c0",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "results/raw/SLR-ASTRA091-20261017-001/reduction/build-001/REDUCED-CHARTS-v1.jsonl",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 31555,
+          "sha256": "7744c5a86f6c08722a1f33e615efad0eda1bf5f2ce2c0b8a57428da1f2d968f3"
+        },
+        "details": {
+          "path_metadata_rewritten": [
+            "/source_chart/source_witness/source_locator/path"
+          ],
+          "whole_jsonl_sha256": "0c3318fe799245372fe553d9540886602c4e4ec30dbde8fce56f99222affb835",
+          "selected_line": 1,
+          "complete_chart_mask": 87,
+          "census_exported_or_claimed": false
+        }
+      }
+    },
+    {
+      "path": "code/affine/normal_transport_api.py",
+      "bytes": 2924,
+      "sha256": "630cd2d16cbf80f0ef6c251d4db08771f715c148a2f47750dfb84f081b085005",
+      "origin": {
+        "path": "code/affine/normal_transport_api.py",
+        "bytes": 2825,
+        "sha256": "1885a5de4d611a6cff8c1a91e508dd50828956bc33cf13b76baddf180fef6116",
+        "transformation": "AST-exact selected complete mathematical function/class closure with original imports; omit only unrelated file/custody/census orchestration.",
+        "source": "methods/astra092-2026-10-17/structure/pilot_transport_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 5426,
+          "sha256": "deeb50382554312795994e6793c305b6af99752a716faa82afc6cb9f885d1ce1"
+        },
+        "details": {
+          "selected_functions": [
+            "mul",
+            "transpose",
+            "inv",
+            "lattice_inverse",
+            "describe",
+            "witness"
+          ],
+          "retained_function_ast_sha256": {
+            "mul": "b5899ed5993f1f8eac144b1ca0f00ee769b0f36394e319c2735a453f82324afd",
+            "transpose": "6e538f1e69ce724529cc848f5c6c922f8591dc20c1ff21d02d93e4b6f1a94fb8",
+            "inv": "b79481761f4567846902af3bdc6ac2e3a8048d3be4f97df94c33f82a7e87daeb",
+            "lattice_inverse": "71663b43145f70d7092202ef0bfd02fbd6c9d5053c3102fced14262fc1bdcdad",
+            "describe": "36f01a87e66eaa7673e641c43f7541ef2771a1d8c39adb8055fe0dc8851bdc2f",
+            "witness": "5ae318fd7983f7c206de50a6c8265089b7fcdf7d4933722d78d18b2770dd4c91"
+          }
+        },
+        "additional_transformations": [
+          "Normalize final newline after AST extraction only; complete mathematical AST unchanged."
+        ],
+        "optimization_refusal_update": {
+          "path": "code/affine/normal_transport_api.py",
+          "assert_nodes": 5,
+          "guard_line": 2,
+          "before_public_pin": {
+            "bytes": 2825,
+            "sha256": "1885a5de4d611a6cff8c1a91e508dd50828956bc33cf13b76baddf180fef6116"
+          },
+          "after_public_pin": {
+            "bytes": 2924,
+            "sha256": "630cd2d16cbf80f0ef6c251d4db08771f715c148a2f47750dfb84f081b085005"
+          },
+          "module_ast_without_guard_sha256": "99abe6b83e7478314da0eecc640614efb5cc154c84ca06983361a6b4b9d95d80",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "mul": "b5899ed5993f1f8eac144b1ca0f00ee769b0f36394e319c2735a453f82324afd",
+            "transpose": "6e538f1e69ce724529cc848f5c6c922f8591dc20c1ff21d02d93e4b6f1a94fb8",
+            "inv": "b79481761f4567846902af3bdc6ac2e3a8048d3be4f97df94c33f82a7e87daeb",
+            "lattice_inverse": "71663b43145f70d7092202ef0bfd02fbd6c9d5053c3102fced14262fc1bdcdad",
+            "describe": "36f01a87e66eaa7673e641c43f7541ef2771a1d8c39adb8055fe0dc8851bdc2f",
+            "witness": "5ae318fd7983f7c206de50a6c8265089b7fcdf7d4933722d78d18b2770dd4c91"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/affine/run_controls.py",
+      "bytes": 1817,
+      "sha256": "3bb689b33d8cee0daf1dd0edfc38641ef3783c87295eec487f220317cd4771c0",
+      "origin": {
+        "path": "code/affine/run_controls.py",
+        "bytes": 1718,
+        "sha256": "9eb14bab7fec0a03bf0226019091ba382662670dcfadf3e2488db3c82d20b7f1",
+        "transformation": "Thin portable caller reproducing the source complete-map shear/scaling controls, emits full matrices and both lattice inverses. No atlas/classification loop or new mathematical formula.",
+        "origin_kind": "PUBLIC_WRAPPER_OR_EXPOSITION",
+        "optimization_refusal_update": {
+          "path": "code/affine/run_controls.py",
+          "assert_nodes": 2,
+          "guard_line": 2,
+          "before_public_pin": {
+            "bytes": 1718,
+            "sha256": "9eb14bab7fec0a03bf0226019091ba382662670dcfadf3e2488db3c82d20b7f1"
+          },
+          "after_public_pin": {
+            "bytes": 1817,
+            "sha256": "3bb689b33d8cee0daf1dd0edfc38641ef3783c87295eec487f220317cd4771c0"
+          },
+          "module_ast_without_guard_sha256": "88e9a90656a2e49c693ff6e1a3124c933dfb2efd361d0e7d836960ac180dd521",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "main": "28e2a528b1954f8dfb2817235e9202c98aead65a6b7363dac897c0e3bbcddadb"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/cosets/data/COUPLED-CONTROL-CLOSURE.json",
+      "bytes": 1485,
+      "sha256": "14238013d099a02b2175af81638e3f0365c62dada4ebaeeb980d30c489bc8f3c",
+      "origin": {
+        "path": "code/cosets/data/COUPLED-CONTROL-CLOSURE.json",
+        "bytes": 1485,
+        "sha256": "14238013d099a02b2175af81638e3f0365c62dada4ebaeeb980d30c489bc8f3c",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "results/raw/SLR-ASTRA090-20261016-001/intake/N023/source/DATA/COUPLED-CONTROL-CLOSURE.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 1485,
+          "sha256": "434909143c7203f613fba5fb7c8e9dd60bec7f0a5bc37b0a909e21a1cdcb7f3a"
+        },
+        "details": {
+          "path_metadata_rewritten": []
+        }
+      }
+    },
+    {
+      "path": "code/cosets/data/COUPLED-PRODUCT-CONTROL.json",
+      "bytes": 3103,
+      "sha256": "f81f0b170f396ffaa1ee087075bead7b79ee29a3e1e11667143685324d7d13b6",
+      "origin": {
+        "path": "code/cosets/data/COUPLED-PRODUCT-CONTROL.json",
+        "bytes": 3103,
+        "sha256": "f81f0b170f396ffaa1ee087075bead7b79ee29a3e1e11667143685324d7d13b6",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "results/raw/SLR-ASTRA090-20261016-001/intake/N023/source/DATA/COUPLED-PRODUCT-CONTROL.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 3103,
+          "sha256": "c69a0d92128220dccf44c3ab24625ed4a40f5a9b517db76d18a952a3a9203a08"
+        },
+        "details": {
+          "path_metadata_rewritten": []
+        }
+      }
+    },
+    {
+      "path": "code/cosets/data/FROZEN.json",
+      "bytes": 2743,
+      "sha256": "087197036d6097cd49a014004d0688a5a398d7eb2e77aacfcc58b89c1eeff0f5",
+      "origin": {
+        "path": "code/cosets/data/FROZEN.json",
+        "bytes": 2743,
+        "sha256": "087197036d6097cd49a014004d0688a5a398d7eb2e77aacfcc58b89c1eeff0f5",
+        "transformation": "Relative complete public mathematical input/code bindings; original source hashes retained separately in SOURCE-MAP.json. No private source/custody/runtime record is a dependency.",
+        "additional_transformations": [
+          "Refresh relative wrapper/library bindings after AST-identical EOF formatting; source originals remain unchanged."
+        ]
+      }
+    },
+    {
+      "path": "code/cosets/data/RETAINED-KERNEL-108.json",
+      "bytes": 1492,
+      "sha256": "60152a6430d488cd115f3f7a5259fe2eb2dca9f3139200bf5482f26df6d075df",
+      "origin": {
+        "path": "code/cosets/data/RETAINED-KERNEL-108.json",
+        "bytes": 1492,
+        "sha256": "60152a6430d488cd115f3f7a5259fe2eb2dca9f3139200bf5482f26df6d075df",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "results/raw/SLR-ASTRA090-20261016-001/intake/N021/source/GLUING/all-coupled-kernels.jsonl",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 581,
+          "sha256": "9862c9378c187933b27e6c3c9168a97fb4d72afe110c6320081e577e533a481f"
+        },
+        "details": {
+          "path_metadata_rewritten": [],
+          "whole_source_pin": {
+            "bytes": 307743,
+            "sha256": "d2369395059c86feca5efcafec6f6b83e1218f63322f618c6dd35ae0ef8b098a"
+          },
+          "selected_line": 1,
+          "selected_record_id": 108
+        }
+      }
+    },
+    {
+      "path": "code/cosets/data/SYSTEM-v1.json",
+      "bytes": 57547,
+      "sha256": "a2768ea5b975f34d06b32da46306d1fbf8ddd42692b189e8e6af5b64e8a12714",
+      "origin": {
+        "path": "code/cosets/data/SYSTEM-v1.json",
+        "bytes": 57547,
+        "sha256": "a2768ea5b975f34d06b32da46306d1fbf8ddd42692b189e8e6af5b64e8a12714",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "results/raw/SLR-ASTRA089-20261016-001/charts/full-001/SYSTEM-v1.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 13033,
+          "sha256": "fb7cb81c1e27e45d1559fb6ea343e359d7b3345eb105721ee1df7c13fb10e876"
+        },
+        "details": {
+          "path_metadata_rewritten": []
+        }
+      }
+    },
+    {
+      "path": "code/cosets/derive_gluing.py",
+      "bytes": 16671,
+      "sha256": "3a66c9d66b15f7be4d7c62e1aadca3aa6085936d9756546a0cdfb2230b0688de",
+      "origin": {
+        "path": "code/cosets/derive_gluing.py",
+        "bytes": 16671,
+        "sha256": "3a66c9d66b15f7be4d7c62e1aadca3aa6085936d9756546a0cdfb2230b0688de",
+        "transformation": "Mathematical functions retain their exact source AST; only the declared CLI/path/provenance wrappers are adapted.",
+        "source": "methods/astra090-2026-10-16/pro059-verification/derive_gluing_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 18612,
+          "sha256": "f14d4d84f0373011091dca65ca0d388dc15e7998939844a2874da707b575d6ae"
+        },
+        "details": {
+          "adapted_wrappers": [
+            "authenticate",
+            "geometry",
+            "main"
+          ],
+          "retained_function_ast_sha256": {
+            "require": "b18a0c0141e7498f7368c19deef4523b58e32be0ee1c528df1c393e13f432d16",
+            "tick": "1e1c4bc639ec01b75edf4cfff6b5af6e32eda57ca0d902decab26e02eb53a3a4",
+            "pin": "f9810e623f97c5dfee1cca89068cd42d633a5fdf63e5382861121fc7c478c84f",
+            "encoded": "c73eff602c962731b9a3d41d9a2f64814474a0d9600a612b98284ba5fc41c88b",
+            "write": "1db309a474737022f35a550ef1fa764ae3309f6a47af658d5f8b324cebae32d5",
+            "matrix_inverse": "2a66d9c22bd8837a2043993dc24df78acb47abbb762f39b7f70db9baa1fc3c40",
+            "rank": "5aa5a92d52373844c0e8d41aa01f37c2afac0043c4b3df606ee22e82bd2412ea",
+            "gram": "f633b285c86f3b298c0273402daf14a01a737b2d8ffc81b5f6433da31b2043ed",
+            "qmatrix": "1902f2da18b795936bf90914bf464f02b41fb17781dcc4389dd96eb9309c2ffe",
+            "compositions": "5e0fdbc736fd4f13f351d9d5ded335a436d33bbe0f4c2c5ca58d6920e73741b5",
+            "bernoulli": "4280e2144841ba9c4c9f7e369e4a636c200504efbcdeadb18ca0635ee47f5849",
+            "geometric_coefficient": "2ee8cb2c8dbbcb6ccf094a2ef5dba367b7610319e358039d931784353ba876f9",
+            "Projection": "bb85dc2ba77944f5dc41b196946f29c6108f65003a693dde913c0b6030eb4f43",
+            "kernels": "da54c2c0df24f0579a7156262b2ff1118d367e72b01f013b49949e00d6a5c767",
+            "convolution": "316e5088defdb7da31a0c5ab1d316dbde477e04b376ff34060c7d28b50f0ca7d"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/cosets/lib/character_scalar_v1.py",
+      "bytes": 22015,
+      "sha256": "02cbb0be33438bab7a6615a34def1093995fa422d2afac42673acaf87b70d227",
+      "origin": {
+        "path": "code/cosets/lib/character_scalar_v1.py",
+        "bytes": 22015,
+        "sha256": "02cbb0be33438bab7a6615a34def1093995fa422d2afac42673acaf87b70d227",
+        "transformation": "Byte-identical trusted root code; no provider program body.",
+        "source": "methods/astra089-2026-10-16/characters/character_scalar_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 22015,
+          "sha256": "02cbb0be33438bab7a6615a34def1093995fa422d2afac42673acaf87b70d227"
+        },
+        "details": {
+          "adapted_wrappers": [],
+          "retained_function_ast_sha256": {
+            "Refused": "586d81678f8215078eeee6dca65f782d2324fe381c8eb4522c8f3b8ca1d7c89a",
+            "need": "89e05745372810d196a154ef0b8e115b3844235d561f8b3604f1aee3bb1640b0",
+            "canonical": "0bbf591ce3c205b124246a4abac490bf2e062f00179de557c10d155464d389fc",
+            "pin": "38f2c7c805f143bc6deaa1953794a097194f4ad01e7d1b05e4198c62d4be8c34",
+            "write": "20d67b75df2492c842ae5d602b5c710a97e4b6dd4fc87619ecc02f1a35c725e2",
+            "pairs": "cd2f2a59b314d01ed555cb3757a7bf36d18e0940eaf142841e48afc5c08d2f2a",
+            "bad_number": "f38ee8ec3138c94d65979d8d863d3fce20b810f7389f59d178415c15c5405314",
+            "read": "2b9fb82aa5e9ca803b57b62a12be93d47b0c2b74ee0dce8769eff9c3bdebbbb2",
+            "Clock": "c8a5e786eff5b956acecbbe157f5af123553fc9ec8ab10dc89fc89751825eccb",
+            "trans": "dd70eba67236e1a0ddf170b6f23bcb3f0bd8b76c542e3ef34132bb622f2ab52c",
+            "mul": "6522c43ad9ee49c66fc8d62cb85b6c81832f4a3f7edf96691e8bff58133ba2b6",
+            "inverse": "1a08721f0335a7d911e4db04e750d83ac367724926bdb95a77569443970f74e0",
+            "det": "19a53ab59e7dd9496274b30b8eca05a354f043f4d9ee70ddcce76919a139c2ea",
+            "submatrix": "7c4a4bbd8e96032de4829fef323837e956c1990f78a0d276c2076aac6cdb2b55",
+            "integral": "e75660bde4e631ac5eb2936a896940c135989a9eb1fe3ddc7204ed5b1c767332",
+            "qm": "71a16fcfccb8a100068a15dd5820b8b869e245ca25eef41addd3d13cbd5ec10f",
+            "im": "209f965cbd1acfc7245ff883f2a6c90d0bc8275faa70efff0d3337482bb32eef",
+            "index_witness": "ea069c07df7097f6de35c37c059c22cdfc3d444710f1fa115c63199a1a0c0d64",
+            "cyclotomic": "60e46e85a95a731b789eb487b182c9fcb6d3f8e142f8fd3adf9c67f54973a642",
+            "ptr": "502b5b63710b5a4e8a0f4f4a6468b9ff7744cb8b31ffe70e27fdb6c2efdd28e7",
+            "pdiv": "abf762764801ab1e9afa76cb24f2f25d718ea491b6b70e27f07cd71746cb01d5",
+            "padd": "86d5405df87e0ffe0cd870fd28cce95a5fbc25d01543ca13da3ed336d3e6e51c",
+            "pmul": "6c2ec1a839250d5ad0059e300d5ba241959887126c05e76d746238bd23574e73",
+            "Field": "d8807fc16c47205329d08193f725f579aa60e12aee0a5e11597a83d63bce340b",
+            "validate": "8aa9532545faa945b1fb0c21d43ee0e2a262a527c8e87f119885c2b04688b0a6",
+            "plan": "4ff00c3bc4fae1568b20d67e8a31b84e9bb6f266d41ab6cadfde3c2e7f6916ea",
+            "price": "ddb1a6ac3a8d8caf7646a93fc9a9e4f74fa1469a43ec41839359b1fe125d7ee0",
+            "factor_jet": "c8de2c244e0c73298ba9c080ab02540627449c9b73fa76c4b29a7cb92dfc61d8",
+            "build": "59823bba365dae00bf014143d546951bcdd3b5cc67963d64cb3a1a981bcafb23",
+            "main": "277e9f2e2ed85d8b806a4434222c2e18a5200d24f9f6757caa75a1c59f459ad2"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/cosets/lib/character_trace_check_v2.py",
+      "bytes": 14229,
+      "sha256": "503566f80f54c35d6423472eedd631e85dbb6351e01fadb066df1f28c151cee4",
+      "origin": {
+        "path": "code/cosets/lib/character_trace_check_v2.py",
+        "bytes": 14229,
+        "sha256": "503566f80f54c35d6423472eedd631e85dbb6351e01fadb066df1f28c151cee4",
+        "transformation": "Byte-identical trusted root code; no provider program body.",
+        "source": "methods/astra089-2026-10-16/characters/character_trace_check_v2.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 14229,
+          "sha256": "503566f80f54c35d6423472eedd631e85dbb6351e01fadb066df1f28c151cee4"
+        },
+        "details": {
+          "adapted_wrappers": [],
+          "retained_function_ast_sha256": {
+            "CheckError": "5c85c768511d27d71e6394ef11100735d8e99f1f091075ea4ea99538b988d40b",
+            "require": "e16acacc560bd4490dc5e372757501f1131aea7695e5670e10e27c15567447e3",
+            "integer": "e26f1a1c0bcaffd835aac5519c315dfbbffc78f2219c3f127d4feade6e15e66a",
+            "rational": "ba1e7b5b2334453769d7a11512506dc38c109c1d2295620cbf1f61a55e008515",
+            "pin": "6ea3e98fdfb171f7bb5a8f51a702be276165b18e47734a65f48f406ba69c804a",
+            "imat": "af32c497c1f72bc83a6e83ce84d85c979160955bd8814e38f5686f0368301f40",
+            "qmat": "82537160d1873f28c2773f7b1aed0314937fd93b471ae980abd692b32c9cfdc5",
+            "minor_gcd": "e645977764fea1005e3f0bbf626adf6b6edbb9dac87478c4d00ed0de7e96948e",
+            "check_trace": "bbb92317e494e77cc8d3d7a21e08b237b13462fdaa838a93363424df32eef07b",
+            "Deadline": "bac52ecbf0d175b0d8e157902d56558f8d1072197d591f17faa5c331fa7b1cc7"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/cosets/verify_gluing.py",
+      "bytes": 14528,
+      "sha256": "4a7a59b8110bc3b87b04613002d449bca5f3965602ebd620b8fafad6fb2d423b",
+      "origin": {
+        "path": "code/cosets/verify_gluing.py",
+        "bytes": 14528,
+        "sha256": "4a7a59b8110bc3b87b04613002d449bca5f3965602ebd620b8fafad6fb2d423b",
+        "transformation": "Mathematical functions retain their exact source AST; only the declared CLI/path/provenance wrappers are adapted.",
+        "source": "methods/astra090-2026-10-16/pro059-verification/verify_gluing_v2.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 14796,
+          "sha256": "6dd6e4be7170d9b67785114a20180b0831052a3601fb22aaecdc896f1fa33a69"
+        },
+        "details": {
+          "adapted_wrappers": [
+            "main"
+          ],
+          "retained_function_ast_sha256": {
+            "Rejected": "1d0d0a3bb002dcc37bb24a3463ad9c59ddcd9239e2c6d2198e770c45ec1bbbd2",
+            "need": "31a9fac5217206b396c5fdf48a42dc6382aea1e9aa5bbd1f4810b9665569279a",
+            "Clock": "0c79d6a3e6b779927a8ac5dfb620a427e90ff9efa694ac222b1d85216ae57e32",
+            "digest": "7db80e17f006e2413abf24a863319cc34378b96bd77f4a80766ca9ec05a8fdf7",
+            "emit": "2e1555c40794159bb6ff776df339a473aa944316f1be71c0e65b9418850c2245",
+            "series_coefficient": "1ab2035be61c75ca0ca466b0c8a7a0c88f84a66f2c692e8c2134e1a55a3b8659",
+            "atom_constant": "f9039596f337e94398addc90c31bc3435e5858c2870ac214c8943336b38cbc85",
+            "replay_kernel": "98f605fb2bf3464014d5d9fd44bccd35123e8d4e8e2a0cd912b920a54679ba3b",
+            "verify_lattice": "f8632a11922c9b76257671c80885f13b5dede8f467cdfdd0558e9c3f294300e6",
+            "refuse": "8f0a1066bcffc7d3d8b299e291e985a92c17d32b41e3417a73ab7ccfb4bcd7cb"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/diagonal_checker.py",
+      "bytes": 19358,
+      "sha256": "69a565f62461392a7693097d6fa6d4c9cd39b93b4fb37627b09709a8f02c3b78",
+      "origin": {
+        "path": "code/diagonal_checker.py",
+        "bytes": 19358,
+        "sha256": "69a565f62461392a7693097d6fa6d4c9cd39b93b4fb37627b09709a8f02c3b78",
+        "transformation": "Byte-identical trusted root code; no provider program body.",
+        "source": "methods/astra094-2026-10-18/math-optimization/diagonal_checker_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 19358,
+          "sha256": "69a565f62461392a7693097d6fa6d4c9cd39b93b4fb37627b09709a8f02c3b78"
+        },
+        "details": {
+          "adapted_wrappers": [],
+          "retained_function_ast_sha256": {
+            "require": "df6cfbb4c0bbc3a032ee605644c1dd28e0a6dc85837d3090fc6f889ceae53316",
+            "integer": "0c3fa916a817bea080b0490e33f9c4cc08fc1030fd1d60fd59eb6c386a9f31e0",
+            "rational": "010ec343ebb3fadf3b7d749efc2da179c078bb1737d40cba8e9403c9e9cbbbb9",
+            "exact_json": "d49e69f35615b2f9ecff5071a191cc083990be828bf7aae0be090c9bf3689c32",
+            "matrix": "060cc95735693961b3921a0cd1028fd3b9d66a0e6efa55a63ef91642bea820ce",
+            "determinant": "bfcadf0fdbde74b648b61dce23d21c4cd57d683f423559d11e70a5b9fde83ea1",
+            "full_index": "b3b4786bc59ba8b45b61c50cc428bad7fd9c6423d929b3893bc6fe00244c63ba",
+            "convolve": "078e53f6fc66018dcbd7d69d60c4c62b67092dea05e4aa6d81e40ea406293cc3",
+            "raw_coefficient": "4caa9d0f763ecbc8113bdaaf9bb0c6e9b0f2ba0fb8564ecc56d3829d6e4fac89",
+            "diagonal_recurrence": "6f2d4cfd7c9c60491b35559ff2926fa596a26bf77eee0235095fe39d47b2c572",
+            "ids": "5b763a92912a8458e0d004046d27f2d2a094c81fa6f42fb849ffd560b239de8b",
+            "face_mask": "e65b4656f61febe7d8df61105db6cf6b3bca334f4780f6d826394dec10cebc06",
+            "check_laurent": "da274871bf4e96140d3a143a4c61cd41a4dd65c6d5c3622be065dcdd7262e425",
+            "pinned_bytes": "12155a17e59224f13fc929cc6cfe7208545e331cb28064ec32d30351bfbec550",
+            "check_authenticated_trace": "46f8ab38722cca56480bf10667f1408ee4f349e57c23bffea9e99158d741046c",
+            "unit_controls": "9c2c06b21792ac82b1e4354eb4f0cea4398ec3be3e7c5d0b49bd4d577ae2e9bc"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/diagonal_controls.py",
+      "bytes": 679,
+      "sha256": "e9c9973071e988de840eea4b5a2a5d754e4323863bc70641eabecb845dcde656",
+      "origin": {
+        "path": "code/diagonal_controls.py",
+        "bytes": 679,
+        "sha256": "e9c9973071e988de840eea4b5a2a5d754e4323863bc70641eabecb845dcde656",
+        "transformation": "Portable explicit invocation of the unchanged source unit_controls function; no production-tail or whole-population acceptance is inferred.",
+        "origin_kind": "PUBLIC_WRAPPER_OR_EXPOSITION"
+      }
+    },
+    {
+      "path": "code/fans/FROZEN-v1.json",
+      "bytes": 2319,
+      "sha256": "a5eca91c0da80d721e1686641c08a5709eee676edb34f1a5ff0e0245923c234e",
+      "origin": {
+        "path": "code/fans/FROZEN-v1.json",
+        "bytes": 2319,
+        "sha256": "8c31d3a730e3c1a4db6f8ac42fd40337caec0e744a2f2bf0a4d7ebc79d613c14",
+        "transformation": "Relative complete public mathematical input/code bindings; original source hashes retained separately in SOURCE-MAP.json. No private source/custody/runtime record is a dependency.",
+        "additional_transformations": [
+          "Refresh relative wrapper/library bindings after AST-identical EOF formatting; source originals remain unchanged."
+        ]
+      }
+    },
+    {
+      "path": "code/fans/a99_readback_v2.py",
+      "bytes": 8327,
+      "sha256": "28471531ea35d44723d21be5eccdc60282ab529ebf74c106dc7341e64830b810",
+      "origin": {
+        "path": "code/fans/a99_readback_v2.py",
+        "bytes": 8228,
+        "sha256": "92b3bb86cecdda4790c5ce37d0915d058472259859f40d5609d3842e1b4a2e0a",
+        "transformation": "Mathematical functions retain their exact source AST; only the declared CLI/path/provenance wrappers are adapted.",
+        "source": "methods/astra099-2026-10-29/science/a99_readback_v2.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 8240,
+          "sha256": "f2ac4664ea60fd4cc478e14ac579493bc52bf0e1ee3e2296f9a4d9bd0f5a0da0"
+        },
+        "details": {
+          "adapted_wrappers": [
+            "main"
+          ],
+          "retained_function_ast_sha256": {
+            "dot": "0b7679ccf4e857f8f1208f4bc2d8d2a987ac9e2e7fa1c55039472fae4091db19",
+            "mat": "ad041dfa1d5cefa5945c74ab2d828726ce03e9326ad3fcd98783155abfc0b9d0",
+            "transpose": "fd72999012f0011f7f6fea031b5a3a811bf93634d1f6d5f27185865216d2c7a4",
+            "mul": "de1c5cfb67a5d9082f0c877d1152313bf3c9ab7741c2178aacf8315629504b78",
+            "basis": "3b40ecef7acce84758e3b5ba8cf9cce7ae183fd2d4f5bb64ce71666d794c8ad9",
+            "express": "187bb908a59c33513bafd8ffa60cf9d03d07ae69053d1d5944a4f7645c6fdd75",
+            "original_rows": "98c00b8f9af725116b30ceffaf2626ed3dc8f233c40007ba6b4c578a236f2f3a",
+            "verify_primal": "3866d693b188ee06caaa54ac9060ef97b840757109b683023c4650484dd4aefe",
+            "verify_dual": "edca4c8655e1c89f71535de547a39ff3a7e05defb37316d2b5a0de5134633378"
+          }
+        },
+        "optimization_refusal_update": {
+          "path": "code/fans/a99_readback_v2.py",
+          "assert_nodes": 26,
+          "guard_line": 6,
+          "before_public_pin": {
+            "bytes": 8228,
+            "sha256": "92b3bb86cecdda4790c5ce37d0915d058472259859f40d5609d3842e1b4a2e0a"
+          },
+          "after_public_pin": {
+            "bytes": 8327,
+            "sha256": "28471531ea35d44723d21be5eccdc60282ab529ebf74c106dc7341e64830b810"
+          },
+          "module_ast_without_guard_sha256": "0e49d7ed48ad0faa5ac479f633e662ea884b8ee78f778776967f0ffee066aa60",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "dot": "0b7679ccf4e857f8f1208f4bc2d8d2a987ac9e2e7fa1c55039472fae4091db19",
+            "mat": "ad041dfa1d5cefa5945c74ab2d828726ce03e9326ad3fcd98783155abfc0b9d0",
+            "transpose": "fd72999012f0011f7f6fea031b5a3a811bf93634d1f6d5f27185865216d2c7a4",
+            "mul": "de1c5cfb67a5d9082f0c877d1152313bf3c9ab7741c2178aacf8315629504b78",
+            "basis": "3b40ecef7acce84758e3b5ba8cf9cce7ae183fd2d4f5bb64ce71666d794c8ad9",
+            "express": "187bb908a59c33513bafd8ffa60cf9d03d07ae69053d1d5944a4f7645c6fdd75",
+            "original_rows": "98c00b8f9af725116b30ceffaf2626ed3dc8f233c40007ba6b4c578a236f2f3a",
+            "verify_primal": "3866d693b188ee06caaa54ac9060ef97b840757109b683023c4650484dd4aefe",
+            "verify_dual": "edca4c8655e1c89f71535de547a39ff3a7e05defb37316d2b5a0de5134633378",
+            "main": "7ada0117cfb49a9b68b142e2826903718dfaaadbbe00df65d2df74da4549a720"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/fans/a99_science_v3.py",
+      "bytes": 20679,
+      "sha256": "ecc1fed84f1835abce24337dc3a5133773bb221a28bd77f127197ef4d946ecf9",
+      "origin": {
+        "path": "code/fans/a99_science_v3.py",
+        "bytes": 20580,
+        "sha256": "43d1e1ca0cc24e65fc56da03d4792010047c937ffa5de2ce735d5a47d5bc763d",
+        "transformation": "Mathematical functions retain their exact source AST; only the declared CLI/path/provenance wrappers are adapted.",
+        "source": "methods/astra099-2026-10-29/science/a99_science_v3.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 20686,
+          "sha256": "d62eedde9d46629a96982436d514aafdcd3be513bbe071128635d30a65d5be60"
+        },
+        "details": {
+          "adapted_wrappers": [
+            "pinned_module",
+            "main"
+          ],
+          "retained_function_ast_sha256": {
+            "plain": "a58eeefc750ee5497adecf587003ec24e1ec92865bce7386c1ab494b78601202",
+            "save": "b750ed4c6bffa034d20bfb5d8bda4ecf09c02c7411381961bcccc29153194e77",
+            "prim": "62014c90c453326d28f57ec1fc3a2b7cbc095d47b89f051936e9462d83fd02f8",
+            "mm": "0cb10720745b731ec91203c877f48023983c9c30bbf39681d09242fe3b37fdbf",
+            "propose_exact": "1ec22cf8b5f3e8a7464cf9758f5f50399de7c86047fbbf7707e398631914203d",
+            "farkas": "b1bf8d606c81e450c4492596b2f82e1b0045df594a4b7f38c200c5f18e2b9585",
+            "boundary_rows": "2c96951ecfb5b597fa431341ff827e75ec53b3b7ffb3f385a5cf57d551e2d416",
+            "reconstruct": "25a12a179bfcebe3151468d0ae83e266f4f69d56074d77709b32c02c4a80dda1",
+            "k1_test": "d0a5b7b5c16606552e760ed6ad8541c16ac736c62b07a452486472da77f4811e",
+            "normal_cells": "8c2eb74fa567edf9438d211d6c02e85d1953f01ffcf96b596d6f066c2ac414e8",
+            "alpha_function": "7967a9d993e41c81b04f1610a5cf39b5cfa779ed14815d8882e26833c4de084e",
+            "fan_cell": "175721a7d70dc444b8dbf77c7cb3bb99167b6b9305d59ba226e06ce293866550",
+            "dc_and_lift": "c4cb1fc856337b6fd118cf7f9b8f2e3b4a2c65238bff5978c8fedee7f021edb0"
+          }
+        },
+        "optimization_refusal_update": {
+          "path": "code/fans/a99_science_v3.py",
+          "assert_nodes": 29,
+          "guard_line": 6,
+          "before_public_pin": {
+            "bytes": 20580,
+            "sha256": "43d1e1ca0cc24e65fc56da03d4792010047c937ffa5de2ce735d5a47d5bc763d"
+          },
+          "after_public_pin": {
+            "bytes": 20679,
+            "sha256": "ecc1fed84f1835abce24337dc3a5133773bb221a28bd77f127197ef4d946ecf9"
+          },
+          "module_ast_without_guard_sha256": "5ff61df5a0bd37824aed8e0b8f6a656988cc4bc38d0ad734a067108efe47467c",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "plain": "a58eeefc750ee5497adecf587003ec24e1ec92865bce7386c1ab494b78601202",
+            "save": "b750ed4c6bffa034d20bfb5d8bda4ecf09c02c7411381961bcccc29153194e77",
+            "pinned_module": "7c31c18be1e86f5e4cd3ea7b69d1f04a944fc5a2a205a3641cca672ac398ff9f",
+            "prim": "62014c90c453326d28f57ec1fc3a2b7cbc095d47b89f051936e9462d83fd02f8",
+            "mm": "0cb10720745b731ec91203c877f48023983c9c30bbf39681d09242fe3b37fdbf",
+            "propose_exact": "1ec22cf8b5f3e8a7464cf9758f5f50399de7c86047fbbf7707e398631914203d",
+            "farkas": "b1bf8d606c81e450c4492596b2f82e1b0045df594a4b7f38c200c5f18e2b9585",
+            "boundary_rows": "2c96951ecfb5b597fa431341ff827e75ec53b3b7ffb3f385a5cf57d551e2d416",
+            "reconstruct": "25a12a179bfcebe3151468d0ae83e266f4f69d56074d77709b32c02c4a80dda1",
+            "k1_test": "d0a5b7b5c16606552e760ed6ad8541c16ac736c62b07a452486472da77f4811e",
+            "normal_cells": "8c2eb74fa567edf9438d211d6c02e85d1953f01ffcf96b596d6f066c2ac414e8",
+            "alpha_function": "7967a9d993e41c81b04f1610a5cf39b5cfa779ed14815d8882e26833c4de084e",
+            "fan_cell": "175721a7d70dc444b8dbf77c7cb3bb99167b6b9305d59ba226e06ce293866550",
+            "dc_and_lift": "c4cb1fc856337b6fd118cf7f9b8f2e3b4a2c65238bff5978c8fedee7f021edb0",
+            "main": "b78f3766594147ea2317f62fb3d7cc04357ce5502d750592c606aa04cc0e76e9"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/fans/a99_verify_v1.py",
+      "bytes": 6680,
+      "sha256": "c6cf45fe81a24908c188589f15d6304dc9a9eff8acc5c870829b51d4451fb28a",
+      "origin": {
+        "path": "code/fans/a99_verify_v1.py",
+        "bytes": 6581,
+        "sha256": "e0dd72f4a02e939cee2ae97d6b8095a6755a0cc615d3cf85bdf5b85e743e0d6d",
+        "transformation": "Mathematical functions retain their exact source AST; only the declared CLI/path/provenance wrappers are adapted.",
+        "source": "methods/astra099-2026-10-29/science/a99_verify_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 6625,
+          "sha256": "7fc91fc72f8e784bfd877798c3f39880ad9362b2290854ee625a77bf589c8695"
+        },
+        "details": {
+          "adapted_wrappers": [
+            "controls",
+            "main"
+          ],
+          "retained_function_ast_sha256": {
+            "chart_count": "9d5a8ef0bc26ac9f8d8dbbd3f8ad7f784640108236b6b66549b658e7cf637afb",
+            "verify": "42d1026feb3e82fc96d91fced09c9f9bb22b31c5ed280fcc78a1154db2e6d006"
+          }
+        },
+        "optimization_refusal_update": {
+          "path": "code/fans/a99_verify_v1.py",
+          "assert_nodes": 14,
+          "guard_line": 6,
+          "before_public_pin": {
+            "bytes": 6581,
+            "sha256": "e0dd72f4a02e939cee2ae97d6b8095a6755a0cc615d3cf85bdf5b85e743e0d6d"
+          },
+          "after_public_pin": {
+            "bytes": 6680,
+            "sha256": "c6cf45fe81a24908c188589f15d6304dc9a9eff8acc5c870829b51d4451fb28a"
+          },
+          "module_ast_without_guard_sha256": "75851a26403d414fd0dce94b8805754807b3600866c4d28de2b21d417a103fa4",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "chart_count": "9d5a8ef0bc26ac9f8d8dbbd3f8ad7f784640108236b6b66549b658e7cf637afb",
+            "controls": "a6f955d6b2f23c7dec218a7bf921dd6acd9a11b4da210e070a2176af8ab97499",
+            "verify": "42d1026feb3e82fc96d91fced09c9f9bb22b31c5ed280fcc78a1154db2e6d006",
+            "main": "7037f289c4a64d1652c6b996b21a5c64b096bb46134c91bc99c71bcc3800dc8f"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/fans/chart-158621-source.json",
+      "bytes": 5338,
+      "sha256": "d1734dae7d1ca0f70e7ae9105c83b7191ecad57ce1c0e159911b4095534daed6",
+      "origin": {
+        "path": "code/fans/chart-158621-source.json",
+        "bytes": 5338,
+        "sha256": "d1734dae7d1ca0f70e7ae9105c83b7191ecad57ce1c0e159911b4095534daed6",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "methods/astra099-2026-10-29/science/chart-158621-source.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 5346,
+          "sha256": "ef9fbd3ae9816c9513b447cd6d85e03a8e07ae9652e58ce7b5395db4464c79c6"
+        },
+        "details": {
+          "path_metadata_rewritten": [
+            "/source/path"
+          ]
+        }
+      }
+    },
+    {
+      "path": "code/fans/chart-580341-source.json",
+      "bytes": 5357,
+      "sha256": "0ce6f3f334abda1937dbcd17d63590badcd273ca84cd46c98e3c94d54edda77a",
+      "origin": {
+        "path": "code/fans/chart-580341-source.json",
+        "bytes": 5357,
+        "sha256": "0ce6f3f334abda1937dbcd17d63590badcd273ca84cd46c98e3c94d54edda77a",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "methods/astra099-2026-10-29/science/chart-580341-source.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 5365,
+          "sha256": "8632c2863984940f6a9812382021fbed89e65bec454e6acd8dd56f91002d7283"
+        },
+        "details": {
+          "path_metadata_rewritten": [
+            "/source/path"
+          ]
+        }
+      }
+    },
+    {
+      "path": "code/fans/lib/hive.py",
+      "bytes": 17390,
+      "sha256": "8797f8e2662fd9ba9b4f7e0b9e29d7831e96f4a0d15e86841b348278e588392a",
+      "origin": {
+        "path": "code/fans/lib/hive.py",
+        "bytes": 17390,
+        "sha256": "8797f8e2662fd9ba9b4f7e0b9e29d7831e96f4a0d15e86841b348278e588392a",
+        "transformation": "Byte-identical trusted root code; no provider program body.",
+        "source": "code/ehrhart/src/slr_ehrhart/hive.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 17390,
+          "sha256": "8797f8e2662fd9ba9b4f7e0b9e29d7831e96f4a0d15e86841b348278e588392a"
+        },
+        "details": {
+          "adapted_wrappers": [],
+          "retained_function_ast_sha256": {
+            "parse_partition": "3ef3384769744c68e731e782387a089bf310a37d550cc8d908c625b6cedd5348",
+            "pad": "78c623753b7eda9c2d8bcaa0c0e0804b70cbc89c391e341a19bcdce702954c27",
+            "scale": "8c0d725d06d4af46690c095739abbe5a452034e7d6aa71d687a9fb8df0993798",
+            "interior_points": "d83db35dac49804ea660b1a2a2855728a1d492a61a082a9a4bf15ef95b8c486e",
+            "rhombus_terms": "c43eef78e7f6100dc55b98d7155bfdbbf948b5ca925ca30ab28d90c6a4328d72",
+            "hive_boundary": "06dee4b907102554a3e88ed1a3561b0b4ff5fc587586d225a28f5179bf226d92",
+            "hive_system": "ee8a3f4598c22278287eed9b513b9a05eef10ebd477b6d1b5fe6f1e776f2625d",
+            "hive_polyhedron": "3aa762a1611332a706aa37efed6057519946aa6773cce1595055a1c46af8853b",
+            "hive_dimension": "facbb111346800de906b6d6b367af03e7cc29145e74153a3989f00cf65a4d925",
+            "hive_linear_system": "3e8210602023a5b756df0078f656d2d0364a5c14f089efc75deaeb6cd406d66b",
+            "cross_validate_linear_system": "0b2119073cb31983cb3224de2b0acf39c42c8c421adbbcf71be8c9f34b651784",
+            "random_partition": "33a5305ab40cde55e1ae8958758e142b2a0ff242a4ce504d649fa404d172fbf1"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/fans/lib/local_cones.py",
+      "bytes": 12186,
+      "sha256": "e0c83a1b80fc3e3c9291419f474471f4b5cb94d1ab3ac63769a2c397ccac1986",
+      "origin": {
+        "path": "code/fans/lib/local_cones.py",
+        "bytes": 12186,
+        "sha256": "e0c83a1b80fc3e3c9291419f474471f4b5cb94d1ab3ac63769a2c397ccac1986",
+        "transformation": "AST-exact selected complete mathematical function/class closure with original imports; omit only unrelated file/custody/census orchestration.",
+        "source": "methods/frontier-025-2026-09-10/verification/local-cones/check_local_cones.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 48065,
+          "sha256": "2c848f328730f9dce58d9d05aa9976af298cd63076016c6656409a489949eef0"
+        },
+        "details": {
+          "selected_functions": [
+            "Invalid",
+            "Nongeneric",
+            "need",
+            "integer",
+            "rational",
+            "ivec",
+            "imat",
+            "dot",
+            "transpose",
+            "multiply",
+            "eye",
+            "det",
+            "inverse",
+            "exact_integers",
+            "index",
+            "primitive",
+            "normal_list",
+            "primitive_row_reduction",
+            "kernel_basis",
+            "coordinates",
+            "primitive_dual_rays",
+            "parallelepiped",
+            "laurent_coefficient",
+            "metric_gram",
+            "metric_dot",
+            "edge_quotient",
+            "cone_geometry",
+            "cone_constant",
+            "generic_cone_values"
+          ],
+          "retained_function_ast_sha256": {
+            "Invalid": "8a2dad22a741a36f3506fd0d0347b5bc0b2a5a4c089320540de4d0395b726c46",
+            "Nongeneric": "6f0f321b85fc8f07e60acaea43cf23576a36a30f76f2bcdbbae0377169458bbe",
+            "need": "4c578a2b5b4540506811974148be887136119c778bf5eee9459478dc3a26b754",
+            "integer": "7eff89611f05eef0e79caeaed34c807914b15d73f802b7bc85c075debddc09ba",
+            "rational": "4c61e1d2202ebfc1996a8b944ed2d1931ea053cc126f65fa5647754c2866ee43",
+            "ivec": "7019ce3f715703fb5f2fa127506489901a87d0030e36dacb8d096cd7e2ebdd2d",
+            "imat": "9623f767791617806a329b3639f3e0e6ee387d5fb0beac440f444cf8c5f34b4f",
+            "dot": "ecfd8dd2cbcd5077fb30dd342df2f284fe847c35b86079b14798de4e51d72812",
+            "transpose": "2b0039ca0b699edf6dd73880b2415f899bdd722cb6700634f9e7526286376961",
+            "multiply": "46c1779d02d74ed11f3a6a1216c5895616485b909e1a5a06b16d0329fa9b6ffd",
+            "eye": "4e75d04f7045d5dd1e748335242620ee75fe5a15cdded4a19ab233b16e2fc67a",
+            "det": "b15ae5187d94809abe446fe8f55b59c471035677453162600ec5e00276f6994d",
+            "inverse": "b8cc63ae376bbc59eb4d117e34f8417ce2de097b827afed6ff2fa7fd10fb26a0",
+            "exact_integers": "9fec6b780d04aa5e5425dda2cf736fe688c83f79dfc957c0eac524b02e329ee8",
+            "index": "9df03e93cfd08304f72e74e1daad5c429f2a1bb319be39014d251309fee15854",
+            "primitive": "4be57d6a2886a0cdacf0ca1ead7c7cad5ee9423e0602609f4d9fb746a1c699ff",
+            "normal_list": "c23e5e8d15a08a14887667ab71c22234b59c2e37343f597c31fc6f60d0aed6ba",
+            "primitive_row_reduction": "acbdc7912a92f61d8593fbe7e7541a5894340c90c929aec0f32f21666460427b",
+            "kernel_basis": "5ea4de88007eec0ab812e583b2a307aa698214c0f0c228e14d4ba8e2704fb7b0",
+            "coordinates": "06eff35d6332af098619fbd00689b3d67fbae34a7532e39ef6587becc3078237",
+            "primitive_dual_rays": "7461920fc9a7a506b64ecbb4ec46bd349cc4e278d32328d16ae4a1dbec392fea",
+            "parallelepiped": "06a8c1e4877f8a1106d323d0f850110b173d437c61f86865b2e8fcbf8aba2e48",
+            "laurent_coefficient": "2f8da3167528f062548b1d5772907de1d391f559599688138ef07474fc22d125",
+            "metric_gram": "368a8cdd1f342010c979b1f577d977aa1ab8bd9083d656969d01fb520e632b0f",
+            "metric_dot": "efd94f5f6a53f46819e39c6ad49e230708b0424e5509e37d068d6391396a44db",
+            "edge_quotient": "3aca6f6c19abdf74202bfc6aeeb4dc4cce58a35a2b4accbd366f028289ca9c81",
+            "cone_geometry": "be33fc08d11373c6d8e1c5b4ddcb8308f0fc9e625f5f43139f9d520667b75460",
+            "cone_constant": "9fc2af23ecccc775c2ceef5dc709e27eb73f3fbefbdf1b68b855699153333e89",
+            "generic_cone_values": "e47f359856602164755a521956f9ff0a3c322328e0c8520c692eb91534efe003"
+          }
+        },
+        "additional_transformations": [
+          "Normalize final newline after AST extraction only; complete mathematical AST unchanged."
+        ]
+      }
+    },
+    {
+      "path": "code/mass_api.py",
+      "bytes": 2919,
+      "sha256": "12dfcb8a3bfdd7e050fd59b45eae748f02bb938cdbaf5a0e02f323be55a83e26",
+      "origin": {
+        "path": "code/mass_api.py",
+        "bytes": 2919,
+        "sha256": "12dfcb8a3bfdd7e050fd59b45eae748f02bb938cdbaf5a0e02f323be55a83e26",
+        "transformation": "AST-exact selected complete mathematical function/class closure with original imports; omit only unrelated file/custody/census orchestration.",
+        "source": "methods/astra090-2026-10-16/mass-discriminator/verify_mass_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 42605,
+          "sha256": "298c9ee461645b6b9b941935ee01e63c726f85cb2505af3dec91700a18979aa7"
+        },
+        "details": {
+          "selected_functions": [
+            "Refusal",
+            "need",
+            "encoded",
+            "mass",
+            "admissible",
+            "extended",
+            "l1",
+            "alphabet_pairs"
+          ],
+          "retained_function_ast_sha256": {
+            "Refusal": "4f2a813522ba33fb38ff4ad170f6556a57f18ef0179dc342f4d84570612330bb",
+            "need": "12c4557e1a7c263a9abe71c1bbbccb21fdc187b91c0371e0306320626f2ee702",
+            "encoded": "c73eff602c962731b9a3d41d9a2f64814474a0d9600a612b98284ba5fc41c88b",
+            "mass": "26637ee47488c8a17a0b5f2034e5781b441ceeb5c485336f5ca2e1b66df7f013",
+            "admissible": "b2340346d51d755a8e2ef10212ea8b3e1fef9d7909f7aef91c8513c3d7fa1474",
+            "extended": "2834d93388eeae44ed8b056cb03e35a12cfd06e2161f658103b8eedf8f38268a",
+            "l1": "41bc7cba35fa595f75faca735a80bac384ceed3fe17937bae26f341abad922cc",
+            "alphabet_pairs": "64929494de2ce86d78bcc0103d5c62a8ee55542f400b0107c8dce25a31c1ac63"
+          }
+        },
+        "additional_transformations": [
+          "Normalize final newline after AST extraction only; complete mathematical AST unchanged."
+        ]
+      }
+    },
+    {
+      "path": "code/mass_controls.py",
+      "bytes": 2791,
+      "sha256": "705d30fa8e20c67a12afe5ae6c823e57ac85373b27d57eeacb9e0a603a5edb0d",
+      "origin": {
+        "path": "code/mass_controls.py",
+        "bytes": 2791,
+        "sha256": "705d30fa8e20c67a12afe5ae6c823e57ac85373b27d57eeacb9e0a603a5edb0d",
+        "transformation": "Portable explicit caller of source-exact mass functions and source literal normal/spanning arrays. All bounded-alphabet formulas and constants are the source main/normal construction; no complete dual is claimed.",
+        "origin_kind": "PUBLIC_WRAPPER_OR_EXPOSITION"
+      }
+    },
+    {
+      "path": "code/sign_controls.py",
+      "bytes": 5036,
+      "sha256": "a18211f9c40eaabe7a983ea5edfed7ee3015852c892358b1c5960144c84a7dc5",
+      "origin": {
+        "path": "code/sign_controls.py",
+        "bytes": 4937,
+        "sha256": "f7b0bac59ff7817f4ff7756a2ad9b3db4316938a17946953d3e93c16ea3b52b8",
+        "transformation": "Byte-identical trusted root code; no provider program body.",
+        "source": "methods/astra094-2026-10-18/science/check_sign_results_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 4937,
+          "sha256": "f7b0bac59ff7817f4ff7756a2ad9b3db4316938a17946953d3e93c16ea3b52b8"
+        },
+        "details": {
+          "adapted_wrappers": [],
+          "retained_function_ast_sha256": {
+            "compositions": "2790f742b14d95c7743b2ac3d8445740499450cdb6b466210ccd4d5cf3216aa8",
+            "multinomial": "195eed022e0bde33e1df6689f18b2ca6121997ad027ea37c625cdf9c9998f0eb",
+            "mul": "bf0df094339483388daa321cd30470ad71578274a347e4b2f99db457638626e4",
+            "evaluate": "2234235a1043c3789a9b78b1296b2732ffca22d7e197e5db30e9ecb55120b59e",
+            "verify": "7e6aff5f5294c3192efd5c35987e23fa8433c7da2240096c687e93ff07b80db1",
+            "main": "9f127af5fde4a91991c80edf107239faf0e531e5d21ee275ed07bb755f23485c"
+          }
+        },
+        "optimization_refusal_update": {
+          "path": "code/sign_controls.py",
+          "assert_nodes": 12,
+          "guard_line": 3,
+          "before_public_pin": {
+            "bytes": 4937,
+            "sha256": "f7b0bac59ff7817f4ff7756a2ad9b3db4316938a17946953d3e93c16ea3b52b8"
+          },
+          "after_public_pin": {
+            "bytes": 5036,
+            "sha256": "a18211f9c40eaabe7a983ea5edfed7ee3015852c892358b1c5960144c84a7dc5"
+          },
+          "module_ast_without_guard_sha256": "fb6c7a0b2af748c6a63c2acf32dc1a85d767707e3fe9f68f87d4f770f539fd77",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "compositions": "2790f742b14d95c7743b2ac3d8445740499450cdb6b466210ccd4d5cf3216aa8",
+            "multinomial": "195eed022e0bde33e1df6689f18b2ca6121997ad027ea37c625cdf9c9998f0eb",
+            "mul": "bf0df094339483388daa321cd30470ad71578274a347e4b2f99db457638626e4",
+            "evaluate": "2234235a1043c3789a9b78b1296b2732ffca22d7e197e5db30e9ecb55120b59e",
+            "verify": "7e6aff5f5294c3192efd5c35987e23fa8433c7da2240096c687e93ff07b80db1",
+            "main": "9f127af5fde4a91991c80edf107239faf0e531e5d21ee275ed07bb755f23485c"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/terminal_control.py",
+      "bytes": 12060,
+      "sha256": "ce262f64e3c98fb40fe735fa7053ab8ff63b20d1336ff8c577e653794df44a9f",
+      "origin": {
+        "path": "code/terminal_control.py",
+        "bytes": 11961,
+        "sha256": "4bd5ddb7fb2b10e3acc114c256529ee3342faf829e5f4c638823e6c1ec4f751d",
+        "transformation": "Mathematical functions retain their exact source AST; only the declared CLI/path/provenance wrappers are adapted.",
+        "source": "methods/astra089-2026-10-16/mechanisms/verify_terminal_control_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 12108,
+          "sha256": "bc29b18c7a72ed1dc4d04cd743c7db0076d7887f949fdfd71ab4da09b0d408a8"
+        },
+        "details": {
+          "adapted_wrappers": [
+            "main"
+          ],
+          "retained_function_ast_sha256": {
+            "dot": "1abb74647d836a3aff85b456d5bb40eb8f099899d616f257c31834c756888c38",
+            "det": "339d08068aae071c65b81ad59a054f4ac23570ae4a1c118f7f3c75b621d84101",
+            "rank": "73ebee93950c553f963e0a40c138ed369d15f21a18f5bdc0e8bb067b763212aa",
+            "solve_square": "e073156c8c7d6aa8674aa098ccbc5a513a6ba01586f58c54089a4d52f9cacd0b",
+            "primitive_kernel": "4d21dd22089b3b36faafc1e212e82985a573d2923738430cd30e923cf278cf0f",
+            "complete_domain": "0297affbaac90c87feadb324bd9a01f5ed3836ff1df5aec26c12ccd07dbf6a7c",
+            "signs": "eff21ca9a8ac48f8ede2e9a912a4baf816bb064b88735fc81fec2632f1f8c28c",
+            "alpha_closed": "78ca7b178c0a5189d753162044994146643e362d138adf28b755c7acee23ba4b",
+            "alpha_from_rays": "6c09b96401e66bcc59f956f04d9f8725355055f9d4dcfcf8b06b82c6c9e851ca",
+            "base_H": "d79a40cb87936b60717eeff7fa38a384ba6959d4306990d871ef742d64c536a1",
+            "field_coordinates": "f0fba4468927ee1416390a5fe2e63b079c7b2e03b6b252e81f1a19ce41160aa2",
+            "validate": "e0e2d387eb245e004e103ecf63ad73a75a6d4102ead0a23b14a10140c923c3c4",
+            "caught": "22c03264d112239da28fa100044d931008846748db10b99c3701d830f5d412b3",
+            "check_roster": "a73c198279d99dcb73ae4649583035c56feea5a2f9cd05689b660b96159b58c2"
+          }
+        },
+        "optimization_refusal_update": {
+          "path": "code/terminal_control.py",
+          "assert_nodes": 34,
+          "guard_line": 3,
+          "before_public_pin": {
+            "bytes": 11961,
+            "sha256": "4bd5ddb7fb2b10e3acc114c256529ee3342faf829e5f4c638823e6c1ec4f751d"
+          },
+          "after_public_pin": {
+            "bytes": 12060,
+            "sha256": "ce262f64e3c98fb40fe735fa7053ab8ff63b20d1336ff8c577e653794df44a9f"
+          },
+          "module_ast_without_guard_sha256": "4d7cf6d2db49430ed2307e4932b7c2881d124135c326248753c6588cbc72a526",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "dot": "1abb74647d836a3aff85b456d5bb40eb8f099899d616f257c31834c756888c38",
+            "det": "339d08068aae071c65b81ad59a054f4ac23570ae4a1c118f7f3c75b621d84101",
+            "rank": "73ebee93950c553f963e0a40c138ed369d15f21a18f5bdc0e8bb067b763212aa",
+            "solve_square": "e073156c8c7d6aa8674aa098ccbc5a513a6ba01586f58c54089a4d52f9cacd0b",
+            "primitive_kernel": "4d21dd22089b3b36faafc1e212e82985a573d2923738430cd30e923cf278cf0f",
+            "complete_domain": "0297affbaac90c87feadb324bd9a01f5ed3836ff1df5aec26c12ccd07dbf6a7c",
+            "signs": "eff21ca9a8ac48f8ede2e9a912a4baf816bb064b88735fc81fec2632f1f8c28c",
+            "alpha_closed": "78ca7b178c0a5189d753162044994146643e362d138adf28b755c7acee23ba4b",
+            "alpha_from_rays": "6c09b96401e66bcc59f956f04d9f8725355055f9d4dcfcf8b06b82c6c9e851ca",
+            "base_H": "d79a40cb87936b60717eeff7fa38a384ba6959d4306990d871ef742d64c536a1",
+            "field_coordinates": "f0fba4468927ee1416390a5fe2e63b079c7b2e03b6b252e81f1a19ce41160aa2",
+            "validate": "e0e2d387eb245e004e103ecf63ad73a75a6d4102ead0a23b14a10140c923c3c4",
+            "caught": "22c03264d112239da28fa100044d931008846748db10b99c3701d830f5d412b3",
+            "check_roster": "a73c198279d99dcb73ae4649583035c56feea5a2f9cd05689b660b96159b58c2",
+            "main": "ca1de64fa8840fb21a77091a49b1011c43b177bad47a0eecb5f33bd7d60a3011"
+          }
+        }
+      }
+    },
+    {
+      "path": "data/fans/fan-158621-result-v3.json",
+      "bytes": 2481720,
+      "sha256": "25a2f85f91061bae66976029f72ee2224078e3b32f03c6ea86a9416483046311",
+      "origin": {
+        "path": "data/fans/fan-158621-result-v3.json",
+        "bytes": 2481720,
+        "sha256": "25a2f85f91061bae66976029f72ee2224078e3b32f03c6ea86a9416483046311",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "results/raw/SLR-ASTRA099-20261029-001/science/fan-158621-result-v3.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 2481720,
+          "sha256": "c8021f8c504ade82aa134268ed54913c20bb8873ca940f7a4e22e2f7e61dfe34"
+        },
+        "details": {
+          "path_metadata_rewritten": []
+        }
+      }
+    },
+    {
+      "path": "data/fans/fan-580341-result-v3.json",
+      "bytes": 1837594,
+      "sha256": "5abc3491dbaa2c738d47e75b6e244688a2fb987f17d382a911250b05f2f1ac2a",
+      "origin": {
+        "path": "data/fans/fan-580341-result-v3.json",
+        "bytes": 1837594,
+        "sha256": "5abc3491dbaa2c738d47e75b6e244688a2fb987f17d382a911250b05f2f1ac2a",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "results/raw/SLR-ASTRA099-20261029-001/science/fan-580341-result-v3.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 1837594,
+          "sha256": "01aa6eabbb37ebe930f5c63d51610ace207424b248592f0761fac84786d7e6d1"
+        },
+        "details": {
+          "path_metadata_rewritten": []
+        }
+      }
+    },
+    {
+      "path": "data/fans/verify-158621-result-v1.json",
+      "bytes": 18175,
+      "sha256": "c961f201788d7379ffe8c6d908bce3379c02fcfa76b6c01baacdff4caeb02798",
+      "origin": {
+        "path": "data/fans/verify-158621-result-v1.json",
+        "bytes": 18175,
+        "sha256": "c961f201788d7379ffe8c6d908bce3379c02fcfa76b6c01baacdff4caeb02798",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "results/raw/SLR-ASTRA099-20261029-001/science/verify-158621-result-v1.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 18183,
+          "sha256": "87a4bf486f9393778578da2e8dc2c2d13e43a51e072168cefd748d9b6b315769"
+        },
+        "details": {
+          "path_metadata_rewritten": [
+            "/verification/source"
+          ]
+        }
+      }
+    },
+    {
+      "path": "data/fans/verify-580341-result-v1.json",
+      "bytes": 14379,
+      "sha256": "cdee42cf6528193003e0160adadd0875edb95f42b2b509247665ba0e16c1018b",
+      "origin": {
+        "path": "data/fans/verify-580341-result-v1.json",
+        "bytes": 14379,
+        "sha256": "cdee42cf6528193003e0160adadd0875edb95f42b2b509247665ba0e16c1018b",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "results/raw/SLR-ASTRA099-20261029-001/science/verify-580341-result-v1.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 14387,
+          "sha256": "26b931ca4ba3761b3c27440e42afadd7f6711a3baaad3f1cc6a3b6add0d9c746"
+        },
+        "details": {
+          "path_metadata_rewritten": [
+            "/verification/source"
+          ]
+        }
+      }
+    },
+    {
+      "path": "data/mass/literal-N24-N30.json",
+      "bytes": 7039,
+      "sha256": "87d5add64d5f0deabce08b3e4e3b78f38141e00463611707e10094c5c350d9df",
+      "origin": {
+        "path": "data/mass/literal-N24-N30.json",
+        "bytes": 7039,
+        "sha256": "87d5add64d5f0deabce08b3e4e3b78f38141e00463611707e10094c5c350d9df",
+        "transformation": "Select the complete N24/N30 literal normal rosters, forbidden pair and full integer-spanning identities. No dual/scalar population claim is made or inferred; every selected field remains exact.",
+        "source": "results/raw/SLR-ASTRA090-20261016-001/mass-discriminator/full-v1-001/COMPLETE-THREE-ORBIT-DUAL-AND-SPANNING.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 15943,
+          "sha256": "92704a3821d0d5c6a90a9c942c8f8cc759437a3d9cea20002ca15cd1b0c7f198"
+        },
+        "details": {
+          "selected_keys": [
+            "N24",
+            "N30",
+            "forbidden_pair",
+            "integer_spanning",
+            "N24_literal_mass_failures"
+          ]
+        }
+      }
+    },
+    {
+      "path": "metadata/foundation-acceptance.json",
+      "bytes": 1559,
+      "sha256": "a8a867e266a5a795bd0dd12f4480075124414e342a2ef0d78b192694889199b7",
+      "origin": {
+        "path": "metadata/foundation-acceptance.json",
+        "bytes": 1559,
+        "sha256": "a8a867e266a5a795bd0dd12f4480075124414e342a2ef0d78b192694889199b7",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "methods/astra094-2026-10-18/science/FOUNDATION-ACCEPTANCE-v2.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 1583,
+          "sha256": "9c73f0d46fb020aec6b092950ba216fc6299aacfcedbde0540da52f8306d0c3c"
+        },
+        "details": {
+          "path_metadata_rewritten": [
+            "/facts_pin/path",
+            "/expectations_pin/path",
+            "/review/path"
+          ]
+        }
+      }
+    },
+    {
+      "path": "metadata/mixed-ehrhart-primary.json",
+      "bytes": 996,
+      "sha256": "b68a16809fb0fe5200ceed357adbfb6ace7516d3b6c35daf572791296abe1eec",
+      "origin": {
+        "path": "metadata/mixed-ehrhart-primary.json",
+        "bytes": 996,
+        "sha256": "b68a16809fb0fe5200ceed357adbfb6ace7516d3b6c35daf572791296abe1eec",
+        "transformation": "Retain every structured mathematical key, exact scalar, zero, label and array; convert only private source-path prefixes to portable source-record identifiers.",
+        "source": "methods/astra099-2026-10-29/science/PRIMARY-SOURCE-PIN-v1.json",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 1004,
+          "sha256": "f8cd0c41a5abef06b8eeb7175ab091c28fe3b0b92d1b8792c1aa2109a3899c82"
+        },
+        "details": {
+          "path_metadata_rewritten": [
+            "/pin/path"
+          ]
+        }
+      }
+    },
+    {
+      "path": "metadata/primary-methods-sources.json",
+      "bytes": 3045,
+      "sha256": "7d80219adf4e6d234d05eaff1119c2d8a945c3a84cb8a939cc55551c49a15012",
+      "origin": {
+        "path": "metadata/primary-methods-sources.json",
+        "bytes": 3045,
+        "sha256": "7d80219adf4e6d234d05eaff1119c2d8a945c3a84cb8a939cc55551c49a15012",
+        "transformation": "Root-directed exact primary locations and credit from the current reviewed publication record; source record hash and bounded-search limits retained.",
+        "origin_kind": "PUBLIC_EXPOSITION_OR_SOURCE_METADATA"
+      }
+    },
+    {
+      "path": "proofs/affine-and-field-transport.md",
+      "bytes": 9566,
+      "sha256": "5727ec13e7102b8b4c3dd2c005f6c99d4d0b9ea04ec6ffbb1dabbda6ab88b33f",
+      "origin": {
+        "path": "proofs/affine-and-field-transport.md",
+        "bytes": 9566,
+        "sha256": "5727ec13e7102b8b4c3dd2c005f6c99d4d0b9ea04ec6ffbb1dabbda6ab88b33f",
+        "transformation": "Retain the indicated complete mathematical sections; replace only the operating introduction and omit the named diary/cost/successor tail. No displayed formula is changed.",
+        "source": "methods/astra092-2026-10-17/structure/D1-MATHEMATICAL-CONTRACT-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 12515,
+          "sha256": "01a83a6e7c1bdaf17d9c21fee6a3250613d2d173ddfce75e7bd652013fcb3197"
+        },
+        "details": {
+          "retained_source_lines": [
+            5,
+            83
+          ],
+          "omitted_tail": "## Containment candidates"
+        },
+        "additional_transformations": [
+          "Add an explicit per-chart API versus omitted historical census boundary; every source mathematical condition and formula remains."
+        ]
+      }
+    },
+    {
+      "path": "proofs/analytic-bv-contract.md",
+      "bytes": 8868,
+      "sha256": "cfe567198b7f3ef3c497a34e937baa3b40ee1056ef8b1aaf7d904b5058bba857",
+      "origin": {
+        "path": "proofs/analytic-bv-contract.md",
+        "bytes": 8868,
+        "sha256": "cfe567198b7f3ef3c497a34e937baa3b40ee1056ef8b1aaf7d904b5058bba857",
+        "transformation": "Complete accepted analytic/API source retained; private path prefixes, if present, become portable source-record identifiers. The supplement does not claim a new proof of the shared analytic premise.",
+        "source": "code/rank6_certificates/PROOF.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 8868,
+          "sha256": "cfe567198b7f3ef3c497a34e937baa3b40ee1056ef8b1aaf7d904b5058bba857"
+        }
+      }
+    },
+    {
+      "path": "proofs/character-recurrence-api.md",
+      "bytes": 7854,
+      "sha256": "3f851183ad4807fa4d3adc69609092b7373849bf957959b6d3a9159248af2642",
+      "origin": {
+        "path": "proofs/character-recurrence-api.md",
+        "bytes": 7854,
+        "sha256": "3f851183ad4807fa4d3adc69609092b7373849bf957959b6d3a9159248af2642",
+        "transformation": "Complete accepted analytic/API source retained; private path prefixes, if present, become portable source-record identifiers. The supplement does not claim a new proof of the shared analytic premise.",
+        "source": "methods/astra089-2026-10-16/characters/EXACT-RECURRENCE-AND-API-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 7854,
+          "sha256": "3f851183ad4807fa4d3adc69609092b7373849bf957959b6d3a9159248af2642"
+        }
+      }
+    },
+    {
+      "path": "proofs/closed-margin-and-irrational-zero.md",
+      "bytes": 5656,
+      "sha256": "c504da44cd53cb092f674bf8f85de3cbe2d39160262ed49f59918e191e0baefe",
+      "origin": {
+        "path": "proofs/closed-margin-and-irrational-zero.md",
+        "bytes": 5656,
+        "sha256": "c504da44cd53cb092f674bf8f85de3cbe2d39160262ed49f59918e191e0baefe",
+        "transformation": "Retain the indicated complete mathematical sections; replace only the operating introduction and omit the named diary/cost/successor tail. No displayed formula is changed.",
+        "source": "methods/astra094-2026-10-18/science/PRO061-INDEPENDENT-SIGN-RESULTS-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 6708,
+          "sha256": "9019a697b5b2077aee536fd10f19d880bd5ea35d64431d12f21d2c5e48b96370"
+        },
+        "details": {
+          "retained_source_lines": [
+            5,
+            42
+          ],
+          "omitted_tail": "## Application and limits"
+        }
+      }
+    },
+    {
+      "path": "proofs/complete-cover-transfer.md",
+      "bytes": 6280,
+      "sha256": "3cb986c1a2ffb7cf8e93e30f26ae2198272149e490f54d1c3386ecff6fb18b9b",
+      "origin": {
+        "path": "proofs/complete-cover-transfer.md",
+        "bytes": 6280,
+        "sha256": "3cb986c1a2ffb7cf8e93e30f26ae2198272149e490f54d1c3386ecff6fb18b9b",
+        "transformation": "Complete accepted analytic/API source retained; private path prefixes, if present, become portable source-record identifiers. The supplement does not claim a new proof of the shared analytic premise.",
+        "source": "methods/astra088-2026-10-15/science/COMPLETE-COVER-TRANSFER-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 6280,
+          "sha256": "3cb986c1a2ffb7cf8e93e30f26ae2198272149e490f54d1c3386ecff6fb18b9b"
+        }
+      }
+    },
+    {
+      "path": "proofs/correlated-coset-composition.md",
+      "bytes": 10860,
+      "sha256": "ff842f29e09f3317191e334b34c25115cd6bc853cd5e5b1d1319f217fbe4a08f",
+      "origin": {
+        "path": "proofs/correlated-coset-composition.md",
+        "bytes": 10860,
+        "sha256": "ff842f29e09f3317191e334b34c25115cd6bc853cd5e5b1d1319f217fbe4a08f",
+        "transformation": "Retain the indicated complete mathematical sections; replace only the operating introduction and omit the named diary/cost/successor tail. No displayed formula is changed.",
+        "source": "methods/astra090-2026-10-16/pro059-verification/DERIVATION-v2.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 15448,
+          "sha256": "606bf48decb2d576e177b9db97ee7a475605aa54a4f4b236d38321222e8f222d"
+        },
+        "details": {
+          "retained_source_lines": [
+            14,
+            127
+          ],
+          "omitted_tail": "## 6."
+        }
+      }
+    },
+    {
+      "path": "proofs/diagonal-bv-recurrence.md",
+      "bytes": 12531,
+      "sha256": "9f7299998005bfc20b7b8fb78eb0dc82da97b524d272672dc88402547fd15379",
+      "origin": {
+        "path": "proofs/diagonal-bv-recurrence.md",
+        "bytes": 12531,
+        "sha256": "9f7299998005bfc20b7b8fb78eb0dc82da97b524d272672dc88402547fd15379",
+        "transformation": "Retain the indicated complete mathematical sections; replace only the operating introduction and omit the named diary/cost/successor tail. No displayed formula is changed.",
+        "source": "methods/astra094-2026-10-18/math-optimization/DIAGONAL-SCALAR-PROOF-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 14266,
+          "sha256": "5e8d463278aca40f6eb0802aae29924a7ca4cb32d87670d015761355b04427ce"
+        },
+        "details": {
+          "retained_source_lines": [
+            5,
+            149
+          ],
+          "omitted_tail": "## Practical comparison"
+        }
+      }
+    },
+    {
+      "path": "proofs/full-codimension-field.md",
+      "bytes": 9716,
+      "sha256": "53a34b288ea92cdee9f95b84a2baa7c3e86602a6b57e35abdb6637408d3aa958",
+      "origin": {
+        "path": "proofs/full-codimension-field.md",
+        "bytes": 9716,
+        "sha256": "53a34b288ea92cdee9f95b84a2baa7c3e86602a6b57e35abdb6637408d3aa958",
+        "transformation": "Retain the indicated complete mathematical sections; replace only the operating introduction and omit the named diary/cost/successor tail. No displayed formula is changed.",
+        "source": "methods/astra089-2026-10-16/mechanisms/FULL-CODIMENSION-FIELD-THEOREM-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 11016,
+          "sha256": "f17c24369d8b76ecf0500fc973f4b69056a7d1b951791cc0af3238d26c4dd414"
+        },
+        "details": {
+          "retained_source_lines": [
+            8,
+            190
+          ],
+          "omitted_tail": "## 6."
+        }
+      }
+    },
+    {
+      "path": "proofs/literal-mass-obstruction.md",
+      "bytes": 4501,
+      "sha256": "c6a26f172cfadb08322513c4719f087fb6b8e9bdc98a8f68e83abbc4fce18c2b",
+      "origin": {
+        "path": "proofs/literal-mass-obstruction.md",
+        "bytes": 4501,
+        "sha256": "c6a26f172cfadb08322513c4719f087fb6b8e9bdc98a8f68e83abbc4fce18c2b",
+        "transformation": "Retain the indicated complete mathematical sections; replace only the operating introduction and omit the named diary/cost/successor tail. No displayed formula is changed.",
+        "source": "methods/astra090-2026-10-16/science/LITERAL-TRANSFER-OBSTRUCTION-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 7406,
+          "sha256": "a8d11925d2671312b1baa7af5d066dfa179353caec177eb3b9a8681f06c52132"
+        },
+        "details": {
+          "retained_source_lines": [
+            5,
+            39
+          ],
+          "omitted_tail": "## Entire actual-chart interface"
+        },
+        "additional_transformations": [
+          "Append the source-exact original-row/coordinate-identification mass premise; omit only the separate unexported historical full-chart census claim."
+        ]
+      }
+    },
+    {
+      "path": "proofs/original-preserving-row-reduction.md",
+      "bytes": 5832,
+      "sha256": "4fefc195b9b1286352dcdde01aa73b6d78b50b2b7de6b03e14def1e0305c7673",
+      "origin": {
+        "path": "proofs/original-preserving-row-reduction.md",
+        "bytes": 5469,
+        "sha256": "b93d8b364411c5b682f06895f33e3e6b52cd414ad02ba2eb9207f51d4ed57e6b",
+        "transformation": "Retain the indicated complete mathematical sections; replace only the operating introduction and omit the named diary/cost/successor tail. No displayed formula is changed.",
+        "source": "methods/astra091-2026-10-17/science/WHOLE-ORIGINAL-ROW-REDUCTION-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 6651,
+          "sha256": "82eb1cfd907f807e4e29323b41d57df39ee3015210744a7b23cf94a459a7be07"
+        },
+        "details": {
+          "retained_source_lines": [
+            5,
+            41
+          ],
+          "omitted_tail": "## Selected D2 object"
+        },
+        "additional_transformations": [
+          "Add an explicit per-chart API versus omitted historical census boundary; every source mathematical condition and formula remains."
+        ]
+      },
+      "publication_review_history": [
+        {
+          "finding": "R1-P1",
+          "previous_public_sha256": "b93d8b364411c5b682f06895f33e3e6b52cd414ad02ba2eb9207f51d4ed57e6b",
+          "current_public_sha256": "4fefc195b9b1286352dcdde01aa73b6d78b50b2b7de6b03e14def1e0305c7673",
+          "change": "Held-premise qualification and its exact metadata; original source pins retained."
+        }
+      ]
+    },
+    {
+      "path": "proofs/product-terminal-composition.md",
+      "bytes": 5774,
+      "sha256": "98eff8a3e74af0463fefc43776ef083efeb87fa4e27cd31c67b815368d6cadc9",
+      "origin": {
+        "path": "proofs/product-terminal-composition.md",
+        "bytes": 5774,
+        "sha256": "98eff8a3e74af0463fefc43776ef083efeb87fa4e27cd31c67b815368d6cadc9",
+        "transformation": "Retain the indicated complete mathematical sections; replace only the operating introduction and omit the named diary/cost/successor tail. No displayed formula is changed.",
+        "source": "methods/astra089-2026-10-16/mechanisms/PRODUCT-TERMINAL-COMPOSITION-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 6679,
+          "sha256": "7e806c2b33b787a36d73adec0cd46a2dd8eb2cf15a5bd740b233a9e4ec30397c"
+        },
+        "details": {
+          "retained_source_lines": [
+            7,
+            108
+          ],
+          "omitted_tail": "## Best next discriminator"
+        }
+      }
+    },
+    {
+      "path": "proofs/tight-row-quotient.md",
+      "bytes": 5577,
+      "sha256": "11212b2265aa3051531e9167d589c4c1a1d7bd5fec24d91b1092634511169659",
+      "origin": {
+        "path": "proofs/tight-row-quotient.md",
+        "bytes": 5577,
+        "sha256": "11212b2265aa3051531e9167d589c4c1a1d7bd5fec24d91b1092634511169659",
+        "transformation": "Retain the indicated complete mathematical sections; replace only the operating introduction and omit the named diary/cost/successor tail. No displayed formula is changed.",
+        "source": "methods/astra091-2026-10-17/science/TIGHT-ROW-QUOTIENT-v2.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 8300,
+          "sha256": "626eb1062e77bae28ef7da77110a0525900fa1395d548b500d372982c0547e4e"
+        },
+        "details": {
+          "retained_source_lines": [
+            5,
+            40
+          ],
+          "omitted_tail": "## Complete disposition"
+        }
+      }
+    },
+    {
+      "path": "proofs/transverse-lattice-metric.md",
+      "bytes": 8120,
+      "sha256": "0a22db1e9f3c2f216e537dccc889fad3b184cebae0e9b4243c853be13dfeb133",
+      "origin": {
+        "path": "proofs/transverse-lattice-metric.md",
+        "bytes": 8120,
+        "sha256": "0a22db1e9f3c2f216e537dccc889fad3b184cebae0e9b4243c853be13dfeb133",
+        "transformation": "Complete accepted analytic/API source retained; private path prefixes, if present, become portable source-record identifiers. The supplement does not claim a new proof of the shared analytic premise.",
+        "source": "methods/astra088-2026-10-15/science/TRANSVERSE-SCALAR-INVARIANCE-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 8120,
+          "sha256": "0a22db1e9f3c2f216e537dccc889fad3b184cebae0e9b4243c853be13dfeb133"
+        }
+      }
+    },
+    {
+      "path": "proofs/two-closed-fan-cells.md",
+      "bytes": 12630,
+      "sha256": "6f5d02c65e16b325fb3094883e0ccfc1bb6ad8a856138f7844856e2ecb0fd500",
+      "origin": {
+        "path": "proofs/two-closed-fan-cells.md",
+        "bytes": 12630,
+        "sha256": "6f5d02c65e16b325fb3094883e0ccfc1bb6ad8a856138f7844856e2ecb0fd500",
+        "transformation": "Retain the indicated complete mathematical sections; replace only the operating introduction and omit the named diary/cost/successor tail. No displayed formula is changed.",
+        "source": "methods/astra099-2026-10-29/science/DERIVATION-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_pin": {
+          "bytes": 12313,
+          "sha256": "43a6f9f336cad7b8c8dc2138a796ec24a0fde442f69eb239d6ebda97e633ba05"
+        },
+        "details": {
+          "retained_source_lines": [
+            6,
+            239
+          ],
+          "omitted_tail": null
+        },
+        "additional_transformations": [
+          "Clarify that complete copied source records replace only historical private census corroboration, with original line/file hashes retained; all chart/lattice/fan conditions remain."
+        ]
+      }
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 5114,
+      "sha256": "35c3ce9edce0ee99625a2e4b79b1efcb968e8dfcc465d07d5a9e2d783fa59ce7",
+      "origin": {
+        "path": "reproduce.py",
+        "bytes": 5015,
+        "sha256": "e2a78adb5c9b8727e9386cf54175762efc0c40ecc19b957bfc377cc086ad6699",
+        "transformation": "New selected serial orchestration only; source-authenticated files, per-child deadlines/process-group cleanup and fresh outputs. Existing mathematical programs remain separate; no execution occurs in listing mode.",
+        "origin_kind": "PUBLIC_WRAPPER_OR_EXPOSITION",
+        "additional_transformations": [
+          "Schedule the unchanged P18 producer in the explicitly required Sage/SymPy environment; use the source sign checker's directory-shaped output. No mathematical algorithm or formula changes."
+        ],
+        "orchestration_source": {
+          "repository": "lr-stretching-results",
+          "path": "results/overlap-families/code/reproduce_current.py",
+          "bytes": 7972,
+          "sha256": "c54463c40e7f80c66a6160eadcc4e9c24cf182b45accf912e4437748149f09e4",
+          "use": "Exact group_exists/stop_group/run_step orchestration utilities copied; no dependency or write to that module at runtime."
+        },
+        "optimization_refusal_update": {
+          "path": "reproduce.py",
+          "assert_nodes": 4,
+          "guard_line": 3,
+          "before_public_pin": {
+            "bytes": 5015,
+            "sha256": "e2a78adb5c9b8727e9386cf54175762efc0c40ecc19b957bfc377cc086ad6699"
+          },
+          "after_public_pin": {
+            "bytes": 5114,
+            "sha256": "35c3ce9edce0ee99625a2e4b79b1efcb968e8dfcc465d07d5a9e2d783fa59ce7"
+          },
+          "module_ast_without_guard_sha256": "c81f4c1faadc498d8b3546d78e048ffade6656a77386d676a230ea3d1dec71a2",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "steps": "755560a693934322efb5b44ec22e4ecfb68b843dfd01f3a1013acfc820065196",
+            "authenticate": "15ac30a1013756825a716ad509a0bbe97377061a886b311cfcb187befac1fb80",
+            "group_exists": "ef10f3b9c5b941dea6020416e083748461fa8bfa28915ec679b09f7177c04704",
+            "stop_group": "428eb65a32d7d23e3edd3cb5abda0fa0593c2e5b41c44d3ff295716f34546cbd",
+            "run_step": "f9cea8373936ef43f937513e614787d5f8a2d1998ed04d93df5060d91ae94bb5",
+            "main": "acb1c935cf84108da339e3415473701793c6dd8abcc6068b72b14601ae7a41aa"
+          }
+        }
+      }
+    }
+  ],
+  "scientific_execution_performed": true,
+  "replay_status": "PASS_COMPLETE_13_SELECTED_METHOD_STAGES",
+  "driver_receipt_sha256": "66ef74b3d3f47cd98920ed3f3c1dca4b7b44a4a4999dcc103344ed6d3e30e110",
+  "capped_receipt_sha256": "d2a780881cf0375622beb13098c32cb928e6c88b39f1effbd0c2e4552c4c31cf",
+  "optimization_refusal_update": {
+    "guarded_files": 9,
+    "current_candidate_status": "PASS_FINAL_GUARDED_V2",
+    "v1_replay_evidence_preserved": true,
+    "refusal_controls_passed": true,
+    "final_capped_receipt_sha256": "9fc7370fabc2c07e78007e019b007d9948f4251f6705d06d782ad1baa95a9fad"
+  },
+  "final_guarded_replay": {
+    "status": "PASS_COMPLETE_FINAL_GUARDED_39",
+    "source_comparison_309_inputs_equal": true,
+    "code_proof_data_unchanged_after_run": true,
+    "capped_receipt_sha256": "9fc7370fabc2c07e78007e019b007d9948f4251f6705d06d782ad1baa95a9fad"
+  }
+}

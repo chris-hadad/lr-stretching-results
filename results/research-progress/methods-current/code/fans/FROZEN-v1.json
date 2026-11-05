@@ -1,0 +1,78 @@
+{
+  "schema": "public-complete-selected-method-source-binding/v1",
+  "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+  "files": [
+    {
+      "path": "lib/hive.py",
+      "bytes": 17390,
+      "sha256": "8797f8e2662fd9ba9b4f7e0b9e29d7831e96f4a0d15e86841b348278e588392a"
+    },
+    {
+      "path": "lib/local_cones.py",
+      "bytes": 12186,
+      "sha256": "e0c83a1b80fc3e3c9291419f474471f4b5cb94d1ab3ac63769a2c397ccac1986"
+    },
+    {
+      "path": "chart-158621-source.json",
+      "bytes": 5338,
+      "sha256": "d1734dae7d1ca0f70e7ae9105c83b7191ecad57ce1c0e159911b4095534daed6"
+    },
+    {
+      "path": "chart-580341-source.json",
+      "bytes": 5357,
+      "sha256": "0ce6f3f334abda1937dbcd17d63590badcd273ca84cd46c98e3c94d54edda77a"
+    },
+    {
+      "path": "a99_science_v3.py",
+      "bytes": 20679,
+      "sha256": "ecc1fed84f1835abce24337dc3a5133773bb221a28bd77f127197ef4d946ecf9"
+    },
+    {
+      "path": "a99_verify_v1.py",
+      "bytes": 6680,
+      "sha256": "c6cf45fe81a24908c188589f15d6304dc9a9eff8acc5c870829b51d4451fb28a"
+    },
+    {
+      "path": "a99_readback_v2.py",
+      "bytes": 8327,
+      "sha256": "28471531ea35d44723d21be5eccdc60282ab529ebf74c106dc7341e64830b810"
+    }
+  ],
+  "sources": [
+    {
+      "path": "lib/hive.py",
+      "bytes": 17390,
+      "sha256": "8797f8e2662fd9ba9b4f7e0b9e29d7831e96f4a0d15e86841b348278e588392a"
+    },
+    {
+      "path": "lib/local_cones.py",
+      "bytes": 12186,
+      "sha256": "e0c83a1b80fc3e3c9291419f474471f4b5cb94d1ab3ac63769a2c397ccac1986"
+    },
+    {
+      "path": "chart-158621-source.json",
+      "bytes": 5338,
+      "sha256": "d1734dae7d1ca0f70e7ae9105c83b7191ecad57ce1c0e159911b4095534daed6"
+    },
+    {
+      "path": "chart-580341-source.json",
+      "bytes": 5357,
+      "sha256": "0ce6f3f334abda1937dbcd17d63590badcd273ca84cd46c98e3c94d54edda77a"
+    },
+    {
+      "path": "a99_science_v3.py",
+      "bytes": 20679,
+      "sha256": "ecc1fed84f1835abce24337dc3a5133773bb221a28bd77f127197ef4d946ecf9"
+    },
+    {
+      "path": "a99_verify_v1.py",
+      "bytes": 6680,
+      "sha256": "c6cf45fe81a24908c188589f15d6304dc9a9eff8acc5c870829b51d4451fb28a"
+    },
+    {
+      "path": "a99_readback_v2.py",
+      "bytes": 8327,
+      "sha256": "28471531ea35d44723d21be5eccdc60282ab529ebf74c106dc7341e64830b810"
+    }
+  ]
+}

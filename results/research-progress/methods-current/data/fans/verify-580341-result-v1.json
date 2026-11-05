@@ -1,0 +1,845 @@
+{
+  "controls": {
+    "four_cube_complete_c1": "4",
+    "mass_negative": "-55/1008",
+    "orthant": "1/8",
+    "redundant_ray_invariance": true,
+    "signed_coordinate_invariance": true,
+    "square_cone_two_diagonals": "1/18"
+  },
+  "schema": "a99-targeted-verification/v1",
+  "seconds": 102.13554516690783,
+  "verification": {
+    "boundary_generator_two_model_checks": [
+      {
+        "c1": "1",
+        "c1_ratio": "1/8",
+        "chart_counts": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "coefficients": [
+          "1",
+          "1"
+        ],
+        "enumeration_cost": [
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 8,
+            "recursive_nodes": 10
+          },
+          {
+            "box_points": 27,
+            "recursive_nodes": 16
+          },
+          {
+            "box_points": 64,
+            "recursive_nodes": 23
+          }
+        ],
+        "geometric_degree": 1,
+        "index": 0,
+        "lambda": [
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mu": [
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "nu": [
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_tableau_counts": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "two_unused_stretches": [
+          2,
+          3
+        ]
+      },
+      {
+        "c1": "2",
+        "c1_ratio": "1/8",
+        "chart_counts": [
+          1,
+          4,
+          9,
+          16,
+          25
+        ],
+        "coefficients": [
+          "1",
+          "2",
+          "1"
+        ],
+        "enumeration_cost": [
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 54,
+            "recursive_nodes": 17
+          },
+          {
+            "box_points": 375,
+            "recursive_nodes": 35
+          },
+          {
+            "box_points": 1372,
+            "recursive_nodes": 59
+          },
+          {
+            "box_points": 3645,
+            "recursive_nodes": 89
+          }
+        ],
+        "geometric_degree": 2,
+        "index": 1,
+        "lambda": [
+          7,
+          7,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3
+        ],
+        "mu": [
+          5,
+          5,
+          3,
+          3,
+          1,
+          1,
+          1,
+          0
+        ],
+        "nu": [
+          4,
+          4,
+          4,
+          3,
+          2,
+          0,
+          0,
+          0
+        ],
+        "raw_tableau_counts": [
+          1,
+          4,
+          9,
+          16,
+          25
+        ],
+        "two_unused_stretches": [
+          3,
+          4
+        ]
+      },
+      {
+        "c1": "3/2",
+        "c1_ratio": "3/22",
+        "chart_counts": [
+          1,
+          3,
+          6,
+          10,
+          15
+        ],
+        "coefficients": [
+          "1",
+          "3/2",
+          "1/2"
+        ],
+        "enumeration_cost": [
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 16,
+            "recursive_nodes": 14
+          },
+          {
+            "box_points": 81,
+            "recursive_nodes": 29
+          },
+          {
+            "box_points": 256,
+            "recursive_nodes": 51
+          },
+          {
+            "box_points": 625,
+            "recursive_nodes": 81
+          }
+        ],
+        "geometric_degree": 2,
+        "index": 2,
+        "lambda": [
+          6,
+          6,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3
+        ],
+        "mu": [
+          4,
+          4,
+          3,
+          3,
+          1,
+          1,
+          1,
+          0
+        ],
+        "nu": [
+          4,
+          4,
+          4,
+          3,
+          2,
+          0,
+          0,
+          0
+        ],
+        "raw_tableau_counts": [
+          1,
+          3,
+          6,
+          10,
+          15
+        ],
+        "two_unused_stretches": [
+          3,
+          4
+        ]
+      },
+      {
+        "c1": "0",
+        "c1_ratio": null,
+        "chart_counts": [
+          1,
+          1,
+          1
+        ],
+        "coefficients": [
+          "1"
+        ],
+        "enumeration_cost": [
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          }
+        ],
+        "geometric_degree": 0,
+        "index": 3,
+        "lambda": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mu": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "nu": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "raw_tableau_counts": [
+          1,
+          1,
+          1
+        ],
+        "two_unused_stretches": [
+          1,
+          2
+        ]
+      },
+      {
+        "c1": "0",
+        "c1_ratio": null,
+        "chart_counts": [
+          1,
+          1,
+          1
+        ],
+        "coefficients": [
+          "1"
+        ],
+        "enumeration_cost": [
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          }
+        ],
+        "geometric_degree": 0,
+        "index": 4,
+        "lambda": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mu": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "nu": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_tableau_counts": [
+          1,
+          1,
+          1
+        ],
+        "two_unused_stretches": [
+          1,
+          2
+        ]
+      },
+      {
+        "c1": "0",
+        "c1_ratio": null,
+        "chart_counts": [
+          1,
+          1,
+          1
+        ],
+        "coefficients": [
+          "1"
+        ],
+        "enumeration_cost": [
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          }
+        ],
+        "geometric_degree": 0,
+        "index": 5,
+        "lambda": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mu": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "nu": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_tableau_counts": [
+          1,
+          1,
+          1
+        ],
+        "two_unused_stretches": [
+          1,
+          2
+        ]
+      },
+      {
+        "c1": "0",
+        "c1_ratio": null,
+        "chart_counts": [
+          1,
+          1,
+          1
+        ],
+        "coefficients": [
+          "1"
+        ],
+        "enumeration_cost": [
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          }
+        ],
+        "geometric_degree": 0,
+        "index": 6,
+        "lambda": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mu": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "nu": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_tableau_counts": [
+          1,
+          1,
+          1
+        ],
+        "two_unused_stretches": [
+          1,
+          2
+        ]
+      },
+      {
+        "c1": "5/2",
+        "c1_ratio": "5/57",
+        "chart_counts": [
+          1,
+          7,
+          26,
+          70,
+          155,
+          301,
+          532
+        ],
+        "coefficients": [
+          "1",
+          "5/2",
+          "7/3",
+          "1",
+          "1/6"
+        ],
+        "enumeration_cost": [
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 24,
+            "recursive_nodes": 25
+          },
+          {
+            "box_points": 180,
+            "recursive_nodes": 76
+          },
+          {
+            "box_points": 560,
+            "recursive_nodes": 175
+          },
+          {
+            "box_points": 1575,
+            "recursive_nodes": 353
+          },
+          {
+            "box_points": 3168,
+            "recursive_nodes": 626
+          },
+          {
+            "box_points": 6370,
+            "recursive_nodes": 1040
+          }
+        ],
+        "geometric_degree": 4,
+        "index": 7,
+        "lambda": [
+          9,
+          9,
+          7,
+          7,
+          4,
+          4,
+          4,
+          4
+        ],
+        "mu": [
+          6,
+          6,
+          4,
+          4,
+          2,
+          2,
+          2,
+          0
+        ],
+        "nu": [
+          5,
+          5,
+          5,
+          3,
+          2,
+          1,
+          1,
+          0
+        ],
+        "raw_tableau_counts": [
+          1,
+          7,
+          26,
+          70,
+          155,
+          301,
+          532
+        ],
+        "two_unused_stretches": [
+          5,
+          6
+        ]
+      },
+      {
+        "c1": "23/4",
+        "c1_ratio": "23/244",
+        "chart_counts": [
+          1,
+          42,
+          293,
+          1081,
+          2890,
+          6361,
+          12292
+        ],
+        "coefficients": [
+          "1",
+          "23/4",
+          "323/24",
+          "61/4",
+          "157/24"
+        ],
+        "enumeration_cost": [
+          {
+            "box_points": 1,
+            "recursive_nodes": 5
+          },
+          {
+            "box_points": 360,
+            "recursive_nodes": 92
+          },
+          {
+            "box_points": 3465,
+            "recursive_nodes": 469
+          },
+          {
+            "box_points": 14560,
+            "recursive_nodes": 1495
+          },
+          {
+            "box_points": 41769,
+            "recursive_nodes": 3686
+          },
+          {
+            "box_points": 96096,
+            "recursive_nodes": 7715
+          },
+          {
+            "box_points": 191425,
+            "recursive_nodes": 14412
+          }
+        ],
+        "geometric_degree": 4,
+        "index": 8,
+        "lambda": [
+          23,
+          23,
+          18,
+          18,
+          11,
+          11,
+          11,
+          11
+        ],
+        "mu": [
+          16,
+          16,
+          11,
+          11,
+          5,
+          5,
+          5,
+          0
+        ],
+        "nu": [
+          13,
+          13,
+          13,
+          8,
+          6,
+          2,
+          2,
+          0
+        ],
+        "raw_tableau_counts": [
+          1,
+          42,
+          293,
+          1081,
+          2890,
+          6361,
+          12292
+        ],
+        "two_unused_stretches": [
+          5,
+          6
+        ]
+      }
+    ],
+    "claim": "Checks actual boundary generators independently from raw triples with proved geometric degrees; no hvector dimension.",
+    "deleted_dual_term_control_rejected": true,
+    "exact_boundary_dual_readback": true,
+    "mask": 580341,
+    "normalization_form": [
+      "-18",
+      "-11",
+      "-18",
+      "-16",
+      "-41/2",
+      "-41/2",
+      "-26",
+      "0",
+      "16",
+      "18",
+      "18",
+      "11",
+      "35/2",
+      "17/2",
+      "41/2",
+      "41/2",
+      "41/2",
+      "17/2",
+      "41/2",
+      "27/2",
+      "41/2",
+      "26"
+    ],
+    "normalized_c1_per_accounted_edge_length_lp": {
+      "dual_value": "5/57",
+      "objective": "5/57",
+      "status": "EXACT_OPTIMUM",
+      "tight": [
+        34,
+        36,
+        53,
+        60,
+        62,
+        63,
+        64,
+        75,
+        79,
+        81,
+        88,
+        91,
+        96,
+        98,
+        99,
+        102,
+        104,
+        106,
+        108,
+        111,
+        112,
+        113,
+        121,
+        123,
+        125,
+        130,
+        133,
+        145,
+        146,
+        148,
+        151,
+        152,
+        154,
+        155,
+        156,
+        159,
+        160,
+        161,
+        166,
+        167,
+        168,
+        173,
+        175,
+        178,
+        179,
+        180,
+        185,
+        186,
+        187,
+        189,
+        190,
+        191,
+        195,
+        196,
+        198,
+        200,
+        201,
+        203,
+        204,
+        205,
+        206
+      ],
+      "x": [
+        "6/19",
+        "6/19",
+        "14/57",
+        "14/57",
+        "8/57",
+        "8/57",
+        "8/57",
+        "8/57",
+        "4/19",
+        "4/19",
+        "8/57",
+        "8/57",
+        "4/57",
+        "4/57",
+        "4/57",
+        "10/57",
+        "10/57",
+        "10/57",
+        "2/19",
+        "4/57",
+        "2/57",
+        "2/57"
+      ],
+      "y": {
+        "125": "31/228",
+        "190": "34/57",
+        "64": "91/228",
+        "79": "17/57"
+      },
+      "z": {
+        "14": "11/456",
+        "15": "11/456",
+        "19": "5/57",
+        "8": "-197/13680",
+        "9": "11/456"
+      }
+    },
+    "source": "source-record/stretched-lr-research/results/raw/SLR-ASTRA099-20261029-001/science/fan-580341-result-v3.json",
+    "source_sha256": "01aa6eabbb37ebe930f5c63d51610ace207424b248592f0761fac84786d7e6d1"
+  }
+}

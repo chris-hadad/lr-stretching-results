@@ -10,10 +10,10 @@ precise boundaries of their known validity.
 
 | Subject | Established scope | Open complement |
 |---|---|---|
-| Two-row formulas | Suffix-sum LR lifts with arbitrary positive weights at slopes two and three, for n≥5 and n≥6 respectively; the all-unit n=6 slope-three case has its stated degree exception | General higher slopes. The formula and subsequent sign extension have separate contributions recorded in the provenance account. |
+| Two-row formulas | Suffix-sum LR lifts with arbitrary positive weights at slopes two and three, for n≥5 and n≥6 respectively; the all-unit n=6 slope-three case has its stated degree exception | The older formulas cover slopes two and three. The separate [all-two-row-inner theorem](../results/two-row-inner/README.md) establishes coefficient positivity at higher slopes and for every legal two-row-inner family. Formula and sign contributions remain separately credited. |
 | Gaps and bank parameters | Complete gap-three integer quadrant and homogeneous three-ray cone, including axes; two-bank g=1,h=0 positivity for every m≥2 and the full capped linear bound | General gap-three wings, other bank gaps and h>0. The proved formulas retain their exact walls and lattices. |
-| Transportation chambers | Seven positive integer-h endpoint polynomials, stabilization at h=6, and homogeneous-cone c1≥5279u/360 with positive c16,c17,c18 | Middle coefficients c2 through c15 at noninteger v/u; a negative-v extension requires additional cap terms. |
-| Refined normal cycles | Primitive quotient lattices, complete incidence balance and ambient c_(D_n−4) protection for n=6,…,12 | Broader ambient extensions are outside this note's distributed certificate scope. The separate new rank-six c4/c5 fields have a complete standalone verifier. These indices are ambient, not the top five actual coefficients of every degenerate hive. |
+| Transportation chambers | Seven positive integer-h endpoint polynomials, stabilization at h=6, and homogeneous-cone c1≥5279u/360 with positive c16,c17,c18 | Middle coefficients c2 through c15 at noninteger v/u remain open. The [all-size transportation c1 theorem](../results/transportation-developments/README.md#the-full-linear-coefficient-at-every-table-size) also covers the legal negative wing v≥−4u; the displayed homogeneous lower bound describes the older v≥0 subregion. |
+| Refined normal cycles | Primitive quotient lattices, complete incidence balance and ambient c_(D_n−4) protection for every n≥6 | The [repaired rank-floor argument](../results/structural-positivity/proofs/A006-ALL-RANK-AMBIENT.md) and [B13/B14 replay](../tooling/ambient_band/README.md) complete the all-n extension; the old 34 rosters retain their actual finite scope. The separate new rank-six c4/c5 fields have a complete standalone verifier. These indices are ambient, not the top five actual coefficients of every degenerate hive. |
 | Stable flow and interiors | Full integer affine hive/flow map for M≥s≥0, with its exact codegree and interior-generation law | The uncut map does not extend automatically to M<s≤2M; interior generation alone does not imply coefficient positivity. Thawinrak's M=s=1 specialization and the CRY literature are antecedents. |
 | Obstacles to generalization | Positive LR polynomials with right-half-plane roots, raw concavity failures, and negative graph/LR faces and auxiliary quotients | These objects do not supply a negative ordinary coefficient of an entire LR polynomial. |
 
@@ -31,8 +31,7 @@ retain their stated analytic premises and mathematical domains.
 ## Questions suggested by the examples
 
 The normal-correction approach requires complete primitive lattices and every
-affected incidence at each extension. The source collection summarized above
-covers its explicit n<=12 ambient theorem. The newer
+affected incidence at each extension. The source collection now includes the complete all-n≥6 ambient theorem, with the repaired compression and finite extension explicitly linked above. The newer
 [rank-six c4/c5 certificates](../results/rank-six-coefficients/README.md) provide
 a complete further coefficient advance and a practical independent verifier.
 The later whole-rank-six theorem pays c1,c2,c3 at every actual degree; these earlier fields retain their standalone scope.
@@ -82,3 +81,10 @@ recurrences supply arbitrary-index conclusions. Older bounded panels and
 unsigned normal components remain supporting work with explicit complements.
 This suggests a paper centered on complete original generators and compensation,
 while keeping whole rank seven and unrestricted KTT as the genuine open targets.
+
+
+## Current scope correction, 5 November 2026
+
+The detached [four-letter original](../results/four-letter/README.md) is paid for u≥s; positive complete height gains start at u≥2s. The [unequal overlap generator](../results/overlap-families/README.md) now has its complete two-single subcover, with all physical floors and degree branches. Connected collars and the exact three-factor transfer retain their separate guards. The dated 12 October account above records the earlier scope.
+
+The [negative-numerator witness](../results/numerator-counterexample/README.md), [classical-type counterexamples](../results/classical-stretching/README.md), [complete compensation examples](../results/compensation-examples/README.md), and [IC pairing reduction](../results/hive-identification/README.md) supply more focused present contributions than a single broad methods paper. Whole rank seven and unrestricted KTT remain the program's open targets.

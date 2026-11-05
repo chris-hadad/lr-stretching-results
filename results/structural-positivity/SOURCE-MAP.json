@@ -528,13 +528,35 @@
         "bytes": 11474,
         "sha256": "b5bd72785e2263acb908cb0d788e385a44c34877c48fa851df7d67c5114267a9"
       }
+    },
+    {
+      "path": "proofs/A006-ALL-RANK-AMBIENT.md",
+      "bytes": 10018,
+      "sha256": "82320661884babf45362bd10066c0f6b2681886670c0ec3ac66e0b42ca9a4a68",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source": "methods/astra006-pro029-2026-09-13/sources/pro029/UNIT12/PROOFS/002-ALL-RANK-CODIMENSION-FOUR.md"
+      },
+      "transformation": "Current complete proof integrates the accepted rank-floor repair; the original source and historical rank-limited proofs remain unchanged."
+    },
+    {
+      "path": "proofs/A006-RANK-FLOOR.md",
+      "bytes": 4792,
+      "sha256": "0fd1fd3c1c01d90eb0ed2883562d1ccbade5bfb4c39e778de381cd683b07b818",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source": "methods/astra006-pro029-2026-09-13/accepted/ROOT-NORMAL-FLOOR.md"
+      },
+      "transformation": "Current complete proof integrates the accepted rank-floor repair; the original source and historical rank-limited proofs remain unchanged."
     }
   ],
-  "proof_files": 44,
+  "proof_files": 46,
   "standalone_replay": {
     "path": "replay/SOURCE-MAP.json",
-    "bytes": 21359,
-    "sha256": "7f6a69859342c55c66dfbe1abf6c51215408e3fa0c6d0ef57135cc19ce32b915",
+    "bytes": 23038,
+    "sha256": "6516db937467a3b0918109d5cb2053812ebb62d8355ceff2a5b6528f153df85a",
     "scope": "Three selected modules with exact dependencies; historical count/algebra scope stated in replay/README.md.",
     "publication_refresh_history": [
       {

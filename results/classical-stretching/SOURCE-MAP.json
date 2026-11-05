@@ -1,0 +1,130 @@
+{
+  "schema": "curated-recent-mathematical-module/v1",
+  "files": [
+    {
+      "path": "PROOF.md",
+      "bytes": 4516,
+      "sha256": "381b561bd151ce9a2538458e933dc322302a63437b4d4ae4a789c2ef401b753c",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    },
+    {
+      "path": "README.md",
+      "bytes": 2778,
+      "sha256": "e8491b47ee1b8d130d7e73b797ac6e2adee7cae481d664a9bfc9f379c15102ad",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 763,
+      "sha256": "e1e4b727f49ee46c99dd32ec8a18aaad942dc1f09f7e4954e9db6ebe1d6964f5",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      },
+      "publication_review_metadata": [
+        {
+          "previous_public_sha256": "2e7221cde89b77db3da607b723c72b67001a160bf7ca459759f99a142fd82d3f",
+          "current_public_sha256": "e1e4b727f49ee46c99dd32ec8a18aaad942dc1f09f7e4954e9db6ebe1d6964f5",
+          "change": "Separate computational status from independently recorded review; no mathematical change."
+        }
+      ]
+    },
+    {
+      "path": "anc/README.log",
+      "bytes": 839,
+      "sha256": "ddfe344d6e53d05b7afd27c0af983589af28f2b9db2ade7d08855afc0f71ff26",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    },
+    {
+      "path": "anc/b3-model.log",
+      "bytes": 7852,
+      "sha256": "74b26b0d2365552f2754c3686488ad0d95e91886b293bdb190544c37654efe9c",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/pub-hstar-2026-11-05/science/b3-root-model-v3.iscc",
+        "source_sha256": "74b26b0d2365552f2754c3686488ad0d95e91886b293bdb190544c37654efe9c",
+        "transformation": "none"
+      }
+    },
+    {
+      "path": "anc/b3-symbolic.log",
+      "bytes": 307,
+      "sha256": "4fe789b942041904c32e5a1ba2feaa6f007a4d21c3b349bf4a46dcb9eee0e29c",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "results/raw/SLR-PUB-HSTAR-20261105-001/replays/witnesses/b3-barvinok-v3.stdout",
+        "source_sha256": "4fe789b942041904c32e5a1ba2feaa6f007a4d21c3b349bf4a46dcb9eee0e29c",
+        "transformation": "none"
+      }
+    },
+    {
+      "path": "anc/c3-model.log",
+      "bytes": 28056,
+      "sha256": "6d0b0c1adff08eb0006ebb0a67874f2fee0e1700ada181a06c71bc403cf53bfb",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/pub-hstar-2026-11-05/science/c3-root-model-v3.iscc",
+        "source_sha256": "6d0b0c1adff08eb0006ebb0a67874f2fee0e1700ada181a06c71bc403cf53bfb",
+        "transformation": "none"
+      }
+    },
+    {
+      "path": "anc/c3-symbolic.log",
+      "bytes": 353,
+      "sha256": "a2a815fee37243fced4df664fcfbea23eb829107f22d7c3666dadce0e05464f3",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "results/raw/SLR-PUB-HSTAR-20261105-001/replays/witnesses/c3-barvinok-v3.stdout",
+        "source_sha256": "a2a815fee37243fced4df664fcfbea23eb829107f22d7c3666dadce0e05464f3",
+        "transformation": "none"
+      }
+    },
+    {
+      "path": "anc/check_symbolic.py",
+      "bytes": 5465,
+      "sha256": "e15654133bc9fa469301de2e2441ffc7e2e8b2a9401a0a990f7659747623b813",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/pub-hstar-2026-11-05/tools/check_symbolic-v1.py",
+        "source_sha256": "e15654133bc9fa469301de2e2441ffc7e2e8b2a9401a0a990f7659747623b813",
+        "transformation": "none"
+      }
+    },
+    {
+      "path": "anc/witnesses.py",
+      "bytes": 14645,
+      "sha256": "9a9d4306d98aa987ca29e942b041ee3dd0f0fb9b7996a7b288934696301845b2",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/pub-hstar-2026-11-05/tools/witnesses-v3.py",
+        "source_sha256": "9a9d4306d98aa987ca29e942b041ee3dd0f0fb9b7996a7b288934696301845b2",
+        "transformation": "none"
+      }
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 1228,
+      "sha256": "f307320641f06e5adaf6f34851b2290a263cfe2a603e05870ad7052f0bc6e227",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    }
+  ],
+  "scope": "Complete module membership and byte hashes. Original source pins and transformations are distinct from mathematical validity.",
+  "prior_source_metadata": {}
+}

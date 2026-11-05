@@ -98,16 +98,21 @@
   },
   "documentation": {
     "DEPENDENCIES.md": {
-      "sha256": "91997c95cddfdacbdfe90ca76df8d9a6fa1765b3c4789a8a0edf5a658d36a785",
+      "sha256": "2324bd0d6d068e696b876c1bec1019c75b4f286ec49041d7e8a5e07fb978aa4a",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "1e2095cd2fa49b751a686b0f39add28a197f11bdc5dbed44a272ec38f3521a88",
           "current_included_sha256": "91997c95cddfdacbdfe90ca76df8d9a6fa1765b3c4789a8a0edf5a658d36a785"
+        },
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "91997c95cddfdacbdfe90ca76df8d9a6fa1765b3c4789a8a0edf5a658d36a785",
+          "current_included_sha256": "2324bd0d6d068e696b876c1bec1019c75b4f286ec49041d7e8a5e07fb978aa4a"
         }
       ]
     },
     "README.md": {
-      "sha256": "4a4d48fc8fb4af9dcf985d4de96e788821534a0cb720e6cfbefb150544bf601c",
+      "sha256": "a76d3230c7b9fe9133cd4dc3fa7aa73f8b2d6f86a515ae648a1525c9ee6682d0",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "77efb81c855251904c07bd85b66656c02de3a1e8f52dbfbaf7460d173ff2fdd2",
@@ -120,6 +125,11 @@
         {
           "previous_included_sha256": "c1e4104e350ce0196233d7e9c10baa387917b96a714f6abb79ec6065a254b68e",
           "current_included_sha256": "4a4d48fc8fb4af9dcf985d4de96e788821534a0cb720e6cfbefb150544bf601c"
+        },
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "4a4d48fc8fb4af9dcf985d4de96e788821534a0cb720e6cfbefb150544bf601c",
+          "current_included_sha256": "a76d3230c7b9fe9133cd4dc3fa7aa73f8b2d6f86a515ae648a1525c9ee6682d0"
         }
       ]
     }

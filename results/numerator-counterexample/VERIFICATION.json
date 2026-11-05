@@ -1,0 +1,12 @@
+{
+  "schema": "curated-module-verification/v1",
+  "status": "LOCAL_REPLAY_PASSED",
+  "scope": "Two raw-input models through stretch 12, exact degree-six and full-lattice certificate, historical narrow checker, hash and mathematical corruption refusals.",
+  "receipt": {
+    "repository": "stretched-lr-research",
+    "path": "results/raw/SLR-PUB-HSTAR-20261105-001/replays/note-bundle-checks-v1/SUMMARY.json",
+    "bytes": 2562,
+    "sha256": "66caf11b01a487a2ce97d9659e6abecb5b83b4b36250d97d8f882a5487f31089"
+  },
+  "independent_review": "Independent internal AI review is separate from these computational receipts; the publication preparation record binds the complete review scope. No external human or Lean verification is asserted."
+}

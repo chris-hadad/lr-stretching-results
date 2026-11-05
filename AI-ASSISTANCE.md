@@ -488,13 +488,15 @@ retained when negative components challenged proposed proof mechanisms.
 The exported programs are trusted separately authored root verifiers; returned
 provider programs were kept inert and are not included here.
 
-Native Claude formalization also made concrete progress. Closed-session audits
-through G4 distinguish kernel proofs, compiled native checks, stated soundness
-and conditional results with unproved coverage premises. A complete rank-at-most-four
-formal result is reported on the actual LR/hive statement. G4 adds audited
-support-checker soundness; its c5 pilot remains conditional on CoverC5, with a
-partial audit, and repaired coverage soundness remains STATED. Whole rank-six
-still reaches unproved correction/coefficient placeholders; the old c6 package
-was not silently repinned or completed. [The formal status page](results/rank-six-positivity/FORMALIZATION.md)
-explains exactly what this progress certifies. It adds no new mathematical
-rank-four coverage and implies no whole-rank-six kernel certification.
+Native Claude formalization also made concrete progress. The committed native
+record through 5 November 2026 reports the actual rank-at-most-four LR/hive
+theorem, `hbeta_c5` without a `CoverC5` premise, and the wired `hbeta_c6_lib` as
+KERNEL; the c₆ audit reports 949/949 replay. The remaining rank-six coefficient
+leaves `hbeta_c1` through `hbeta_c4` are STATED. LAB-314's 53 KERNEL sparse
+infrastructure theorems are not root-imported and establish no c₁–c₄ result.
+[The formal status page](results/rank-six-positivity/FORMALIZATION.md) gives the
+source pins and separates this current frontier from the historical G3/G4
+audits. These are attributed native reports, without a fresh native build or
+replay here. They add no new mathematical rank-four coverage and imply no
+whole-rank-six kernel certification; human review and approval for public
+action remain separate.

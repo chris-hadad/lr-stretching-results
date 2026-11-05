@@ -248,7 +248,7 @@ commands, with Python 3.11+ and fresh explicit output locations:
 | [One triangle](results/transportation-developments/README.md) | `python3 -B results/transportation-developments/code/verify_triangle.py --output /path/to/new-triangle-check` | Entire fixed sign certificates, full initial-slope arrays, symbolic finite polynomial identities and omission controls; analytic proof supplies arbitrary n |
 | [Interacting rank seven](results/overlap-families/README.md) | `python3 -B results/overlap-families/code/verify_interacting.py --full` | Complete finite wall/cone/support/derivative certificate; explicit separate replay |
 | [Root square](results/root-square/README.md) | `python3 -B results/root-square/code/reproduce.py --output /path/to/new-check.json` | Every stored selected endpoint/gain join, complete reserve/exception accounting and fresh low-index arithmetic; no full high-index regeneration timing claim |
-| [Four letters](results/four-letter/README.md) | Exact and symbolic commands in its guide | Every necessary finite F/W base and compensation, plus full free-variable majorants/telescopers/ratios; symbolic route needs SymPy |
+| [Four letters](results/four-letter/README.md) | Exact and symbolic commands in its guide | The older A82 route retains its SymPy dependency. The current all-height/collar route is standard library; only the central low-three extension uses installed SageMath. |
 
 `python3 -B verification/check_recent_sources.py --module MODULE` checks complete
 local file/hash/size membership for one new module. It authenticates bytes,
@@ -264,3 +264,18 @@ The complete [A55-A57 closure guide](results/research-progress/A55-A57-REPRODUCI
 [A60-A61 certificate guide](results/transportation-developments/certificates/a60-a61/README.md)
 and [A70 U12 cone/G guide](results/transportation-developments/code/a70-u12/README.md)
 provide the explicit portable routes and their actual source/arithmetic limits.
+
+
+## Current witness and corrected-scope packages
+
+| Package | Command from repository root | Exact scope |
+| --- | --- | --- |
+| Numerator witness | `python3 -B results/numerator-counterexample/reproduce.py` | Two raw-input models, degree-six/saturated-lattice certificate, all t=0…12 and historical certificate checker |
+| Classical stretching | `python3 -B results/classical-stretching/reproduce.py` | Independent character counts and exact all-n check of retained symbolic certificates; add `--full` with installed `ISCC` to regenerate them |
+| Complete auxiliary examples | `python3 -B results/compensation-examples/reproduce_auxiliary.py` | Original and congruence-lattice counts, all coefficients and wrong-coset/index controls |
+| Complete content transfer | `sage -python results/compensation-examples/code/reproduce_content_gain.py /path/to/new-output` | All three raw LR parents against complete interval counts, exact degree-six vectors and full gain |
+| Hive identification | `python3 -B results/hive-identification/reproduce.py` | All seven 84-row controls, full supplied Horn data, saturated charts and twelve corruption refusals; no universal IC proof |
+| Current family extensions | `python3 -B results/overlap-families/code/reproduce_current.py --output /path/to/new-output --sage /path/to/sage` | All 26 selected all-height/connected/unequal-generator/three-factor steps, including independent complete arrays and symbolic/negative controls |
+| Ambient-band finite extension | `python3 -B tooling/ambient_band/reproduce.py /path/to/new-output` | All 63 selected stages; accepted B12/C scalars are inputs, not a fresh Laurent run |
+
+Use fresh output directories. These are separate targeted routes, not additions to the five-module root `reproduce.py`. Current checks used Python 3.14.8, SageMath 10.9 and barvinok/iscc 0.41.8 where required; the standard-library commands need Python 3.11 or later. All-size conclusions rest on the stated complete proofs and their exact finite premises, not on successful samples alone.

@@ -16,8 +16,8 @@
     },
     {
       "path": "FORMALIZATION.md",
-      "bytes": 9206,
-      "sha256": "ca7ca478be6865ed34fe01938503f09c4a969fbc4a516f10fdd40e15f6bd344f",
+      "bytes": 10338,
+      "sha256": "b81c9de793c54f4e42a3263b2c2071e7f76e09388cb23ff085390b123626926b",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -29,6 +29,12 @@
           "previous_included_sha256": "351e2e773e0f5cdd8924a8fad6e2144fa886110b3604fd221ea77fc302347cde",
           "current_included_sha256": "ca7ca478be6865ed34fe01938503f09c4a969fbc4a516f10fdd40e15f6bd344f",
           "round": "R2"
+        },
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "ca7ca478be6865ed34fe01938503f09c4a969fbc4a516f10fdd40e15f6bd344f",
+          "current_included_sha256": "b81c9de793c54f4e42a3263b2c2071e7f76e09388cb23ff085390b123626926b",
+          "transformation": "Current publication scope, source, status or reproduction correction; original mathematical/source pins retained."
         }
       ]
     },

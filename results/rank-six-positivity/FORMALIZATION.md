@@ -2,8 +2,51 @@
 
 The whole rank-six theorem is **not currently formalized in Lean, Coq or HOL**.
 The proof package consists of a mathematical argument, exact finite certificates
-and independent checking implementations. This page identifies what a complete
-formalization would need to prove.
+and independent checking implementations. Native Lean work has discharged
+specific components, but the complete formal theorem remains unfinished.
+
+## Current native formal record, 5 November 2026
+
+The committed native record reports the following status. These are attributed
+native audit results: this public-record update did not build the native library,
+run an axiom census or replay its proofs. The complete native formal artifact is
+not exported by this public package.
+
+| Component | Native status | Exact limit |
+| --- | --- | --- |
+| Rank-at-most-four LR/hive theorem | **KERNEL** | The actual lower-rank statement, including polynomial agreement and uniqueness, dimension at most three, constant one and strict coefficients for nonempty hives, and the zero empty case; no new mathematical rank-four coverage |
+| c₅ coefficient layer, `hbeta_c5` | **KERNEL** | At its recorded coefficient-layer scope, without the former `CoverC5` premise |
+| c₆ coefficient layer, `hbeta_c6_lib : HBeta 6` | **KERNEL**, wired into the library | The native audit reports standard axioms and 949/949 stock replay; this is reported evidence, not a fresh replay here |
+| Remaining rank-six coefficient leaves, `hbeta_c1` through `hbeta_c4` | **STATED** | Their proof gaps prevent whole-rank-six kernel certification |
+| Sparse infrastructure in `Certificates/Sparse/{Tree,Readers,Sigma}.lean` | 53 theorems **KERNEL**, reported in LAB-314 | Not root-imported; these infrastructure theorems establish no c₁–c₄ result |
+
+The native labels distinguish **KERNEL** (the theorem builds with only
+`propext`, `Classical.choice` and `Quot.sound`), **NATIVE** (compiled evaluation
+with a named additional trust boundary), **STATED** (a compiled statement with
+a `sorry` proof) and **MODULO(P)** (a proof without `sorry`, complete given the
+named hypotheses P). A component's label applies to its actual statement and dependencies; it
+does not certify the whole theorem.
+
+The source cut is lab commit
+`1bc99d3e94226eb2fbcbeca711ed33041ca88b33`. Committed native citations are
+`formal/knowledge/FORMAL-LEDGER.md:16` (labels), `:87` (the c₅ transition),
+`:272` (`hbeta_c6_lib`, its reported replay and the remaining four leaves), and
+`sync/lab-outbox.md:2710–2718` (LAB-314, closed 5 November 2026). These are source
+record identifiers, not public build dependencies. The c₆ record identifies
+wired Lean commit `18bebe8`, merge `342f1a0` and label record `98c84f7`.
+No current global axiom census is asserted here.
+
+The mathematical theorem, native component audits and external human
+mathematical review remain separate claims. Expert review is still sought.
+New rank-six publication or outreach waits for complete Lean verification and
+separate approval for the public action. The existing rank-six paper, tag and
+assets retain their historical identities.
+
+## Scope of a complete formalization
+
+The following bridges must be accounted for in the complete formal theorem.
+This table describes the required scope, rather than listing every row as an
+unproved obligation in the current native library.
 
 | Obligation | What must be connected, without an assumed conclusion |
 | --- | --- |
@@ -22,115 +65,90 @@ nonnegativity of a weighted sum is useful as a lemma, but is not a formal proof
 of the rank-six theorem. Likewise, a checksum verifier proves file identity
 rather than the mathematical meaning or completeness of those files.
 
-The strongest immediate finite target is now the
-[103-identity closure certificate](GEOMETRY.md). It replaces an extreme-ray
-completeness premise with positive identities, feasible heights and nine RUP
-refutations. Their 6,488 additions and 45 complete formula transports are
-already checked by an independent Python program. A formal version must also
-prove the closure sandwich and formula interpretation, not merely accept a
-Boolean checker result.
+<a id="closed-native-formal-evidence-through-g3"></a>
 
-## Closed native formal evidence through G3
+## Historical native formal evidence through G3, October 2026
 
-A concrete finite pilot has now landed. The attempted core Lean LRAT kernel
-reduction was blocked by opaque platform operations and partial parsing.
+A concrete finite pilot landed in this period. The attempted core Lean LRAT
+kernel reduction was blocked by opaque platform operations and partial parsing.
 A separate structurally recursive 45-bit mask/trie checker was proved sound;
-closed-session audits report nine representative refutations, 6,488 additions,
-166 feasible heights / 7,470 slacks and 103 row identities. These certify their
+closed-session audits reported nine representative refutations, 6,488 additions,
+166 feasible heights / 7,470 slacks and 103 row identities. These certified their
 actual data and Boolean/algebraic predicates; the full hive interpretation and
-geometric bridge are separate obligations.
+geometric bridge were separate obligations. The public
+[103-identity closure certificate](GEOMETRY.md) retains its finite scope. Its
+recorded independent Python check covered 6,488 additions and 45 complete
+formula transports; formal interpretation is a separate claim.
 
-The evidence labels distinguish **KERNEL** proofs using the standard axioms,
-**NATIVE** compiled evaluation with its additional trust boundary, and **STATED**
-soundness obligations. The earlier pilot audit reports 56 KERNEL / 9 NATIVE
-components; the G3 audited run copies report 126 KERNEL / 14 STATED claims.
-The latter counts concern those run copies, not wholesale adoption into the
-maintained library. No current build was run for this public assessment.
+The earlier pilot audit reported 56 KERNEL / 9 NATIVE components; the G3 audited
+run copies reported 126 KERNEL / 14 STATED claims. Those counts concern those
+run copies, not wholesale adoption into the maintained library or a current
+census. No fresh build is claimed for this historical account.
 
-Later closed-session work reports actual LR/hive, polyhedral and local-weight
-components and a complete **rank-at-most-four kernel theorem** on the real LR
-statement: polynomial agreement and uniqueness, actual dimension at most three,
-constant one and strict coefficients for nonempty hives, and the zero empty
-case. This is formal assurance progress, not new mathematical rank-four coverage.
-The recorded rank-four audit reaches 32,424 constants with no own-sorry leaves
-and standard axioms only. These are attributed native audit results; this public
-package does not contain or freshly compile the full native formal library.
+Later closed-session work in this period reported actual LR/hive, polyhedral
+and local-weight components and a complete **rank-at-most-four kernel theorem**
+on the real LR statement: polynomial agreement and uniqueness, actual dimension
+at most three, constant one and strict coefficients for nonempty hives, and the
+zero empty case. The recorded rank-four audit reached 32,424 constants with no
+own-sorry leaves and standard axioms only. These are attributed native audit
+results, with the same lower-rank scope as above.
 
-Whole rank six remains incomplete. Its assembly still reaches
+At G3, whole rank six remained incomplete and its assembly still reached
 `correction_identity` and `hbeta_c1` through `hbeta_c9` placeholders. The G3
 `hbeta_c6_pkg` record was STATED with four named soundness premises:
 `checkSup_sound`, `thetaField_isKernelField`, `thetaOKQ_sound` and
-`betaThetaQ_sound`. The later support-checker proof below is progress on one
-part of that route; G4 did not repin or adopt the old c6 package or compose a
-whole-rank-six proof. Residue or unimodularity lemmas alone do not supply the
-remaining field, soundness and coverage bridges.
+`betaThetaQ_sound`. G4 progressed on support soundness but did not repin or
+adopt that old c₆ package or compose a whole-rank-six proof. This is the
+historical G3/G4 frontier, superseded by the current status above. Residue or
+unimodularity lemmas alone do not supply field, soundness and coverage bridges.
 
-## Closed G4: support soundness and conditional coverage
+<a id="closed-g4-support-soundness-and-conditional-coverage"></a>
+
+## Historical G4, 12 October 2026: support soundness and conditional coverage
 
 The native formalization program closed G4 on 12 October 2026. Its audited
-library records `checkSup_sound_gen` as **KERNEL**, together with the original
+library recorded `checkSup_sound_gen` as **KERNEL**, together with the original
 `checkSup_sound` and `checkSup_sound_nine` statements. The generalized statement
 has the fixed 42-by-10 representation and explicit normal, row independence,
 index, source-list and lower-state hypotheses. The original bounded instance
 retains Q<=9 and unimodularity. This is checker soundness under its stated
-hypotheses, not arbitrary-input or all-rank positivity. The library census
-reports fourteen own-sorry leaves remaining, including the ten assembly leaves.
+hypotheses, not arbitrary-input or all-rank positivity. The census at that date
+reported fourteen own-sorry leaves, including the then ten assembly leaves;
+that historical count is not the current formal frontier.
 
-The c5 arithmetic pilot was built and its measured arithmetic cost reproduced,
-but `hbeta_c5_of_cov : CoverC5 -> Assembly.HBeta5` remains
-**MODULO(CoverC5)**. Here MODULO(P) means a formal conditional result whose named
-mathematical premise P remains unproved. The audit was explicitly partial:
-complete roster coverage, roster/beta seams and whole-import memory checks
-were not completed. This is neither unconditional c5 formalization nor full
-independent certification of the entire pilot.
+The c₅ arithmetic pilot was built and its measured arithmetic cost reproduced,
+but G4 recorded `hbeta_c5_of_cov : CoverC5 -> Assembly.HBeta5` as
+**MODULO(CoverC5)**. The audit was explicitly partial: complete roster coverage,
+roster/beta seams and whole-import memory checks were not completed. That G4
+pilot was neither unconditional c₅ formalization nor full independent
+certification of the entire pilot. The current `hbeta_c5` status above is later
+evidence and no longer carries that premise.
 
 A separate coverage checker's original general soundness statements were
-kernel-refuted and narrowed. The repairs require bounded key blocks, valid
-45-bit masks and a matching image invariant; their soundness is still
-**STATED (OPEN)**. Key/root invariant and composition bridges remain obligations.
-Kernel evaluation of proxy chunks does not prove the checker meaning or full
-roster coverage. Those refuted prototype statements are separate from the
-published mathematical LR proof; no defect in that published proof follows.
+kernel-refuted and narrowed. The G4 repairs required bounded key blocks, valid
+45-bit masks and a matching image invariant; their soundness remained
+**STATED (OPEN)** at that close. Key/root invariant and composition bridges were
+then obligations. Kernel evaluation of proxy chunks did not prove checker
+meaning or full roster coverage. Those refuted prototype statements are
+separate from the published mathematical LR proof; no defect in that published
+proof follows.
 
-Recorded chunk timings and partial-pilot measurements are distinct from a
-whole-layer forecast; the key join and top walk remain unmeasured in Lean.
-No completion time or whole-layer resource bound is established here.
+G4's recorded chunk timings and partial-pilot measurements were distinct from
+a whole-layer forecast; the key join and top walk were unmeasured in Lean in
+that report. They established no completion time or whole-layer resource bound.
 
-This status uses frozen lab commit
+This historical G4 account uses frozen lab commit
 `913e044b684b6926dc61188f78f92ffb3da76f98` and Lean commit
-`c3c5ce923a366d682d704101a2d6577e3ef86021`. The source map records the exact native
-statement/audit/source hashes. The whole rank-six assembly and rank-four assembly
-are byte-unchanged from G3; the rank-four kernel result above is unchanged.
-These are attributed native source reports. This public package neither
-exports the complete native formal artifact nor freshly compiles or adopts it.
-The [dated research record](../research-progress/README.md#qualified-native-research-and-formal-progress)
+`c3c5ce923a366d682d704101a2d6577e3ef86021`. Its source map records the exact native
+statement/audit/source hashes. At G4, the whole rank-six and rank-four assemblies
+were byte-unchanged from G3; the rank-four kernel result was unchanged.
+These are attributed native source reports, rather than a fresh compilation or
+adoption of the complete native library. The
+[dated research record](../research-progress/README.md#qualified-native-research-and-formal-progress)
 keeps native mathematical leads and their unproved hypotheses separate.
 
-The original 45-row cone is another useful target: formalize exact
-double description, the tight-face adjacency test and rational arithmetic,
-then certify the 166-ray output. The included Python reconstruction takes
-about three seconds and agrees exactly with independent Sage/PPL. The q1–q3
-scalar calculation is also bounded once its projection recurrence is connected
-to the analytic definition.
-
-In parallel, formalize the support and balanced finite-sum lemmas with explicit
-hypotheses and develop the saturated-lattice and geometric bridge. Every
-remaining assumption must stay visible. A verified rational-inequality checker
-would establish its finite predicate; it would still need the proof that its
-parsed scalars are the required BV constants. Kernel checking must not be
-described as covering unformalized analytic premises, unverified input parsing
-or a trusted external computation.
-
-The current project has no completed whole-rank-six formalization. The landed lower-rank and local components above reduce specific obligations, but a full estimate still requires the remaining bridge and soundness work. The present release makes the exact proof inspectable without promising a short completion timeline.
-
-There is useful existing infrastructure: [mathlib's convex-cone library](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Convex/Cone/Basic.html)
-provides cone hulls, linear images and preimages, and the relevant cone
-properties. Its terminology must be translated carefully: `Pointed` concerns
-containing zero, while `Salient` captures the absence of opposite nonzero
-directions. The manuscript's pointed cones use the latter geometric property.
-This library evidence supports reuse of basic convex geometry; it does not
-establish that the full Ehrhart, LR or BV bridge is already formalized.
-
-The manuscript and verification guide state the present computer-assisted
-assurance claim. No formal checker or proof-assistant dependency has been
-silently treated as completed by this assessment.
+The remaining coefficient proofs must close against their target definitions
+and compose into the actual rank-six statement. No completion timeline follows
+from the landed components or the historical pilot measurements. The manuscript
+and verification guide retain the computer-assisted assurance claim for the
+mathematical proof; they do not silently treat a formal dependency as complete.

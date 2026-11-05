@@ -1,0 +1,12 @@
+{
+  "schema": "curated-module-verification/v1",
+  "status": "LOCAL_REPLAY_PASSED",
+  "scope": "Seven complete controls, full original rows/lattice/pairings, twelve malformed/corrupt-input refusals. Historical Horn-roster completeness remains an input.",
+  "receipt": {
+    "repository": "stretched-lr-research",
+    "path": "results/raw/SLR-PUB-HSTAR-20261105-001/replays/root-modules-fresh-v1/RESULT.json",
+    "bytes": 448,
+    "sha256": "9cd957dc99e4f3a3649102d353194142ce15d0a9d711a6f5d76b3b491eb7c638"
+  },
+  "independent_review": "Independent internal AI review is separate from these computational receipts; the publication preparation record binds the complete review scope. No external human or Lean verification is asserted."
+}

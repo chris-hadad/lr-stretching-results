@@ -1,0 +1,75 @@
+{
+  "schema": "curated-recent-mathematical-module/v1",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6539,
+      "sha256": "d45021cec4f0c788c7aec2167c795410f91788fe6ada9be5ff42b590dacca367",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 743,
+      "sha256": "bc0f2474013f724239d9e505556e92650ac604b50bcf513792e70d3b0c86910d",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      },
+      "publication_review_metadata": [
+        {
+          "previous_public_sha256": "8bd4c1d277a74d4c82f0d539d8bea52ce40cd40aba7cbebd4b1cbb62e8e3a055",
+          "current_public_sha256": "bc0f2474013f724239d9e505556e92650ac604b50bcf513792e70d3b0c86910d",
+          "change": "Separate computational status from independently recorded review; no mathematical change."
+        }
+      ]
+    },
+    {
+      "path": "code/reproduce_content_gain.py",
+      "bytes": 4345,
+      "sha256": "8f57ba9e64c4c13f07ae4dc8acaf59b4d1735174bed6c3c563460edde6994e18",
+      "origin": {
+        "path": "results/compensation-examples/code/reproduce_content_gain.py",
+        "source_path": "methods/astra089-2026-10-16/root-original-control/verify_content_gain_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "09607c459c4f308585aa631c74c0a36fc048f1e844b18bd51b5ec3bf1c13f58c",
+        "included_sha256": "8f57ba9e64c4c13f07ae4dc8acaf59b4d1735174bed6c3c563460edde6994e18",
+        "transformation": "Add an early rejection of Python -O/-OO/PYTHONOPTIMIZE; all mathematical functions and source logic unchanged."
+      }
+    },
+    {
+      "path": "data/content-gain.json",
+      "bytes": 3367,
+      "sha256": "44b9eb127f55f4123230703914841672f549fe11e9bd16fbfcaee6ec9f1f8e6b",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    },
+    {
+      "path": "reproduce_auxiliary.py",
+      "bytes": 2024,
+      "sha256": "c2958337c4183c6bbe12659df976b51638153ef9ff947e3a143277bd973e2ae6",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
+        "transformation": "Original public exposition, portable driver or verification metadata."
+      }
+    }
+  ],
+  "scope": "Complete module membership and byte hashes. Original source pins and transformations are distinct from mathematical validity.",
+  "prior_source_metadata": {
+    "data_transformation": "content-gain.json retains complete mathematics and historical grade qualification, omitting operational costs/paths; auxiliary counter and exposition independently written from accepted all-parameter proofs.",
+    "mathematical_sources": [
+      "methods/astra089-2026-10-16/ACCEPTANCE.md",
+      "methods/astra089-2026-10-16/root-original-control/verify_content_gain_v1.py",
+      "methods/astra092-2026-10-17/science/COHERENT-AUXILIARY-FAMILY-v1.md",
+      "methods/astra092-2026-10-17/geometric-independent/INDEPENDENT-PROOF-v1.md"
+    ]
+  }
+}

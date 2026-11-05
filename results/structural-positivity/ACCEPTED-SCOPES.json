@@ -599,8 +599,20 @@
       "accepted_scope": "Exactly 132 negative connected rank-five local configurations and all 192 original-rhombus choices in the fixed cap-two horizon argument; no ordinary-negative LR coefficient and no unrestricted nonliftability claim.",
       "campaign_accepted": true,
       "next_destination": "Accepted campaign knowledge; retain the exact domain and do not infer a broader endpoint."
+    },
+    {
+      "id": "A006-ALL-N-AMBIENT-REPAIR",
+      "literal_claim": "For every n >= 6, c_(D_n-4) >= (102306547/304687500000) times the complete saturated-lattice volume sum of actual (D_n-4)-faces.",
+      "literal_scope": "Whole nonempty/empty/actual-degree cases; ambient index only. Quantitative rank-floor-preserving compression and complete accepted finite premises, not an inference from 34 finite rosters.",
+      "disposition": "ACCEPTED_THEOREM_WITH_EXACT_FINITE_PREMISES",
+      "campaign_accepted": true,
+      "public_proof": "proofs/A006-ALL-RANK-AMBIENT.md",
+      "quantitative_repair": "proofs/A006-RANK-FLOOR.md",
+      "finite_replay": "../../tooling/ambient_band/README.md",
+      "source": "A006 accepted/ACCEPTANCE.md and ROOT-NORMAL-FLOOR.md; source identities in the new gate map",
+      "limit": "No Laurent regeneration or computation at every n; no top-five-actual-degree or unrestricted KTT theorem."
     }
   ],
   "scope_rule": "Only these exact accepted mathematical scopes are promoted. Copying a source proof does not accept its other historical pilot, runtime, administrative or unperformed-check assertions. The full 139-claim ledger remains in the private campaign archive.",
-  "scope_count": 60
+  "scope_count": 61
 }

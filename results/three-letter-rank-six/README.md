@@ -114,4 +114,7 @@ fields and verification. Later [two-row-inner](../two-row-inner/README.md),
 results cover selected entire families at higher ranks. The new
 [four-letter family](../four-letter/README.md) has actual degree 3m+3 at rank
 m+4 and retains all three ballot-prefix families. It does not settle arbitrary
-three-/four-letter originals, lower four-letter heights or whole rank seven.
+three-/four-letter originals, complete height gains below u=2s in the literal detached four-letter family or whole rank seven.
+
+
+The [detached four-letter original](../four-letter/README.md) now covers u≥s, while its positive height-gain theorem starts at u≥2s. This is a particular complete family, not an arbitrary-four-letter theorem. Earlier lower-height open statements are read with that original/gain distinction.

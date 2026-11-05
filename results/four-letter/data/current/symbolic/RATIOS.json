@@ -1,0 +1,5246 @@
+{
+  "P_ratio": {
+    "cleared_full_difference": {
+      "degrees": [
+        4,
+        0,
+        3
+      ],
+      "terms": [
+        {
+          "coefficient": "66",
+          "powers": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "coefficient": "108",
+          "powers": [
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "coefficient": "42",
+          "powers": [
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "coefficient": "216",
+          "powers": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "coefficient": "261",
+          "powers": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "coefficient": "69",
+          "powers": [
+            1,
+            0,
+            3
+          ]
+        },
+        {
+          "coefficient": "261",
+          "powers": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "coefficient": "207",
+          "powers": [
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "coefficient": "27",
+          "powers": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "coefficient": "138",
+          "powers": [
+            3,
+            0,
+            1
+          ]
+        },
+        {
+          "coefficient": "54",
+          "powers": [
+            3,
+            0,
+            2
+          ]
+        },
+        {
+          "coefficient": "27",
+          "powers": [
+            4,
+            0,
+            1
+          ]
+        }
+      ],
+      "variables": [
+        "x_or_m",
+        "y_or_q",
+        "S_or_v"
+      ],
+      "zero": false
+    },
+    "cross_differences": [
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "terms": [],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": true
+      },
+      {
+        "degrees": [
+          0,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "1",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      {
+        "degrees": [
+          0,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "1",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    ],
+    "full_coefficients": [
+      {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 0,
+        "label": "P full ratio difference degree 0",
+        "polynomial": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        },
+        "status": "PASS"
+      },
+      {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 5,
+        "label": "P full ratio difference degree 1",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "8976",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "8424",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "2961",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "462",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "27",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 4,
+        "label": "P full ratio difference degree 2",
+        "polynomial": {
+          "degrees": [
+            3,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "4212",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "2961",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "693",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "54",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 3,
+        "label": "P full ratio difference degree 3",
+        "polynomial": {
+          "degrees": [
+            2,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "492",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "231",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "27",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    ],
+    "positive_denominator": {
+      "all_coefficients_nonnegative": true,
+      "coefficient_count": 7,
+      "label": "P ratio denominator",
+      "polynomial": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "393120",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "537504",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "305826",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "92685",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "15780",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1431",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "54",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "status": "PASS"
+    },
+    "slopes": [
+      {
+        "denominator": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "1",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "1",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "numerator": 1
+      },
+      {
+        "denominator": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "3",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "2",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "numerator": 2
+      },
+      {
+        "denominator": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "2",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "1",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "numerator": 1
+      }
+    ]
+  },
+  "all_ten_negative_prefactors": [
+    {
+      "coefficient_sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 1,
+        "label": "Eq29 whole subtracted prefactor P",
+        "polynomial": {
+          "degrees": [
+            0,
+            0,
+            1
+          ],
+          "terms": [
+            {
+              "coefficient": "8/3",
+              "powers": [
+                0,
+                0,
+                1
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "ratio": "P"
+    },
+    {
+      "coefficient_sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 4,
+        "label": "Eq29 whole subtracted prefactor 2,3",
+        "polynomial": {
+          "degrees": [
+            0,
+            0,
+            4
+          ],
+          "terms": [
+            {
+              "coefficient": "2",
+              "powers": [
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "coefficient": "4",
+              "powers": [
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "coefficient": "5/2",
+              "powers": [
+                0,
+                0,
+                3
+              ]
+            },
+            {
+              "coefficient": "1/2",
+              "powers": [
+                0,
+                0,
+                4
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "ratio": "2,3"
+    },
+    {
+      "coefficient_sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 6,
+        "label": "Eq29 whole subtracted prefactor 1,6",
+        "polynomial": {
+          "degrees": [
+            0,
+            0,
+            6
+          ],
+          "terms": [
+            {
+              "coefficient": "409/1458",
+              "powers": [
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "coefficient": "603/1540",
+              "powers": [
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "coefficient": "37207/110880",
+              "powers": [
+                0,
+                0,
+                3
+              ]
+            },
+            {
+              "coefficient": "22387/110880",
+              "powers": [
+                0,
+                0,
+                4
+              ]
+            },
+            {
+              "coefficient": "2599/36960",
+              "powers": [
+                0,
+                0,
+                5
+              ]
+            },
+            {
+              "coefficient": "367/36960",
+              "powers": [
+                0,
+                0,
+                6
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "ratio": "1,6"
+    },
+    {
+      "coefficient_sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq29 whole subtracted prefactor 2,1",
+        "polynomial": {
+          "degrees": [
+            0,
+            0,
+            2
+          ],
+          "terms": [
+            {
+              "coefficient": "4/33",
+              "powers": [
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "coefficient": "3/22",
+              "powers": [
+                0,
+                0,
+                2
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "ratio": "2,1"
+    },
+    {
+      "coefficient_sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 4,
+        "label": "Eq29 whole subtracted prefactor 1,4",
+        "polynomial": {
+          "degrees": [
+            0,
+            0,
+            4
+          ],
+          "terms": [
+            {
+              "coefficient": "1/12",
+              "powers": [
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "coefficient": "17/72",
+              "powers": [
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "coefficient": "11/72",
+              "powers": [
+                0,
+                0,
+                3
+              ]
+            },
+            {
+              "coefficient": "1/36",
+              "powers": [
+                0,
+                0,
+                4
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "ratio": "1,4"
+    },
+    {
+      "coefficient_sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq29 whole subtracted prefactor 1,2",
+        "polynomial": {
+          "degrees": [
+            0,
+            0,
+            2
+          ],
+          "terms": [
+            {
+              "coefficient": "1/110",
+              "powers": [
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "coefficient": "1/55",
+              "powers": [
+                0,
+                0,
+                2
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "ratio": "1,2"
+    },
+    {
+      "coefficient_sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 1,
+        "label": "Eq29 whole subtracted prefactor 2,2",
+        "polynomial": {
+          "degrees": [
+            0,
+            0,
+            1
+          ],
+          "terms": [
+            {
+              "coefficient": "4/33",
+              "powers": [
+                0,
+                0,
+                1
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "ratio": "2,2"
+    },
+    {
+      "coefficient_sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 5,
+        "label": "Eq29 whole subtracted prefactor 1,4",
+        "polynomial": {
+          "degrees": [
+            0,
+            0,
+            5
+          ],
+          "terms": [
+            {
+              "coefficient": "7/330",
+              "powers": [
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "coefficient": "1/11",
+              "powers": [
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "coefficient": "4/99",
+              "powers": [
+                0,
+                0,
+                3
+              ]
+            },
+            {
+              "coefficient": "2/99",
+              "powers": [
+                0,
+                0,
+                4
+              ]
+            },
+            {
+              "coefficient": "1/396",
+              "powers": [
+                0,
+                0,
+                5
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "ratio": "1,4"
+    },
+    {
+      "coefficient_sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 5,
+        "label": "Eq29 whole subtracted prefactor 2,4",
+        "polynomial": {
+          "degrees": [
+            0,
+            0,
+            5
+          ],
+          "terms": [
+            {
+              "coefficient": "7/30",
+              "powers": [
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "coefficient": "1",
+              "powers": [
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "coefficient": "4/9",
+              "powers": [
+                0,
+                0,
+                3
+              ]
+            },
+            {
+              "coefficient": "2/9",
+              "powers": [
+                0,
+                0,
+                4
+              ]
+            },
+            {
+              "coefficient": "1/36",
+              "powers": [
+                0,
+                0,
+                5
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "ratio": "2,4"
+    },
+    {
+      "coefficient_sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 3,
+        "label": "Eq29 whole subtracted prefactor 1,6",
+        "polynomial": {
+          "degrees": [
+            0,
+            0,
+            3
+          ],
+          "terms": [
+            {
+              "coefficient": "3/4",
+              "powers": [
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "coefficient": "1361/2240",
+              "powers": [
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "coefficient": "427/1440",
+              "powers": [
+                0,
+                0,
+                3
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "ratio": "1,6"
+    }
+  ],
+  "conditional_induction": "All eight base ratio types are dominated in every ordinary S degree. For the complete Eq29 decomposition, Eq31 follows by exact distributivity. Strict induction remains conditional on an independently verified complete G19 base; this lane does not read or compute that base.",
+  "eq30_affine_identities": 21,
+  "finite_index_sampling": false,
+  "main_prefactor_identity": {
+    "label": "Eq29 main prefactor including E0 reserve",
+    "status": "PASS",
+    "zero_residual": {
+      "degrees": [
+        -1,
+        -1,
+        -1
+      ],
+      "terms": [],
+      "variables": [
+        "x_or_m",
+        "y_or_q",
+        "S_or_v"
+      ],
+      "zero": true
+    }
+  },
+  "slope_rows": [
+    {
+      "c": 2,
+      "i": 0,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 1,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "9",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "i": 1,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 1,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "10",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "i": 2,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 1,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "11",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "i": 0,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 2,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "6",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "i": 1,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 2,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "7",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "i": 2,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 2,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "8",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "i": 0,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 3,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "3",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "i": 1,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 3,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "4",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "i": 2,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 3,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "5",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "i": 0,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 4,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 1,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "i": 1,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 4,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "1",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "i": 2,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 4,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "2",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "i": 0,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 2,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "18",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "i": 1,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 2,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "20",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "i": 2,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 2,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "22",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "i": 0,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 4,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "12",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "i": 1,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 4,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "14",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "i": 2,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 4,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "16",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "i": 0,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 6,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "6",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "i": 1,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 6,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "8",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "i": 2,
+      "identity": {
+        "label": "Eq30 slope identity",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "j": 6,
+      "sign": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 2,
+        "label": "Eq30 affine difference m=x+3",
+        "polynomial": {
+          "degrees": [
+            1,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "10",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    }
+  ],
+  "status": "PASS",
+  "whole_a_ratios": [
+    {
+      "c": 2,
+      "cleared_whole_difference": {
+        "degrees": [
+          5,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "264",
+            "powers": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "432",
+            "powers": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "168",
+            "powers": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "2370",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "3132",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "978",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "6129",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "6102",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "1323",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "6939",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "4617",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "513",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "3645",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1215",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "729",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "full_degree_coefficients": [
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 0,
+          "label": "whole ratio difference degree 0",
+          "polynomial": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "terms": [],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": true
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 6,
+          "label": "whole ratio difference degree 1",
+          "polynomial": {
+            "degrees": [
+              5,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "722280",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "915402",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "462240",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "116289",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "14580",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "729",
+                "powers": [
+                  5,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 5,
+          "label": "whole ratio difference degree 2",
+          "polynomial": {
+            "degrees": [
+              4,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "287820",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "295623",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "113265",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "19197",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "1215",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 4,
+          "label": "whole ratio difference degree 3",
+          "polynomial": {
+            "degrees": [
+              3,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "28860",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "22767",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "5940",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "513",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        }
+      ],
+      "j": 1,
+      "positive_denominator": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 7,
+        "label": "ratio positive denominator",
+        "polynomial": {
+          "degrees": [
+            6,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "3747744",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "5428800",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3272706",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "1050975",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "189621",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "18225",
+              "powers": [
+                5,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "729",
+              "powers": [
+                6,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "cleared_whole_difference": {
+        "degrees": [
+          5,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "-474",
+            "powers": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-792",
+            "powers": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-318",
+            "powers": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-1473",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-1494",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-237",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-540",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "837",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "594",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "2160",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "2754",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "513",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "2430",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1215",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "729",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "full_degree_coefficients": [
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 0,
+          "label": "whole ratio difference degree 0",
+          "polynomial": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "terms": [],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": true
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 6,
+          "label": "whole ratio difference degree 1",
+          "polynomial": {
+            "degrees": [
+              5,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "422544",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "611292",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "346950",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "96930",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "13365",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "729",
+                "powers": [
+                  5,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 5,
+          "label": "whole ratio difference degree 2",
+          "polynomial": {
+            "degrees": [
+              4,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "175032",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "209106",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "91233",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "17334",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "1215",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 4,
+          "label": "whole ratio difference degree 3",
+          "polynomial": {
+            "degrees": [
+              3,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "18168",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "17178",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "5211",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "513",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        }
+      ],
+      "j": 2,
+      "positive_denominator": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 7,
+        "label": "ratio positive denominator",
+        "polynomial": {
+          "degrees": [
+            6,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "2882880",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "4375584",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "2760516",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "926640",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "174555",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "17496",
+              "powers": [
+                5,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "729",
+              "powers": [
+                6,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "cleared_whole_difference": {
+        "degrees": [
+          5,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "-240",
+            "powers": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-720",
+            "powers": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-480",
+            "powers": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-1878",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-3204",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-966",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-3645",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-2970",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-135",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-1485",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "891",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "513",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "1215",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1215",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "729",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "full_degree_coefficients": [
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 0,
+          "label": "whole ratio difference degree 0",
+          "polynomial": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "terms": [],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": true
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 6,
+          "label": "whole ratio difference degree 1",
+          "polynomial": {
+            "degrees": [
+              5,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "196788",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "362622",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "245430",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "78705",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "12150",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "729",
+                "powers": [
+                  5,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 5,
+          "label": "whole ratio difference degree 2",
+          "polynomial": {
+            "degrees": [
+              4,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "85410",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "134253",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "70659",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "15471",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "1215",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 4,
+          "label": "whole ratio difference degree 3",
+          "polynomial": {
+            "degrees": [
+              3,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "9258",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "12075",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "4482",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "513",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        }
+      ],
+      "j": 3,
+      "positive_denominator": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 7,
+        "label": "ratio positive denominator",
+        "polynomial": {
+          "degrees": [
+            6,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "2162160",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3461868",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "2298816",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "810405",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "159975",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "16767",
+              "powers": [
+                5,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "729",
+              "powers": [
+                6,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 2,
+      "cleared_whole_difference": {
+        "degrees": [
+          5,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "120",
+            "powers": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-480",
+            "powers": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-141",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-2484",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-1209",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-3672",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-5319",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-864",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-3996",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-972",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "513",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "1215",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "729",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "full_degree_coefficients": [
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 0,
+          "label": "whole ratio difference degree 0",
+          "polynomial": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "terms": [],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": true
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 6,
+          "label": "whole ratio difference degree 1",
+          "polynomial": {
+            "degrees": [
+              5,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "35904",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "165180",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "157194",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "61614",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "10935",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "729",
+                "powers": [
+                  5,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 5,
+          "label": "whole ratio difference degree 2",
+          "polynomial": {
+            "degrees": [
+              4,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "16848",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "70578",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "51543",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "13608",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "1215",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 4,
+          "label": "whole ratio difference degree 3",
+          "polynomial": {
+            "degrees": [
+              3,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "1968",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "7458",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "3753",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "513",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        }
+      ],
+      "j": 4,
+      "positive_denominator": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 7,
+        "label": "ratio positive denominator",
+        "polynomial": {
+          "degrees": [
+            6,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "1572480",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "2678544",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "1885500",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "702108",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "145881",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "16038",
+              "powers": [
+                5,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "729",
+              "powers": [
+                6,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "cleared_whole_difference": {
+        "degrees": [
+          5,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "186",
+            "powers": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "288",
+            "powers": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "102",
+            "powers": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "2238",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "2664",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "750",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "7344",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "6588",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "1350",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "10152",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "6156",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "702",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "6318",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1944",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "1458",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "full_degree_coefficients": [
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 0,
+          "label": "whole ratio difference degree 0",
+          "polynomial": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "terms": [],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": true
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 6,
+          "label": "whole ratio difference degree 1",
+          "polynomial": {
+            "degrees": [
+              5,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "1213152",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "1593240",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "833544",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "217188",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "28188",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "1458",
+                "powers": [
+                  5,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 5,
+          "label": "whole ratio difference degree 2",
+          "polynomial": {
+            "degrees": [
+              4,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "391248",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "418356",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "166968",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "29484",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "1944",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 4,
+          "label": "whole ratio difference degree 3",
+          "polynomial": {
+            "degrees": [
+              3,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "33456",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "27804",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "7668",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "702",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        }
+      ],
+      "j": 2,
+      "positive_denominator": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 7,
+        "label": "ratio positive denominator",
+        "polynomial": {
+          "degrees": [
+            6,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "2882880",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "4375584",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "2760516",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "926640",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "174555",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "17496",
+              "powers": [
+                5,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "729",
+              "powers": [
+                6,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "cleared_whole_difference": {
+        "degrees": [
+          5,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "60",
+            "powers": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-60",
+            "powers": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-282",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-864",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-222",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-2160",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-1512",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-108",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-216",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1944",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "702",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "2916",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1944",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "1458",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "full_degree_coefficients": [
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 0,
+          "label": "whole ratio difference degree 0",
+          "polynomial": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "terms": [],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": true
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 6,
+          "label": "whole ratio difference degree 1",
+          "polynomial": {
+            "degrees": [
+              5,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "564432",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "886344",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "547020",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "165996",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "24786",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "1458",
+                "powers": [
+                  5,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 5,
+          "label": "whole ratio difference degree 2",
+          "polynomial": {
+            "degrees": [
+              4,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "193752",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "252504",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "120960",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "25272",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "1944",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 4,
+          "label": "whole ratio difference degree 3",
+          "polynomial": {
+            "degrees": [
+              3,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "17256",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "18084",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "6210",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "702",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        }
+      ],
+      "j": 4,
+      "positive_denominator": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 7,
+        "label": "ratio positive denominator",
+        "polynomial": {
+          "degrees": [
+            6,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "1572480",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "2678544",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "1885500",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "702108",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "145881",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "16038",
+              "powers": [
+                5,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "729",
+              "powers": [
+                6,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "c": 1,
+      "cleared_whole_difference": {
+        "degrees": [
+          5,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "-1506",
+            "powers": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-288",
+            "powers": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-222",
+            "powers": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "3966",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "3384",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "750",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "1296",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-3780",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-1566",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-5400",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-2268",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "702",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-486",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1944",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "1458",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "full_degree_coefficients": [
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 0,
+          "label": "whole ratio difference degree 0",
+          "polynomial": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "terms": [],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": true
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 6,
+          "label": "whole ratio difference degree 1",
+          "polynomial": {
+            "degrees": [
+              5,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "191184",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "403944",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "320112",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "119988",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "21384",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "1458",
+                "powers": [
+                  5,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 5,
+          "label": "whole ratio difference degree 2",
+          "polynomial": {
+            "degrees": [
+              4,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "72072",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "129420",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "80784",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "21060",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "1944",
+                "powers": [
+                  4,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        },
+        {
+          "all_coefficients_nonnegative": true,
+          "coefficient_count": 4,
+          "label": "whole ratio difference degree 3",
+          "polynomial": {
+            "degrees": [
+              3,
+              0,
+              0
+            ],
+            "terms": [
+              {
+                "coefficient": "6888",
+                "powers": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "10308",
+                "powers": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "4752",
+                "powers": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "coefficient": "702",
+                "powers": [
+                  3,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "variables": [
+              "x_or_m",
+              "y_or_q",
+              "S_or_v"
+            ],
+            "zero": false
+          },
+          "status": "PASS"
+        }
+      ],
+      "j": 6,
+      "positive_denominator": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 7,
+        "label": "ratio positive denominator",
+        "polynomial": {
+          "degrees": [
+            6,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "733824",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "1466640",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "1195596",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "508680",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "119151",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "14580",
+              "powers": [
+                5,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "729",
+              "powers": [
+                6,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    }
+  ]
+}

@@ -40,8 +40,8 @@
     },
     {
       "path": "DEPENDENCIES.md",
-      "bytes": 2007,
-      "sha256": "81832e50c137ed81373b03829019a778328a6a909d4485162ba4a4031e67c4ed",
+      "bytes": 2584,
+      "sha256": "8ab9f79d3059f2d26965a048b1731cbfa990fd9c2bfe6cfb1ae92519c5a17d11",
       "origin": {
         "repository": "lr-stretching-results",
         "source": "A83 curated explanatory update from accepted proofs",
@@ -60,12 +60,20 @@
             "transformation": "Current actual GitHub GFM presentation; mathematical TeX sequence is exactly unchanged, all ASCII displays checked in full."
           }
         ]
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "81832e50c137ed81373b03829019a778328a6a909d4485162ba4a4031e67c4ed",
+          "current_included_sha256": "8ab9f79d3059f2d26965a048b1731cbfa990fd9c2bfe6cfb1ae92519c5a17d11",
+          "transformation": "Current publication scope, status and navigation correction; original source pins retained."
+        }
+      ]
     },
     {
       "path": "PROOF-INDEX.md",
-      "bytes": 641,
-      "sha256": "e107d1cf784b0a009c67f5a8492adae0610cb12be516c97af2c4e58f14ec2a2e",
+      "bytes": 1218,
+      "sha256": "ac144348af079e28dc2f7872f4de2f2f342628d63d44fb609b0cdeb4d32012bd",
       "origin": {
         "repository": "lr-stretching-results",
         "source": "A83 curated explanatory update from accepted proofs",
@@ -84,12 +92,20 @@
             "transformation": "Current actual GitHub GFM presentation; mathematical TeX sequence is exactly unchanged, all ASCII displays checked in full."
           }
         ]
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "e107d1cf784b0a009c67f5a8492adae0610cb12be516c97af2c4e58f14ec2a2e",
+          "current_included_sha256": "ac144348af079e28dc2f7872f4de2f2f342628d63d44fb609b0cdeb4d32012bd",
+          "transformation": "Current publication scope, status and navigation correction; original source pins retained."
+        }
+      ]
     },
     {
       "path": "README.md",
-      "bytes": 13818,
-      "sha256": "583462b9ff80dd8a7c083a000fb18bce278cf8ac12be6b9a5c0ee55dbc16a8f8",
+      "bytes": 15820,
+      "sha256": "edbbe1c1e090055af30aadde3192d183f53d3c6d622c9338446005c1dfcaa648",
       "origin": {
         "repository": "lr-stretching-results",
         "source": "A83 curated explanatory update from accepted proofs",
@@ -300,7 +316,15 @@
             "transformation": "Current actual GitHub GFM presentation; mathematical TeX sequence is exactly unchanged, all ASCII displays checked in full."
           }
         ]
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "583462b9ff80dd8a7c083a000fb18bce278cf8ac12be6b9a5c0ee55dbc16a8f8",
+          "current_included_sha256": "edbbe1c1e090055af30aadde3192d183f53d3c6d622c9338446005c1dfcaa648",
+          "transformation": "Current publication scope, status and navigation correction; original source pins retained."
+        }
+      ]
     },
     {
       "path": "VERIFICATION.json",
@@ -823,6 +847,580 @@
       }
     },
     {
+      "path": "methods-current/DOCUMENTATION-ADAPTATIONS.json",
+      "bytes": 91975,
+      "sha256": "d5f2db2d79f8184f5fb18bf17a8c9f08ffd469053ec56bf68c47a18717d47dda",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "02120ca8ba16b65231000eb032d4efb47e0c17ffa5c8deeee8760b1ed2cab269",
+          "current_included_sha256": "d5f2db2d79f8184f5fb18bf17a8c9f08ffd469053ec56bf68c47a18717d47dda",
+          "transformation": "Current publication scope, status and navigation correction; original source pins retained."
+        }
+      ]
+    },
+    {
+      "path": "methods-current/LITERATURE.md",
+      "bytes": 3121,
+      "sha256": "d7270a04a4bc870835f45963992d02592ddd937f400a2f2ac75bbe96df97014e",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/README.md",
+      "bytes": 6979,
+      "sha256": "84e18ae42595f3e4507f11a8ae2edbbd6ac6ca5d1f8489c3ae92438bc9d3388e",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/REPRODUCING.md",
+      "bytes": 4619,
+      "sha256": "226db9aae0c89002abe3181ce035b8d76eabc2102aa9a05eb76ce44a5b7b6ee9",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/VERIFICATION.json",
+      "bytes": 16566,
+      "sha256": "d3bb070cd3dbe471a2867fde4b28b9c9533807a911d48fc808060f8eb7183960",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "2f8055479b4e6547e8142fabeeab655b46d4a73bdd0eb0e876625b3c57aae16b",
+          "current_included_sha256": "d3bb070cd3dbe471a2867fde4b28b9c9533807a911d48fc808060f8eb7183960",
+          "transformation": "Current publication scope, status and navigation correction; original source pins retained."
+        }
+      ]
+    },
+    {
+      "path": "methods-current/code/affine/affine_api.py",
+      "bytes": 9420,
+      "sha256": "654e35539b6e632bac06893dbfd157e687ab3aeed11e4d64b532631d65f4d06c",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/affine/data/complete-chart-87.json",
+      "bytes": 92389,
+      "sha256": "9498195fe6098a63cfc596f04745380da12dc8ccd65b192121421958ffbdd7c0",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/affine/normal_transport_api.py",
+      "bytes": 2924,
+      "sha256": "630cd2d16cbf80f0ef6c251d4db08771f715c148a2f47750dfb84f081b085005",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/affine/run_controls.py",
+      "bytes": 1817,
+      "sha256": "3bb689b33d8cee0daf1dd0edfc38641ef3783c87295eec487f220317cd4771c0",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/cosets/data/COUPLED-CONTROL-CLOSURE.json",
+      "bytes": 1485,
+      "sha256": "14238013d099a02b2175af81638e3f0365c62dada4ebaeeb980d30c489bc8f3c",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/cosets/data/COUPLED-PRODUCT-CONTROL.json",
+      "bytes": 3103,
+      "sha256": "f81f0b170f396ffaa1ee087075bead7b79ee29a3e1e11667143685324d7d13b6",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/cosets/data/FROZEN.json",
+      "bytes": 2743,
+      "sha256": "087197036d6097cd49a014004d0688a5a398d7eb2e77aacfcc58b89c1eeff0f5",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/cosets/data/RETAINED-KERNEL-108.json",
+      "bytes": 1492,
+      "sha256": "60152a6430d488cd115f3f7a5259fe2eb2dca9f3139200bf5482f26df6d075df",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/cosets/data/SYSTEM-v1.json",
+      "bytes": 57547,
+      "sha256": "a2768ea5b975f34d06b32da46306d1fbf8ddd42692b189e8e6af5b64e8a12714",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/cosets/derive_gluing.py",
+      "bytes": 16671,
+      "sha256": "3a66c9d66b15f7be4d7c62e1aadca3aa6085936d9756546a0cdfb2230b0688de",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/cosets/lib/character_scalar_v1.py",
+      "bytes": 22015,
+      "sha256": "02cbb0be33438bab7a6615a34def1093995fa422d2afac42673acaf87b70d227",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/cosets/lib/character_trace_check_v2.py",
+      "bytes": 14229,
+      "sha256": "503566f80f54c35d6423472eedd631e85dbb6351e01fadb066df1f28c151cee4",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/cosets/verify_gluing.py",
+      "bytes": 14528,
+      "sha256": "4a7a59b8110bc3b87b04613002d449bca5f3965602ebd620b8fafad6fb2d423b",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/diagonal_checker.py",
+      "bytes": 19358,
+      "sha256": "69a565f62461392a7693097d6fa6d4c9cd39b93b4fb37627b09709a8f02c3b78",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/diagonal_controls.py",
+      "bytes": 679,
+      "sha256": "e9c9973071e988de840eea4b5a2a5d754e4323863bc70641eabecb845dcde656",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/fans/FROZEN-v1.json",
+      "bytes": 2319,
+      "sha256": "a5eca91c0da80d721e1686641c08a5709eee676edb34f1a5ff0e0245923c234e",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/fans/a99_readback_v2.py",
+      "bytes": 8327,
+      "sha256": "28471531ea35d44723d21be5eccdc60282ab529ebf74c106dc7341e64830b810",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/fans/a99_science_v3.py",
+      "bytes": 20679,
+      "sha256": "ecc1fed84f1835abce24337dc3a5133773bb221a28bd77f127197ef4d946ecf9",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/fans/a99_verify_v1.py",
+      "bytes": 6680,
+      "sha256": "c6cf45fe81a24908c188589f15d6304dc9a9eff8acc5c870829b51d4451fb28a",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/fans/chart-158621-source.json",
+      "bytes": 5338,
+      "sha256": "d1734dae7d1ca0f70e7ae9105c83b7191ecad57ce1c0e159911b4095534daed6",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/fans/chart-580341-source.json",
+      "bytes": 5357,
+      "sha256": "0ce6f3f334abda1937dbcd17d63590badcd273ca84cd46c98e3c94d54edda77a",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/fans/lib/hive.py",
+      "bytes": 17390,
+      "sha256": "8797f8e2662fd9ba9b4f7e0b9e29d7831e96f4a0d15e86841b348278e588392a",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/fans/lib/local_cones.py",
+      "bytes": 12186,
+      "sha256": "e0c83a1b80fc3e3c9291419f474471f4b5cb94d1ab3ac63769a2c397ccac1986",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/mass_api.py",
+      "bytes": 2919,
+      "sha256": "12dfcb8a3bfdd7e050fd59b45eae748f02bb938cdbaf5a0e02f323be55a83e26",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/mass_controls.py",
+      "bytes": 2791,
+      "sha256": "705d30fa8e20c67a12afe5ae6c823e57ac85373b27d57eeacb9e0a603a5edb0d",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/sign_controls.py",
+      "bytes": 5036,
+      "sha256": "a18211f9c40eaabe7a983ea5edfed7ee3015852c892358b1c5960144c84a7dc5",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/code/terminal_control.py",
+      "bytes": 12060,
+      "sha256": "ce262f64e3c98fb40fe735fa7053ab8ff63b20d1336ff8c577e653794df44a9f",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/data/fans/fan-158621-result-v3.json",
+      "bytes": 2481720,
+      "sha256": "25a2f85f91061bae66976029f72ee2224078e3b32f03c6ea86a9416483046311",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/data/fans/fan-580341-result-v3.json",
+      "bytes": 1837594,
+      "sha256": "5abc3491dbaa2c738d47e75b6e244688a2fb987f17d382a911250b05f2f1ac2a",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/data/fans/verify-158621-result-v1.json",
+      "bytes": 18175,
+      "sha256": "c961f201788d7379ffe8c6d908bce3379c02fcfa76b6c01baacdff4caeb02798",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/data/fans/verify-580341-result-v1.json",
+      "bytes": 14379,
+      "sha256": "cdee42cf6528193003e0160adadd0875edb95f42b2b509247665ba0e16c1018b",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/data/mass/literal-N24-N30.json",
+      "bytes": 7039,
+      "sha256": "87d5add64d5f0deabce08b3e4e3b78f38141e00463611707e10094c5c350d9df",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/metadata/foundation-acceptance.json",
+      "bytes": 1559,
+      "sha256": "a8a867e266a5a795bd0dd12f4480075124414e342a2ef0d78b192694889199b7",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/metadata/mixed-ehrhart-primary.json",
+      "bytes": 996,
+      "sha256": "b68a16809fb0fe5200ceed357adbfb6ace7516d3b6c35daf572791296abe1eec",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/metadata/primary-methods-sources.json",
+      "bytes": 3045,
+      "sha256": "7d80219adf4e6d234d05eaff1119c2d8a945c3a84cb8a939cc55551c49a15012",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/affine-and-field-transport.md",
+      "bytes": 9566,
+      "sha256": "5727ec13e7102b8b4c3dd2c005f6c99d4d0b9ea04ec6ffbb1dabbda6ab88b33f",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/analytic-bv-contract.md",
+      "bytes": 8868,
+      "sha256": "cfe567198b7f3ef3c497a34e937baa3b40ee1056ef8b1aaf7d904b5058bba857",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/character-recurrence-api.md",
+      "bytes": 7854,
+      "sha256": "3f851183ad4807fa4d3adc69609092b7373849bf957959b6d3a9159248af2642",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/closed-margin-and-irrational-zero.md",
+      "bytes": 5656,
+      "sha256": "c504da44cd53cb092f674bf8f85de3cbe2d39160262ed49f59918e191e0baefe",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/complete-cover-transfer.md",
+      "bytes": 6280,
+      "sha256": "3cb986c1a2ffb7cf8e93e30f26ae2198272149e490f54d1c3386ecff6fb18b9b",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/correlated-coset-composition.md",
+      "bytes": 10860,
+      "sha256": "ff842f29e09f3317191e334b34c25115cd6bc853cd5e5b1d1319f217fbe4a08f",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/diagonal-bv-recurrence.md",
+      "bytes": 12531,
+      "sha256": "9f7299998005bfc20b7b8fb78eb0dc82da97b524d272672dc88402547fd15379",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/full-codimension-field.md",
+      "bytes": 9716,
+      "sha256": "53a34b288ea92cdee9f95b84a2baa7c3e86602a6b57e35abdb6637408d3aa958",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/literal-mass-obstruction.md",
+      "bytes": 4501,
+      "sha256": "c6a26f172cfadb08322513c4719f087fb6b8e9bdc98a8f68e83abbc4fce18c2b",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/original-preserving-row-reduction.md",
+      "bytes": 5832,
+      "sha256": "4fefc195b9b1286352dcdde01aa73b6d78b50b2b7de6b03e14def1e0305c7673",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "b93d8b364411c5b682f06895f33e3e6b52cd414ad02ba2eb9207f51d4ed57e6b",
+          "current_included_sha256": "4fefc195b9b1286352dcdde01aa73b6d78b50b2b7de6b03e14def1e0305c7673",
+          "transformation": "Current publication scope, status and navigation correction; original source pins retained."
+        }
+      ]
+    },
+    {
+      "path": "methods-current/proofs/product-terminal-composition.md",
+      "bytes": 5774,
+      "sha256": "98eff8a3e74af0463fefc43776ef083efeb87fa4e27cd31c67b815368d6cadc9",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/tight-row-quotient.md",
+      "bytes": 5577,
+      "sha256": "11212b2265aa3051531e9167d589c4c1a1d7bd5fec24d91b1092634511169659",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/transverse-lattice-metric.md",
+      "bytes": 8120,
+      "sha256": "0a22db1e9f3c2f216e537dccc889fad3b184cebae0e9b4243c853be13dfeb133",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/proofs/two-closed-fan-cells.md",
+      "bytes": 12630,
+      "sha256": "6f5d02c65e16b325fb3094883e0ccfc1bb6ad8a856138f7844856e2ecb0fd500",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
+      "path": "methods-current/reproduce.py",
+      "bytes": 5114,
+      "sha256": "35c3ce9edce0ee99625a2e4b79b1efcb968e8dfcc465d07d5a9e2d783fa59ce7",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "methods-current/SOURCE-MAP.json",
+        "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
+      }
+    },
+    {
       "path": "proofs/A55-balance-PROOF.md",
       "bytes": 8252,
       "sha256": "72fabe148ed08a8cae920a565d211c2eaa93e352a90620510a70f601e9e0e6b3",
@@ -870,7 +1468,7 @@
         "source": "methods/astra055-2026-09-26/head-split/PROOF.md",
         "source_bytes": 5990,
         "source_sha256": "d3bc8a694a5fd758b0367b3df485c1b5666bfc7ac1b555151f3549d7f2c1bc34",
-        "transformation": "Retain complete mathematical sections1\u20134; replace historical gate/operator introduction and final route directive with scoped public evidence links.",
+        "transformation": "Retain complete mathematical sections1–4; replace historical gate/operator introduction and final route directive with scoped public evidence links.",
         "checked_export": {
           "path": "results/raw/SLR-ASTRA083-20261012-001/publication/closures/a55-a57/stage-v1/results/research-progress/proofs/A55-head-split-PROOF.md",
           "bytes": 5818,
@@ -1158,7 +1756,7 @@
         "source": "methods/astra057-2026-09-26/source-processing/material-source/pro045/7018c573dad04ec54a8f7f762c53e4cc0ecf418074de76da90cb14e43d16f358-U11-SUPPORT-CHANGING-POSITIVE-COMPONENT.md",
         "source_bytes": 25588,
         "source_sha256": "7018c573dad04ec54a8f7f762c53e4cc0ecf418074de76da90cb14e43d16f358",
-        "transformation": "Complete source mathematical Sections1\u20139; remove mission/operator introduction and procedural Sections10\u201311; preserve all all-rank constructors, physical rows, metric, induction, genericity, extraction and unsigned residual limits.",
+        "transformation": "Complete source mathematical Sections1–9; remove mission/operator introduction and procedural Sections10–11; preserve all all-rank constructors, physical rows, metric, induction, genericity, extraction and unsigned residual limits.",
         "checked_export": {
           "path": "results/raw/SLR-ASTRA083-20261012-001/publication/closures/a55-a57/stage-v1/results/research-progress/proofs/A57-U11-COMPONENT-PROOF.md",
           "bytes": 21949,
@@ -1252,5 +1850,10 @@
       }
     }
   ],
-  "scope": "Complete current mathematical proof/data/checker membership; original identities, curation and scientific/internal-review status distinct."
+  "scope": "Complete current mathematical proof/data/checker membership; original identities, curation and scientific/internal-review status distinct.",
+  "current_supplement_map": {
+    "path": "methods-current/SOURCE-MAP.json",
+    "bytes": 92310,
+    "sha256": "be2967c91f3fd93e655cd6fc101aab98b5ce97ae9ac5e5b542132dd5d2a14d83"
+  }
 }

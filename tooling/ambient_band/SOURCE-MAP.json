@@ -1,0 +1,649 @@
+{
+  "source_cut": "66ed6ab04338211486114e970daa40bc6586b991",
+  "files": [
+    {
+      "path": "tooling/ambient_band/C13-ZERO-EVENT-FIXTURE.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "methods/astra006-pro029-2026-09-13/accepted/code/normal-verifier/v2/C13-ZERO-EVENT-FIXTURE.json",
+      "source_sha256": "6af63f9a737f5a5a9fe4cb1af636d549cdbfae708a0d66c1759dd76c0bb3fd41",
+      "included_sha256": "6af63f9a737f5a5a9fe4cb1af636d549cdbfae708a0d66c1759dd76c0bb3fd41",
+      "transformation": "none",
+      "included_bytes": 5438
+    },
+    {
+      "path": "tooling/ambient_band/COMMANDS.json",
+      "source_state": "Authored portable receipt wrapper or explanatory metadata in PUB-HSTAR.",
+      "included_bytes": 31718,
+      "included_sha256": "ff425d4cdc3bad3bc1b4a0a78e8fb45da296cc16e06ec43960c721cd7d1df9b4"
+    },
+    {
+      "path": "tooling/ambient_band/INPUTS.json",
+      "source_state": "Authored portable receipt wrapper or explanatory metadata in PUB-HSTAR.",
+      "included_bytes": 13074,
+      "included_sha256": "ea4fabd9cc5053fdfb3195ffd4465ad413924aeda9ff3c7629a55f25e8810fbd"
+    },
+    {
+      "path": "tooling/ambient_band/README.md",
+      "source_state": "Authored portable receipt wrapper or explanatory metadata in PUB-HSTAR.",
+      "included_bytes": 1972,
+      "included_sha256": "112e981f32f4c1d40b9e2a835b9f58508ab1a50ead5a7c38df261e622187c25f"
+    },
+    {
+      "path": "tooling/ambient_band/data/B-R12-Q4.json.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/EXPORTS/Pro029-NORMAL-GATE-REPLAY-A02.zip!input/sources/pro027/DATA/A04/B-R12-Q4.json.gz",
+      "source_sha256": "b32f6bcf3110a3dd39887349c1627b4b2dc7c3d655c2ac59f979d2cb6fb56e85",
+      "included_sha256": "b32f6bcf3110a3dd39887349c1627b4b2dc7c3d655c2ac59f979d2cb6fb56e85",
+      "transformation": "none",
+      "included_bytes": 18576401
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-000-045-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-000-045-ADVERSE.jsonl",
+      "source_sha256": "cdc7216e0f7c735e420f764692260debcf952ca96fb4e84d247899f8d1eccff0",
+      "included_sha256": "cdc7216e0f7c735e420f764692260debcf952ca96fb4e84d247899f8d1eccff0",
+      "transformation": "none",
+      "included_bytes": 17945
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-000-045-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-000-045-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-000-045.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-000-045.bin.gz",
+      "source_sha256": "25dfad569f01f4d531147938a936b5c94f866db6d546a8471d72276e543eaa9f",
+      "included_sha256": "25dfad569f01f4d531147938a936b5c94f866db6d546a8471d72276e543eaa9f",
+      "transformation": "none",
+      "included_bytes": 1200052
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-000-045.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-000-045.json",
+      "source_sha256": "abb730810f133ae4503bb35c728b2f4e883ee77b2ebe3c823c25e2a23a8c6511",
+      "included_sha256": "abb730810f133ae4503bb35c728b2f4e883ee77b2ebe3c823c25e2a23a8c6511",
+      "transformation": "none",
+      "included_bytes": 25980
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-045-090-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-045-090-ADVERSE.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-045-090-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-045-090-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-045-090.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-045-090.bin.gz",
+      "source_sha256": "2a6bf7351f1070bd5188ec39e4acc4baa315d2fb9600d0f9ede5a592edad4d45",
+      "included_sha256": "2a6bf7351f1070bd5188ec39e4acc4baa315d2fb9600d0f9ede5a592edad4d45",
+      "transformation": "none",
+      "included_bytes": 1010941
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-045-090.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-045-090.json",
+      "source_sha256": "29933cc156fec8c93736a1135feadbe8636c860bd43ccaef82c22e096b3f5259",
+      "included_sha256": "29933cc156fec8c93736a1135feadbe8636c860bd43ccaef82c22e096b3f5259",
+      "transformation": "none",
+      "included_bytes": 18345
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-090-135-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-090-135-ADVERSE.jsonl",
+      "source_sha256": "114b3bc7fe8a34bc9a59e6bbf95f7497820a47fc43f6a3c425fcb6e716d3f1eb",
+      "included_sha256": "114b3bc7fe8a34bc9a59e6bbf95f7497820a47fc43f6a3c425fcb6e716d3f1eb",
+      "transformation": "none",
+      "included_bytes": 10488
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-090-135-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-090-135-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-090-135.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-090-135.bin.gz",
+      "source_sha256": "83fdbc27a874ff783ffa0a3a4ea292bd411bd9d36a213039c231f70e224081e5",
+      "included_sha256": "83fdbc27a874ff783ffa0a3a4ea292bd411bd9d36a213039c231f70e224081e5",
+      "transformation": "none",
+      "included_bytes": 543551
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-090-135.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-090-135.json",
+      "source_sha256": "0ac6fc0aa67c85336592508c201db76af77922043e397bf40d0ce421de818b7f",
+      "included_sha256": "0ac6fc0aa67c85336592508c201db76af77922043e397bf40d0ce421de818b7f",
+      "transformation": "none",
+      "included_bytes": 25989
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-135-180-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-135-180-ADVERSE.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-135-180-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-135-180-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-135-180.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-135-180.bin.gz",
+      "source_sha256": "f277610c72a348bea59920f79159969be157616a99c4a840da359de5c7889604",
+      "included_sha256": "f277610c72a348bea59920f79159969be157616a99c4a840da359de5c7889604",
+      "transformation": "none",
+      "included_bytes": 21928
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-135-180.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-135-180.json",
+      "source_sha256": "66fc378afb2520a65fc96ac89f8e8cc522f82463a9de6ca0526b8bef26be0a0a",
+      "included_sha256": "66fc378afb2520a65fc96ac89f8e8cc522f82463a9de6ca0526b8bef26be0a0a",
+      "transformation": "none",
+      "included_bytes": 3147
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-180-225-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-180-225-ADVERSE.jsonl",
+      "source_sha256": "abbe240eff5e9aaa00631ee155280a23d1f3043f2116a5c2f6158f924b2f7447",
+      "included_sha256": "abbe240eff5e9aaa00631ee155280a23d1f3043f2116a5c2f6158f924b2f7447",
+      "transformation": "none",
+      "included_bytes": 2365
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-180-225-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-180-225-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-180-225.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-180-225.bin.gz",
+      "source_sha256": "41e50f78ca3b7217d71889d5f2963c43e0cc85b0ba6717b4c75e9da04257f433",
+      "included_sha256": "41e50f78ca3b7217d71889d5f2963c43e0cc85b0ba6717b4c75e9da04257f433",
+      "transformation": "none",
+      "included_bytes": 24407
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-180-225.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-180-225.json",
+      "source_sha256": "fa1fdb996841fb89076f187ca247c6606a3f545ce209eb5a19695dd8ce87c04a",
+      "included_sha256": "fa1fdb996841fb89076f187ca247c6606a3f545ce209eb5a19695dd8ce87c04a",
+      "transformation": "none",
+      "included_bytes": 7162
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-225-231-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-225-231-ADVERSE.jsonl",
+      "source_sha256": "8363af5136fb17f3efe837e43b2562c177f0d09d3b5c964d51f04a3f2544ed8f",
+      "included_sha256": "8363af5136fb17f3efe837e43b2562c177f0d09d3b5c964d51f04a3f2544ed8f",
+      "transformation": "none",
+      "included_bytes": 474
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-225-231-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-225-231-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-225-231.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-225-231.bin.gz",
+      "source_sha256": "8776dfffc6b9be817e76d5a576ce7cebddc617b10371d97406db3c4ebfa869b2",
+      "included_sha256": "8776dfffc6b9be817e76d5a576ce7cebddc617b10371d97406db3c4ebfa869b2",
+      "transformation": "none",
+      "included_bytes": 117
+    },
+    {
+      "path": "tooling/ambient_band/data/B13-primary-225-231.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B13-primary-225-231.json",
+      "source_sha256": "02ac9f87675c8893538538c6e0b66457c0c00816cb49f2d6c35e2c7f3ad2b190",
+      "included_sha256": "02ac9f87675c8893538538c6e0b66457c0c00816cb49f2d6c35e2c7f3ad2b190",
+      "transformation": "none",
+      "included_bytes": 995
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-000-045-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-000-045-ADVERSE.jsonl",
+      "source_sha256": "0a5fc4d9734153c67e0fe7d865af191a62a27f7cf16c49125335cd93d23930c4",
+      "included_sha256": "0a5fc4d9734153c67e0fe7d865af191a62a27f7cf16c49125335cd93d23930c4",
+      "transformation": "none",
+      "included_bytes": 17945
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-000-045-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-000-045-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-000-045.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-000-045.bin.gz",
+      "source_sha256": "6b87a0203330055c26cdf8d4583f7990499108e7757e8a3af4e88e758e6e236f",
+      "included_sha256": "6b87a0203330055c26cdf8d4583f7990499108e7757e8a3af4e88e758e6e236f",
+      "transformation": "none",
+      "included_bytes": 1195726
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-000-045.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-000-045.json",
+      "source_sha256": "e7a1e46299588e80cecbbccde7c28f526e8174b38a7d07f86b95927d1b8bd4ad",
+      "included_sha256": "e7a1e46299588e80cecbbccde7c28f526e8174b38a7d07f86b95927d1b8bd4ad",
+      "transformation": "none",
+      "included_bytes": 25986
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-045-090-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-045-090-ADVERSE.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-045-090-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-045-090-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-045-090.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-045-090.bin.gz",
+      "source_sha256": "40cb86bc03fe74af38f8e7a50cd5864e9e4846921eb6fa415ce71cd4e06246a6",
+      "included_sha256": "40cb86bc03fe74af38f8e7a50cd5864e9e4846921eb6fa415ce71cd4e06246a6",
+      "transformation": "none",
+      "included_bytes": 1156051
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-045-090.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-045-090.json",
+      "source_sha256": "44aff512944c93a567b57601b80529608afe325c022bf66b7ea36f4b5e4a3778",
+      "included_sha256": "44aff512944c93a567b57601b80529608afe325c022bf66b7ea36f4b5e4a3778",
+      "transformation": "none",
+      "included_bytes": 18336
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-090-135-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-090-135-ADVERSE.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-090-135-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-090-135-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-090-135.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-090-135.bin.gz",
+      "source_sha256": "754601b96628d3532c4e46dea07231a4826803e77948c9224f4a17e433d8101d",
+      "included_sha256": "754601b96628d3532c4e46dea07231a4826803e77948c9224f4a17e433d8101d",
+      "transformation": "none",
+      "included_bytes": 857645
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-090-135.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-090-135.json",
+      "source_sha256": "91207310d9c1e30b71f1c6899b6c0e573d4484484f9a6723a940c6c890ed1dce",
+      "included_sha256": "91207310d9c1e30b71f1c6899b6c0e573d4484484f9a6723a940c6c890ed1dce",
+      "transformation": "none",
+      "included_bytes": 15619
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-135-180-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-135-180-ADVERSE.jsonl",
+      "source_sha256": "a482e53d6bddb81cb6827723fbd82b6236e992a159d1e88b448543caec325ce0",
+      "included_sha256": "a482e53d6bddb81cb6827723fbd82b6236e992a159d1e88b448543caec325ce0",
+      "transformation": "none",
+      "included_bytes": 10488
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-135-180-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-135-180-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-135-180.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-135-180.bin.gz",
+      "source_sha256": "6bebbf10e901c27c285069c36f68a5686a2f8f80d559efa5770c17428f971ae9",
+      "included_sha256": "6bebbf10e901c27c285069c36f68a5686a2f8f80d559efa5770c17428f971ae9",
+      "transformation": "none",
+      "included_bytes": 180151
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-135-180.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-135-180.json",
+      "source_sha256": "e98b1121908ec3d29f0aa18776eb6d988b31d1814c6e4663f3d3e05fe7b661d5",
+      "included_sha256": "e98b1121908ec3d29f0aa18776eb6d988b31d1814c6e4663f3d3e05fe7b661d5",
+      "transformation": "none",
+      "included_bytes": 25631
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-180-225-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-180-225-ADVERSE.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-180-225-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-180-225-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-180-225.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-180-225.bin.gz",
+      "source_sha256": "ed32e6ab818ddbbd5fa1f95d024df0d78d9dafeeaa9c053a5e6ef80e5891bab0",
+      "included_sha256": "ed32e6ab818ddbbd5fa1f95d024df0d78d9dafeeaa9c053a5e6ef80e5891bab0",
+      "transformation": "none",
+      "included_bytes": 27722
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-180-225.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-180-225.json",
+      "source_sha256": "3737344f3ef801036b69ec62bcb605597d765afa263775776dd7d0b790ad2be0",
+      "included_sha256": "3737344f3ef801036b69ec62bcb605597d765afa263775776dd7d0b790ad2be0",
+      "transformation": "none",
+      "included_bytes": 4798
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-225-270-ADVERSE.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-225-270-ADVERSE.jsonl",
+      "source_sha256": "bbdae924ba322901a2a078e1a9f8e8fe06a7d8026333381ad64c968068c7354f",
+      "included_sha256": "bbdae924ba322901a2a078e1a9f8e8fe06a7d8026333381ad64c968068c7354f",
+      "transformation": "none",
+      "included_bytes": 2839
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-225-270-UNKNOWN.jsonl",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-225-270-UNKNOWN.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformation": "none",
+      "included_bytes": 0
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-225-270.bin.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-225-270.bin.gz",
+      "source_sha256": "ff99c0d963cc706faabdf4b15d63d4052e57a874daaaf227670593f72778a58a",
+      "included_sha256": "ff99c0d963cc706faabdf4b15d63d4052e57a874daaaf227670593f72778a58a",
+      "transformation": "none",
+      "included_bytes": 16944
+    },
+    {
+      "path": "tooling/ambient_band/data/B14-primary-225-270.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/B14-primary-225-270.json",
+      "source_sha256": "026fbf02c93d0dcdf68d62af7f3a85bd78d814a3b604d534f3e29c1b603a0a8a",
+      "included_sha256": "026fbf02c93d0dcdf68d62af7f3a85bd78d814a3b604d534f3e29c1b603a0a8a",
+      "transformation": "none",
+      "included_bytes": 5694
+    },
+    {
+      "path": "tooling/ambient_band/data/BOUNDARY-PATCH-FUNCTIONALS.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-FRONTIER-026-027-RETURN-20260911-002/SLR-GPT6-PRO-FRONTIER-027-P12-FINAL-A01/HISTORY/P11-A01/DATA/BOUNDARY-PATCH-FUNCTIONALS.json",
+      "source_sha256": "1aa636c272aed8e0fc0443cde82202a0697809507fca6d83ec1d23f40f668595",
+      "included_sha256": "1aa636c272aed8e0fc0443cde82202a0697809507fca6d83ec1d23f40f668595",
+      "transformation": "none",
+      "included_bytes": 56882
+    },
+    {
+      "path": "tooling/ambient_band/data/BOUNDARY-PATCH-SYSTEM.json.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-FRONTIER-026-027-RETURN-20260911-002/SLR-GPT6-PRO-FRONTIER-027-P12-FINAL-A01/HISTORY/P11-A01/DATA/BOUNDARY-PATCH-SYSTEM.json.gz",
+      "source_sha256": "72119d5f769c487164351771d1128f72ec37f1288086c996c91e1ec3e09018d7",
+      "included_sha256": "72119d5f769c487164351771d1128f72ec37f1288086c996c91e1ec3e09018d7",
+      "transformation": "none",
+      "included_bytes": 213401
+    },
+    {
+      "path": "tooling/ambient_band/data/C-R13-Q4.json.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/EXPORTS/Pro029-NORMAL-GATE-REPLAY-A02.zip!input/sources/pro027/DATA/C-R13-Q4.json.gz",
+      "source_sha256": "56b661c9fd7cbca17fef268d6e8b95f5aa51e5ec4aa1a02147b1fbddb2158c46",
+      "included_sha256": "56b661c9fd7cbca17fef268d6e8b95f5aa51e5ec4aa1a02147b1fbddb2158c46",
+      "transformation": "none",
+      "included_bytes": 396658
+    },
+    {
+      "path": "tooling/ambient_band/data/C-R14-Q4.json.gz",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/EXPORTS/Pro029-NORMAL-GATE-REPLAY-A02.zip!input/sources/pro027/DATA/C-R14-Q4.json.gz",
+      "source_sha256": "181b6813a68506f6c5e91d7067ed6bd08edd0cd507a3c9bcfc395f8f14698f33",
+      "included_sha256": "181b6813a68506f6c5e91d7067ed6bd08edd0cd507a3c9bcfc395f8f14698f33",
+      "transformation": "none",
+      "included_bytes": 396764
+    },
+    {
+      "path": "tooling/ambient_band/data/RANK5-EXCEPTION-CERTIFICATE.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/EXPORTS/Pro029-NORMAL-GATE-REPLAY-A02.zip!input/sources/pro027/DATA/RANK5-EXCEPTION-CERTIFICATE.json",
+      "source_sha256": "292553f0c5d3079b03df2acec285be2a7ba524e488d2f96b5d7a7fea461203e6",
+      "included_sha256": "292553f0c5d3079b03df2acec285be2a7ba524e488d2f96b5d7a7fea461203e6",
+      "transformation": "none",
+      "included_bytes": 277921
+    },
+    {
+      "path": "tooling/ambient_band/data/SOURCE-B12-TYPES.json",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "results/raw/SLR-PRO029-RETURN-20260913-001/payload/UNIT12/DATA/SOURCE-B12-TYPES.json",
+      "source_sha256": "7beaa09e53d95a13ff7f4030e2fe47e632cabb0c8c3266a98d347db9859f81fe",
+      "included_sha256": "7beaa09e53d95a13ff7f4030e2fe47e632cabb0c8c3266a98d347db9859f81fe",
+      "transformation": "none",
+      "included_bytes": 1916978
+    },
+    {
+      "path": "tooling/ambient_band/evidence.py",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "methods/astra006-pro029-2026-09-13/accepted/code/normal-verifier/v2/evidence.py",
+      "source_sha256": "07fefdddc92962bf7e1a5d971028cad894bbc122d80fafd48a513f834145694b",
+      "included_sha256": "28a1ddea25f7ea62ae2a9432837d982779dee6f30a922b506d07d01ecbdb28b0",
+      "transformation": "Resolve relative inputs beside manifest; remove private operator workspace guard; retain fresh-output refusal and every mathematical check.",
+      "included_bytes": 8766
+    },
+    {
+      "path": "tooling/ambient_band/geometry.py",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "methods/astra006-pro029-2026-09-13/accepted/code/normal-verifier/v2/geometry.py",
+      "source_sha256": "b5dff000106b0c22ee11e066a1b264ac66e62ae1a4c021872f28272a45c0e486",
+      "included_sha256": "b5dff000106b0c22ee11e066a1b264ac66e62ae1a4c021872f28272a45c0e486",
+      "transformation": "none",
+      "included_bytes": 14382
+    },
+    {
+      "path": "tooling/ambient_band/preflight.py",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "methods/astra006-pro029-2026-09-13/accepted/code/normal-verifier/v2/preflight.py",
+      "source_sha256": "58d565148e52573122950552ca86e6d3309338d8c07ba901356a981b96e89642",
+      "included_sha256": "58d565148e52573122950552ca86e6d3309338d8c07ba901356a981b96e89642",
+      "transformation": "none",
+      "included_bytes": 3456
+    },
+    {
+      "path": "tooling/ambient_band/reproduce.py",
+      "source_state": "Authored portable receipt wrapper or explanatory metadata in PUB-HSTAR.",
+      "included_bytes": 2291,
+      "included_sha256": "a3d44db20ae60c6afca3b46f697ec8226701f1f51449e8f010576ee3b67383a3"
+    },
+    {
+      "path": "tooling/ambient_band/test_verifier.py",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "methods/astra006-pro029-2026-09-13/accepted/code/normal-verifier/v2/test_verifier.py",
+      "source_sha256": "bfac59ca47a7d1268ff0f347e8a9e9544aad504cc867cfa4ea2b2f90753d120b",
+      "included_sha256": "bfac59ca47a7d1268ff0f347e8a9e9544aad504cc867cfa4ea2b2f90753d120b",
+      "transformation": "none",
+      "included_bytes": 11412
+    },
+    {
+      "path": "tooling/ambient_band/test_zero_events.py",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "methods/astra006-pro029-2026-09-13/accepted/code/normal-verifier/v2/test_zero_events.py",
+      "source_sha256": "654c6826fe3e490f43fc099445af3f76cb01ff9c3502ece6b08116b08b803a01",
+      "included_sha256": "654c6826fe3e490f43fc099445af3f76cb01ff9c3502ece6b08116b08b803a01",
+      "transformation": "none",
+      "included_bytes": 3138
+    },
+    {
+      "path": "tooling/ambient_band/verify.py",
+      "source_repository": "stretched-lr-research",
+      "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+      "source_path": "methods/astra006-pro029-2026-09-13/accepted/code/normal-verifier/v2/verify.py",
+      "source_sha256": "3e7c1c0911c5728153fbe7aa6747f1ddb10e0a0101bbee728ef7b3863d3de70f",
+      "included_sha256": "3e7c1c0911c5728153fbe7aa6747f1ddb10e0a0101bbee728ef7b3863d3de70f",
+      "transformation": "none",
+      "included_bytes": 30982
+    }
+  ]
+}

@@ -117,8 +117,7 @@ and [slope-three proof](../proofs/root/SLOPE-THREE-PROOF.md). The count formulas
 assistance. The slope-three profile comparison and sign argument were
 developed with Codex; the provenance account distinguishes these contributions. Classical Schur identities
 and earlier two-row work remain credited. The result covers these suffix-sum
-families, with arbitrary positive weights; it does not settle every two-row
-LR coefficient, higher slopes or all-rank KTT.
+families, with arbitrary positive weights. The separate [all-two-row-inner theorem](../../two-row-inner/README.md) covers higher slopes and every legal two-row-inner family. This older replay does not establish that broader theorem or all-rank KTT.
 
 ## 2. Gap-three quadrant and homogeneous cone
 

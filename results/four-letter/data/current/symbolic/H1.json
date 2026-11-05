@@ -1,0 +1,10066 @@
+{
+  "H1_numerator_over_E": {
+    "degrees": [
+      7,
+      0,
+      5
+    ],
+    "terms": [
+      {
+        "coefficient": "-18",
+        "powers": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-36",
+        "powers": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "43/2",
+        "powers": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "43/2",
+        "powers": [
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "-31/2",
+        "powers": [
+          1,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "5/2",
+        "powers": [
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "coefficient": "-66",
+        "powers": [
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "1317/10",
+        "powers": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "2413/12",
+        "powers": [
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "-917/12",
+        "powers": [
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "203/12",
+        "powers": [
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "43/60",
+        "powers": [
+          2,
+          0,
+          5
+        ]
+      },
+      {
+        "coefficient": "573/2",
+        "powers": [
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "5973/10",
+        "powers": [
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "-4379/24",
+        "powers": [
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "547/24",
+        "powers": [
+          3,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "623/24",
+        "powers": [
+          3,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "-1211/120",
+        "powers": [
+          3,
+          0,
+          5
+        ]
+      },
+      {
+        "coefficient": "315",
+        "powers": [
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-1557/2",
+        "powers": [
+          4,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "-1117/2",
+        "powers": [
+          4,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "-231/2",
+        "powers": [
+          4,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "-233/2",
+        "powers": [
+          4,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "-18",
+        "powers": [
+          4,
+          0,
+          5
+        ]
+      },
+      {
+        "coefficient": "-882",
+        "powers": [
+          5,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-2433/2",
+        "powers": [
+          5,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "-1595/4",
+        "powers": [
+          5,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "-1589/4",
+        "powers": [
+          5,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "-493/4",
+        "powers": [
+          5,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "-25/4",
+        "powers": [
+          5,
+          0,
+          5
+        ]
+      },
+      {
+        "coefficient": "-249",
+        "powers": [
+          6,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "3234/5",
+        "powers": [
+          6,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "4289/12",
+        "powers": [
+          6,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "2303/12",
+        "powers": [
+          6,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "1195/12",
+        "powers": [
+          6,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "1037/60",
+        "powers": [
+          6,
+          0,
+          5
+        ]
+      },
+      {
+        "coefficient": "1227/2",
+        "powers": [
+          7,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "3276/5",
+        "powers": [
+          7,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "13433/24",
+        "powers": [
+          7,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "8471/24",
+        "powers": [
+          7,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "2707/24",
+        "powers": [
+          7,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "1661/120",
+        "powers": [
+          7,
+          0,
+          5
+        ]
+      }
+    ],
+    "variables": [
+      "x_or_m",
+      "y_or_q",
+      "S_or_v"
+    ],
+    "zero": false
+  },
+  "Hbar": {
+    "degrees": [
+      0,
+      0,
+      5
+    ],
+    "terms": [
+      {
+        "coefficient": "409/1458",
+        "powers": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "603/1540",
+        "powers": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "37207/110880",
+        "powers": [
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "22387/110880",
+        "powers": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "2599/36960",
+        "powers": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "367/36960",
+        "powers": [
+          0,
+          0,
+          5
+        ]
+      }
+    ],
+    "variables": [
+      "x_or_m",
+      "y_or_q",
+      "S_or_v"
+    ],
+    "zero": false
+  },
+  "coefficients": [
+    {
+      "degree": 0,
+      "direct_numerator_over_D": {
+        "degrees": [
+          4,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "2/3",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "22/9",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-179/18",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-83/9",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "409/18",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "lower": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 5,
+        "label": "H1 coefficient 0 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "1510",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "19330/9",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "20413/18",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "2371/9",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "409/18",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "reported_identity": {
+        "label": "Eq23 reported coefficient 0",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "upper": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 4,
+        "label": "Hbar-H1 coefficient 0 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            3,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "158930/729",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6223/27",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6506/81",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "83/9",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "degree": 1,
+      "direct_numerator_over_D": {
+        "degrees": [
+          4,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "4/3",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-439/90",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1871/90",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1078/45",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "364/15",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "lower": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 5,
+        "label": "H1 coefficient 1 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "2412",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "282419/90",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "135469/90",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "14182/45",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "364/15",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "reported_identity": {
+        "label": "Eq23 reported coefficient 1",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "upper": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 4,
+        "label": "Hbar-H1 coefficient 1 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "125879/693",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "2631257/13860",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "226747/3465",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "34417/4620",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "degree": 2,
+      "direct_numerator_over_D": {
+        "degrees": [
+          4,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "-43/54",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-2413/324",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "3863/648",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "4289/324",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "13433/648",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "lower": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 5,
+        "label": "H1 coefficient 2 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "37207/18",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "850361/324",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "806447/648",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "84887/324",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "13433/648",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "reported_identity": {
+        "label": "Eq23 reported coefficient 2",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "upper": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 4,
+        "label": "Hbar-H1 coefficient 2 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "109928317/498960",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "207693547/997920",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "16008719/249480",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "6437083/997920",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "degree": 3,
+      "direct_numerator_over_D": {
+        "degrees": [
+          4,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "-43/54",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "917/324",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1063/648",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2303/324",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "8471/648",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "lower": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 5,
+        "label": "H1 coefficient 3 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "22387/18",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "517343/324",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "497825/648",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "53129/324",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "8471/648",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "reported_identity": {
+        "label": "Eq23 reported coefficient 3",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "upper": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 4,
+        "label": "Hbar-H1 coefficient 3 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "57378217/498960",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "105569407/997920",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "8051039/249480",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3274783/997920",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "degree": 4,
+      "direct_numerator_over_D": {
+        "degrees": [
+          4,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "31/54",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-203/324",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-251/648",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1195/324",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2707/648",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "lower": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 5,
+        "label": "H1 coefficient 4 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "2599/6",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "177487/324",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "167437/648",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "17437/324",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "2707/648",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "reported_identity": {
+        "label": "Eq23 reported coefficient 4",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "upper": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 4,
+        "label": "Hbar-H1 coefficient 4 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "24133367/498960",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "45925937/997920",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "3625549/249480",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "1515233/997920",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "degree": 5,
+      "direct_numerator_over_D": {
+        "degrees": [
+          4,
+          0,
+          0
+        ],
+        "terms": [
+          {
+            "coefficient": "-5/54",
+            "powers": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-43/1620",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "911/3240",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1037/1620",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1661/3240",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      },
+      "lower": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 5,
+        "label": "H1 coefficient 5 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "367/6",
+              "powers": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "120383/1620",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "109271/3240",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "11003/1620",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "1661/3240",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      },
+      "reported_identity": {
+        "label": "Eq23 reported coefficient 5",
+        "status": "PASS",
+        "zero_residual": {
+          "degrees": [
+            -1,
+            -1,
+            -1
+          ],
+          "terms": [],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": true
+        }
+      },
+      "upper": {
+        "all_coefficients_nonnegative": true,
+        "coefficient_count": 4,
+        "label": "Hbar-H1 coefficient 5 >=0 at m=x+3",
+        "polynomial": {
+          "degrees": [
+            4,
+            0,
+            0
+          ],
+          "terms": [
+            {
+              "coefficient": "4926287/498960",
+              "powers": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "9240593/997920",
+              "powers": [
+                2,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "142685/49896",
+              "powers": [
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "coefficient": "291041/997920",
+              "powers": [
+                4,
+                0,
+                0
+              ]
+            }
+          ],
+          "variables": [
+            "x_or_m",
+            "y_or_q",
+            "S_or_v"
+          ],
+          "zero": false
+        },
+        "status": "PASS"
+      }
+    }
+  ],
+  "common_denominator_E": {
+    "degrees": [
+      7,
+      0,
+      0
+    ],
+    "terms": [
+      {
+        "coefficient": "-108",
+        "powers": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "1323",
+        "powers": [
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-3402",
+        "powers": [
+          5,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "2187",
+        "powers": [
+          7,
+          0,
+          0
+        ]
+      }
+    ],
+    "variables": [
+      "x_or_m",
+      "y_or_q",
+      "S_or_v"
+    ],
+    "zero": false
+  },
+  "degree_S_bound": 5,
+  "denominator_certificate": {
+    "all_coefficients_nonnegative": true,
+    "coefficient_count": 8,
+    "label": "E denominator m=x+3",
+    "polynomial": {
+      "degrees": [
+        7,
+        0,
+        0
+      ],
+      "terms": [
+        {
+          "coefficient": "3991680",
+          "powers": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "9818064",
+          "powers": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "10253628",
+          "powers": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "5895288",
+          "powers": [
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "2015685",
+          "powers": [
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "409941",
+          "powers": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "45927",
+          "powers": [
+            6,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "2187",
+          "powers": [
+            7,
+            0,
+            0
+          ]
+        }
+      ],
+      "variables": [
+        "x_or_m",
+        "y_or_q",
+        "S_or_v"
+      ],
+      "zero": false
+    },
+    "status": "PASS"
+  },
+  "method": "Direct full finite Eq23 polynomial expansion with m formal; no interpolation or m samples",
+  "negative_control_omitted_r_term": {
+    "degree5_difference": {
+      "degrees": [
+        7,
+        0,
+        0
+      ],
+      "terms": [
+        {
+          "coefficient": "-4/5",
+          "powers": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "-38/15",
+          "powers": [
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "-4/3",
+          "powers": [
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "2",
+          "powers": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "32/15",
+          "powers": [
+            6,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "8/15",
+          "powers": [
+            7,
+            0,
+            0
+          ]
+        }
+      ],
+      "variables": [
+        "x_or_m",
+        "y_or_q",
+        "S_or_v"
+      ],
+      "zero": false
+    },
+    "identity_change_detected": true,
+    "omitted_h_a_i": [
+      2,
+      0,
+      5
+    ],
+    "wrong_minus_right_numerator_over_E": {
+      "degrees": [
+        7,
+        0,
+        5
+      ],
+      "terms": [
+        {
+          "coefficient": "576",
+          "powers": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "-4176/5",
+          "powers": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "coefficient": "464",
+          "powers": [
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "coefficient": "-124",
+          "powers": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "coefficient": "16",
+          "powers": [
+            2,
+            0,
+            4
+          ]
+        },
+        {
+          "coefficient": "-4/5",
+          "powers": [
+            2,
+            0,
+            5
+          ]
+        },
+        {
+          "coefficient": "1824",
+          "powers": [
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "-13224/5",
+          "powers": [
+            3,
+            0,
+            1
+          ]
+        },
+        {
+          "coefficient": "4408/3",
+          "powers": [
+            3,
+            0,
+            2
+          ]
+        },
+        {
+          "coefficient": "-1178/3",
+          "powers": [
+            3,
+            0,
+            3
+          ]
+        },
+        {
+          "coefficient": "152/3",
+          "powers": [
+            3,
+            0,
+            4
+          ]
+        },
+        {
+          "coefficient": "-38/15",
+          "powers": [
+            3,
+            0,
+            5
+          ]
+        },
+        {
+          "coefficient": "960",
+          "powers": [
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "-1392",
+          "powers": [
+            4,
+            0,
+            1
+          ]
+        },
+        {
+          "coefficient": "2320/3",
+          "powers": [
+            4,
+            0,
+            2
+          ]
+        },
+        {
+          "coefficient": "-620/3",
+          "powers": [
+            4,
+            0,
+            3
+          ]
+        },
+        {
+          "coefficient": "80/3",
+          "powers": [
+            4,
+            0,
+            4
+          ]
+        },
+        {
+          "coefficient": "-4/3",
+          "powers": [
+            4,
+            0,
+            5
+          ]
+        },
+        {
+          "coefficient": "-1440",
+          "powers": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "2088",
+          "powers": [
+            5,
+            0,
+            1
+          ]
+        },
+        {
+          "coefficient": "-1160",
+          "powers": [
+            5,
+            0,
+            2
+          ]
+        },
+        {
+          "coefficient": "310",
+          "powers": [
+            5,
+            0,
+            3
+          ]
+        },
+        {
+          "coefficient": "-40",
+          "powers": [
+            5,
+            0,
+            4
+          ]
+        },
+        {
+          "coefficient": "2",
+          "powers": [
+            5,
+            0,
+            5
+          ]
+        },
+        {
+          "coefficient": "-1536",
+          "powers": [
+            6,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "11136/5",
+          "powers": [
+            6,
+            0,
+            1
+          ]
+        },
+        {
+          "coefficient": "-3712/3",
+          "powers": [
+            6,
+            0,
+            2
+          ]
+        },
+        {
+          "coefficient": "992/3",
+          "powers": [
+            6,
+            0,
+            3
+          ]
+        },
+        {
+          "coefficient": "-128/3",
+          "powers": [
+            6,
+            0,
+            4
+          ]
+        },
+        {
+          "coefficient": "32/15",
+          "powers": [
+            6,
+            0,
+            5
+          ]
+        },
+        {
+          "coefficient": "-384",
+          "powers": [
+            7,
+            0,
+            0
+          ]
+        },
+        {
+          "coefficient": "2784/5",
+          "powers": [
+            7,
+            0,
+            1
+          ]
+        },
+        {
+          "coefficient": "-928/3",
+          "powers": [
+            7,
+            0,
+            2
+          ]
+        },
+        {
+          "coefficient": "248/3",
+          "powers": [
+            7,
+            0,
+            3
+          ]
+        },
+        {
+          "coefficient": "-32/3",
+          "powers": [
+            7,
+            0,
+            4
+          ]
+        },
+        {
+          "coefficient": "8/15",
+          "powers": [
+            7,
+            0,
+            5
+          ]
+        }
+      ],
+      "variables": [
+        "x_or_m",
+        "y_or_q",
+        "S_or_v"
+      ],
+      "zero": false
+    }
+  },
+  "q_numerator_over_E": {
+    "degrees": [
+      7,
+      0,
+      4
+    ],
+    "terms": [
+      {
+        "coefficient": "-18",
+        "powers": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-66",
+        "powers": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "-33/2",
+        "powers": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "54",
+        "powers": [
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "-27/2",
+        "powers": [
+          1,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "-162",
+        "powers": [
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-27/2",
+        "powers": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "1701/4",
+        "powers": [
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "9",
+        "powers": [
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "-171/4",
+        "powers": [
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "765/2",
+        "powers": [
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "1362",
+        "powers": [
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "2535/8",
+        "powers": [
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "-1107/4",
+        "powers": [
+          3,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "-405/8",
+        "powers": [
+          3,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "891",
+        "powers": [
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-459/2",
+        "powers": [
+          4,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "-1377",
+        "powers": [
+          4,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "-909/2",
+        "powers": [
+          4,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "-18",
+        "powers": [
+          4,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "-1458",
+        "powers": [
+          5,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-6237/2",
+        "powers": [
+          5,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "-5697/4",
+        "powers": [
+          5,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "-81",
+        "powers": [
+          5,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "135/4",
+        "powers": [
+          5,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "-729",
+        "powers": [
+          6,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "243",
+        "powers": [
+          6,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "3807/4",
+        "powers": [
+          6,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "891/2",
+        "powers": [
+          6,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "243/4",
+        "powers": [
+          6,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "2187/2",
+        "powers": [
+          7,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "3645/2",
+        "powers": [
+          7,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "8991/8",
+        "powers": [
+          7,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "1215/4",
+        "powers": [
+          7,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "243/8",
+        "powers": [
+          7,
+          0,
+          4
+        ]
+      }
+    ],
+    "variables": [
+      "x_or_m",
+      "y_or_q",
+      "S_or_v"
+    ],
+    "zero": false
+  },
+  "q_term_count": 5,
+  "q_terms": [
+    {
+      "denominator_offsets": [
+        -2
+      ],
+      "h": 0,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          4
+        ],
+        "terms": [
+          {
+            "coefficient": "81",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "135",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "333/4",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "45/2",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "9/4",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "243/2",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "405/2",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "999/8",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "135/4",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "27/8",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-810",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1350",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-1665/2",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-225",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-45/2",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1215",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-2025",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-4995/4",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-675/2",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-135/4",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "729",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1215",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "2997/4",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "405/2",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "81/4",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "2187/2",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "3645/2",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "8991/8",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "1215/4",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "243/8",
+            "powers": [
+              7,
+              0,
+              4
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "denominator_offsets": [
+        -2,
+        -1
+      ],
+      "h": 1,
+      "numerator_over_E": {
+        "degrees": [
+          6,
+          0,
+          4
+        ],
+        "terms": [
+          {
+            "coefficient": "324",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "216",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-45",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-54",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-9",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1458",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "972",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-405/2",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-243",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-81/2",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1134",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "756",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-315/2",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-189",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-63/2",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1458",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-972",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "405/2",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "243",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "81/2",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1458",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-972",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "405/2",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "243",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "81/2",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "denominator_offsets": [
+        -2,
+        -1,
+        0
+      ],
+      "h": 2,
+      "numerator_over_E": {
+        "degrees": [
+          5,
+          0,
+          4
+        ],
+        "terms": [
+          {
+            "coefficient": "-270",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "27",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "84",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-3",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-6",
+            "powers": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1215",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "243/2",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "378",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-27/2",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-27",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-945",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "189/2",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "294",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-21/2",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-21",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1215",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-243/2",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-378",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "27/2",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "27",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1215",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-243/2",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-378",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "27/2",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "27",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "denominator_offsets": [
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "h": 3,
+      "numerator_over_E": {
+        "degrees": [
+          4,
+          0,
+          4
+        ],
+        "terms": [
+          {
+            "coefficient": "432",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-324",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "6",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "36",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-6",
+            "powers": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "648",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-486",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "9",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "54",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-9",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-432",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "324",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-6",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-36",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "6",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-648",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "486",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-9",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-54",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "9",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "denominator_offsets": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "h": 4,
+      "numerator_over_E": {
+        "degrees": [
+          3,
+          0,
+          4
+        ],
+        "terms": [
+          {
+            "coefficient": "-180",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "231",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-213/2",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "21",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-3/2",
+            "powers": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "180",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-231",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "213/2",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-21",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "3/2",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    }
+  ],
+  "r_numerator_over_E": {
+    "degrees": [
+      7,
+      0,
+      5
+    ],
+    "terms": [
+      {
+        "coefficient": "-12",
+        "powers": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "-26",
+        "powers": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "4",
+        "powers": [
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "14",
+        "powers": [
+          1,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "-4",
+        "powers": [
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "coefficient": "-24",
+        "powers": [
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-384/5",
+        "powers": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "158/3",
+        "powers": [
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "383/3",
+        "powers": [
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "-38/3",
+        "powers": [
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "-163/15",
+        "powers": [
+          2,
+          0,
+          5
+        ]
+      },
+      {
+        "coefficient": "24",
+        "powers": [
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "1434/5",
+        "powers": [
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "1396/3",
+        "powers": [
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "13/3",
+        "powers": [
+          3,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "-265/3",
+        "powers": [
+          3,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "-152/15",
+        "powers": [
+          3,
+          0,
+          5
+        ]
+      },
+      {
+        "coefficient": "144",
+        "powers": [
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "360",
+        "powers": [
+          4,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "-262",
+        "powers": [
+          4,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "-429",
+        "powers": [
+          4,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "-89",
+        "powers": [
+          4,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "-144",
+        "powers": [
+          5,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-840",
+        "powers": [
+          5,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "-1036",
+        "powers": [
+          5,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "-277",
+        "powers": [
+          5,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "19",
+        "powers": [
+          5,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "10",
+        "powers": [
+          5,
+          0,
+          5
+        ]
+      },
+      {
+        "coefficient": "-120",
+        "powers": [
+          6,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-1416/5",
+        "powers": [
+          6,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "628/3",
+        "powers": [
+          6,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "904/3",
+        "powers": [
+          6,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "305/3",
+        "powers": [
+          6,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "163/15",
+        "powers": [
+          6,
+          0,
+          5
+        ]
+      },
+      {
+        "coefficient": "120",
+        "powers": [
+          7,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "2826/5",
+        "powers": [
+          7,
+          0,
+          1
+        ]
+      },
+      {
+        "coefficient": "1790/3",
+        "powers": [
+          7,
+          0,
+          2
+        ]
+      },
+      {
+        "coefficient": "806/3",
+        "powers": [
+          7,
+          0,
+          3
+        ]
+      },
+      {
+        "coefficient": "166/3",
+        "powers": [
+          7,
+          0,
+          4
+        ]
+      },
+      {
+        "coefficient": "62/15",
+        "powers": [
+          7,
+          0,
+          5
+        ]
+      }
+    ],
+    "variables": [
+      "x_or_m",
+      "y_or_q",
+      "S_or_v"
+    ],
+    "zero": false
+  },
+  "r_term_count": 28,
+  "r_terms": [
+    {
+      "a": 0,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "h": 0,
+      "i": 0,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          2
+        ],
+        "terms": [
+          {
+            "coefficient": "-72",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "60",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-12",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-144",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "198",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-54",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "450",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-114",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-42",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "468",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-522",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "54",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-864",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "54",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "54",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-324",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "324",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "486",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 6,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "h": 0,
+      "i": 1,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "432",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-576",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "252",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-36",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-468",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "414",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-90",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-1836",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1818",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-414",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-18",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "1116",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-738",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "90",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "2376",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1728",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "162",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "54",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-648",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "324",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-972",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "486",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "h": 0,
+      "i": 2,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          4
+        ],
+        "terms": [
+          {
+            "coefficient": "-648",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1080",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-666",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "180",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-18",
+            "powers": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "540",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-198",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-300",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "192",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-30",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1944",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-2880",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1410",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-240",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "6",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1080",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "216",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "570",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-264",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "30",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1944",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2340",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-852",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "60",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "12",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "540",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-18",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-270",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "72",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "648",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-540",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "108",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 1,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "h": 0,
+      "i": 3,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          5
+        ],
+        "terms": [
+          {
+            "coefficient": "288",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-552",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "416",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-154",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "28",
+            "powers": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-2",
+            "powers": [
+              1,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-384",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "424",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-290/3",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-125/3",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "62/3",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-7/3",
+            "powers": [
+              2,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-600",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1146",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-2383/3",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "737/3",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-98/3",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "4/3",
+            "powers": [
+              3,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "648",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-614",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "275/3",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "200/3",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-74/3",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "7/3",
+            "powers": [
+              4,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "456",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-750",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1297/3",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-293/3",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "14/3",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "2/3",
+            "powers": [
+              5,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-264",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "190",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "5",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-25",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "4",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-144",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "156",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-54",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "6",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 1,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1
+      ],
+      "h": 0,
+      "i": 0,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          2
+        ],
+        "terms": [
+          {
+            "coefficient": "216",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "144",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-72",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "756",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "432",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-324",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-216",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-468",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-252",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-1728",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1404",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "324",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "324",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "324",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "972",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "972",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 1,
+      "binomial_4_factor": 6,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "h": 0,
+      "i": 1,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "-216",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-36",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "144",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-36",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-1188",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-126",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "828",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-234",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-1296",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "252",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1098",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-450",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "2160",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1260",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-990",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-90",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "3456",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "756",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-2214",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "486",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-972",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1134",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "162",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "324",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-1944",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-972",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "972",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 1,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "h": 0,
+      "i": 2,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          4
+        ],
+        "terms": [
+          {
+            "coefficient": "432",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-72",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-312",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "168",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-24",
+            "powers": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1512",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-396",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-1116",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "684",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-108",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "432",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-720",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-420",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "600",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-132",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-3024",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-288",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "2052",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-648",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "36",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-2160",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "576",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1596",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-984",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "156",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1512",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "684",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-936",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-36",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "72",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1296",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "216",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-864",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "216",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 1,
+      "binomial_4_factor": 1,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "h": 0,
+      "i": 3,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          5
+        ],
+        "terms": [
+          {
+            "coefficient": "-216",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "90",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "147",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-123",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "33",
+            "powers": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-3",
+            "powers": [
+              1,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-576",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "312",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "386",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-379",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "112",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-11",
+            "powers": [
+              2,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "144",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "204",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-120",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-105",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "66",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-9",
+            "powers": [
+              3,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "1152",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-264",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-802",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "503",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-104",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "7",
+            "powers": [
+              4,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "360",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-318",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-231",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "324",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-111",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "12",
+            "powers": [
+              5,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-576",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-48",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "416",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-124",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-8",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "4",
+            "powers": [
+              6,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-288",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "24",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "204",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-96",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "12",
+            "powers": [
+              7,
+              0,
+              4
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 2,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2
+      ],
+      "h": 0,
+      "i": 0,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          2
+        ],
+        "terms": [
+          {
+            "coefficient": "36",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "72",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "36",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "54",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "108",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "54",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-360",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-720",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-360",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-540",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1080",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-540",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "324",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "648",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "324",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "486",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "972",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "486",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 2,
+      "binomial_4_factor": 6,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1
+      ],
+      "h": 0,
+      "i": 1,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "216",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "324",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-108",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "972",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1458",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-486",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "756",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1134",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-378",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-972",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1458",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "486",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-972",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1458",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "486",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 2,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "h": 0,
+      "i": 2,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          4
+        ],
+        "terms": [
+          {
+            "coefficient": "-72",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-84",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "36",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "36",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-12",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-468",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-546",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "234",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "234",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-78",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-900",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1050",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "450",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "450",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-150",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-180",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-210",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "90",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "90",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-30",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "972",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1134",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-486",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-486",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "162",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "648",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "756",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-324",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-324",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "108",
+            "powers": [
+              7,
+              0,
+              4
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 2,
+      "binomial_4_factor": 1,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "h": 0,
+      "i": 3,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          5
+        ],
+        "terms": [
+          {
+            "coefficient": "48",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "44",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-38",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-18",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "14",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-2",
+            "powers": [
+              2,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "216",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "198",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-171",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-81",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "63",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-9",
+            "powers": [
+              3,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "264",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "242",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-209",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-99",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "77",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-11",
+            "powers": [
+              4,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-72",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-66",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "57",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "27",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-21",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "3",
+            "powers": [
+              5,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-312",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-286",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "247",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "117",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-91",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "13",
+            "powers": [
+              6,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-144",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-132",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "114",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "54",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-42",
+            "powers": [
+              7,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "6",
+            "powers": [
+              7,
+              0,
+              5
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 1,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1
+      ],
+      "h": 1,
+      "i": 0,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          1
+        ],
+        "terms": [
+          {
+            "coefficient": "-54",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "18",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-189",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "81",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "54",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "63",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "432",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-81",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-81",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-243",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "h": 1,
+      "i": 1,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          2
+        ],
+        "terms": [
+          {
+            "coefficient": "144",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-120",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "24",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "792",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-708",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "156",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "864",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1032",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "300",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-1440",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "600",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "60",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-2304",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1800",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-324",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "648",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "108",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-216",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "1296",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-648",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 6,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "h": 1,
+      "i": 2,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "-648",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "756",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-288",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "36",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-2268",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2862",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-1188",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "162",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-648",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1728",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-1098",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "198",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "4536",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-4104",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1026",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-54",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "3240",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-4104",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1710",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-234",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-2268",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1242",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "162",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-108",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-1944",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1620",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-324",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "h": 1,
+      "i": 3,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          4
+        ],
+        "terms": [
+          {
+            "coefficient": "864",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1224",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "636",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-144",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "12",
+            "powers": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "2304",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-3552",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "2008",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-492",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "44",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-576",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-240",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "720",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-300",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "36",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-4608",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "5664",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-2456",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "444",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-28",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1440",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2712",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-1788",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "492",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-48",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "2304",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-2112",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "448",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "48",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-16",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1152",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1248",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "432",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-48",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 1,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "h": 1,
+      "i": 4,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          5
+        ],
+        "terms": [
+          {
+            "coefficient": "-360",
+            "powers": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "582",
+            "powers": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-367",
+            "powers": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "113",
+            "powers": [
+              1,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-17",
+            "powers": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1",
+            "powers": [
+              1,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-780",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1381",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-5695/6",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "1895/6",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-305/6",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "19/6",
+            "powers": [
+              2,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "540",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-493",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "377/6",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "166/3",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-113/6",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "5/3",
+            "powers": [
+              3,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "1500",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-2225",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "2545/2",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-705/2",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "95/2",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-5/2",
+            "powers": [
+              4,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "60",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-397",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "2677/6",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-589/3",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "227/6",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-8/3",
+            "powers": [
+              5,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-720",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "844",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-970/3",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "110/3",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "10/3",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-2/3",
+            "powers": [
+              6,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-240",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "308",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-142",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "28",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-2",
+            "powers": [
+              7,
+              0,
+              4
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 1,
+      "binomial_4_factor": 1,
+      "denominator_offsets": [
+        -3,
+        -2
+      ],
+      "h": 1,
+      "i": 0,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          1
+        ],
+        "terms": [
+          {
+            "coefficient": "-18",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-18",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-27",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-27",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "180",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "180",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "270",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "270",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-162",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-162",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-243",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-243",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 1,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1
+      ],
+      "h": 1,
+      "i": 1,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          2
+        ],
+        "terms": [
+          {
+            "coefficient": "-288",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-144",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "144",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-1296",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-648",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "648",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-1008",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-504",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "504",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "1296",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "648",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-648",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "1296",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "648",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-648",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 1,
+      "binomial_4_factor": 6,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "h": 1,
+      "i": 2,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "216",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "36",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-144",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "36",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "1404",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "234",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-936",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "234",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "2700",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "450",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-1800",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "450",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "540",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "90",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-360",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "90",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-2916",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-486",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1944",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-486",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-1944",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-324",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1296",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-324",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 1,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "h": 1,
+      "i": 3,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          4
+        ],
+        "terms": [
+          {
+            "coefficient": "-384",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "32",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "272",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-128",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "16",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1728",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "144",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1224",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-576",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "72",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-2112",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "176",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1496",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-704",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "88",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "576",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-48",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-408",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "192",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-24",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "2496",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-208",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-1768",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "832",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-104",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1152",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-96",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-816",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "384",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-48",
+            "powers": [
+              7,
+              0,
+              4
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 1,
+      "binomial_4_factor": 1,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "h": 1,
+      "i": 4,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          5
+        ],
+        "terms": [
+          {
+            "coefficient": "180",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-51",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-249/2",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "171/2",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-39/2",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "3/2",
+            "powers": [
+              2,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "660",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-187",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-913/2",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "627/2",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-143/2",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "11/2",
+            "powers": [
+              3,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "540",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-153",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-747/2",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "513/2",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-117/2",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "9/2",
+            "powers": [
+              4,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-420",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "119",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "581/2",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-399/2",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "91/2",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-7/2",
+            "powers": [
+              5,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-720",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "204",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "498",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-342",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "78",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-6",
+            "powers": [
+              6,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-240",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "68",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "166",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-114",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "26",
+            "powers": [
+              7,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-2",
+            "powers": [
+              7,
+              0,
+              5
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 0,
+      "denominator_offsets": [
+        -3,
+        -2
+      ],
+      "h": 2,
+      "i": 0,
+      "numerator_over_E": {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "terms": [],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": true
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 1,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1
+      ],
+      "h": 2,
+      "i": 1,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          1
+        ],
+        "terms": [
+          {
+            "coefficient": "36",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-18",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "162",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-81",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "126",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-63",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-162",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "81",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-162",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "81",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "h": 2,
+      "i": 2,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          2
+        ],
+        "terms": [
+          {
+            "coefficient": "-72",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "60",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-12",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-468",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "390",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-78",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-900",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "750",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-150",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-180",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "150",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-30",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "972",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-810",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "162",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "648",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-540",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "108",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 6,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "h": 2,
+      "i": 3,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          3
+        ],
+        "terms": [
+          {
+            "coefficient": "288",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-312",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "108",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-12",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "1296",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1404",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "486",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-54",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "1584",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1716",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "594",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-66",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-432",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "468",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-162",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "18",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-1872",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2028",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-702",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "78",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-864",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "936",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-324",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "36",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 4,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "h": 2,
+      "i": 4,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          4
+        ],
+        "terms": [
+          {
+            "coefficient": "-360",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "462",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-213",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "42",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-3",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1320",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1694",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-781",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "154",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-11",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1080",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "1386",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-639",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "126",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-9",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "840",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1078",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "497",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-98",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "7",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1440",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1848",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "852",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-168",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "12",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "480",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-616",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "284",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-56",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "4",
+            "powers": [
+              7,
+              0,
+              4
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    },
+    {
+      "a": 0,
+      "binomial_4_factor": 1,
+      "denominator_offsets": [
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "h": 2,
+      "i": 5,
+      "numerator_over_E": {
+        "degrees": [
+          7,
+          0,
+          5
+        ],
+        "terms": [
+          {
+            "coefficient": "144",
+            "powers": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-1044/5",
+            "powers": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "116",
+            "powers": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-31",
+            "powers": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "4",
+            "powers": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1/5",
+            "powers": [
+              2,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "456",
+            "powers": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-3306/5",
+            "powers": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "1102/3",
+            "powers": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-589/6",
+            "powers": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "38/3",
+            "powers": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-19/30",
+            "powers": [
+              3,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "240",
+            "powers": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "-348",
+            "powers": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "580/3",
+            "powers": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "-155/3",
+            "powers": [
+              4,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "20/3",
+            "powers": [
+              4,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "-1/3",
+            "powers": [
+              4,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-360",
+            "powers": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "522",
+            "powers": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-290",
+            "powers": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "155/2",
+            "powers": [
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-10",
+            "powers": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "1/2",
+            "powers": [
+              5,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-384",
+            "powers": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "2784/5",
+            "powers": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-928/3",
+            "powers": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "248/3",
+            "powers": [
+              6,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-32/3",
+            "powers": [
+              6,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "8/15",
+            "powers": [
+              6,
+              0,
+              5
+            ]
+          },
+          {
+            "coefficient": "-96",
+            "powers": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "coefficient": "696/5",
+            "powers": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "coefficient": "-232/3",
+            "powers": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "coefficient": "62/3",
+            "powers": [
+              7,
+              0,
+              3
+            ]
+          },
+          {
+            "coefficient": "-8/3",
+            "powers": [
+              7,
+              0,
+              4
+            ]
+          },
+          {
+            "coefficient": "2/15",
+            "powers": [
+              7,
+              0,
+              5
+            ]
+          }
+        ],
+        "variables": [
+          "x_or_m",
+          "y_or_q",
+          "S_or_v"
+        ],
+        "zero": false
+      }
+    }
+  ],
+  "reduced_denominator_D": {
+    "degrees": [
+      4,
+      0,
+      0
+    ],
+    "terms": [
+      {
+        "coefficient": "4",
+        "powers": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "-45",
+        "powers": [
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "coefficient": "81",
+        "powers": [
+          4,
+          0,
+          0
+        ]
+      }
+    ],
+    "variables": [
+      "x_or_m",
+      "y_or_q",
+      "S_or_v"
+    ],
+    "zero": false
+  },
+  "status": "PASS"
+}

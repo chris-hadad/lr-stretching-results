@@ -59,3 +59,8 @@ modules, cite the exact Git commit of the version used together with its module
 proof, verification record and source map. These additions are not retroactively
 part of the 25 September scientific tag or paper. The earlier citation,
 licensing and authorship policies remain unchanged.
+
+
+## Witness and corrected-scope update
+
+Cite the exact Git commit, module proof, source map and verification record for the numerator, classical stretching, compensation and identification modules, and for the current family/ambient corrections. These are separate from the immutable September rank-six paper, tag and assets. Review manuscripts and addressed drafts are prepared separately; a repository record does not establish a submitted preprint, external human review or completed formalization.

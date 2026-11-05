@@ -3,12 +3,12 @@
   "files": [
     {
       "path": "DEPENDENCIES.md",
-      "bytes": 2007,
-      "sha256": "81832e50c137ed81373b03829019a778328a6a909d4485162ba4a4031e67c4ed",
+      "bytes": 3274,
+      "sha256": "121b9931e2b394324da5b6844482142eecc4c93023cd5181130c7c7fa10b8034",
       "origin": {
         "repository": "lr-stretching-results",
-        "source": "A83 curated explanatory update from accepted proofs",
-        "transformation": "Public editorial update; theorem scopes and historical release identity retained.",
+        "source": "Dated P09-P12 public exposition or portable wrapper",
+        "transformation": "Append current complete mathematical dependency closure and retain the auxiliary/physical distinction and real unpaid complement.",
         "public_formatting_history": [
           {
             "before_public_sha256": "f328d0c6a0db7e852d99e800f68b5339ab0e1ccb37bdf8736edffb24619b2288",
@@ -22,17 +22,50 @@
             "current_public_sha256": "f328d0c6a0db7e852d99e800f68b5339ab0e1ccb37bdf8736edffb24619b2288",
             "transformation": "Current actual GitHub GFM presentation; mathematical TeX sequence is exactly unchanged, all ASCII displays checked in full."
           }
-        ]
+        ],
+        "before_current_update_public_pin": {
+          "bytes": 2007,
+          "sha256": "81832e50c137ed81373b03829019a778328a6a909d4485162ba4a4031e67c4ed"
+        }
+      }
+    },
+    {
+      "path": "DOCUMENTATION-ADAPTATIONS.json",
+      "bytes": 62488,
+      "sha256": "3ef485c9b3a180ca18f48f5b3487b19f3ad8aff39610094c4e86b3e8ccf66eda",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "Dated P09-P12 public exposition or portable wrapper",
+        "transformation": "Complete per-file original hashes, exact retained ranges/wrapper changes, public hashes and provenance for the current addition; mathematical formulas and historical proof bytes unchanged.",
+        "post_replay_update": {
+          "before_public_pin": {
+            "bytes": 28980,
+            "sha256": "fe7de98b0532c0ed03f01edd3ee4127ed4e43182439660755fd6dd4ac52814cd"
+          },
+          "transformation": "Add observed fresh-export replay receipt hashes and final editorial/verification hashes; original mathematical source hashes remain unchanged."
+        },
+        "final_v2_metadata_update": {
+          "path": "results/overlap-families/DOCUMENTATION-ADAPTATIONS.json",
+          "before_public_pin": {
+            "bytes": 60291,
+            "sha256": "ca83096ad5717924977d7160aaf5fc5f2121a92f51c159412557225d1435d755"
+          },
+          "after_public_pin": {
+            "bytes": 62488,
+            "sha256": "3ef485c9b3a180ca18f48f5b3487b19f3ad8aff39610094c4e86b3e8ccf66eda"
+          },
+          "reason": "Refresh final v2 status/reader hashes while preserving source originals, guard AST proof and exact executed mathematical bytes."
+        }
       }
     },
     {
       "path": "PROOF-INDEX.md",
-      "bytes": 1249,
-      "sha256": "1f773e54715a4ff59a3ddd0ebc3f458f5a89ea5611bee862cca414eb40355fae",
+      "bytes": 1822,
+      "sha256": "ce191e466c6730324b16d223afb39b29464b95f5d3e627e7ab06dbbeceabb27f",
       "origin": {
         "repository": "lr-stretching-results",
-        "source": "A83 curated explanatory update from accepted proofs",
-        "transformation": "Public editorial update; theorem scopes and historical release identity retained.",
+        "source": "Dated P09-P12 public exposition or portable wrapper",
+        "transformation": "Append links to every selected complete current proof; historical proof index entries remain.",
         "public_formatting_history": [
           {
             "before_public_sha256": "e529e11e29341829405d73e7af755565d86d5c1f5f427d26f58e2525d8171b4d",
@@ -46,17 +79,21 @@
             "current_public_sha256": "e529e11e29341829405d73e7af755565d86d5c1f5f427d26f58e2525d8171b4d",
             "transformation": "Current actual GitHub GFM presentation; mathematical TeX sequence is exactly unchanged, all ASCII displays checked in full."
           }
-        ]
+        ],
+        "before_current_update_public_pin": {
+          "bytes": 1249,
+          "sha256": "1f773e54715a4ff59a3ddd0ebc3f458f5a89ea5611bee862cca414eb40355fae"
+        }
       }
     },
     {
       "path": "README.md",
-      "bytes": 6812,
-      "sha256": "52587213b50dddd7a87b9559c56e7a252d095ad2a586ffe0c1b4eb6f639f40de",
+      "bytes": 11166,
+      "sha256": "04dad4286f48a57789e537cac704aade4cf9f943b7758344f1e0e652ea10dde7",
       "origin": {
         "repository": "lr-stretching-results",
-        "source": "A83 curated explanatory update from accepted proofs",
-        "transformation": "Public editorial update; theorem scopes and historical release identity retained.",
+        "source": "Dated P09-P12 public exposition or portable wrapper",
+        "transformation": "Add dated exact unequal two-single generator and auxiliary/physical three-factor scopes; date the former A83 open statements and retain their historical narrower results and anchors.",
         "public_formatting_history": [
           {
             "before_public_sha256": "2745e7c8f05582534e8e4a3b82b55ce277f408e6c0d802312f5ad7b4a0180411",
@@ -83,17 +120,97 @@
             "current_public_sha256": "74f114f2ead7206cce39bcba06816f72a2e8b5af724ef698792bf3fa8502c4fe",
             "transformation": "Current actual GitHub GFM presentation; mathematical TeX sequence is exactly unchanged, all ASCII displays checked in full."
           }
-        ]
+        ],
+        "before_current_update_public_pin": {
+          "bytes": 6812,
+          "sha256": "52587213b50dddd7a87b9559c56e7a252d095ad2a586ffe0c1b4eb6f639f40de"
+        },
+        "presentation_update": {
+          "path": "README.md",
+          "before_public_pin": {
+            "bytes": 10988,
+            "sha256": "1c15e823a0321902c983754e3e2b2bf4b31c3045e429e3cd5f3ce77099454d67"
+          },
+          "after_public_pin": {
+            "bytes": 11162,
+            "sha256": "38c2bd0ea99e1bd4affa602f59f747972c6989f6190a0efdeaea1c20bc74b327"
+          },
+          "scope": "Only current unequal/three-factor section; prefix and historical A83 suffix byte-identical. All mathematical fences unchanged."
+        },
+        "final_v2_metadata_update": {
+          "path": "results/overlap-families/README.md",
+          "before_public_pin": {
+            "bytes": 11162,
+            "sha256": "38c2bd0ea99e1bd4affa602f59f747972c6989f6190a0efdeaea1c20bc74b327"
+          },
+          "after_public_pin": {
+            "bytes": 11166,
+            "sha256": "04dad4286f48a57789e537cac704aade4cf9f943b7758344f1e0e652ea10dde7"
+          },
+          "reason": "Final current-section replay-status sentence only; historical A83 prefix/suffix and proof bodies retained."
+        }
+      }
+    },
+    {
+      "path": "REPRODUCING-CURRENT.md",
+      "bytes": 5197,
+      "sha256": "32b62def0d0a34db88fa09a2f928c263d94e176d47d56444f381d1b90ad96a3b",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "Dated P09-P12 public exposition or portable wrapper",
+        "transformation": "New public exact replay/dependency/cost guide for the selected current family additions; historical runtimes are explicitly qualified and no fresh result is claimed.",
+        "post_replay_update": {
+          "before_public_pin": {
+            "bytes": 4950,
+            "sha256": "da6a3231f1b0a72f269d82a84caf8f5c31f0763eb2af7c61067fc54fb64efe3f"
+          },
+          "transformation": "Record the observed successful complete targeted replay while preserving exact commands, inherited premises and historical cost qualifications."
+        },
+        "final_v2_metadata_update": {
+          "path": "results/overlap-families/REPRODUCING-CURRENT.md",
+          "before_public_pin": {
+            "bytes": 5254,
+            "sha256": "a8d8646fd72ea118a4068e2cb7be3ed42dda9bf91af3574d7f190c262f253b53"
+          },
+          "after_public_pin": {
+            "bytes": 5197,
+            "sha256": "32b62def0d0a34db88fa09a2f928c263d94e176d47d56444f381d1b90ad96a3b"
+          },
+          "reason": "Update final actual guarded replay costs/status; exact commands, API scope and historical cost qualifications retained."
+        }
       }
     },
     {
       "path": "VERIFICATION.json",
-      "bytes": 3912,
-      "sha256": "e56af3c930b92171ead9b17b4438e9f6e868c4a08e16a31258e1b2e9f5bf6e8f",
+      "bytes": 18285,
+      "sha256": "cc73eb9671533db3e0fa6cc62265736793fd01ebe3bb95b2ee43d6447b8ba982",
       "origin": {
         "repository": "lr-stretching-results",
-        "source": "A83 curated explanatory update from accepted proofs",
-        "transformation": "Public editorial update; theorem scopes and historical release identity retained."
+        "source": "Dated P09-P12 public exposition or portable wrapper",
+        "transformation": "Preserve historical verification entries and add an explicitly pending current targeted-replay record.",
+        "before_current_update_public_pin": {
+          "bytes": 3912,
+          "sha256": "e56af3c930b92171ead9b17b4438e9f6e868c4a08e16a31258e1b2e9f5bf6e8f"
+        },
+        "post_replay_update": {
+          "before_public_pin": {
+            "bytes": 4674,
+            "sha256": "3029f8beb4ef5f3a34ce27269f088577c9eeaadb081f0c5b13d3b8d56ab80407"
+          },
+          "transformation": "Replace the explicitly pending current replay status with observed full fresh-export results, exact module counts, resource/peak limitations and receipt hashes; historical checks and mathematical claims are unchanged."
+        },
+        "final_v2_metadata_update": {
+          "path": "results/overlap-families/VERIFICATION.json",
+          "before_public_pin": {
+            "bytes": 10369,
+            "sha256": "4424ecf6f5bd6c8330accd56643ee0c2e9474265bd0192661ffeb5fcd1dbc7db"
+          },
+          "after_public_pin": {
+            "bytes": 18285,
+            "sha256": "cc73eb9671533db3e0fa6cc62265736793fd01ebe3bb95b2ee43d6447b8ba982"
+          },
+          "reason": "Record the complete corrected v2 normal-mode replay and retain all v1 counts/receipts and guard failure-mode evidence; no mathematical scope or final-review promotion."
+        }
       }
     },
     {
@@ -109,6 +226,555 @@
         "source_state": "ROOT_ACCEPTED_FROZEN_CONTENT_AT_ACTUAL_A83_GATE",
         "acceptance_sha256": "9f98323ffd70b75d718916357a210cfcb7f788067f4511be33e877bb4b89ae7f",
         "source_commit": "3f2d6f4bf34151aea250a1dc78657195627cd477"
+      }
+    },
+    {
+      "path": "code/current/fixed_bases/check_controls_v1.py",
+      "bytes": 3731,
+      "sha256": "b2ab180939a769444e2f6c0053552e6ba20c61f65a60f93380dc55bb9a2c1366",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra086-2026-10-13/fixed-bases/check_controls_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "0edbc556296d577a7046fd15adb0606845b94f111a7295cc3b2cca61e050cfa5",
+        "source_bytes": 3695,
+        "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+        "current_transformation_details": {
+          "wrapper_functions_changed_or_omitted": [],
+          "retained_function_ast_sha256": {
+            "norm": "081aabd6b4acdfb09d108133bd4bb06b2583144bc8ec2fb3547242b159bc4976",
+            "add": "43c6820c5d2e6e7cafa812d055d373b616e175fd07c1965f651b923718aa1aaf",
+            "mul": "b5e56941c54e68a13f0f51a329a7001475381feb65f7a9ef57e0030098dd6c0f",
+            "scale": "f61706c8a12449f9a85dc609304b35da75d8bdb83ac4e177864a935b5956b85e",
+            "d": "32edd28a4892dc979980f7a873dfe82ed2e1835110c3912329b43e66fdc792ab",
+            "F": "c72ecd116ae80776f807d76152228e6f182dc125424f37299051cd9b7dfd859b",
+            "G": "4c0107c3e7136718d04f6b9ac07c3f599ff63785d726baaad20277d464f29811",
+            "full": "7a9f38e037fbe954d0072a3840f45a009a93877e5d48c47154c2510249660cb5",
+            "at": "8ee84cf28867c6537e3ee6be7d041b2ae2f1bbd566ec4397a07b9aa3b089f605",
+            "direct": "2b02f7a16a09db027a824e464019e126ecf81863514279f668cdad2c688342a0",
+            "vec": "202f2d199b087a3632b5dfdaf7a78c60d79e219f1187a1e64dfff991cb1122a0"
+          },
+          "omitted_functions": []
+        },
+        "optimization_refusal_update": {
+          "path": "code/current/fixed_bases/check_controls_v1.py",
+          "assert_nodes": 6,
+          "guard_line": 2,
+          "before_public_pin": {
+            "bytes": 3632,
+            "sha256": "59ba60eeb17449d410042dcd5247501d8d8b477aad578d9a72c69d476684d3b2"
+          },
+          "after_public_pin": {
+            "bytes": 3731,
+            "sha256": "b2ab180939a769444e2f6c0053552e6ba20c61f65a60f93380dc55bb9a2c1366"
+          },
+          "module_ast_without_guard_sha256": "ab557da828ad36116042634d5451db8cac8f97870dfb775d6aed704a32da20e6",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "norm": "081aabd6b4acdfb09d108133bd4bb06b2583144bc8ec2fb3547242b159bc4976",
+            "add": "43c6820c5d2e6e7cafa812d055d373b616e175fd07c1965f651b923718aa1aaf",
+            "mul": "b5e56941c54e68a13f0f51a329a7001475381feb65f7a9ef57e0030098dd6c0f",
+            "scale": "f61706c8a12449f9a85dc609304b35da75d8bdb83ac4e177864a935b5956b85e",
+            "d": "32edd28a4892dc979980f7a873dfe82ed2e1835110c3912329b43e66fdc792ab",
+            "F": "c72ecd116ae80776f807d76152228e6f182dc125424f37299051cd9b7dfd859b",
+            "G": "4c0107c3e7136718d04f6b9ac07c3f599ff63785d726baaad20277d464f29811",
+            "full": "7a9f38e037fbe954d0072a3840f45a009a93877e5d48c47154c2510249660cb5",
+            "at": "8ee84cf28867c6537e3ee6be7d041b2ae2f1bbd566ec4397a07b9aa3b089f605",
+            "direct": "2b02f7a16a09db027a824e464019e126ecf81863514279f668cdad2c688342a0",
+            "vec": "202f2d199b087a3632b5dfdaf7a78c60d79e219f1187a1e64dfff991cb1122a0"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/current/fixed_bases/check_fields_v1.py",
+      "bytes": 1989,
+      "sha256": "b9f85979dced9a0be1aae54ef52ef9315dd2d83b5415b112f946e3e0504651dd",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra086-2026-10-13/fixed-bases/check_fields_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "d86ba27c8fa0b1d5550b54230eb7569ff67857f6f73a7dcab4ebd0986e35eb2b",
+        "source_bytes": 2052,
+        "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+        "current_transformation_details": {
+          "wrapper_functions_changed_or_omitted": [],
+          "retained_function_ast_sha256": {
+            "add": "b1f984db7648a236299222acc391d597298919f9e34d094b99422e1ce8a13c2b",
+            "mul": "143f141ba010e61da53d7443115b48ab21fe501b237e9a9b6fcb92b9ab21b048",
+            "scale": "08e69d83dca439f28152ba333b5317339bd25aac5fb37ef27be6224e123495dc",
+            "linear": "6b4411b4f8d148f1d6ccbc5293a231a5c727301b1efe7d019400690f95ce8750",
+            "rising": "6c9b5ad3e5ddc1a645a535a5b3f6d70c085a5a263c5af2877029804d9ab60bd4",
+            "F": "0be9f7286f1f353c5b046f1394af3aae8e1501ce3177c52de313b6605ad1897d",
+            "field": "ba4417ba5d6050b12b261321da0029fac99359b7a56c85529d867ec44a2897f1"
+          },
+          "omitted_functions": []
+        }
+      }
+    },
+    {
+      "path": "code/current/fixed_bases/check_payment_v2.py",
+      "bytes": 7808,
+      "sha256": "a4d95c33b954d8ef63521ebc1ea6c621c4f96b1b9251526528e9f729aaf7b8cd",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra086-2026-10-13/fixed-bases/check_payment_v2.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "48d2726b46b463010b5d84b6557984321ed529afc4d0427b970e14c7a448c3de",
+        "source_bytes": 7783,
+        "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+        "current_transformation_details": {
+          "wrapper_functions_changed_or_omitted": [],
+          "retained_function_ast_sha256": {
+            "plus": "f88e6aad767646fa5bd343a5fc42cc88f85d7158b8e2a032141e71419144c588",
+            "times": "a5798456985e63341ca1fea3173757bf67ce6ed0c31e60b80e36d0b0c110857f",
+            "by": "09d8011c6c790566cf059eb3612e85c21519a37a0f613f60b0e84957b647c54f",
+            "lin": "d5367cfb0c153141d02c3cf94654754be2f1c2ee5ace88f6350208f6423575e2",
+            "rise": "00ea291d69392728c1c789bfca4cb3bdc6d5499ce9527a2b0773eb35f43c0dbb",
+            "g": "012135d68057558780f634b57b51ee72a84cd29ff94d876a1c5dedca2beca141",
+            "serialize": "514d7284777646c6859bcf2ae2433c88c370ed5319955aeeb4a2e10d58984e57",
+            "save": "c583649d09fb11a09c2ac574a13feae1953aa5953ee9fb2fc0c314b6b986e310",
+            "residual": "895a8ef2e40fcdb933ca72ee8c313036b71327edc49c183bea21d49bbbe7c46a",
+            "paid": "c3af905a824602e03f3a395e30f6ad3ccd861214aa7792f32883e8a8f2487ef2",
+            "aval": "dfe6ffd0e683ff5d7984d814d0e299e3147ba30536a80fd36f972dc316fb4022",
+            "dval": "09064b5b8a5842589a26211b35f6395418431c73e4831b0b6093825f9373fa85",
+            "f_cont": "3fa5eb7245c4e35f48c934320bcebbf9ad3930ab8a0bbda30407621778cb320f",
+            "f_finite": "4036039ad69ba1c461bab28129e1ffc0ffc2a38dd64b8420332089302a98ec0f",
+            "rectangle": "bb43009f1e10efbd5893cad74a47655203147d844c7ac89f6ec2466741fe1561",
+            "eight": "ce092441666e22c4fe8ecc085792a48211353e69e12d34beb2f44042ea400ab6",
+            "Fpoly": "9c890789a0c1cafc7e31165ade964725200c242a6850edae675e335bf533d5d3",
+            "identify_xy": "93cd7838909f8adbf47d5209c76be958b9b0819fac49e77f10e989897fcd94d9",
+            "scalar_control": "93c04e6db20c5e8e44394b6b546a02055798e941b2951a0bd52e50bb51fc06f5"
+          },
+          "omitted_functions": []
+        },
+        "optimization_refusal_update": {
+          "path": "code/current/fixed_bases/check_payment_v2.py",
+          "assert_nodes": 11,
+          "guard_line": 2,
+          "before_public_pin": {
+            "bytes": 7709,
+            "sha256": "79f2a924af2fbc2dd37b23efdf5599c5b3d1146bd753d10368d1002af700347a"
+          },
+          "after_public_pin": {
+            "bytes": 7808,
+            "sha256": "a4d95c33b954d8ef63521ebc1ea6c621c4f96b1b9251526528e9f729aaf7b8cd"
+          },
+          "module_ast_without_guard_sha256": "1392a1f324e2fcd23e9f56714fb206a9c2975db33f64808dae10e4ee00a1e685",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "plus": "f88e6aad767646fa5bd343a5fc42cc88f85d7158b8e2a032141e71419144c588",
+            "times": "a5798456985e63341ca1fea3173757bf67ce6ed0c31e60b80e36d0b0c110857f",
+            "by": "09d8011c6c790566cf059eb3612e85c21519a37a0f613f60b0e84957b647c54f",
+            "lin": "d5367cfb0c153141d02c3cf94654754be2f1c2ee5ace88f6350208f6423575e2",
+            "rise": "00ea291d69392728c1c789bfca4cb3bdc6d5499ce9527a2b0773eb35f43c0dbb",
+            "g": "012135d68057558780f634b57b51ee72a84cd29ff94d876a1c5dedca2beca141",
+            "serialize": "514d7284777646c6859bcf2ae2433c88c370ed5319955aeeb4a2e10d58984e57",
+            "save": "c583649d09fb11a09c2ac574a13feae1953aa5953ee9fb2fc0c314b6b986e310",
+            "residual": "895a8ef2e40fcdb933ca72ee8c313036b71327edc49c183bea21d49bbbe7c46a",
+            "paid": "c3af905a824602e03f3a395e30f6ad3ccd861214aa7792f32883e8a8f2487ef2",
+            "aval": "dfe6ffd0e683ff5d7984d814d0e299e3147ba30536a80fd36f972dc316fb4022",
+            "dval": "09064b5b8a5842589a26211b35f6395418431c73e4831b0b6093825f9373fa85",
+            "f_cont": "3fa5eb7245c4e35f48c934320bcebbf9ad3930ab8a0bbda30407621778cb320f",
+            "f_finite": "4036039ad69ba1c461bab28129e1ffc0ffc2a38dd64b8420332089302a98ec0f",
+            "rectangle": "bb43009f1e10efbd5893cad74a47655203147d844c7ac89f6ec2466741fe1561",
+            "eight": "ce092441666e22c4fe8ecc085792a48211353e69e12d34beb2f44042ea400ab6",
+            "Fpoly": "9c890789a0c1cafc7e31165ade964725200c242a6850edae675e335bf533d5d3",
+            "identify_xy": "93cd7838909f8adbf47d5209c76be958b9b0819fac49e77f10e989897fcd94d9",
+            "scalar_control": "93c04e6db20c5e8e44394b6b546a02055798e941b2951a0bd52e50bb51fc06f5"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/current/joint_operation/checks_v1.py",
+      "bytes": 7336,
+      "sha256": "ad990a7c6f46a92ed278609cec04c03d63157665778b489c0244708d39f0129c",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra086-2026-10-13/joint-operation/checks_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "43e304cedc31a5ac86e7197693f66fb1d410f4f7cbdce7be836535cdee6a9e8f",
+        "source_bytes": 7304,
+        "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+        "current_transformation_details": {
+          "wrapper_functions_changed_or_omitted": [],
+          "retained_function_ast_sha256": {
+            "add": "309393e3c03ed10f8a20a40df0dc4edea0cc7d4983c533922d1c81ba247edd9e",
+            "trim": "cb4b43fda087350ad2e90db7739491be592074a1e8f8e21b39e7854e4a5fdd02",
+            "scale": "11d416e2a90320fd7eb7a804f921385c392dfcfa3cd1d8f6c632914c4a43059a",
+            "mul": "88a442f35b07377c1f77b95e0cd03c0f5786b4a0c01e7b87e661a6ca3e6c2949",
+            "rise": "02323d5f3fdd662583bacd5b4e7fabe9ab7a6b9371617502d99cb2ed9303e438",
+            "A": "666140d4834b15a1015de1786bbec8dcea8d6ea859167d6b5de6e14ea0eef5a4",
+            "F": "8cc7cb9bfe3bb99e7703a3b78339b483068c79bb9b03ed7353ee45ba0bcb821f",
+            "prefix": "38fe9e7af05c454ee8ae16fdf3cee694addd0616ba1499022dccb75b5d9da97d",
+            "finiteF": "428037ff59d0687a9f0329d652ffec7a9e676d59e8796b8de51f5e3ee5774eae",
+            "finiteprefix": "572f28dd024a36d8652f1b6b2a5e403d55ce6d9658406582702fc8494904a738",
+            "ev": "fa660536ef5a462815b7a945f6221078fe8e175473cb2e0a66892fcddce29944",
+            "badd": "ba166abf60f3b8c1a3ff18b3ec43003513079f3dd996590f933033eedf97d386",
+            "bscale": "548f43ba2ca04ae7ebed6068c0163f7c48f296cf088efc0d02cbf93915aabb5b",
+            "bmul": "52c44d8293bfda50a686943d620ca82342517cf0834f984a5758d0b26b24860f",
+            "outer": "769bb1155817aba9bc380c7f3782bfef5f26c547994abb79ce75ab61ac8fb0bb",
+            "dz": "f406fa96d009dd6293c7e1ddc80d54b1a3ef46a2cb4523cdffb1466e62f0dd8c",
+            "subst": "e9574c6fa2265da07484a79206cbf1fa53210088517bc26b37e3a781dce168fe",
+            "benc": "fbe701996ed2c5f920b7a91a48e3c801d7fd2a48cce9e18d2628bf2650ad1e96",
+            "qr": "046fb61e2c4a65ee653fdd46c0220987aea2f68900d6324688744116959e81ff",
+            "key": "0338a3594fc6034f0a5a769c5bce57d87682715f487a3d646895680f51762fca",
+            "ray": "401d93b73c48eec9b48c1674d4c36ba5c4e995a97283132826736660147f7346",
+            "sparse": "dee6dc44d45f88efa6e75e4762c8193e84eac82a15826014cf585aeaf8ca00cc",
+            "direction": "0f328a192916917c4fba13aab26303cbc0f6e76ebc3f90db092c5dcb7cfdebd6",
+            "senc": "f3a40a6300ed3f12c31f433b15a91ec6b498bc19deddefdf99cd287a0075afcc"
+          },
+          "omitted_functions": []
+        },
+        "optimization_refusal_update": {
+          "path": "code/current/joint_operation/checks_v1.py",
+          "assert_nodes": 12,
+          "guard_line": 1,
+          "before_public_pin": {
+            "bytes": 7237,
+            "sha256": "9e47ccd36a538402c2f43b3b9bed3ebeafee5d16d3fa9ccb6f7deebb6e385355"
+          },
+          "after_public_pin": {
+            "bytes": 7336,
+            "sha256": "ad990a7c6f46a92ed278609cec04c03d63157665778b489c0244708d39f0129c"
+          },
+          "module_ast_without_guard_sha256": "a45419c61f2bcdc787cbb2af318b332e21063752e64ec85fe76f968340564bd6",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "add": "309393e3c03ed10f8a20a40df0dc4edea0cc7d4983c533922d1c81ba247edd9e",
+            "trim": "cb4b43fda087350ad2e90db7739491be592074a1e8f8e21b39e7854e4a5fdd02",
+            "scale": "11d416e2a90320fd7eb7a804f921385c392dfcfa3cd1d8f6c632914c4a43059a",
+            "mul": "88a442f35b07377c1f77b95e0cd03c0f5786b4a0c01e7b87e661a6ca3e6c2949",
+            "rise": "02323d5f3fdd662583bacd5b4e7fabe9ab7a6b9371617502d99cb2ed9303e438",
+            "A": "666140d4834b15a1015de1786bbec8dcea8d6ea859167d6b5de6e14ea0eef5a4",
+            "F": "8cc7cb9bfe3bb99e7703a3b78339b483068c79bb9b03ed7353ee45ba0bcb821f",
+            "prefix": "38fe9e7af05c454ee8ae16fdf3cee694addd0616ba1499022dccb75b5d9da97d",
+            "finiteF": "428037ff59d0687a9f0329d652ffec7a9e676d59e8796b8de51f5e3ee5774eae",
+            "finiteprefix": "572f28dd024a36d8652f1b6b2a5e403d55ce6d9658406582702fc8494904a738",
+            "ev": "fa660536ef5a462815b7a945f6221078fe8e175473cb2e0a66892fcddce29944",
+            "badd": "ba166abf60f3b8c1a3ff18b3ec43003513079f3dd996590f933033eedf97d386",
+            "bscale": "548f43ba2ca04ae7ebed6068c0163f7c48f296cf088efc0d02cbf93915aabb5b",
+            "bmul": "52c44d8293bfda50a686943d620ca82342517cf0834f984a5758d0b26b24860f",
+            "outer": "769bb1155817aba9bc380c7f3782bfef5f26c547994abb79ce75ab61ac8fb0bb",
+            "dz": "f406fa96d009dd6293c7e1ddc80d54b1a3ef46a2cb4523cdffb1466e62f0dd8c",
+            "subst": "e9574c6fa2265da07484a79206cbf1fa53210088517bc26b37e3a781dce168fe",
+            "benc": "fbe701996ed2c5f920b7a91a48e3c801d7fd2a48cce9e18d2628bf2650ad1e96",
+            "qr": "046fb61e2c4a65ee653fdd46c0220987aea2f68900d6324688744116959e81ff",
+            "key": "0338a3594fc6034f0a5a769c5bce57d87682715f487a3d646895680f51762fca",
+            "ray": "401d93b73c48eec9b48c1674d4c36ba5c4e995a97283132826736660147f7346",
+            "sparse": "dee6dc44d45f88efa6e75e4762c8193e84eac82a15826014cf585aeaf8ca00cc",
+            "direction": "0f328a192916917c4fba13aab26303cbc0f6e76ebc3f90db092c5dcb7cfdebd6",
+            "senc": "f3a40a6300ed3f12c31f433b15a91ec6b498bc19deddefdf99cd287a0075afcc"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/current/joint_operation/endpoint_controls_v1.py",
+      "bytes": 3090,
+      "sha256": "e831cc1090121be1382fc6c2185ee0e30fd547693866b0ef057c4b7c52a6a2ea",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra086-2026-10-13/joint-operation/endpoint_controls_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "574db5f903df012e66700b8e80e1bd8dc612e1137f5a2ea401bff143bf49a31c",
+        "source_bytes": 3058,
+        "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+        "current_transformation_details": {
+          "wrapper_functions_changed_or_omitted": [],
+          "retained_function_ast_sha256": {
+            "clean": "cb113f497d1f5010c5ec3cd4260c2e75950a0020ae1a5c3974d9882aa0d28ca8",
+            "add": "45e681e7e5d92d2a0edca6a62cd6ac6e3d768626f1b1a6cee28a7247050e94df",
+            "sc": "95d8376986a71209a6ecbe3cfd9c84e12ef5f82f87a299a4cc838c085b77521a",
+            "mul": "6eb8e52a9658f4d310b59a5795bf3f274b95277ca7aba9e5836d047659c8d48d",
+            "rise": "cb294fa14a325749d8eab02cdbede0f7b27d1ed0f6f8beca7c703fdd4ad537d8",
+            "F": "f45c2f44665e0e11d395b53a40a2feb6dd71e546cdbb423ece68c1cb5d7973bd",
+            "prefix": "a4fe77cb0c6bc39a9043e1431b8657b508fd21f6f9ad572a4497f6688aa49e39",
+            "finite": "3a38d1a75ce720b5cec797fdde11430eb13a04dadeba9c6d316bf47dba55d6b0",
+            "ev": "be7bcd6ccc9ffb6bb5ca8c02e7fd608dd3c90f46a63ea031c6d559a68f963026"
+          },
+          "omitted_functions": []
+        },
+        "optimization_refusal_update": {
+          "path": "code/current/joint_operation/endpoint_controls_v1.py",
+          "assert_nodes": 4,
+          "guard_line": 1,
+          "before_public_pin": {
+            "bytes": 2991,
+            "sha256": "3eee00bfa76b209c8bb17a300ce30ae1ae61a8e95411d7c7d4ca952254e824ce"
+          },
+          "after_public_pin": {
+            "bytes": 3090,
+            "sha256": "e831cc1090121be1382fc6c2185ee0e30fd547693866b0ef057c4b7c52a6a2ea"
+          },
+          "module_ast_without_guard_sha256": "b8402e336b4a731c723e650bc9cf0d4cb6136d4dc9b02ec25ebdcfeee3da3d3b",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "clean": "cb113f497d1f5010c5ec3cd4260c2e75950a0020ae1a5c3974d9882aa0d28ca8",
+            "add": "45e681e7e5d92d2a0edca6a62cd6ac6e3d768626f1b1a6cee28a7247050e94df",
+            "sc": "95d8376986a71209a6ecbe3cfd9c84e12ef5f82f87a299a4cc838c085b77521a",
+            "mul": "6eb8e52a9658f4d310b59a5795bf3f274b95277ca7aba9e5836d047659c8d48d",
+            "rise": "cb294fa14a325749d8eab02cdbede0f7b27d1ed0f6f8beca7c703fdd4ad537d8",
+            "F": "f45c2f44665e0e11d395b53a40a2feb6dd71e546cdbb423ece68c1cb5d7973bd",
+            "prefix": "a4fe77cb0c6bc39a9043e1431b8657b508fd21f6f9ad572a4497f6688aa49e39",
+            "finite": "3a38d1a75ce720b5cec797fdde11430eb13a04dadeba9c6d316bf47dba55d6b0",
+            "ev": "be7bcd6ccc9ffb6bb5ca8c02e7fd608dd3c90f46a63ea031c6d559a68f963026"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/current/joint_operation/primary_v1.py",
+      "bytes": 2294,
+      "sha256": "cd047351dd542e389dc1829437acfe63f3e6f7684ef9ee2c42fa1a34001e04ce",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra086-2026-10-13/joint-operation/primary_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "a2ed3b662db8d02864f008bdc447b6f7ea1a95253a9d681670886aa67dd1fcf7",
+        "source_bytes": 2262,
+        "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+        "current_transformation_details": {
+          "wrapper_functions_changed_or_omitted": [],
+          "retained_function_ast_sha256": {
+            "add": "2c41b200bfb5c7abfed28aa9b6f728c39cca0f8f6c7ac50487bd5b1ce5c83a98",
+            "scale": "7c52e68b744ec6ac776f1b71221143614d860bc821020cdd2a74fbc8a3b0a252",
+            "mul": "9af9c4cab497869cc4e8461decec42bc45a6b9ab551bdf176b4ab8dab58f9015",
+            "linear": "e7908b3cd9744c744f02ae82de915554ddca0360a02403e189794156a298e908",
+            "rise": "2f5416d8f37dbdf074d531307d94a26681d340cd3059bda11431eb2f2e897283",
+            "deriv": "041cd56890d85354ce15973f8278791a0d0375355fda243ddf5a0cc851d1507e",
+            "encode": "01d0c8211b17b263b03c0e337256a2a3600e96c8659199c96bd99b03e2d0e049",
+            "make": "45e3e574957c4d6b282e621c0eaee6c0418027307fc279be9131f24cd688a1d6"
+          },
+          "omitted_functions": []
+        },
+        "optimization_refusal_update": {
+          "path": "code/current/joint_operation/primary_v1.py",
+          "assert_nodes": 1,
+          "guard_line": 1,
+          "before_public_pin": {
+            "bytes": 2195,
+            "sha256": "cfc1c768c7cf9822474abb1fd51abfc04410fda4accb412b7e1856149496f9fb"
+          },
+          "after_public_pin": {
+            "bytes": 2294,
+            "sha256": "cd047351dd542e389dc1829437acfe63f3e6f7684ef9ee2c42fa1a34001e04ce"
+          },
+          "module_ast_without_guard_sha256": "edabde2b3bfa7a802937360e25cd688990fcb092a66811223df32f6ba1c82e76",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "add": "2c41b200bfb5c7abfed28aa9b6f728c39cca0f8f6c7ac50487bd5b1ce5c83a98",
+            "scale": "7c52e68b744ec6ac776f1b71221143614d860bc821020cdd2a74fbc8a3b0a252",
+            "mul": "9af9c4cab497869cc4e8461decec42bc45a6b9ab551bdf176b4ab8dab58f9015",
+            "linear": "e7908b3cd9744c744f02ae82de915554ddca0360a02403e189794156a298e908",
+            "rise": "2f5416d8f37dbdf074d531307d94a26681d340cd3059bda11431eb2f2e897283",
+            "deriv": "041cd56890d85354ce15973f8278791a0d0375355fda243ddf5a0cc851d1507e",
+            "encode": "01d0c8211b17b263b03c0e337256a2a3600e96c8659199c96bd99b03e2d0e049",
+            "make": "45e3e574957c4d6b282e621c0eaee6c0418027307fc279be9131f24cd688a1d6"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/current/joint_operation/secondary_v1.py",
+      "bytes": 2471,
+      "sha256": "5d88be1f5a0f9773219d0097ab9933596e085e8c3713e3330dd3d891c011c145",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra086-2026-10-13/joint-operation/secondary_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "4f756aad5c32005791fd211368e0182ae5c1864c2f730755673c05bb016f63ad",
+        "source_bytes": 2439,
+        "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+        "current_transformation_details": {
+          "wrapper_functions_changed_or_omitted": [],
+          "retained_function_ast_sha256": {
+            "rising": "7a6cfbf8022e892ed7adab78d22cc31c0c6936b1ea137030707d48eb5dbf652a",
+            "add_term": "d4f6f93643dc6ad48b67e11776d70c0de8db897aa08e8bf8748bb73fb9ce27ad",
+            "enc": "f65c3c18adaff168a99a4dff8956f52185cf384e71c7e01799f74fd6e75e3092",
+            "alpha": "902039560350fd5ad8b1f7722f1a8b205c91164c31a7e396fe1ea6e9ef4fd444"
+          },
+          "omitted_functions": []
+        },
+        "optimization_refusal_update": {
+          "path": "code/current/joint_operation/secondary_v1.py",
+          "assert_nodes": 3,
+          "guard_line": 1,
+          "before_public_pin": {
+            "bytes": 2372,
+            "sha256": "1e5a15f9ce01aabc8e941b8a67da1a76b731ff3aa0bbab5283b29c8596775ab7"
+          },
+          "after_public_pin": {
+            "bytes": 2471,
+            "sha256": "5d88be1f5a0f9773219d0097ab9933596e085e8c3713e3330dd3d891c011c145"
+          },
+          "module_ast_without_guard_sha256": "4abf3560ab731938cc00ce7d0ca7d28960e0a488f5ff845c1455943afff1025a",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "rising": "7a6cfbf8022e892ed7adab78d22cc31c0c6936b1ea137030707d48eb5dbf652a",
+            "add_term": "d4f6f93643dc6ad48b67e11776d70c0de8db897aa08e8bf8748bb73fb9ce27ad",
+            "enc": "f65c3c18adaff168a99a4dff8956f52185cf384e71c7e01799f74fd6e75e3092",
+            "alpha": "902039560350fd5ad8b1f7722f1a8b205c91164c31a7e396fe1ea6e9ef4fd444"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/current/joint_payment/full_fields_primary_v1.py",
+      "bytes": 2468,
+      "sha256": "609fdd6ca16255b55fb4fadfa7f440109fbe5c5e5f2d1767b0782b901388e4f4",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra085-2026-10-13/joint-payment/full_fields_primary_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "2e362eebadbd987c19980904145468e1ffd1ec3f0a81ffbbd8ca44ba8e9eed7b",
+        "source_bytes": 2533,
+        "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+        "current_transformation_details": {
+          "wrapper_functions_changed_or_omitted": [],
+          "retained_function_ast_sha256": {
+            "rising": "f3e78b1b36c493b123002b0b2f46f41327c01c4f719ff6efac0285c0e83bf170",
+            "add": "e4c3d2cc73794c82a197c82e078f81ed803956b2afc85c5b675071ab3946d106",
+            "rr": "de69517f9cc6c6f58dcc0ac14a2f3f284f3e1a4f2bfb4044733c0ee841f2049c",
+            "outer": "12740f9774897d6c64c3f53e65201f065c39184c7825f060254b6ccfe91544c4",
+            "one": "5106d2d8844b9ea73a1905b65ba2d155bbe78681704e303286060d49595db807",
+            "serial": "aa4e3af1c46c9218c330042fcda1ac64fad04fb1da03ba5b377f39111b2fca9b"
+          },
+          "omitted_functions": []
+        }
+      }
+    },
+    {
+      "path": "code/current/joint_payment/full_fields_secondary_v1.py",
+      "bytes": 3209,
+      "sha256": "dc77201db41feb09161f7b90bb795b83344d6e1e70ba941972b7235d172d04bf",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra085-2026-10-13/joint-payment/full_fields_secondary_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "ed09e974c2a2578c92f9cf059af0595ab24f7bd675cd0c35340ad33f216acb44",
+        "source_bytes": 3274,
+        "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+        "current_transformation_details": {
+          "wrapper_functions_changed_or_omitted": [],
+          "retained_function_ast_sha256": {
+            "coeff_product": "1cee297c2c339eb2fe212b4d965d3fa8ec101b294dd8ff1f735969dbce5c97ea",
+            "accumulate": "558988c9438d0d4c40e3e2e39f8da54ee6e597c0e897e2446b7b4caf50b5ccf5",
+            "primitive": "15b85ac37087d73b6cfdb74829757d1018dda25bd265f088544450374ec1e33a",
+            "count": "25f9dfe9beea52ecce42217a9cebff40ce4aae1337114504714f45177d8245ca",
+            "organizer": "c8e4a672a4536a0df2e6e112d6c4f71008a1bf570f03b5404372ad385716bc26",
+            "deriv_sub": "b4132ac5ffabdfc02cf63f81701d6de487978f0315bebda6a8cb908ef0417700",
+            "serial": "aa4e3af1c46c9218c330042fcda1ac64fad04fb1da03ba5b377f39111b2fca9b"
+          },
+          "omitted_functions": []
+        }
+      }
+    },
+    {
+      "path": "code/current/joint_payment/join_and_proof_v1.py",
+      "bytes": 5136,
+      "sha256": "fcf34b7895b831d1eb2efb60cf894de8ca4806616b6ef27bf394729a35e3ea45",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra085-2026-10-13/joint-payment/join_and_proof_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "2d8c3c83d5641a8d1c424e78f4d88d39b88d6c8a0072fc21f67adfc3b294439f",
+        "source_bytes": 5102,
+        "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+        "current_transformation_details": {
+          "wrapper_functions_changed_or_omitted": [],
+          "retained_function_ast_sha256": {
+            "P": "06405831035224658bf0fe35f68c693750f6e7f0a44ca2d30eedbdd6c81d3651",
+            "choose": "6b271df2bdb6ab1d7aae76ca392c0dabfb6a3e91e5332170fde2a84758d5fabb",
+            "rising_poly": "4aff85c9ae965179d6b6abc2a896b0c9fd20b6b1250afcd2976b002d9862933d",
+            "primitive": "4efacae2d02d5db47fc8851e795993af51e301c2c8d99c59be847f686976904b",
+            "deriv_layer": "8a2f07390bcf50f8350f220db3cc68ebe2b88ef6ca189c6a35db8980e4c706b3",
+            "formula_T": "b4e68b71385364777e8ae230c3e07e48eb16596f8788fd955f6c5f6f1fab06c8"
+          },
+          "omitted_functions": []
+        },
+        "optimization_refusal_update": {
+          "path": "code/current/joint_payment/join_and_proof_v1.py",
+          "assert_nodes": 8,
+          "guard_line": 1,
+          "before_public_pin": {
+            "bytes": 5037,
+            "sha256": "9d10389ffa2542feae391ea24412d831d5d27a185056840329469d917208950c"
+          },
+          "after_public_pin": {
+            "bytes": 5136,
+            "sha256": "fcf34b7895b831d1eb2efb60cf894de8ca4806616b6ef27bf394729a35e3ea45"
+          },
+          "module_ast_without_guard_sha256": "45f5d55717ad57c5ff17969858e24784f3e11e61e1bf499644ab1c1554b961ff",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "P": "06405831035224658bf0fe35f68c693750f6e7f0a44ca2d30eedbdd6c81d3651",
+            "choose": "6b271df2bdb6ab1d7aae76ca392c0dabfb6a3e91e5332170fde2a84758d5fabb",
+            "rising_poly": "4aff85c9ae965179d6b6abc2a896b0c9fd20b6b1250afcd2976b002d9862933d",
+            "primitive": "4efacae2d02d5db47fc8851e795993af51e301c2c8d99c59be847f686976904b",
+            "deriv_layer": "8a2f07390bcf50f8350f220db3cc68ebe2b88ef6ca189c6a35db8980e4c706b3",
+            "formula_T": "b4e68b71385364777e8ae230c3e07e48eb16596f8788fd955f6c5f6f1fab06c8"
+          }
+        }
+      }
+    },
+    {
+      "path": "code/current/joint_payment/sector_obstruction_v1.py",
+      "bytes": 4047,
+      "sha256": "323123595c627d4d23a6a20fe6b71b53759894ffff79cba6671395fa8494f20c",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra085-2026-10-13/joint-payment/sector_obstruction_v1.py",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "2b3e24f7cc93eaa5e36ea7b4247db2243c29996c8b2273af53e1940fd30fd52c",
+        "source_bytes": 4013,
+        "transformation": "Mathematical function bodies retained exactly; only the named path, provenance, or public orchestration wrappers changed.",
+        "current_transformation_details": {
+          "wrapper_functions_changed_or_omitted": [],
+          "retained_function_ast_sha256": {
+            "coeff_product": "1cee297c2c339eb2fe212b4d965d3fa8ec101b294dd8ff1f735969dbce5c97ea",
+            "accumulate": "558988c9438d0d4c40e3e2e39f8da54ee6e597c0e897e2446b7b4caf50b5ccf5",
+            "primitive": "15b85ac37087d73b6cfdb74829757d1018dda25bd265f088544450374ec1e33a",
+            "count": "25f9dfe9beea52ecce42217a9cebff40ce4aae1337114504714f45177d8245ca",
+            "organizer": "c8e4a672a4536a0df2e6e112d6c4f71008a1bf570f03b5404372ad385716bc26",
+            "deriv_sub": "b4132ac5ffabdfc02cf63f81701d6de487978f0315bebda6a8cb908ef0417700",
+            "serial": "aa4e3af1c46c9218c330042fcda1ac64fad04fb1da03ba5b377f39111b2fca9b"
+          },
+          "omitted_functions": []
+        },
+        "optimization_refusal_update": {
+          "path": "code/current/joint_payment/sector_obstruction_v1.py",
+          "assert_nodes": 7,
+          "guard_line": 1,
+          "before_public_pin": {
+            "bytes": 3948,
+            "sha256": "4cd943046e04117f1ea7a475ca62e969b96d94adafd6e6d8afbea7da19162f37"
+          },
+          "after_public_pin": {
+            "bytes": 4047,
+            "sha256": "323123595c627d4d23a6a20fe6b71b53759894ffff79cba6671395fa8494f20c"
+          },
+          "module_ast_without_guard_sha256": "4224a22f42be564b8f5ece65265cd7b4555837b69df901d28ca05e03c5bec38f",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "coeff_product": "1cee297c2c339eb2fe212b4d965d3fa8ec101b294dd8ff1f735969dbce5c97ea",
+            "accumulate": "558988c9438d0d4c40e3e2e39f8da54ee6e597c0e897e2446b7b4caf50b5ccf5",
+            "primitive": "15b85ac37087d73b6cfdb74829757d1018dda25bd265f088544450374ec1e33a",
+            "count": "25f9dfe9beea52ecce42217a9cebff40ce4aae1337114504714f45177d8245ca",
+            "organizer": "c8e4a672a4536a0df2e6e112d6c4f71008a1bf570f03b5404372ad385716bc26",
+            "deriv_sub": "b4132ac5ffabdfc02cf63f81701d6de487978f0315bebda6a8cb908ef0417700",
+            "serial": "aa4e3af1c46c9218c330042fcda1ac64fad04fb1da03ba5b377f39111b2fca9b"
+          }
+        }
       }
     },
     {
@@ -168,6 +834,40 @@
         "repository": "lr-stretching-results",
         "source": "A83 portable wrapper",
         "transformation": "Explicit portable selected replay wrapper, no new theorem."
+      }
+    },
+    {
+      "path": "code/reproduce_current.py",
+      "bytes": 8071,
+      "sha256": "964a51c37bbd85559e5a6d35f28d94760189daaf59dfdee055db90c50a119c9a",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "source": "Dated P09-P12 public exposition or portable wrapper",
+        "transformation": "New serial portable replay wrapper; explicit selected command order, per-child deadlines, exact process-group cleanup, source-map authentication and fresh output root; imports no scientific module in listing mode.",
+        "optimization_refusal_update": {
+          "path": "code/reproduce_current.py",
+          "assert_nodes": 4,
+          "guard_line": 9,
+          "before_public_pin": {
+            "bytes": 7972,
+            "sha256": "c54463c40e7f80c66a6160eadcc4e9c24cf182b45accf912e4437748149f09e4"
+          },
+          "after_public_pin": {
+            "bytes": 8071,
+            "sha256": "964a51c37bbd85559e5a6d35f28d94760189daaf59dfdee055db90c50a119c9a"
+          },
+          "module_ast_without_guard_sha256": "547a2098baaffcb8fe228f4b2c1d9db46a4a4c1ffdcbe80c99a5ea31d613fd07",
+          "all_function_and_class_ast_unchanged": true,
+          "before_guard_ast_equals_v1_module_ast": true,
+          "function_ast_sha256": {
+            "steps": "e90f5ac3a5b48f8507c906fa75142b9a057040b2bf7a960a53074c90e15f77c3",
+            "authenticate_modules": "bf982141a161d9bc374e66f28faedd9181ae7168f90888c6bc1e3cc85907179f",
+            "group_exists": "ef10f3b9c5b941dea6020416e083748461fa8bfa28915ec679b09f7177c04704",
+            "stop_group": "428eb65a32d7d23e3edd3cb5abda0fa0593c2e5b41c44d3ff295716f34546cbd",
+            "run_step": "f9cea8373936ef43f937513e614787d5f8a2d1998ed04d93df5060d91ae94bb5",
+            "main": "b1db70ddb74d53948762ce0e4dde9aa50ec8f3d8b17757d5d998231760c0b183"
+          }
+        }
       }
     },
     {
@@ -1407,6 +2107,147 @@
       }
     },
     {
+      "path": "proofs/A84-THREE-FACTOR-KERNEL-v1.md",
+      "bytes": 6459,
+      "sha256": "93fe5108f07f204181dd3af596ecdb7ee471d3a62158d9127d2597a1ca4b9175",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra084-2026-10-12/root-science/THREE-FACTOR-KERNEL-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "7619869fba06a4e7f940531074cdb3d5303f08d040763b01257a2ea8217e35f1",
+        "source_bytes": 6568,
+        "transformation": "Retain the indicated contiguous mathematical body; replace the operating introduction with a dated public preamble and omit the named evidence/cost/ownership tail. Only prose cross-references are adapted; displayed mathematical formulas are unchanged.",
+        "current_transformation_details": {
+          "retained_source_lines": [
+            9,
+            137
+          ],
+          "first_omitted_tail_heading": null,
+          "public_formatting": "Wrap one unchanged inline coefficient expression in code markup to prevent an unintended Markdown link; mathematical expression bytes inside the code span are unchanged."
+        }
+      }
+    },
+    {
+      "path": "proofs/A84-UNEQUAL-ONE-TAIL-v1.md",
+      "bytes": 11528,
+      "sha256": "46ccac71b55cf40db613927f1b0030727be5ee203feb12241b81c8e13d42b590",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra084-2026-10-12/root-science/UNEQUAL-ONE-TAIL-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "880426a2929a3c4e84b49b5eaa4af10d41f3bac204873fdf73e082d65c03db36",
+        "source_bytes": 12847,
+        "transformation": "Retain the indicated contiguous mathematical body; replace the operating introduction with a dated public preamble and omit the named evidence/cost/ownership tail. Only prose cross-references are adapted; displayed mathematical formulas are unchanged.",
+        "current_transformation_details": {
+          "retained_source_lines": [
+            11,
+            253
+          ],
+          "first_omitted_tail_heading": "## 6."
+        }
+      }
+    },
+    {
+      "path": "proofs/A85-ALL-L-RESTRICTED-GENERATION-v1.md",
+      "bytes": 11331,
+      "sha256": "9c17a7c8697bb1837b465c5205bcabe3ef5352fa84fcf45140757379142d1699",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra085-2026-10-13/fixed-base/ALL-L-RESTRICTED-GENERATION-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "35067db688303c84fee09d2722c85519eb725ac9373a462263f1c4c09a8b6783",
+        "source_bytes": 13089,
+        "transformation": "Retain the indicated contiguous mathematical body; replace the operating introduction with a dated public preamble and omit the named evidence/cost/ownership tail. Only prose cross-references are adapted; displayed mathematical formulas are unchanged.",
+        "current_transformation_details": {
+          "retained_source_lines": [
+            8,
+            257
+          ],
+          "first_omitted_tail_heading": "## 5."
+        }
+      }
+    },
+    {
+      "path": "proofs/A85-THREE-FACTOR-PAYMENT-v1.md",
+      "bytes": 13925,
+      "sha256": "fe515a3c4bb166a5dd234a1fe8e5a1f514de7fa56aab47b1cf74056c68033b25",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra085-2026-10-13/joint-payment/REPORT-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "28bf4353dcb4e4484e4f676a2210d72e5525e856606c8f276cfd4df90e408134",
+        "source_bytes": 17841,
+        "transformation": "Retain the indicated contiguous mathematical body; replace the operating introduction with a dated public preamble and omit the named evidence/cost/ownership tail. Only prose cross-references are adapted; displayed mathematical formulas are unchanged.",
+        "current_transformation_details": {
+          "retained_source_lines": [
+            15,
+            313
+          ],
+          "first_omitted_tail_heading": "## 6."
+        }
+      }
+    },
+    {
+      "path": "proofs/A86-COMPLETE-TWO-SINGLE-GENERATOR-v1.md",
+      "bytes": 6446,
+      "sha256": "b16ea0f74a100facd2c6822ce4234b461e1d1616a62f20977787107ca1141192",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra086-2026-10-13/root-science/COMPLETE-TWO-SINGLE-GENERATOR-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "9ce03697c92d0fbfc1acb22af5c0cef5d704e3b0ef08ec2f3fdee9d9d6c2dba7",
+        "source_bytes": 7959,
+        "transformation": "Retain the indicated contiguous mathematical body; replace the operating introduction with a dated public preamble and omit the named evidence/cost/ownership tail. Only prose cross-references are adapted; displayed mathematical formulas are unchanged.",
+        "current_transformation_details": {
+          "retained_source_lines": [
+            9,
+            120
+          ],
+          "first_omitted_tail_heading": "## Verification and exact limit"
+        }
+      }
+    },
+    {
+      "path": "proofs/A86-TWO-SINGLE-FIXED-BASES-v2.md",
+      "bytes": 9501,
+      "sha256": "0998e4e2026e411aa0d07d913934f9ab46c6acc477363062e5dd60e02d5867cd",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra086-2026-10-13/fixed-bases/TWO-SINGLE-FIXED-BASES-v2.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "8d0a0daadebcb6eec4429c49b3641cec174243b98333a6dcba9a4978b2648619",
+        "source_bytes": 12459,
+        "transformation": "Retain the indicated contiguous mathematical body; replace the operating introduction with a dated public preamble and omit the named evidence/cost/ownership tail. Only prose cross-references are adapted; displayed mathematical formulas are unchanged.",
+        "current_transformation_details": {
+          "retained_source_lines": [
+            9,
+            208
+          ],
+          "first_omitted_tail_heading": "## 6."
+        }
+      }
+    },
+    {
+      "path": "proofs/A86-TWO-SINGLE-FULL-OPERATION-v1.md",
+      "bytes": 19153,
+      "sha256": "1fac4c2fe976f07d2f4cf45cf1a38d27f4131981e30057a984f2b9f83ebd1cee",
+      "origin": {
+        "repository": "stretched-lr-research",
+        "source": "methods/astra086-2026-10-13/joint-operation/TWO-SINGLE-FULL-OPERATION-v1.md",
+        "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+        "source_sha256": "0be6004f51b3b7642e8438ec888a7bc1be7ec29aefa832589f04394053d9f9ce",
+        "source_bytes": 20640,
+        "transformation": "Retain the indicated contiguous mathematical body; replace the operating introduction with a dated public preamble and omit the named evidence/cost/ownership tail. Only prose cross-references are adapted; displayed mathematical formulas are unchanged.",
+        "current_transformation_details": {
+          "retained_source_lines": [
+            9,
+            409
+          ],
+          "first_omitted_tail_heading": "## 7."
+        }
+      }
+    },
+    {
       "path": "proofs/FR044-ONE-OVERLAP.md",
       "bytes": 6806,
       "sha256": "09827233e9af84f99134f4a115cbc30c2f674b59913bb6cc435326e25443c1a8",
@@ -1657,5 +2498,27 @@
       }
     }
   ],
-  "scope": "Complete current mathematical proof/data/checker membership; original identities, curation and scientific/internal-review status distinct."
+  "scope": "Complete current mathematical proof/data/code and public guide membership; source hashes, transformations, inherited historical evidence and pending current replay are distinct.",
+  "current_update": {
+    "date": "2026-11-05",
+    "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+    "public_baseline": "0677a8b4bda0db770ad690824c236222783eeb95",
+    "scientific_replay_performed": true,
+    "complete_roster_steps": 26,
+    "driver_receipt_sha256": "e97530b51c32de081eff6de31d32d28a8da03ca8958b6ab52f7da1606093e3ab",
+    "capped_receipt_sha256": "c5caa12ad39a218f74fa2d1c4744d13feee684af2d52f1837793bfc2e17ffdc7"
+  },
+  "optimization_refusal_update": {
+    "guarded_files": 9,
+    "current_candidate_status": "PASS_FINAL_GUARDED_V2",
+    "v1_replay_evidence_preserved": true,
+    "refusal_controls_passed": true,
+    "final_capped_receipt_sha256": "9fc7370fabc2c07e78007e019b007d9948f4251f6705d06d782ad1baa95a9fad"
+  },
+  "final_guarded_replay": {
+    "status": "PASS_COMPLETE_FINAL_GUARDED_39",
+    "source_comparison_309_inputs_equal": true,
+    "code_proof_data_unchanged_after_run": true,
+    "capped_receipt_sha256": "9fc7370fabc2c07e78007e019b007d9948f4251f6705d06d782ad1baa95a9fad"
+  }
 }

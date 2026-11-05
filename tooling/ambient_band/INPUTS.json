@@ -1,0 +1,374 @@
+{
+  "schema": "public-ambient-normal-gate/v1",
+  "scope": "Complete 63-stage B12 dictionary/B13-B14 geometry and correction gate. Uses accepted B12/C scalar values; no fresh Laurent recomputation. The all-n conclusion additionally needs the repaired rank-floor and normal-cycle proof.",
+  "files": {
+    "b13-000-045-adverse": {
+      "bytes": 17945,
+      "sha256": "cdc7216e0f7c735e420f764692260debcf952ca96fb4e84d247899f8d1eccff0",
+      "gzip": false,
+      "path": "data/B13-primary-000-045-ADVERSE.jsonl"
+    },
+    "b13-000-045-binary": {
+      "bytes": 1200052,
+      "sha256": "25dfad569f01f4d531147938a936b5c94f866db6d546a8471d72276e543eaa9f",
+      "gzip": true,
+      "path": "data/B13-primary-000-045.bin.gz"
+    },
+    "b13-000-045-metadata": {
+      "bytes": 25980,
+      "sha256": "abb730810f133ae4503bb35c728b2f4e883ee77b2ebe3c823c25e2a23a8c6511",
+      "gzip": false,
+      "path": "data/B13-primary-000-045.json"
+    },
+    "b13-000-045-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B13-primary-000-045-UNKNOWN.jsonl"
+    },
+    "b13-045-090-adverse": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B13-primary-045-090-ADVERSE.jsonl"
+    },
+    "b13-045-090-binary": {
+      "bytes": 1010941,
+      "sha256": "2a6bf7351f1070bd5188ec39e4acc4baa315d2fb9600d0f9ede5a592edad4d45",
+      "gzip": true,
+      "path": "data/B13-primary-045-090.bin.gz"
+    },
+    "b13-045-090-metadata": {
+      "bytes": 18345,
+      "sha256": "29933cc156fec8c93736a1135feadbe8636c860bd43ccaef82c22e096b3f5259",
+      "gzip": false,
+      "path": "data/B13-primary-045-090.json"
+    },
+    "b13-045-090-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B13-primary-045-090-UNKNOWN.jsonl"
+    },
+    "b13-090-135-adverse": {
+      "bytes": 10488,
+      "sha256": "114b3bc7fe8a34bc9a59e6bbf95f7497820a47fc43f6a3c425fcb6e716d3f1eb",
+      "gzip": false,
+      "path": "data/B13-primary-090-135-ADVERSE.jsonl"
+    },
+    "b13-090-135-binary": {
+      "bytes": 543551,
+      "sha256": "83fdbc27a874ff783ffa0a3a4ea292bd411bd9d36a213039c231f70e224081e5",
+      "gzip": true,
+      "path": "data/B13-primary-090-135.bin.gz"
+    },
+    "b13-090-135-metadata": {
+      "bytes": 25989,
+      "sha256": "0ac6fc0aa67c85336592508c201db76af77922043e397bf40d0ce421de818b7f",
+      "gzip": false,
+      "path": "data/B13-primary-090-135.json"
+    },
+    "b13-090-135-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B13-primary-090-135-UNKNOWN.jsonl"
+    },
+    "b13-135-180-adverse": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B13-primary-135-180-ADVERSE.jsonl"
+    },
+    "b13-135-180-binary": {
+      "bytes": 21928,
+      "sha256": "f277610c72a348bea59920f79159969be157616a99c4a840da359de5c7889604",
+      "gzip": true,
+      "path": "data/B13-primary-135-180.bin.gz"
+    },
+    "b13-135-180-metadata": {
+      "bytes": 3147,
+      "sha256": "66fc378afb2520a65fc96ac89f8e8cc522f82463a9de6ca0526b8bef26be0a0a",
+      "gzip": false,
+      "path": "data/B13-primary-135-180.json"
+    },
+    "b13-135-180-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B13-primary-135-180-UNKNOWN.jsonl"
+    },
+    "b13-180-225-adverse": {
+      "bytes": 2365,
+      "sha256": "abbe240eff5e9aaa00631ee155280a23d1f3043f2116a5c2f6158f924b2f7447",
+      "gzip": false,
+      "path": "data/B13-primary-180-225-ADVERSE.jsonl"
+    },
+    "b13-180-225-binary": {
+      "bytes": 24407,
+      "sha256": "41e50f78ca3b7217d71889d5f2963c43e0cc85b0ba6717b4c75e9da04257f433",
+      "gzip": true,
+      "path": "data/B13-primary-180-225.bin.gz"
+    },
+    "b13-180-225-metadata": {
+      "bytes": 7162,
+      "sha256": "fa1fdb996841fb89076f187ca247c6606a3f545ce209eb5a19695dd8ce87c04a",
+      "gzip": false,
+      "path": "data/B13-primary-180-225.json"
+    },
+    "b13-180-225-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B13-primary-180-225-UNKNOWN.jsonl"
+    },
+    "b13-225-231-adverse": {
+      "bytes": 474,
+      "sha256": "8363af5136fb17f3efe837e43b2562c177f0d09d3b5c964d51f04a3f2544ed8f",
+      "gzip": false,
+      "path": "data/B13-primary-225-231-ADVERSE.jsonl"
+    },
+    "b13-225-231-binary": {
+      "bytes": 117,
+      "sha256": "8776dfffc6b9be817e76d5a576ce7cebddc617b10371d97406db3c4ebfa869b2",
+      "gzip": true,
+      "path": "data/B13-primary-225-231.bin.gz"
+    },
+    "b13-225-231-metadata": {
+      "bytes": 995,
+      "sha256": "02ac9f87675c8893538538c6e0b66457c0c00816cb49f2d6c35e2c7f3ad2b190",
+      "gzip": false,
+      "path": "data/B13-primary-225-231.json"
+    },
+    "b13-225-231-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B13-primary-225-231-UNKNOWN.jsonl"
+    },
+    "b14-000-045-adverse": {
+      "bytes": 17945,
+      "sha256": "0a5fc4d9734153c67e0fe7d865af191a62a27f7cf16c49125335cd93d23930c4",
+      "gzip": false,
+      "path": "data/B14-primary-000-045-ADVERSE.jsonl"
+    },
+    "b14-000-045-binary": {
+      "bytes": 1195726,
+      "sha256": "6b87a0203330055c26cdf8d4583f7990499108e7757e8a3af4e88e758e6e236f",
+      "gzip": true,
+      "path": "data/B14-primary-000-045.bin.gz"
+    },
+    "b14-000-045-metadata": {
+      "bytes": 25986,
+      "sha256": "e7a1e46299588e80cecbbccde7c28f526e8174b38a7d07f86b95927d1b8bd4ad",
+      "gzip": false,
+      "path": "data/B14-primary-000-045.json"
+    },
+    "b14-000-045-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B14-primary-000-045-UNKNOWN.jsonl"
+    },
+    "b14-045-090-adverse": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B14-primary-045-090-ADVERSE.jsonl"
+    },
+    "b14-045-090-binary": {
+      "bytes": 1156051,
+      "sha256": "40cb86bc03fe74af38f8e7a50cd5864e9e4846921eb6fa415ce71cd4e06246a6",
+      "gzip": true,
+      "path": "data/B14-primary-045-090.bin.gz"
+    },
+    "b14-045-090-metadata": {
+      "bytes": 18336,
+      "sha256": "44aff512944c93a567b57601b80529608afe325c022bf66b7ea36f4b5e4a3778",
+      "gzip": false,
+      "path": "data/B14-primary-045-090.json"
+    },
+    "b14-045-090-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B14-primary-045-090-UNKNOWN.jsonl"
+    },
+    "b14-090-135-adverse": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B14-primary-090-135-ADVERSE.jsonl"
+    },
+    "b14-090-135-binary": {
+      "bytes": 857645,
+      "sha256": "754601b96628d3532c4e46dea07231a4826803e77948c9224f4a17e433d8101d",
+      "gzip": true,
+      "path": "data/B14-primary-090-135.bin.gz"
+    },
+    "b14-090-135-metadata": {
+      "bytes": 15619,
+      "sha256": "91207310d9c1e30b71f1c6899b6c0e573d4484484f9a6723a940c6c890ed1dce",
+      "gzip": false,
+      "path": "data/B14-primary-090-135.json"
+    },
+    "b14-090-135-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B14-primary-090-135-UNKNOWN.jsonl"
+    },
+    "b14-135-180-adverse": {
+      "bytes": 10488,
+      "sha256": "a482e53d6bddb81cb6827723fbd82b6236e992a159d1e88b448543caec325ce0",
+      "gzip": false,
+      "path": "data/B14-primary-135-180-ADVERSE.jsonl"
+    },
+    "b14-135-180-binary": {
+      "bytes": 180151,
+      "sha256": "6bebbf10e901c27c285069c36f68a5686a2f8f80d559efa5770c17428f971ae9",
+      "gzip": true,
+      "path": "data/B14-primary-135-180.bin.gz"
+    },
+    "b14-135-180-metadata": {
+      "bytes": 25631,
+      "sha256": "e98b1121908ec3d29f0aa18776eb6d988b31d1814c6e4663f3d3e05fe7b661d5",
+      "gzip": false,
+      "path": "data/B14-primary-135-180.json"
+    },
+    "b14-135-180-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B14-primary-135-180-UNKNOWN.jsonl"
+    },
+    "b14-180-225-adverse": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B14-primary-180-225-ADVERSE.jsonl"
+    },
+    "b14-180-225-binary": {
+      "bytes": 27722,
+      "sha256": "ed32e6ab818ddbbd5fa1f95d024df0d78d9dafeeaa9c053a5e6ef80e5891bab0",
+      "gzip": true,
+      "path": "data/B14-primary-180-225.bin.gz"
+    },
+    "b14-180-225-metadata": {
+      "bytes": 4798,
+      "sha256": "3737344f3ef801036b69ec62bcb605597d765afa263775776dd7d0b790ad2be0",
+      "gzip": false,
+      "path": "data/B14-primary-180-225.json"
+    },
+    "b14-180-225-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B14-primary-180-225-UNKNOWN.jsonl"
+    },
+    "b14-225-270-adverse": {
+      "bytes": 2839,
+      "sha256": "bbdae924ba322901a2a078e1a9f8e8fe06a7d8026333381ad64c968068c7354f",
+      "gzip": false,
+      "path": "data/B14-primary-225-270-ADVERSE.jsonl"
+    },
+    "b14-225-270-binary": {
+      "bytes": 16944,
+      "sha256": "ff99c0d963cc706faabdf4b15d63d4052e57a874daaaf227670593f72778a58a",
+      "gzip": true,
+      "path": "data/B14-primary-225-270.bin.gz"
+    },
+    "b14-225-270-metadata": {
+      "bytes": 5694,
+      "sha256": "026fbf02c93d0dcdf68d62af7f3a85bd78d814a3b604d534f3e29c1b603a0a8a",
+      "gzip": false,
+      "path": "data/B14-primary-225-270.json"
+    },
+    "b14-225-270-unknown": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gzip": false,
+      "path": "data/B14-primary-225-270-UNKNOWN.jsonl"
+    },
+    "functionals": {
+      "bytes": 56882,
+      "sha256": "1aa636c272aed8e0fc0443cde82202a0697809507fca6d83ec1d23f40f668595",
+      "gzip": false,
+      "path": "data/BOUNDARY-PATCH-FUNCTIONALS.json"
+    },
+    "templates": {
+      "bytes": 213401,
+      "sha256": "72119d5f769c487164351771d1128f72ec37f1288086c996c91e1ec3e09018d7",
+      "gzip": true,
+      "path": "data/BOUNDARY-PATCH-SYSTEM.json.gz"
+    },
+    "types": {
+      "bytes": 1916978,
+      "sha256": "7beaa09e53d95a13ff7f4030e2fe47e632cabb0c8c3266a98d347db9859f81fe",
+      "gzip": false,
+      "path": "data/SOURCE-B12-TYPES.json"
+    },
+    "b12": {
+      "bytes": 18576401,
+      "sha256": "b32f6bcf3110a3dd39887349c1627b4b2dc7c3d655c2ac59f979d2cb6fb56e85",
+      "gzip": true,
+      "path": "data/B-R12-Q4.json.gz"
+    },
+    "c13": {
+      "bytes": 396658,
+      "sha256": "56b661c9fd7cbca17fef268d6e8b95f5aa51e5ec4aa1a02147b1fbddb2158c46",
+      "gzip": true,
+      "path": "data/C-R13-Q4.json.gz"
+    },
+    "c14": {
+      "bytes": 396764,
+      "sha256": "181b6813a68506f6c5e91d7067ed6bd08edd0cd507a3c9bcfc395f8f14698f33",
+      "gzip": true,
+      "path": "data/C-R14-Q4.json.gz"
+    },
+    "rank5": {
+      "bytes": 277921,
+      "sha256": "292553f0c5d3079b03df2acec285be2a7ba524e488d2f96b5d7a7fea461203e6",
+      "gzip": false,
+      "path": "data/RANK5-EXCEPTION-CERTIFICATE.json"
+    }
+  },
+  "members": {
+    "b12": {
+      "sha256": "b32f6bcf3110a3dd39887349c1627b4b2dc7c3d655c2ac59f979d2cb6fb56e85"
+    }
+  },
+  "code": {
+    "evidence.py": {
+      "bytes": 8766,
+      "sha256": "28a1ddea25f7ea62ae2a9432837d982779dee6f30a922b506d07d01ecbdb28b0"
+    },
+    "geometry.py": {
+      "bytes": 14382,
+      "sha256": "b5dff000106b0c22ee11e066a1b264ac66e62ae1a4c021872f28272a45c0e486"
+    },
+    "preflight.py": {
+      "bytes": 3456,
+      "sha256": "58d565148e52573122950552ca86e6d3309338d8c07ba901356a981b96e89642"
+    },
+    "test_verifier.py": {
+      "bytes": 11412,
+      "sha256": "bfac59ca47a7d1268ff0f347e8a9e9544aad504cc867cfa4ea2b2f90753d120b"
+    },
+    "test_zero_events.py": {
+      "bytes": 3138,
+      "sha256": "654c6826fe3e490f43fc099445af3f76cb01ff9c3502ece6b08116b08b803a01"
+    },
+    "verify.py": {
+      "bytes": 30982,
+      "sha256": "3e7c1c0911c5728153fbe7aa6747f1ddb10e0a0101bbee728ef7b3863d3de70f"
+    }
+  },
+  "control_fixtures": {
+    "C13-ZERO-EVENT-FIXTURE.json": {
+      "bytes": 5438,
+      "sha256": "6af63f9a737f5a5a9fe4cb1af636d549cdbfae708a0d66c1759dd76c0bb3fd41"
+    }
+  },
+  "repair": "Retains v2 zero-valued facet events and exact Fraction zero serialization."
+}

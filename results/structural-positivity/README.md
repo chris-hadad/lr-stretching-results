@@ -49,9 +49,7 @@ has its own complete data and reproduction contract.
 
 ## Normal corrections and boundary classes
 
-For n=6,...,12, let D_n=(n−1)(n−2)/2. The accepted theorem bounds the ordinary
-coefficient c_(D_n−4) below by 1/3000 times the complete normalized actual
-(D_n−4)-face-volume sum. It is strictly positive for a nonempty family whose
+For every n≥6, let D_n=(n−1)(n−2)/2. The accepted theorem bounds c_(D_n−4) below by ε=102306547/304687500000>1/3000 times the complete normalized actual (D_n−4)-face-volume sum. It is strictly positive for a nonempty family whose
 actual degree reaches that index, and zero below it. Together with the earlier
 ambient top-four theorem, this protects ambient indices D_n−4 through D_n.
 Degenerate hives require that explicit ambient-index qualification.
@@ -75,9 +73,7 @@ establish positivity for every actual quartic or quintic with a looser chart. Th
 additional Horn/strict-witness bridge: rank-six degree at most five and
 rank-seven degree at most four are now nonnegative.
 
-The normal-certificate collection distributed in this section covers ranks
-six through twelve. Extensions beyond that scope require their corresponding
-proof, source and verification package. The newer
+The original normal-certificate collection retains its historical ranks-six-through-twelve execution scope. The [repaired all-n proof](proofs/A006-ALL-RANK-AMBIENT.md), [rank-floor lemma](proofs/A006-RANK-FLOOR.md), and [self-contained B13/B14 finite gate](../../tooling/ambient_band/README.md) now supply the corresponding extension. The finite gate inherits accepted B12/C scalar values and does not recompute Laurent expansions. The newer
 [rank-six c4/c5 fields](../rank-six-coefficients/README.md) have a separate
 complete standalone verifier. Negative local
 weights are retained as structural information, with no claim that they alone

@@ -188,3 +188,8 @@ endpoint/gain accounting and four-letter finite/free-variable certificates.
 Every module is local and explicit; no command imports a provider program or
 looks up a private research path. The legacy default root reproduction remains
 its original five-module selection. The complete older numerical closures are [included](../results/research-progress/DEPENDENCIES.md).
+
+
+## Ambient-band scope correction, 5 November 2026
+
+The mathematical c_(D_n−4) bound holds for every n≥6 by the repaired rank-floor-preserving proof. This page's 34-roster rank-6…12 counts describe the historical adapter's actual execution. The additional [63-stage B13/B14 finite gate](ambient_band/README.md) carries a complete small input bundle and checks lattice-valued reuse, all affected corrections and the untouched complement. Its accepted B12/C scalar inputs are inherited, not freshly recomputed Laurent values. No claim of a computation at every rank follows.

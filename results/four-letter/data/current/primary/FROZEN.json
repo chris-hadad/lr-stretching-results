@@ -1,0 +1,125 @@
+{
+  "schema": "public-four-letter-primary-mathematical-freeze/v1",
+  "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+  "indices": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "slot_total": 23792,
+  "files": [
+    {
+      "path": "full-fields-m03.json",
+      "bytes": 17522,
+      "sha256": "c13cf94a9d6ef9e2c3e027d6b15c17a5143c4f52557439550f756f14e4a5efa5"
+    },
+    {
+      "path": "full-components-m03.json",
+      "bytes": 57477,
+      "sha256": "eabff16d8b78a1bf6982aeca7ab33ea5468a0a276d247b66a594e5d67b390245"
+    },
+    {
+      "path": "full-fields-m04.json",
+      "bytes": 22959,
+      "sha256": "7b3d45ece02d0762644433560d2140b491ff4b974e05f8917a73ff33e1a3b10b"
+    },
+    {
+      "path": "full-fields-m05.json",
+      "bytes": 29687,
+      "sha256": "22e8283613eb7324ff007962d449f8cc8b91a2f99451c92841f45aa22ea9c722"
+    },
+    {
+      "path": "full-fields-m06.json",
+      "bytes": 37848,
+      "sha256": "3e0f2f96007ba5baca92c1ff040991c8e773f6d851576f2e474b6a97fea54e87"
+    },
+    {
+      "path": "full-components-m06.json",
+      "bytes": 188013,
+      "sha256": "c286ac0dbcfe73edb53adb2ce09efcb5dd21a274ad742e9969efb03087e0c368"
+    },
+    {
+      "path": "full-fields-m07.json",
+      "bytes": 48451,
+      "sha256": "55ed6844b775227305b0f5509f968e70431add3d459ef41a723ea0c875d9100c"
+    },
+    {
+      "path": "full-fields-m08.json",
+      "bytes": 61812,
+      "sha256": "3414ea485a5f9df19f6ad6d9aa5ef107aa59685d7027019fa49afcfe67a5075b"
+    },
+    {
+      "path": "full-fields-m09.json",
+      "bytes": 77556,
+      "sha256": "a69509d606d15fe6501f7516706794d200ff52f5ea01032bb7187ddfee3a38e8"
+    },
+    {
+      "path": "full-fields-m10.json",
+      "bytes": 94775,
+      "sha256": "8222fa61fb87ec765bd0369507497396266d1b126306d4d458bfbc6208329cd1"
+    },
+    {
+      "path": "full-fields-m11.json",
+      "bytes": 116580,
+      "sha256": "e1e84d9cf6f46de20c18a73273cbce0e3a85b5a2da137a2e86f36c25bbc4c38b"
+    },
+    {
+      "path": "full-fields-m12.json",
+      "bytes": 140084,
+      "sha256": "ee283a53d202e2055821761f038e8e29d46c2fadb8f1174fe4a934da435d682c"
+    },
+    {
+      "path": "full-fields-m13.json",
+      "bytes": 167846,
+      "sha256": "8703ff171f7659a84947c01dd3ea7e7ffe9d20da98ea3d3c1b2732322972435d"
+    },
+    {
+      "path": "full-fields-m14.json",
+      "bytes": 201993,
+      "sha256": "21748d7b2208b2a52960688d0de53e1a321a1ed5c85aad1363496ed4434a8513"
+    },
+    {
+      "path": "full-fields-m15.json",
+      "bytes": 234560,
+      "sha256": "922eb60d691d87c3719b1881eb7b928bd9f06481dc61065b5358457879748445"
+    },
+    {
+      "path": "full-fields-m16.json",
+      "bytes": 274010,
+      "sha256": "ab8496ef840ad04ba321f420cd46d84d9c73bb87f0b0039d5a73faa3fffd3f63"
+    },
+    {
+      "path": "full-fields-m17.json",
+      "bytes": 319822,
+      "sha256": "5cecf2428faa01566666aa1a5a0f6aae92cba0622a5185d1d92ebf275da7c645"
+    },
+    {
+      "path": "full-fields-m18.json",
+      "bytes": 366643,
+      "sha256": "7fe0c1d0a6944c8c5c91f18f3f454aacff260162b88e4ded89f8a35f2c84c028"
+    },
+    {
+      "path": "full-G19.json",
+      "bytes": 13406,
+      "sha256": "6df169f129e3537191ecc5c0dcba155d2064d5a3cacf776ab0910ee04ea4bfeb"
+    },
+    {
+      "path": "full-G3-negative-control.json",
+      "bytes": 2436,
+      "sha256": "d96c74682ebd661502e9e5e1742d3017296e5e61dd319348e06ca26eb9d55d20"
+    }
+  ]
+}

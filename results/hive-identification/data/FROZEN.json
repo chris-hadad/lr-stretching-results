@@ -1,0 +1,57 @@
+{
+  "schema": "a100-ic-frozen-probe/v2",
+  "masks": [
+    158621,
+    580341,
+    322971,
+    355227,
+    355741,
+    617331
+  ],
+  "sources": [
+    {
+      "path": "data/horn8.json",
+      "bytes": 656638,
+      "sha256": "1b9b779226aea54029269b46ec95d3ab6cc164eb51da3df2a0435ad3d38c320c"
+    },
+    {
+      "path": "data/horn-control.jsonl",
+      "bytes": 413,
+      "sha256": "cc6d561c94d42dcf62d1d18ffe3f32a5b1a31a01ceae42433ec83ede56f57f76"
+    },
+    {
+      "path": "data/chart-158621.json",
+      "bytes": 5004,
+      "sha256": "e43d58c344e7e1b9d1f1230c7b390d07a35337809fa90c168750871146f8fbad"
+    },
+    {
+      "path": "data/chart-580341.json",
+      "bytes": 5023,
+      "sha256": "c2bc556ada91f91855a5cedf21334526bb73ae370a6ce913d9e30e8983263df1"
+    },
+    {
+      "path": "data/chart-322971.json",
+      "bytes": 4946,
+      "sha256": "183af989a2de96bc7aa483ca7e9c20ec2ff05aed55c18466f69586a8ea2a1350"
+    },
+    {
+      "path": "data/chart-355227.json",
+      "bytes": 4979,
+      "sha256": "86d792444dbadd360cce76e07a818e84a0f77c0cb5f183344689c2b1c1bcd263"
+    },
+    {
+      "path": "data/chart-355741.json",
+      "bytes": 4916,
+      "sha256": "91b46e3025c1c0a34e5bac04c820570b6f0923728ac76d49b555540d6e64adba"
+    },
+    {
+      "path": "data/chart-617331.json",
+      "bytes": 5018,
+      "sha256": "278fb935332ed346a279763750cd1bee162f5d8e1d7284b2a0d70d4df2a253f1"
+    }
+  ],
+  "horn_path": "data/horn8.json",
+  "horn_control_path": "data/horn-control.jsonl",
+  "horn_control_line": 1,
+  "scope": "Six exact supplied controls and one Horn-tight failure. The supplied Horn roster is an accepted historical completeness premise; this replay does not enumerate the Grassmannian LR problem afresh."
+}

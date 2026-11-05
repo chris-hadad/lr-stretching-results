@@ -1,0 +1,2 @@
+{"object": "RAW_LOCAL_BV_CONE_NOT_WHOLE_LR_COEFFICIENT", "rank": 13, "ids": [225, 226, 229, 230], "type_id": 3331, "raw": "-1543/187200", "original_lattice_dimension": 66, "source_value": "input/sources/pro027/DATA/A04/B-R12-Q4.json.gz"}
+{"object": "RAW_LOCAL_BV_CONE_NOT_WHOLE_LR_COEFFICIENT", "rank": 13, "ids": [225, 227, 228, 229], "type_id": 2458, "raw": "-349/28800", "original_lattice_dimension": 66, "source_value": "input/sources/pro027/DATA/A04/B-R12-Q4.json.gz"}

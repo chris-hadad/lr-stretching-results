@@ -1,6 +1,6 @@
 """Byte authentication for one curated recent module, not theorem verification."""
 import argparse,hashlib,json,pathlib
-MODULES=('two-row-inner','transportation-developments','overlap-families','root-square','four-letter','research-progress')
+MODULES=('two-row-inner','transportation-developments','overlap-families','root-square','four-letter','research-progress','numerator-counterexample','classical-stretching','compensation-examples','hive-identification')
 def verify(root,manifest=None):
  manifest=json.loads((root/'SOURCE-MAP.json').read_text()) if manifest is None else manifest
  rows=manifest['files'];names=[row['path'] for row in rows]

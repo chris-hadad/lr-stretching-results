@@ -1,0 +1,318 @@
+{
+  "UNIT10/DATA/CENTRAL-QUADRATIC-SIGN-CERTIFICATE.json": {
+    "bytes": 18724,
+    "sha256": "ac35f8c882c669d42e04296aa478284fd7345fd1d2ab04c400b9b4277a35a5ce"
+  },
+  "UNIT10/DATA/COMPLETE-SYMBOLIC-SUPPORT.json": {
+    "bytes": 149304,
+    "sha256": "8094cbd91fa7404e86b0ca122e92eea06c739815bb02070391d2c1c690e2723c"
+  },
+  "UNIT11/DATA/ALL-SIGNED-CUBIC-OCCURRENCES.json": {
+    "bytes": 3030247,
+    "sha256": "88f8aa28dfbaa557f6740b7489b466b0edf72e56e8ec3015f9bd9e953734d9d9"
+  },
+  "UNIT11/DATA/CENTRAL-CUBIC-SIGN-v1.json": {
+    "bytes": 1887263,
+    "sha256": "67baf160221fa0406bef1ba66653faa14212e5e70d43de7fc268531f72d064e2"
+  },
+  "UNIT11/DATA/COMPLETE-SHELL-DERIVATIVE-LINEAR-BOUND.json": {
+    "bytes": 1565,
+    "sha256": "3ee5d3dfbda1245891c03d660e1e152e800ea9f637a9d9e05cb64c71df4a4839"
+  },
+  "UNIT11/DATA/ENTIRE-CENTRAL-CUBIC-FIELD.json": {
+    "bytes": 198290,
+    "sha256": "362193f4e09216eb014d16af4111e0451805348c78bf55b0221431f94573c1f6"
+  },
+  "UNIT11/DATA/FINITE-BRIDGE/m03.json": {
+    "bytes": 425091,
+    "sha256": "5a28b0bed1dc4e31e0d154f26850daf6812e8890f3dfeef8a72ac51dd7359bed"
+  },
+  "UNIT11/DATA/FINITE-BRIDGE/m04.json": {
+    "bytes": 429292,
+    "sha256": "12ddfdebc7653b7ecb8102f79805684807a6b73ace723bb3c4be5dab41704b0e"
+  },
+  "UNIT11/DATA/FINITE-BRIDGE/m05.json": {
+    "bytes": 431479,
+    "sha256": "959c6bc651ec3ae980d72851ba1930a2528b3c0a67010e073747596ee08ab994"
+  },
+  "UNIT11/DATA/FINITE-BRIDGE/m06.json": {
+    "bytes": 435245,
+    "sha256": "afe86ff9d897357040a27366ed24b4f0b68b2bdf05a6deece613149bd42b57a0"
+  },
+  "UNIT11/DATA/FINITE-BRIDGE/m07.json": {
+    "bytes": 437239,
+    "sha256": "49a05bff8922f6c14d97c3b2acaa5486297621037d385f5887326734c33e9574"
+  },
+  "UNIT11/DATA/FINITE-BRIDGE/m08.json": {
+    "bytes": 441031,
+    "sha256": "4a2e5a26a15279c47985ccb1cd8717e317d5bb4ee14db2d90ab04e56bda16573"
+  },
+  "UNIT11/DATA/FINITE-BRIDGE/m09.json": {
+    "bytes": 442777,
+    "sha256": "1c54f1f328779a6a1b99f8b1fe137179a285e9e69cbd4e9d109b7fac7c747f69"
+  },
+  "UNIT11/DATA/FINITE-BRIDGE/m10.json": {
+    "bytes": 447894,
+    "sha256": "9792c6be6b3e2b6bad8e83e9f01c580af4afe88e8ec64e7600626b22daf653fd"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-001.json": {
+    "bytes": 15300,
+    "sha256": "5ea50da86245cef511d3517a0f3b919bd0d6d213ba76a1212769a42a6f9c4159"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-002.json": {
+    "bytes": 14341,
+    "sha256": "b8b854810dfdd0d00af1f6faab847f025bbbfdc967043db7bcf4c71b1e60a188"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-003.json": {
+    "bytes": 15851,
+    "sha256": "d793e46457ed1b9bb07247cbc54667e95432f6962819c51ddb5c55795f1261da"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-004.json": {
+    "bytes": 16036,
+    "sha256": "43a0a5742af8b0f7195154f37fce3df3fda9cbd4635a5e3fd9177a70f206d4ca"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-005.json": {
+    "bytes": 14405,
+    "sha256": "aea8dd50464db953f4905c49771c3fa5db6f87c443d42b6269bab9ec5677000b"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-006.json": {
+    "bytes": 14405,
+    "sha256": "78a3f7febf5ff0742a83aa630b9a49800ab147bc77f1bf6f5373cc72cc19580e"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-007.json": {
+    "bytes": 15746,
+    "sha256": "3b84e9ccafae124b625535419dc2ef8ff2e3e5141952175a156e0ed0bc0f6e3a"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-008.json": {
+    "bytes": 15183,
+    "sha256": "11098b33ded87395daf4801ef5535455a405d0ca9e35c1e85e906eeefd173075"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-009.json": {
+    "bytes": 15152,
+    "sha256": "5565e3d6ecf572613cf3818605c89481f5bbbc282d080f31ca0e855483156a17"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-010.json": {
+    "bytes": 16711,
+    "sha256": "95bdf5c3d00d289010ae1423bf30a29954cd5eca14a61ae27cc6472862d03663"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-011.json": {
+    "bytes": 15408,
+    "sha256": "49c30dc5759dc6c9c1554e3a76b58d7ca94c236238cd588a9336ab89d8062333"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-012.json": {
+    "bytes": 15490,
+    "sha256": "2ceff1aff122cc4540ff99ee46262a77172261e06a31374d18b4f5eecf5fff5a"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-013.json": {
+    "bytes": 16403,
+    "sha256": "6e7c8c5cc6f2a210cf17b90b76f4ba72101da947fa3810d97a9769823707e80e"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-014.json": {
+    "bytes": 17291,
+    "sha256": "a7353abb2d5fa807b564c325d5e7147a9dbfb1a9d146fa2179910e2efcafd84f"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-015.json": {
+    "bytes": 16676,
+    "sha256": "40568b91165e86652c361f32f3ca1da819e93630959e2a650f6fc3fb8cbd41ff"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-016.json": {
+    "bytes": 17233,
+    "sha256": "0104dec9fa31b5890db0fd633cc795ad57f47b442dcf9a1f88a07bf94c4a8ad7"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-017.json": {
+    "bytes": 18937,
+    "sha256": "efd01eee19db137149a2b24a2887c7573d01e542d4e9833f86c6c9428be27e36"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-018.json": {
+    "bytes": 20392,
+    "sha256": "61dfe0e3a2d0e24613349f6f2c1ca13c2cfad0a38fd75540a0153c439a8cf8c1"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-019.json": {
+    "bytes": 20636,
+    "sha256": "c98aa2afd0f6e00eae9eda39bc2ae716968f661909645f542a38790d51e5a9d4"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-020.json": {
+    "bytes": 20980,
+    "sha256": "47550fd385bd2c295918d3d84ec0644d5d262c974834b541420924f7965e8be5"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-021.json": {
+    "bytes": 22201,
+    "sha256": "affd8a1e8566edc3828fd398e1ff8b8a7b445da6182c9f6993a0d8f82e5aa36c"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-022.json": {
+    "bytes": 23059,
+    "sha256": "af3ad1787f872d9e25a2f19ec725bd21598fa83af352699691604456d2f03e44"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-023.json": {
+    "bytes": 24047,
+    "sha256": "e5b31dc589a25264aa1ef00711dbcbf097b0abf7c7cb919fd74774cec76bfd0a"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-024.json": {
+    "bytes": 16631,
+    "sha256": "0957b7ce4199ab17b00bf63600d854056f1a5151ef4f6b0345db199666f614fe"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-025.json": {
+    "bytes": 18526,
+    "sha256": "c6050c2313420625b7bef6733f744ef3bb98186249d9ae4cdd4fd030fbf247d6"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-026.json": {
+    "bytes": 20580,
+    "sha256": "f190aad57299d3f6c86b3c5c351572d1b18415908415a7495565d0e22a02356a"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-027.json": {
+    "bytes": 19233,
+    "sha256": "ad6f2caefc7a620d108553928727568613e183ca9680fee50cddb9b59f453677"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-028.json": {
+    "bytes": 22438,
+    "sha256": "0ae66e8d4c2c2eaf7dff33aaccf852e787fb6ebe4d81e31197a627ad8d411c92"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-029.json": {
+    "bytes": 23297,
+    "sha256": "f4f8743188b0503e06db2b658ee786ff6ed6e3054090dd57dfa22a419536d56c"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-030.json": {
+    "bytes": 13684,
+    "sha256": "9a84527405e87b968d01083195bd15b76ca448c3b5e3c33ae6df2efa42e69bc2"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-031.json": {
+    "bytes": 13064,
+    "sha256": "095881b9503592cfcf3cfcc85ccf89acce604648bf76788f0264e148937fe2cd"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-032.json": {
+    "bytes": 14108,
+    "sha256": "1915a07b8d2ab4c32d7d1c237b584d802b4aa711ec2dfb8a14c2468854eb37f0"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-033.json": {
+    "bytes": 15629,
+    "sha256": "a46c90a4fc623dd372cf15f11965a9cc9f81ac1beecf895fb2fea26da170cc43"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-034.json": {
+    "bytes": 15600,
+    "sha256": "19a09e9086ae59fc298b26d9f39bfe26e3a142f25cdecdf1fc2ac85a397f3831"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-035.json": {
+    "bytes": 16536,
+    "sha256": "ac280d5121f2436268a0f2b436063f2f5fb59812ce9517eabed5d488246fceaf"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-036.json": {
+    "bytes": 16315,
+    "sha256": "f22ce0067a67e063e80ccf525eb678b7a3cc4955361b6c5fcf2d4f77aa2bf3a8"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-037.json": {
+    "bytes": 16530,
+    "sha256": "f713efa875b746f39fddbaabf6f613893e3c218af04753e52d5e896b27e93710"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-038.json": {
+    "bytes": 15413,
+    "sha256": "01541ade3571370796f4670fc915909d100b48914049215d99fe1600240cf317"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-039.json": {
+    "bytes": 15191,
+    "sha256": "a1e945ea5f760cd2f931664006e29be09542dd76e53a327db50f831b2ffd9986"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-040.json": {
+    "bytes": 16432,
+    "sha256": "1bde631e759c63d74e56e339cd2d30e59e44c76b9cdeff6d65c2383cae0774bf"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-041.json": {
+    "bytes": 8504,
+    "sha256": "7c99278640e6a2a811af3104b9a39d2ad3768f6827153670365ba0c71478ccee"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-042.json": {
+    "bytes": 8578,
+    "sha256": "3fffb26f8968ca30756edffee2761dc6f8ca2d77dbac8dc90593ac7b900361ea"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-043.json": {
+    "bytes": 9013,
+    "sha256": "8dcd2a73334fbfdc20ff22b4abdeff3d407e72198d6114dedeb9dd7e33c5f580"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-044.json": {
+    "bytes": 17003,
+    "sha256": "826972dc8ad04d4ac3aa26cf19c18a33f2a2411a497b629a34fc5d28828e9dcf"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-045.json": {
+    "bytes": 9165,
+    "sha256": "4619a7ea64e4c4e6595d0da4fbb7c9f5d8c86e405f307df9a154951441525f9f"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-046.json": {
+    "bytes": 9827,
+    "sha256": "23aa6591d2c591229b1f552752a6d78c9f2bbcf8e7c9298978844eea540be176"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-047.json": {
+    "bytes": 18309,
+    "sha256": "62d58a02354937d111cd7de5b7f67d651a83eea974750f7ea5e1336ec28b979d"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-048.json": {
+    "bytes": 10379,
+    "sha256": "98d9bfbf8ccb9dd29845b9c32f0aa1dda19ef27635e7e09d92ec360fa27fadd6"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-049.json": {
+    "bytes": 20241,
+    "sha256": "1c983a2b9c1ab14c774400aa7d9b995c8fe8a95121f99767f9d84edb516f55d4"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-050.json": {
+    "bytes": 10103,
+    "sha256": "f8c150b3cf4397345452e53f40c810574abc8d765e5678293120465f3f1e1bda"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-051.json": {
+    "bytes": 10550,
+    "sha256": "33f6d1a8540d8a206ccc5a8289ae667cabdd107f83d9714875f949eeb67f77e9"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-052.json": {
+    "bytes": 20136,
+    "sha256": "03754b629fbc390e715e1106e61123a69f330e65cbae0dd56fd85cfebea1f4a2"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-053.json": {
+    "bytes": 11109,
+    "sha256": "d0cce8dd42201d7ab162b242ee0aed76e019cd52d7bd301da39dacc1d447d44d"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-054.json": {
+    "bytes": 21033,
+    "sha256": "d072e7fbb7f6b1d80be8bae002548351f72b14c0ea06b05bd9f20c5fd743c0ee"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-055.json": {
+    "bytes": 11859,
+    "sha256": "96e2ebf3afd9ef8986df8984b8a7d01ca5287ff668d4974d4381e2fbb120e949"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-056.json": {
+    "bytes": 23040,
+    "sha256": "7862ca123b963d381bd065ed47e82d842051fb12cd63b9298555d924be6940da"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-057.json": {
+    "bytes": 7559,
+    "sha256": "ef45349713d90f10ec6463bd990324a6d05199ef4bc52ab60303442f58be009b"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-058.json": {
+    "bytes": 7908,
+    "sha256": "d24105477c453a903f7f6db25cdde23b400f788416cbbc2fe80ac958b4ab4728"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-059.json": {
+    "bytes": 8393,
+    "sha256": "7f680b21709fd8d1a964b05e88ce319c267344bbfd1f97354a7278df2408aab4"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-060.json": {
+    "bytes": 15995,
+    "sha256": "b6c167632f633e2022f877151dc0a88a172f688e1e213ebfa6087bcc9e822a9e"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-061.json": {
+    "bytes": 8005,
+    "sha256": "7ceeb19b9a2b6a4861bca8808a5db7bd75789cf7fd941ddb32eea76dedc19a36"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-062.json": {
+    "bytes": 8422,
+    "sha256": "9c22dc05613f4d5433fba1a50b605509dd1da3fd79822a046a6d774b182d3434"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-063.json": {
+    "bytes": 15679,
+    "sha256": "657c77051d51a107734ee1c75ddb562b61b0fd6db1358088ba91cc8fbfe2385c"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-064.json": {
+    "bytes": 8715,
+    "sha256": "e78d8c9cab04c42d0b5eb91ab81024fde472634da11a91d1fe0d92c2922445a6"
+  },
+  "UNIT11/DATA/MASTER-KERNELS/kernel-065.json": {
+    "bytes": 9310,
+    "sha256": "0a062803121c7fec822551b732daaecf5d7e507b24020d63db6e21f2af921927"
+  }
+}

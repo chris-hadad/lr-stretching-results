@@ -1,0 +1,88 @@
+{
+  "schema": "public-complete-selected-method-source-binding/v1",
+  "source_commit": "66ed6ab04338211486114e970daa40bc6586b991",
+  "files": [
+    {
+      "path": "data/SYSTEM-v1.json",
+      "bytes": 57547,
+      "sha256": "a2768ea5b975f34d06b32da46306d1fbf8ddd42692b189e8e6af5b64e8a12714"
+    },
+    {
+      "path": "data/COUPLED-PRODUCT-CONTROL.json",
+      "bytes": 3103,
+      "sha256": "f81f0b170f396ffaa1ee087075bead7b79ee29a3e1e11667143685324d7d13b6"
+    },
+    {
+      "path": "data/COUPLED-CONTROL-CLOSURE.json",
+      "bytes": 1485,
+      "sha256": "14238013d099a02b2175af81638e3f0365c62dada4ebaeeb980d30c489bc8f3c"
+    },
+    {
+      "path": "data/RETAINED-KERNEL-108.json",
+      "bytes": 1492,
+      "sha256": "60152a6430d488cd115f3f7a5259fe2eb2dca9f3139200bf5482f26df6d075df"
+    },
+    {
+      "path": "lib/character_scalar_v1.py",
+      "bytes": 22015,
+      "sha256": "02cbb0be33438bab7a6615a34def1093995fa422d2afac42673acaf87b70d227"
+    },
+    {
+      "path": "lib/character_trace_check_v2.py",
+      "bytes": 14229,
+      "sha256": "503566f80f54c35d6423472eedd631e85dbb6351e01fadb066df1f28c151cee4"
+    },
+    {
+      "path": "derive_gluing.py",
+      "bytes": 16671,
+      "sha256": "3a66c9d66b15f7be4d7c62e1aadca3aa6085936d9756546a0cdfb2230b0688de"
+    },
+    {
+      "path": "verify_gluing.py",
+      "bytes": 14528,
+      "sha256": "4a7a59b8110bc3b87b04613002d449bca5f3965602ebd620b8fafad6fb2d423b"
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/SYSTEM-v1.json",
+      "bytes": 57547,
+      "sha256": "a2768ea5b975f34d06b32da46306d1fbf8ddd42692b189e8e6af5b64e8a12714"
+    },
+    {
+      "path": "data/COUPLED-PRODUCT-CONTROL.json",
+      "bytes": 3103,
+      "sha256": "f81f0b170f396ffaa1ee087075bead7b79ee29a3e1e11667143685324d7d13b6"
+    },
+    {
+      "path": "data/COUPLED-CONTROL-CLOSURE.json",
+      "bytes": 1485,
+      "sha256": "14238013d099a02b2175af81638e3f0365c62dada4ebaeeb980d30c489bc8f3c"
+    },
+    {
+      "path": "data/RETAINED-KERNEL-108.json",
+      "bytes": 1492,
+      "sha256": "60152a6430d488cd115f3f7a5259fe2eb2dca9f3139200bf5482f26df6d075df"
+    },
+    {
+      "path": "lib/character_scalar_v1.py",
+      "bytes": 22015,
+      "sha256": "02cbb0be33438bab7a6615a34def1093995fa422d2afac42673acaf87b70d227"
+    },
+    {
+      "path": "lib/character_trace_check_v2.py",
+      "bytes": 14229,
+      "sha256": "503566f80f54c35d6423472eedd631e85dbb6351e01fadb066df1f28c151cee4"
+    },
+    {
+      "path": "derive_gluing.py",
+      "bytes": 16671,
+      "sha256": "3a66c9d66b15f7be4d7c62e1aadca3aa6085936d9756546a0cdfb2230b0688de"
+    },
+    {
+      "path": "verify_gluing.py",
+      "bytes": 14528,
+      "sha256": "4a7a59b8110bc3b87b04613002d449bca5f3965602ebd620b8fafad6fb2d423b"
+    }
+  ]
+}

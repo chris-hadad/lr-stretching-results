@@ -55,6 +55,86 @@ records the actual selected export checks and their limits. Pro044, Pro046,
 Pro048 and Pro050 credit remains with the originating arguments and certificates;
 Codex reconstructed the adopted mathematics and checking implementations.
 
+
+## Current unequal generator and three-factor payment, 5 November 2026
+
+For the complete unequal family take L>=1, b>c>=1, h,g>0, h+g<=c,
+0<=j<=b and s>=j. Three labeled long widths are at least b and every labeled
+tail width is at least b+c-h-g-j. Retain the literal constructor
+
+```text
+d=(u,v,k,s,w_1,...,w_L), N=L+4,
+e_1=h, e_2=g, e_3=j, e_i=0 for 4<=i<N,
+lambda_N=d_N, lambda_i=lambda_(i+1)+d_i-e_i,
+mu_i=lambda_i-d_i, nu=(sum_i d_i-b-c,b,c,0,...,0).
+```
+
+Lambda is outer. All physical zero rows, labels, ballot conditions and the
+saturated original lattice remain. P_j reconstructs every partition and content
+at fourth width j; it is the actual paid fixed parent, included once. Put
+
+```text
+H=min(h,g), G=max(h,g), A=c-H-G, delta=b-c,
+U=b-j, V=max(b-s,0).
+```
+
+Sort the three occurrences H,G,delta as r1<=r2<=r3, retaining ties. On
+U<=min(r3,r1+r2), the [complete two-single generator](proofs/A86-COMPLETE-TWO-SINGLE-GENERATOR-v1.md)
+joins the full [fixed-base proof v2](proofs/A86-TWO-SINGLE-FIXED-BASES-v2.md)
+and [operation proof](proofs/A86-TWO-SINGLE-FULL-OPERATION-v1.md).
+
+| Branch | Entire polynomial or gain |
+| --- | --- |
+| Fixed parent, U=0 and A>0 | Strictly positive coefficients through actual degree L+1 |
+| Fixed parent, U=A=0 | Point, degree zero |
+| Fixed parent, U>0 | Strictly positive coefficients through actual degree 2L+2 |
+| Gain P_s-P_j, U=V | Exactly zero |
+| Gain P_s-P_j, U>V | Zero constant and strictly positive coefficients in every degree 1 through 2L+3 |
+| Moving original, U>V | Strictly positive coefficients through actual degree 2L+3 |
+
+The unchanged positive-U original retains degree 2L+2; the U=0 axis is
+A_(L+1)(At), including its separate point case. Reverse steps reconstruct actual
+intermediate originals and terminate at s=j, preserving every floor. Balanced
+b=c and zero-overlap cases use their separate A83 branches. Later three-single
+and pair-return chambers remain open. The earlier
+[one-tail](proofs/A84-UNEQUAL-ONE-TAIL-v1.md) and
+[all-L first/sole-mask](proofs/A85-ALL-L-RESTRICTED-GENERATION-v1.md) proofs remain
+explicit dependencies and narrower members of this cover.
+
+The [three-factor kernel](proofs/A84-THREE-FACTOR-KERNEL-v1.md) and
+[full payment proof](proofs/A85-THREE-FACTOR-PAYMENT-v1.md) retain the complete
+auxiliary B-C+W primitive, fixed-A derivative, reflections, constants and every
+adverse partner. Canonical reduction proves the entire auxiliary deficit band
+d<=12 through all 588 cases, including complete E and F arrays. The top three
+auxiliary homogeneous layers are paid at every index; lower layers at d>=13
+remain open.
+
+Physical transfer has the additional guard H,G,delta>0 and
+0<=j<s<=A=c-H-G. It yields the top three gain coefficients in degrees
+2L+3, 2L+2 and 2L+1 for every L. For 1<=L<=5 the entire gain has zero constant and strictly positive
+coefficients in degrees 1 through 2L+3. At s=j the gain is zero; A=0 admits no nonempty
+interval. The physical scalar factor and the distinct reflected occurrences
+remain attached. This is no general-L fixed-base result, complete physical c4
+theorem or whole-rank theorem.
+
+The current standard-library replay regenerates 14 full HH/HD fixed fields,
+44 complete payment identities, 420 rectangle comparisons, 50 whole operation
+fields, 70 physical prefixes, 290 whole gains and five full adverse parents.
+The separate three-factor route regenerates every one of the 588 auxiliary
+cases, the 19-domain/141-coefficient unbounded shift certificate and five
+complete obstruction parents. No pre-existing numerical array is required by
+these new overlap checkers.
+
+```sh
+python3 -B results/overlap-families/code/reproduce_current.py --select overlap-families --output /path/to/fresh-overlap-replay --list
+```
+
+This lists commands without executing them. Remove `--list` for the serial
+replay. [Current reproduction details](REPRODUCING-CURRENT.md), the nested source
+map and [verification record](VERIFICATION.json) record the successful final guarded replay,
+with v1 evidence, current commands and historical checks retained separately. The failed fixed-base proof v1
+and payment v1 are excluded; accepted v2 preserves the sparse-zero repair.
+
 <a id="proposed-complete-original-generators-a83"></a>
 
 ## Complete original generators, A83
@@ -68,13 +148,13 @@ hg=0 OR b=c. Every nonpoint original is strict through its ordered actual degree
 The operation compares each actual fourth-width-s original with its separately
 constructed fourth-width-j parent; reverse unit steps terminate at that paid base.
 The complete returning sectors, all scalar shifts, physical rows/zeros, lattice
-and degree-loss boundaries are retained. The unequal b>c,h,g>0 region remains open.
+and degree-loss boundaries are retained. At the A83 date, the unequal b>c,h,g>0 region was unpaid; the current two-single cover above gives its later exact closed subdomain.
 
 [The three-factor boundary proof](proofs/A83-THREE-FACTOR-BOUNDARY-v1.md) proves
 a complete auxiliary derivative for reflected deficit d<=4, the top two layers
 at every index, and the two highest coefficients of an ACTUAL unequal-row
-last-chamber gain when 0<=j<s<=c-h-g. It does not sign that full unequal-row gain
-or its unpaid fixed base. Reflection terminates and canonical n<=2d makes the
+last-chamber gain when 0<=j<s<=c-h-g. That A83 proof alone did not sign the full unequal-row gain
+or its unpaid fixed base; the current payment above retains the later exact transfer guards. Reflection terminates and canonical n<=2d makes the
 d<=4 finite certificate complete; an auxiliary symmetry does not change physical rows.
 
 ```sh

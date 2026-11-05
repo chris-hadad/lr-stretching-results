@@ -87,3 +87,8 @@ The complete [A55-A57 closure guide](../results/research-progress/A55-A57-REPROD
 [A60-A61 certificate guide](../results/transportation-developments/certificates/a60-a61/README.md)
 and [A70 U12 cone/G guide](../results/transportation-developments/code/a70-u12/README.md)
 provide the explicit portable routes and their actual source/arithmetic limits.
+
+
+## Current selected additions, 5 November 2026
+
+The [current reproduction index](../REPRODUCING.md#current-witness-and-corrected-scope-packages) links the complete all-height/connected four-letter and unequal-overlap extensions, corrected all-n ambient proof, explicit numerator/type-C/B witnesses, complete compensation examples and IC reduction. Each route retains its own raw object, exact lattice, finite/analytic premises and open complement. Historical proof files and prior execution populations remain unchanged; no broader theorem follows from these links alone.

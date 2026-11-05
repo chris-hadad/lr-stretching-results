@@ -1,0 +1,34 @@
+{
+  "accepted_ids": [
+    "A094-COMPLETE-DEGREE-ELEVATION-BOUND",
+    "A094-RATIONAL-CONICAL-SIGN-CERTIFICATE-OBSTRUCTION",
+    "A094-COMPLETE-Q6-DIAGONAL-SCALAR-RECURRENCE"
+  ],
+  "canonical_activation": false,
+  "complete_q6_independent_result": false,
+  "expectations_pin": {
+    "bytes": 6709,
+    "path": "source-record/stretched-lr-research/methods/astra094-2026-10-18/knowledge/ROOT-EXPECTATIONS-v3.json",
+    "sha256": "77da5291a83f41847b395257ffa10257e3315cac4f1a76fd714db24f323c1913"
+  },
+  "facts_pin": {
+    "bytes": 13284,
+    "path": "source-record/stretched-lr-research/methods/astra094-2026-10-18/knowledge/ROOT-INPUT-v2.json",
+    "sha256": "81eabdbc527d407de520b21d8f1998ed7a77195241d5b51f8b6bd9aa0aa6e717"
+  },
+  "full_run_authorized": false,
+  "native_reduced_code_and_packet_gate": "Separate final operational/scientific code scope remains pending.",
+  "new_LR_coefficient_theorem": false,
+  "new_Lean_or_human_review_or_public_claim": false,
+  "provider_records_remain_SOURCE": true,
+  "review": {
+    "bytes": 2872,
+    "path": "source-record/stretched-lr-research/methods/astra094-2026-10-18/review/ROUND1-RESULT-v2.json",
+    "sha256": "4f480f4a67c97a856d4405a39cc2926b67f3b5df3f529af4e6035887a1216ede"
+  },
+  "schema": "a94-root-scientific-foundation-acceptance/v1",
+  "scientific_root_adoption": true,
+  "scope": "Exact proof domains and shared analytic premises in the three literal facts; no full compiler or provider population adoption.",
+  "status": "ACCEPTED_THREE_EXACT_MATHEMATICAL_FACTS",
+  "whole_septic_theorem": false
+}
