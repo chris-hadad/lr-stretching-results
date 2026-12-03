@@ -12364,8 +12364,8 @@
     },
     {
       "path": "results/rank-six-positivity/FORMALIZATION.md",
-      "included_bytes": 11026,
-      "included_sha256": "c4ae6d1c991c67de811a781d142174e69cf43d71f08fe1c0ac2cd956d368236f",
+      "included_bytes": 11133,
+      "included_sha256": "32e4d9f67b0e77cf9a4d537ca140d3cafd114363e3d7167bcee4d3ddb4100eb7",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -12389,6 +12389,11 @@
           "previous_included_sha256": "b81c9de793c54f4e42a3263b2c2071e7f76e09388cb23ff085390b123626926b",
           "current_included_sha256": "c4ae6d1c991c67de811a781d142174e69cf43d71f08fe1c0ac2cd956d368236f",
           "transformation": "Dated formal-project and paper status, with historical source records preserved."
+        },
+        {
+          "date": "2026-12-03",
+          "previous_included_sha256": "c4ae6d1c991c67de811a781d142174e69cf43d71f08fe1c0ac2cd956d368236f",
+          "current_included_sha256": "32e4d9f67b0e77cf9a4d537ca140d3cafd114363e3d7167bcee4d3ddb4100eb7"
         }
       ]
     },
@@ -12439,8 +12444,8 @@
     },
     {
       "path": "results/rank-six-positivity/SOURCE-MAP.json",
-      "included_bytes": 6576,
-      "included_sha256": "b039b4b0bcf7bb428a981a4f297f9635b6501e3e8338cf27642fe7665ab572f4",
+      "included_bytes": 6839,
+      "included_sha256": "4b6729a4ffdd6cf8bae4558e3654136c9f3c5f6191763875d4467f22a8d68db5",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -12472,6 +12477,11 @@
           "previous_included_sha256": "f86f7cdc60773d1802cc692a7ebc114820302279f45617463a231085ee75e182",
           "current_included_sha256": "b039b4b0bcf7bb428a981a4f297f9635b6501e3e8338cf27642fe7665ab572f4",
           "transformation": "Dated formal-project and paper status, with historical source records preserved."
+        },
+        {
+          "date": "2026-12-03",
+          "previous_included_sha256": "b039b4b0bcf7bb428a981a4f297f9635b6501e3e8338cf27642fe7665ab572f4",
+          "current_included_sha256": "4b6729a4ffdd6cf8bae4558e3654136c9f3c5f6191763875d4467f22a8d68db5"
         }
       ]
     },
@@ -21441,8 +21451,8 @@
     },
     "results/rank-six-positivity": {
       "path": "results/rank-six-positivity/SOURCE-MAP.json",
-      "bytes": 6576,
-      "sha256": "b039b4b0bcf7bb428a981a4f297f9635b6501e3e8338cf27642fe7665ab572f4",
+      "bytes": 6839,
+      "sha256": "4b6729a4ffdd6cf8bae4558e3654136c9f3c5f6191763875d4467f22a8d68db5",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "b1b2d65177a4bb713a4dfb720cf3a2d38c805a1c8c1e9cb7137535ca6df43227",
@@ -21467,6 +21477,11 @@
           "date": "2026-12-03",
           "previous_included_sha256": "f86f7cdc60773d1802cc692a7ebc114820302279f45617463a231085ee75e182",
           "current_included_sha256": "b039b4b0bcf7bb428a981a4f297f9635b6501e3e8338cf27642fe7665ab572f4"
+        },
+        {
+          "date": "2026-12-03",
+          "previous_included_sha256": "b039b4b0bcf7bb428a981a4f297f9635b6501e3e8338cf27642fe7665ab572f4",
+          "current_included_sha256": "4b6729a4ffdd6cf8bae4558e3654136c9f3c5f6191763875d4467f22a8d68db5"
         }
       ]
     },

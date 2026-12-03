@@ -1,6 +1,6 @@
 # Formal verification of rank-six coefficient positivity
 
-**Status at 3 December 2026.** The rank-six paper gives a computer-assisted mathematical proof. The maintained Lean library has a kernel-checked proof of the full target *assuming four explicit finite certificate statements*. Two of those inputs, at degrees four and three, have since been kernel-checked in separate packages. The library still has four placeholders, and there is no complete kernel proof of the unconditional rank-six statement. [Paper and mathematical verification](../../papers/rank-six/README.md)
+**Status at 3 December 2026.** The rank-six paper gives a computer-assisted mathematical proof. The maintained Lean library has a kernel-checked proof of the full target *assuming four explicit finite certificate statements*. Two of those inputs, at degrees four and three, have since been kernel-checked in separate packages. The library has eight placeholders, four in certificate statements that the maintained rank-six theorem still needs for an unconditional kernel proof and four in auxiliary soundness statements outside the theorem's proof path. [Paper and mathematical verification](../../papers/rank-six/README.md)
 
 ## The statement being formalized
 
