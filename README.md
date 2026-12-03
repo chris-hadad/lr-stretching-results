@@ -32,15 +32,21 @@ results. [Related work](results/rank-six-positivity/NOVELTY.md) and the
 [contribution map](results/rank-six-positivity/CONTRIBUTIONS.md) distinguish those
 inputs from the new mathematical and algorithmic steps.
 
+## Which hive rhombi are forced flat?
+
+**At every rank $n\ge 2$, a boundary with one regular weight determines all its forced rhombi from the positions of the ties**, provided it lies in the relative interior of its tie face. Every Horn-strict boundary satisfies this face hypothesis. Regular means all $n$ parts differ, including padded zeros. The proof extends to additional tie patterns passing the test (GT).
+
+Mark two rhombi at each boundary tie, then propagate the marks across adjacent pairs. The marked rhombi are exactly those flat throughout the fibre. On each, a fixed matching pairs opposite signs in every motion preserving the boundary. The interior heights consequently fall into disjoint classes that move together, giving one coordinate for each free class. This is a structural result about an entire family of hives. Whether the same conclusion holds at *every* Horn-strict boundary, and what ordinary coefficient signs follow from it, remain separate questions. The corrected proof received four internal readings by two AI model families. Historical priority and external human review remain open. [Theorem, argument and worked examples](results/hive-identification/REGULAR-WEIGHT-THEOREM.md) · [Algebraic criterion and seven fixed controls](results/hive-identification/README.md)
+
 ## Explicit stretching obstructions and current verification
 
 A [rank-eight LR witness](results/numerator-counterexample/README.md) has positive ordinary coefficients but reduced numerator **1−z+z²**, refuting the separate KTT numerator conjecture. Its degree-six certificate and two raw-input counting models run in the Python standard library. The numerator already appears in matrix invariant theory; the note's contribution and search limits distinguish that prior work from the LR identification.
 
 A separate [type-C3 stretching witness and type-B3 period-four example](results/classical-stretching/README.md) concern classical tensor multiplicities. They are accompanied by independent character and exact symbolic lattice-count models, with the published conjecture versions identified precisely.
 
-[Complete compensation examples](results/compensation-examples/README.md) retain positive LR endpoints around a negative transfer gain and the full lattice of auxiliary negative Ehrhart polynomials. The [hive-identification reduction](results/hive-identification/README.md) gives a one-rhombus test and seven complete controls; the universal Horn-strict pairing lemma remains open.
+[Complete compensation examples](results/compensation-examples/README.md) retain positive LR endpoints around a negative transfer gain and the full lattice of auxiliary negative Ehrhart polynomials.
 
-The [ambient coefficient band](results/structural-positivity/proofs/A006-ALL-RANK-AMBIENT.md) holds for every n≥6, with a repaired rank-floor argument and a self-contained [finite-gate replay](tooling/ambient_band/README.md). Its historical 34-roster computation still covers ranks 6–12. The existing rank-six theorem's [Lean formalization](results/rank-six-positivity/FORMALIZATION.md) remains incomplete at c1–c4; native kernel evidence and current mathematical claims have separate scopes.
+The [ambient coefficient band](results/structural-positivity/proofs/A006-ALL-RANK-AMBIENT.md) holds for every n≥6, with a repaired rank-floor argument and a self-contained [finite-gate replay](tooling/ambient_band/README.md). Its historical 34-roster computation still covers ranks 6–12. The maintained Lean proof derives the rank-six target from four explicit certificate bounds. Separate packages now have kernel-checked proofs for the degree-three and degree-four bounds. The maintained unconditional theorem still has four placeholders, and the degree-one and degree-two packages remain open. [Formal statement and dated records](results/rank-six-positivity/FORMALIZATION.md)
 
 ## Developments after the rank-six release
 
@@ -60,7 +66,11 @@ Each new module states its complete proof dependencies and precise portable
 reproduction limits. The earlier scientific rank-six release/tag/assets retain
 their immutable identity.
 
+At rank seven the research archive records an internally verified, computer-assisted proof of ordinary nonnegativity for every original of actual degree at most six, at arbitrary area. The public collection supplies the [all-area proof through degree four](results/rank-six-coefficients/LOW-DEGREE.md), the [finite-box proof](results/finite-box/README.md) and a [degree-six status note](results/research-progress/RANK-SEVEN-DEGREE-SIX.md) identifying the additional certificate obligations. The complete degree-six certificate collection is held in the research archive. Whole rank seven remains open.
+
 The [current methods supplement](results/research-progress/methods-current/README.md) supplies complete proof interfaces and small exact controls for full-codimension fields, correlated cosets, quotient maps, coefficient certificates and two closed fan cells. It states the retained classical premises and does not claim a full population replay or a whole-rank theorem.
+
+The [December progress guide](results/research-progress/DECEMBER-2026.md) traces the all-rank family results, exact compensation and failed sign criteria through the near-highest-weight argument. A [near-highest-weight formula](results/near-highest/README.md) counts the whole multiplicity by unsigned flows when the prefix deficits fit both adjacent input gaps. Every ordinary coefficient is positive through the actual degree if each consecutive run of positive deficits has length at most three. A separate [search record](results/research-progress/SEARCH-EVIDENCE.md) compares complete polynomials at selected original triples, including a rank-seven degree-fifteen interior checked by two counting models. Those finite observations answer questions about the sampled triples.
 
 ## Start here
 

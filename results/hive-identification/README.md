@@ -1,10 +1,8 @@
-# Hive identification as a one-rhombus pairing problem
+# Hive identification and fixed rhombus pairings
 
-Root derivation, 31 October 2026; curated with portable exact controls on 5 November.
-This proves a rank-uniform equivalence and a complete certificate test. It does
-not prove IC, intrinsic top-coefficient positivity at all ranks, or unrestricted
-KTT. The finite check uses six fixed Horn-strict controls and one Horn-tight
-control, not a census.
+At every rank $n\ge 2$, if one boundary weight is regular (all $n$ parts distinct, zeros counted), the forced rhombi of a hive fibre can be read from boundary ties whenever the boundary lies in the relative interior of its tie face. This includes every Horn-strict boundary with a regular weight. A more general test, (GT), permits ties on all three sides. On these fibres every forced rhombus has a fixed opposite-sign motion pairing, and the homogeneous motion space has a basis of disjoint class indicators. [Theorem, proof and worked examples](REGULAR-WEIGHT-THEOREM.md)
+
+The October 2026 reduction below gives an exact algebraic criterion for identification on any nonempty fibre and seven fixed rank-eight controls. Its obstruction test also applies outside the scope of the regular-weight theorem.
 
 ## 1. Complete object and hypotheses
 
@@ -35,8 +33,9 @@ independent free classes, so that each coordinate equals a boundary-dependent
 constant or one selected free coordinate plus such a constant, in the complete
 saturated affine lattice. In homogeneous terms, W must be spanned by disjoint
 0/1 class indicators. Horn-strict means strict on every proper multiplicity-one
-essential Horn facet; partition ties are allowed. The equivalence below holds
-for every nonempty fibre; Horn strictness enters only the unproved final lemma.
+essential Horn facet. Partition ties are allowed. The equivalence below holds
+for every nonempty fibre. The geometric question is which boundaries guarantee
+the pairing automatically.
 
 ## 2. A finite-dimensional algebra characterization
 
@@ -141,7 +140,7 @@ IC's nonempty statement. Point fibres have W=0 and an integral constant chart.
 Ranks with no interior coordinates are covered by that convention. Boundary
 ties, zero parts and duplicate or zero rhombus rows remain in the full system.
 
-## 5. Sound local propagation, and what it does not prove
+## 5. Propagation from the forced rows and the general open problem
 
 One inexpensive sufficient operation begins with every boundary motion grounded.
 For each forced row, collect its coefficients by current coordinate class. A
@@ -157,24 +156,9 @@ fibre is not proved. Nor is its failure alone a counterexample to IC: global
 linear combinations could identify classes that this local operation misses.
 The invariant test (4), with the complete equality kernel, decides that issue.
 
-The precise remaining lemma is:
+The general question asks whether *every* Horn-strict nonempty hive boundary has a fixed pairing on every forced rhombus. It remains open in that generality. There is now a proof for one regular weight and for all the patterns covered by (GT). Its local rule starts from boundary ties, and an equilibrium argument proves that the resulting list of forced rhombi is complete. The test above instead takes the forced rows as input. [Regular-weight theorem](REGULAR-WEIGHT-THEOREM.md)
 
-> At every Horn-strict nonempty hive boundary, each rhombus forced flat on the
-> whole fibre has one of the two fixed motion pairings (2).
-
-Equivalently, any unpaired forced rhombus must imply some proper
-multiplicity-one Horn equality of the boundary. This is the missing
-honeycomb/puzzle step. A claim only that a degenerate vertex has a
-one-dimensional motion space is insufficient unless its direction is one of
-the two required pairings. A one-dimensional non-axis line can violate (1).
-The original E7 discussion is retained as SOURCE motivation, not a proof of
-this sharper statement.
-
-KTW, *The honeycomb model of GL(n) tensor products II*, Theorems 3--5 and its
-section 6 facet formulation, provide the classical Horn/puzzle setting. Their
-generic largest-lift statements on regular facets do not, without another
-argument, prove (2) at arbitrary Horn-strict boundaries with partition ties.
-Primary text: https://arxiv.org/abs/math/0107011.
+The classical setting for passing from Horn strictness to a face of the boundary cone is the Knutson–Tao–Woodward classification of facets. [Honeycomb model II, §§3, 6 and 8](https://arxiv.org/abs/math/0107011)
 
 ## 6. Portable complete controls
 
@@ -182,4 +166,4 @@ Run `python3 -B results/hive-identification/reproduce.py` from the repository ro
 
 The six positive controls have actual dimension four and pass identification. The seventh has the same dimension, but row 19 has motion values (0,0,1,-1), square residual -2 and two complete feasible endpoints at epsilon=1/2. It is Horn-tight, so it illustrates the need for the Horn hypothesis rather than refuting uniform Horn-strict IC. The designated facet's seven-cell Grassmannian LR multiplicity is independently counted as one. No whole stretching polynomial or sign is inferred for that large boundary.
 
-All complete mathematical data and public hashes are in `data/` and SOURCE-MAP.json. No producer/provider program is imported. The finite function-algebra principle is classical; no worldwide novelty is asserted. This is a structural reduction and a reproducible test, not a new whole-rank positivity announcement.
+The source map records the complete data and their hashes. The regular-weight theorem has its own small example checker. [Source map](SOURCE-MAP.json) · [Theorem examples](check_theorem_examples.py)

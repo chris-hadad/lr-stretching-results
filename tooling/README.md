@@ -33,9 +33,12 @@ python3 -B tooling/check_current.py --research-controls
 python3 -B tooling/check_rank8_data.py
 ```
 
-These commands print results without writing files. Recorded-data consistency
-does not constitute a fresh independent LR count. The complete counter and
-verification distribution for the finite box are separate from these APIs.
+These commands print results without writing files. Run the rank-eight check
+from a complete repository snapshot at a specified commit. It checks the
+tooling files against the edition's [source map](../SOURCE-MAP.json), then
+compares the four recorded mathematical ledgers with the evaluator. It uses
+the recorded LR counts. The complete counter and verification distribution
+for the finite box are separate from these APIs.
 
 For a notebook or script, add `tooling/` to `PYTHONPATH`:
 

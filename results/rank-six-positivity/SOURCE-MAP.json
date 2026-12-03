@@ -16,8 +16,8 @@
     },
     {
       "path": "FORMALIZATION.md",
-      "bytes": 10338,
-      "sha256": "b81c9de793c54f4e42a3263b2c2071e7f76e09388cb23ff085390b123626926b",
+      "bytes": 11026,
+      "sha256": "c4ae6d1c991c67de811a781d142174e69cf43d71f08fe1c0ac2cd956d368236f",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -35,6 +35,11 @@
           "previous_included_sha256": "ca7ca478be6865ed34fe01938503f09c4a969fbc4a516f10fdd40e15f6bd344f",
           "current_included_sha256": "b81c9de793c54f4e42a3263b2c2071e7f76e09388cb23ff085390b123626926b",
           "transformation": "Current publication scope, source, status or reproduction correction; original mathematical/source pins retained."
+        },
+        {
+          "date": "2026-12-03",
+          "previous_included_sha256": "b81c9de793c54f4e42a3263b2c2071e7f76e09388cb23ff085390b123626926b",
+          "current_included_sha256": "c4ae6d1c991c67de811a781d142174e69cf43d71f08fe1c0ac2cd956d368236f"
         }
       ]
     },
@@ -85,14 +90,19 @@
     },
     {
       "path": "VERIFYING.md",
-      "bytes": 6461,
-      "sha256": "faaf02ca3425d59bdc927bd9e49941f50e7e68e1b9f5bfff22eaa3306bd7f71d",
+      "bytes": 6754,
+      "sha256": "9df602807b5b058fe6b1bfb935aae0a017db598fcec7e9c5d1bafc9be8c6c940",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_update_note": "GitHub rendering compatibility: replace thirteen unsupported operatorname commands with upright function names via mathrm; use native fenced math and protected inline math so original TeX escapes survive. Mathematical expression tokens otherwise unchanged; no executable, numerical, PDF or TeX-source change.",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "d0defc785f162cd50d134e823fc188f4f26f5b4501b0b7834679bb5ed81ae1f2",
           "current_included_sha256": "faaf02ca3425d59bdc927bd9e49941f50e7e68e1b9f5bfff22eaa3306bd7f71d"
+        },
+        {
+          "date": "2026-12-03",
+          "previous_included_sha256": "faaf02ca3425d59bdc927bd9e49941f50e7e68e1b9f5bfff22eaa3306bd7f71d",
+          "current_included_sha256": "9df602807b5b058fe6b1bfb935aae0a017db598fcec7e9c5d1bafc9be8c6c940"
         }
       ]
     }

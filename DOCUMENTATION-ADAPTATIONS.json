@@ -147,5 +147,10 @@
   "source_bodies": "Published preimages remain at the named baseline commit. The first REPRODUCING.md preimage was an unpublished draft; no baseline Git identity is asserted for it. Current prose hashes and editorial transformations are recorded in SOURCE-MAP.json and its module maps.",
   "records_scope": "The records describe earlier link corrections at their stated versions. Their after hashes identify that historical projection, not every later prose edition.",
   "editorial_baseline_commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
-  "editorial_scope": "Reader-facing prose, precise local references and a restored existing capped-interval proof; no executable or numerical-data changes."
+  "editorial_scope": "Reader-facing prose, precise local references and a restored existing capped-interval proof; no executable or numerical-data changes.",
+  "december_reader_edition": {
+    "date": "2026-12-03",
+    "parent": "e81b1d3b0f5478828fb635253767c03e2595672e",
+    "scope": "Current discovery pages, result notes, example programs and source maps. Earlier link-projection records retain their dated preimages and hashes. The root source map binds the current files and the module maps identify mathematical dependencies."
+  }
 }

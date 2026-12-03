@@ -6,17 +6,22 @@ root-location property is not, by itself, a counterexample to KTT positivity.
 
 Start with the [rank-six paper](papers/rank-six/README.md) or jump to a category:
 
+- [Identification from boundary ties](#identification-from-boundary-ties)
 - [Main theorem and coefficient certificates](#main-theorem-and-complete-coefficient-certificates)
 - [Numerator and classical-type counterexamples](#numerator-and-classical-type-counterexamples)
 - [Positive families](#positive-families-at-arbitrary-size)
 - [Geometry and coefficient behavior](#geometric-reductions-and-coefficient-behavior)
 - [Examples and obstructions](#explicit-examples-and-realization-obstructions)
 
+## Identification from boundary ties
+
+On the relative interior of a tie face, the boundary ties determine all forced rhombi whenever one weight is regular or the extended test (GT) succeeds. Each forced rhombus then has a fixed matching on its homogeneous motions and the complete motion space admits a basis of disjoint class indicators. The statement is uniform for $n\ge2$ and includes all Horn-strict boundaries in this class. Type-A saturation supplies the affine integral offset at integral feasible boundaries. General Horn-strict identification and the proposed coefficient consequences are open. [Theorem and verification conditions](results/hive-identification/REGULAR-WEIGHT-THEOREM.md)
+
 ## Main theorem and complete coefficient certificates
 
 | Result | Established scope | Verification and limit |
 | --- | --- | --- |
-| [Whole ordinary rank at most six](results/rank-six-positivity/README.md) | Every ordinary coefficient is nonnegative at every size and boundary, and strictly positive through actual degree for nonempty hives | Complete original-lattice proof, all exact finite premises and independent mathematical review; [paper](papers/rank-six/README.md) and [verification](results/rank-six-positivity/VERIFYING.md). Whole rank seven and unrestricted KTT remain open. |
+| [Whole ordinary rank at most six](results/rank-six-positivity/README.md) | Every ordinary coefficient is nonnegative at every size and boundary, and strictly positive through actual degree for nonempty hives | Complete original-lattice proof, all exact finite premises and independent internal AI-assisted mathematical review; [paper](papers/rank-six/README.md) and [verification](results/rank-six-positivity/VERIFYING.md). Whole rank seven and unrestricted KTT remain open. |
 | [Exact closure and legal realization](results/rank-six-positivity/GEOMETRY.md) | At every rank, retained independent physical branches occur for some legal integral boundary/refinement; at rank six, 103 positive identities generate every closure | Complete small certificate for all `2^45` physical row sets, minimum-six obstruction to the old calculus, and an exact constructive API. No field compression or every-boundary realization claim. |
 | [Original finite box](results/finite-box/README.md) | Every legal balanced triple with maximum trimmed length seven and outer area at most 30 is coefficient-nonnegative | Complete original cover, whole-count reductions and 624,314 accepted terminal identities; explicit external rank-five theorem premise. Whole rank six is settled by the separate theorem above; whole rank seven remains open. |
 | [Universal rank-six c2 and c3](results/rank-six-positivity/PROOF.md#4-the-exact-finite-premises) | Each has a lower bound of 1/200,000,000 times the complete actual two-/three-face lattice-volume sum | Complete finite fields and exact analytic inputs; coefficient-specific components of the whole rank-six theorem. |
@@ -38,6 +43,7 @@ Start with the [rank-six paper](papers/rank-six/README.md) or jump to a category
 
 | Result | Established complete scope | Proof and reproduction boundary |
 | --- | --- | --- |
+| [Near-highest-weight families](results/near-highest/README.md) | At any rank, the prefix-deficit test gives an exact flow count. Runs of at most three positive deficits give strict positivity through the sum of the individual flow dimensions. | Self-contained tableau and flow argument, exact three-cut formula and a complete signed projection example. Longer runs have an open sign question. |
 | [Every two-row-inner family](results/two-row-inner/README.md) | Either inner partition length<=2, arbitrary outer rank/area; strict nonpoint coefficients through actual degree; complete content-majorization cover | Self-contained character/cycle/parity proof and complete trusted finite controls |
 | [All-size transportation c1](results/transportation-developments/README.md#the-full-linear-coefficient-at-every-table-size) | Entire double-cut linear coefficient at every active p,N>=2; all higher-class first jets zero at their original offsets | Complete Pro029/A006 primitive/wall proof and credited two-class dependency; no arbitrary higher signs |
 | [Complete C22 bridge](results/transportation-developments/README.md#c22-is-a-full-table-with-every-budget-and-cap-retained) | Every cap/budget pattern has paid c1; all coefficients at <=3 positive caps or the one-positive-budget boundary | Full table inverse, saturated lattice, true degree and existing 4-by-5/two-row-inner premises |
@@ -133,7 +139,11 @@ Whole ordinary rank seven and higher, unrestricted KTT positivity, and an
 ordinary-negative entire LR polynomial outside the established domains remain
 open. The rank-six theorem rules out such a negative at every size in rank at
 most six. The earlier finite-box theorem supplies an additional rank-seven
-terminal through outer size thirty.
+terminal through outer size thirty. The [degree-six archival result](results/research-progress/RANK-SEVEN-DEGREE-SIX.md) extends all-area rank-seven coverage to actual degree at most six. This edition records the scope and certification required for that extension. The [standalone public actual-degree proof](results/rank-six-coefficients/LOW-DEGREE.md) covers every rank-seven polynomial of degree at most four at arbitrary area.
+
+The [December guide](results/research-progress/DECEMBER-2026.md) records how the allowable operations, wall jumps and signed contributions change on the complete original partitions. It gives the retained hypotheses and the first unresolved cases.
+
+The [selected search originals](results/research-progress/SEARCH-EVIDENCE.md) include complete positive polynomials for which a matched move decreases one or more ordinary coefficients. Some moves reverse their sign at fixed degree as the original changes. A degree-fifteen rank-seven interior has agreement of two independent counting models at grades zero through eighteen. The search preserves its withheld grades and its partial second counts.
 
 Within rank six, smaller certificates, simpler positive constructions and
 stronger structural explanations remain useful mathematical questions. A
@@ -149,7 +159,7 @@ the entire count and its cancellation: genuine parameter wings, irreducible
 rank-seven domains beyond area 30, higher-rank couplings and legal whole
 realizations of local defects remain serious routes.
 
-The rank-six journal/preprint continuation waits for its formalization gate. The current separate note candidates concern numerator and classical-type stretching obstructions. The finite-box theorem and the other families remain accessible as
+The collection records important verified findings at their stated evidence level. The journal track requires Lean verification, including for rank six. The regular-weight identification result has internal mathematical review and no Lean formalization. The current separate note candidates concern numerator and classical-type stretching obstructions. The finite-box theorem and the other families remain accessible as
 independent supporting work. Journal suitability and novelty require external
 assessment; neither follows from a benchmark consequence or internal review.
 

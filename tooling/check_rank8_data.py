@@ -13,6 +13,13 @@ import sys
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
+RANK8_PROJECTIONS = {
+    "proofs/data/rank8-bivariate.json",
+    "proofs/data/rank8-certificate.json",
+    "proofs/data/rank8-independent-grid.json",
+    "proofs/data/rank8-independent-holdouts.json",
+}
+
 def require(condition, message):
     if not condition:
         raise ValueError(message)
@@ -85,30 +92,55 @@ def check_paired(data, expected, count):
     return result
 
 def verify_source_map(root):
-    """No lookup of historical sources: pin the supplied standalone bytes."""
-    manifest = json.loads((root / "SOURCE-UPDATE.json").read_text())
-    require(manifest.get("schema") == "tooling-source-update-v1", "source map schema differs")
+    """Verify the tooling tree against the edition's repository inventory."""
+    root = root.resolve()
+    manifest = json.loads((root.parent / "SOURCE-MAP.json").read_bytes())
+    require(manifest.get("schema") == "curated-repository-source-map-v2",
+            "repository source map schema differs")
     entries = {}
-    for entry in manifest.get("files", []):
-        rel = entry.get("path")
-        require(isinstance(rel, str) and rel and "\\" not in rel, "invalid source-map path")
+    for entry in manifest["mathematical_files"]:
+        name = entry["path"]
+        if not name.startswith("tooling/"):
+            continue
+        rel = name.removeprefix("tooling/")
         p = Path(rel)
-        require(not p.is_absolute() and ".." not in p.parts and p.as_posix() == rel,
+        require(p.parts and "\\" not in rel and not p.is_absolute()
+                and ".." not in p.parts and p.as_posix() == rel,
                 "source-map path traversal or normalization")
-        require(rel not in entries, "duplicate source-map identity")
+        require(rel not in entries, "duplicate source-map identity: " + rel)
         path = root / p
         require(path.is_file() and not path.is_symlink()
-                and root.resolve() in path.resolve().parents, "missing/nonlocal mapped file")
+                and path.resolve().is_relative_to(root), "missing/nonlocal mapped file: " + rel)
         raw = path.read_bytes()
-        require(len(raw) == entry.get("bytes") and
-                hashlib.sha256(raw).hexdigest() == entry.get("sha256"),
+        pin = entry["included_bytes"], entry["included_sha256"]
+        require((len(raw), hashlib.sha256(raw).hexdigest()) == pin,
                 "stale or changed source-map member: " + rel)
-        entries[rel] = entry
-    require(entries, "empty source map")
+        entries[rel] = pin
+    require(entries, "empty tooling inventory")
     actual = {path.relative_to(root).as_posix() for path in root.rglob("*")
-              if path.is_file() and path.name != "SOURCE-UPDATE.json"
-              and "__pycache__" not in path.parts}
-    require(actual == set(entries), "unmapped or missing standalone file")
+              if (path.is_file() or path.is_symlink()) and "__pycache__" not in path.parts}
+    require(actual == entries.keys(),
+            "unmapped or missing tooling file: " + repr(sorted(actual ^ entries.keys())))
+    return entries
+
+def historical_projections(root, inventory):
+    """Bind the four mathematical ledgers to their historical source records."""
+    raw = (root / "SOURCE-UPDATE.json").read_bytes()
+    require((len(raw), hashlib.sha256(raw).hexdigest()) == inventory.get("SOURCE-UPDATE.json"),
+            "historical source map changed during check")
+    manifest = json.loads(raw)
+    require(manifest.get("schema") == "tooling-source-update-v1",
+            "historical source map schema differs")
+    entries = {}
+    for entry in manifest["files"]:
+        rel = entry["path"]
+        if rel not in RANK8_PROJECTIONS:
+            continue
+        require(rel not in entries, "duplicate historical projection identity: " + rel)
+        require((entry["bytes"], entry["sha256"]) == inventory.get(rel),
+                "current projection differs from historical source pin: " + rel)
+        entries[rel] = entry
+    require(entries.keys() == RANK8_PROJECTIONS, "incomplete historical projection roster")
     return entries
 
 def projection(root, name, entries):
@@ -129,7 +161,8 @@ def projection(root, name, entries):
     return data["data"]
 
 def main():
-    entries = verify_source_map(HERE)
+    inventory = verify_source_map(HERE)
+    entries = historical_projections(HERE, inventory)
     from slr_ehrhart import rank8_clipped as api
     from slr_ehrhart import _rank8_clipped_data as fixed
     source = projection(HERE, "rank8-bivariate", entries)
@@ -182,7 +215,7 @@ def main():
         require(integer(row["actual"]) == api.rank8_clipped_count(1, 2, t),
                 "recorded bare LR control differs")
     # Rebind every included source after the read/evaluation sequence.
-    require(entries == verify_source_map(HERE), "source map changed during check")
+    require(inventory == verify_source_map(HERE), "source map changed during check")
     print(json.dumps({
         "status": "complete",
         "scope": "recorded mathematical data consistency; no fresh LR recount or geometry proof",

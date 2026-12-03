@@ -25,9 +25,12 @@ adoption excerpts. The clipped-family JSON projections retain every
 mathematical field and list order, including full coefficient, count, chart,
 cut and witness data. They remove the declared operational path, process,
 timing and counter fields. The wrapper pins each original source hash.
-`SOURCE-UPDATE.json` records the exact source and included hashes,
-transformations and complete selected-file roster. It is a source record,
-not a scientific execution receipt.
+[SOURCE-UPDATE.json](SOURCE-UPDATE.json) records the original source hashes,
+transformations and file digests for the documented tooling update.
+The [repository source map](../SOURCE-MAP.json) pins the files in the current
+edition, including newer tooling. The rank-eight check uses the current
+inventory for the tooling tree and checks the four mathematical ledgers
+against their historical pins and source identities.
 
 The unchanged C++ H-system kernel comes from the separately reviewed fresh
 count work. The small Python control driver only exposes its protocol and

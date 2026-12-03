@@ -4,6 +4,8 @@ Research-note draft, 13 September 2026. Prepared within Chris Hadad's
 AI-assisted research project; contribution and verification roles are given in
 [PROVENANCE.md](../PROVENANCE.md). External mathematical review is sought.
 
+**Subsequent result.** The 25 September paper proves ordinary-coefficient nonnegativity through partition length six for every outer area. The area-thirty bound continues to matter here at length seven. The proof and data below document the original September finite computation. [Rank-six paper](rank-six/README.md) · [Finite-box data release](https://github.com/chris-hadad/lr-stretching-results/releases/tag/finite-box-2026-09-12-v1)
+
 ## Abstract
 
 We give a computer-assisted proof of ordinary-coefficient nonnegativity for

@@ -1,0 +1,70 @@
+{
+  "schema": "curated-recent-mathematical-module/v1",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7945,
+      "sha256": "282520e9a27194666cce85b93a85535dbd6f40d6c7e613e89631823328bf4a54",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "New public exposition of the corrected physical chart, short-run proof and selected original controls."
+      }
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 931,
+      "sha256": "87d3cc4e3ef9f1ddffdf6f7ba2b85ab6c32c4b8f4ec96227f63706225564fb24",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "Publication verification at the listed finite scope."
+      }
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 4905,
+      "sha256": "5d83620f66d62c70728c99d062dacb79d044d95ada3e2fbf79a17231c93fbfb0",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "New finite checker using the public original-tableau routine and independently enumerated edge and Weyl states."
+      }
+    }
+  ],
+  "source_evidence": [
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra117-2026-12-02/SCIENCE-CUT-v2.md",
+      "bytes": 22037,
+      "sha256": "bb68ff3641019b112810c2b8deec9ce66b70b266b97245622612a81a2d054975"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra117-2026-12-02/projection/partners-v1.json",
+      "bytes": 29915,
+      "sha256": "75bda18ec43a358e98fda07a09c529f70b251ba2ecccce3da859428cc2f5597e"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra117-2026-12-02/physical/ORIGINALS.md",
+      "bytes": 6800,
+      "sha256": "7283cfe926e8823f8cee19104dd6c537571c6d2857dff0299d75d4c5eba63811"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra117-2026-12-02/review/READINGS.json",
+      "bytes": 4203,
+      "sha256": "952947b3a01a644818609a724e5fb68b9583ddf18bd522563d281787fbe3641f"
+    }
+  ],
+  "public_dependency": {
+    "repository": "lr-stretching-results",
+    "commit": "e81b1d3b0f5478828fb635253767c03e2595672e",
+    "path": "results/numerator-counterexample/anc/witnesses.py",
+    "bytes": 14645,
+    "sha256": "9a9d4306d98aa987ca29e942b041ee3dd0f0fb9b7996a7b288934696301845b2"
+  },
+  "scope": "Exact included bytes, corrected source statement, controls and reading status. The reader and checker are curated exports."
+}

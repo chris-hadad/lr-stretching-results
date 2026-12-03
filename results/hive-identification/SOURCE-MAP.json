@@ -3,20 +3,40 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 10326,
-      "sha256": "584d3551b9383dca72acaae52f2b70d46aed6999fdf86d26ab6bd82b5c665f30",
+      "bytes": 10416,
+      "sha256": "c5e17c534f7eafed0625180c7133c9472b3fa2bafb88ab52cd06d8c6a0f942c0",
       "origin": {
         "path": "results/hive-identification/README.md",
         "source_path": "methods/astra100-2026-10-31/science/IC-DERIVATION-v1.md",
         "source_sha256": "f667a66adfe7a27f5da75e3ce6d85464af3804ec22c496f1d96b9d874b1e779a",
-        "included_sha256": "584d3551b9383dca72acaae52f2b70d46aed6999fdf86d26ab6bd82b5c665f30",
+        "included_sha256": "c5e17c534f7eafed0625180c7133c9472b3fa2bafb88ab52cd06d8c6a0f942c0",
         "transformation": "Retain the complete algebra/pairing/lattice argument; replace private runtime descriptions with exact portable control scope."
+      },
+      "publication_review_metadata": [
+        {
+          "previous_public_sha256": "584d3551b9383dca72acaae52f2b70d46aed6999fdf86d26ab6bd82b5c665f30",
+          "current_public_sha256": "c5e17c534f7eafed0625180c7133c9472b3fa2bafb88ab52cd06d8c6a0f942c0",
+          "change": "Add the reviewed regular-weight theorem and distinguish its proof and examples from the earlier algebraic reduction and seven controls."
+        }
+      ]
+    },
+    {
+      "path": "REGULAR-WEIGHT-THEOREM.md",
+      "bytes": 16900,
+      "sha256": "d8aabebdad2950b1dbf922083c4a9b4e6d4ab47971609635569521452e5ddb58",
+      "origin": {
+        "repository": "slr-lab",
+        "mathematical_source": "Project proof and verification examples for the regular-weight theorem.",
+        "source_project_revision": "5161c21b00decdc1740d021ce521ce12ecbafc76",
+        "reviewed_proof_reading_copy_sha256": "f8c8682d6d7ab0ac4d4d655069c1188fa002243bc96f7ca922b16fa793fd86c6",
+        "transformation": "Original public exposition of the corrected project proof, its assumptions and its worked examples. External facet and saturation theorems are attributed in the text.",
+        "public_adaptation_repository": "lr-stretching-results"
       }
     },
     {
       "path": "VERIFICATION.json",
-      "bytes": 738,
-      "sha256": "b6432b8754c4396c8765f32b9fd6109c1034aaabb8ec458dd35af8f5d4e30a84",
+      "bytes": 2916,
+      "sha256": "6a16fb4cc8e5060d4e66cf40e3708a9b38ad13bdf3925301b98fc0c1ff6f895a",
       "origin": {
         "repository": "lr-stretching-results",
         "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
@@ -27,8 +47,26 @@
           "previous_public_sha256": "9d7966595fef58ba7912446394ab53c05d8f64359998669030767973de0dba15",
           "current_public_sha256": "b6432b8754c4396c8765f32b9fd6109c1034aaabb8ec458dd35af8f5d4e30a84",
           "change": "Separate computational status from independently recorded review; no mathematical change."
+        },
+        {
+          "previous_public_sha256": "b6432b8754c4396c8765f32b9fd6109c1034aaabb8ec458dd35af8f5d4e30a84",
+          "current_public_sha256": "6a16fb4cc8e5060d4e66cf40e3708a9b38ad13bdf3925301b98fc0c1ff6f895a",
+          "change": "Add the reviewed regular-weight theorem and distinguish its proof and examples from the earlier algebraic reduction and seven controls."
         }
       ]
+    },
+    {
+      "path": "check_theorem_examples.py",
+      "bytes": 6080,
+      "sha256": "9e08e5b98082a3dfbc89d4f5151ca4b111ab283b52a8cdb2b036522c8ab76623",
+      "origin": {
+        "repository": "slr-lab",
+        "mathematical_source": "Project proof and verification examples for the regular-weight theorem.",
+        "source_project_revision": "5161c21b00decdc1740d021ce521ce12ecbafc76",
+        "reviewed_proof_reading_copy_sha256": "f8c8682d6d7ab0ac4d4d655069c1188fa002243bc96f7ca922b16fa793fd86c6",
+        "transformation": "Original public example checker using the existing public rhombus and exact kernel routines. Input consists of the explicit mathematical examples stated in the article.",
+        "public_adaptation_repository": "lr-stretching-results"
+      }
     },
     {
       "path": "data/FROZEN.json",
@@ -167,5 +205,13 @@
   "prior_source_metadata": {
     "source_cut": "66ed6ab04338211486114e970daa40bc6586b991",
     "lab_source_pins": "Each named mathematical file authenticated to the frozen A100 pin before curation."
+  },
+  "isolated_tie_comparison": {
+    "repository": "stretched-lr-research",
+    "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+    "path": "methods/astra101-2026-11-05/science/ISOLATED-TIES-DERIVATION-v1.md",
+    "bytes": 11815,
+    "sha256": "3db16e564f4ae19d3ed87e63e32ec8524ce7ae88d68d961ce387420f000069fd",
+    "scope": "Earlier isolated-tie construction, cited for comparison with the regular-weight and (GT) theorem."
   }
 }

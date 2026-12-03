@@ -3,13 +3,21 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 6539,
-      "sha256": "d45021cec4f0c788c7aec2167c795410f91788fe6ada9be5ff42b590dacca367",
+      "bytes": 6952,
+      "sha256": "b6e9fb1e0a4510151a62ee08fba982a566eb532b3c1173c77ca9b65ed3b2cc6d",
       "origin": {
         "repository": "lr-stretching-results",
         "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
         "transformation": "Original public exposition, portable driver or verification metadata."
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-03",
+          "previous_included_sha256": "d45021cec4f0c788c7aec2167c795410f91788fe6ada9be5ff42b590dacca367",
+          "current_included_sha256": "b6e9fb1e0a4510151a62ee08fba982a566eb532b3c1173c77ca9b65ed3b2cc6d",
+          "transformation": "Link to fixed-degree outer-box moves in the new search supplement."
+        }
+      ]
     },
     {
       "path": "VERIFICATION.json",

@@ -59,8 +59,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8342,
-      "sha256": "1094b6d923badffd7e794234a70ab88e7ac99ece64bd955e1110a8fb80a50194",
+      "bytes": 8675,
+      "sha256": "5aecc6fd2a71f52800d734b4e3ee80638981320137fed925345e0e7d0dfc0cf3",
       "origin": {
         "repository": "lr-stretching-results",
         "source": "A83 curated explanatory update from accepted proofs",
@@ -79,7 +79,15 @@
             "transformation": "Current actual GitHub GFM presentation; mathematical TeX sequence is exactly unchanged, all ASCII displays checked in full."
           }
         ]
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-03",
+          "previous_included_sha256": "1094b6d923badffd7e794234a70ab88e7ac99ece64bd955e1110a8fb80a50194",
+          "current_included_sha256": "5aecc6fd2a71f52800d734b4e3ee80638981320137fed925345e0e7d0dfc0cf3",
+          "transformation": "Link to recent finite transportation parents."
+        }
+      ]
     },
     {
       "path": "VERIFICATION.json",

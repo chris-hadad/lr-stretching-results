@@ -88,11 +88,8 @@ controls. Failed or interrupted runs cannot yield complete coverage. These
 tests seek plausible failure modes; their success is not a guarantee against
 every possible implementation error.
 
-The theorem has received independent Astra mathematical review, including the
-integrated geometric strengthening. It has not received external human peer
-review or a whole-theorem Lean/Coq/HOL formalization. The
-[formalization assessment](FORMALIZATION.md) describes a concrete finite Lean
-target and the remaining mathematical bridge. To report an issue, give the
-source version, exact claim or row, command and observed output.
+The mathematical proof received independent internal AI review, including the geometric strengthening. External human peer review remains open. As of 3 December 2026, Lean has a checked implication from four finite certificate statements to the rank-six tableau-count polynomial theorem. The degree-four and degree-three inputs have separate package-level kernel proofs, both awaiting integration. The maintained unconditional theorem still reaches all four placeholders. The formalization page gives the precise target, the two outstanding package proofs and the verification evidence. [Formalization status](FORMALIZATION.md)
+
+To report an issue, give the source version, exact claim or row, command and observed output.
 
 [Main result](README.md) · [Algorithms](ALGORITHMS.md) · [All results](../../RESULTS.md)

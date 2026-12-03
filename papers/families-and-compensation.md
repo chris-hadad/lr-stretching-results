@@ -6,6 +6,8 @@ The central question is how complete LR counts compensate for negative local
 or auxiliary terms. The examples below isolate several mechanisms and the
 precise boundaries of their known validity.
 
+**December 2026.** The fixed-pairing theorem identifies the entire space of homogeneous motions in a hive when the boundary is in the relative interior of its tie face and one weight is regular, or more generally when (GT) holds on some side. Horn-strict boundaries satisfy the face condition. The result concerns the geometry of the original fibre. Coefficient consequences on this class require separate verification. [Rank-uniform theorem and examples](../results/hive-identification/REGULAR-WEIGHT-THEOREM.md)
+
 ## Related results
 
 | Subject | Established scope | Open complement |
@@ -87,4 +89,4 @@ while keeping whole rank seven and unrestricted KTT as the genuine open targets.
 
 The detached [four-letter original](../results/four-letter/README.md) is paid for u≥s; positive complete height gains start at u≥2s. The [unequal overlap generator](../results/overlap-families/README.md) now has its complete two-single subcover, with all physical floors and degree branches. Connected collars and the exact three-factor transfer retain their separate guards. The dated 12 October account above records the earlier scope.
 
-The [negative-numerator witness](../results/numerator-counterexample/README.md), [classical-type counterexamples](../results/classical-stretching/README.md), [complete compensation examples](../results/compensation-examples/README.md), and [IC pairing reduction](../results/hive-identification/README.md) supply more focused present contributions than a single broad methods paper. Whole rank seven and unrestricted KTT remain the program's open targets.
+The [negative-numerator witness](../results/numerator-counterexample/README.md), [classical-type counterexamples](../results/classical-stretching/README.md), [complete compensation examples](../results/compensation-examples/README.md), and [single-fibre pairing criterion](../results/hive-identification/README.md) supply more focused present contributions than a single broad methods paper. Whole rank seven and unrestricted KTT remain the program's open targets.

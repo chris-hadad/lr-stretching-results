@@ -23,6 +23,8 @@ are not new executions of a portable checker. The [tool collection](../../toolin
 provides usable counters and selected complete polynomial/certificate interfaces.
 The [finite-box module](../finite-box/README.md) has its own exhaustive replay.
 
+Two later records extend the range of this index. The [December degree-six status](../research-progress/RANK-SEVEN-DEGREE-SIX.md) explains the internally adopted rank-seven bound and the independent public certificate still needed. The [near-highest research note](../near-highest/README.md) gives a direct all-rank proof for a different, explicitly recognizable family.
+
 ## Positivity at arbitrary size
 
 The earlier cubic result below is retained with its full evidence. The

@@ -1,69 +1,45 @@
-# Formal verification: present status and exact obligations
+# Formal verification of rank-six coefficient positivity
 
-The whole rank-six theorem is **not currently formalized in Lean, Coq or HOL**.
-The proof package consists of a mathematical argument, exact finite certificates
-and independent checking implementations. Native Lean work has discharged
-specific components, but the complete formal theorem remains unfinished.
+**Status at 3 December 2026.** The rank-six paper gives a computer-assisted mathematical proof. The maintained Lean library has a kernel-checked proof of the full target *assuming four explicit finite certificate statements*. Two of those inputs, at degrees four and three, have since been kernel-checked in separate packages. The library still has four placeholders, and there is no complete kernel proof of the unconditional rank-six statement. [Paper and mathematical verification](../../papers/rank-six/README.md)
 
-## Current native formal record, 5 November 2026
+## The statement being formalized
 
-The committed native record reports the following status. These are attributed
-native audit results: this public-record update did not build the native library,
-run an axiom census or replay its proofs. The complete native formal artifact is
-not exported by this public package.
+For partitions $\lambda,\mu,\nu$ of length at most six with $|\lambda|=|\mu|+|\nu|$, the Lean proposition `KttRankSix.Statement` asserts the existence of a unique rational polynomial $P$ whose value at each integer $t\ge1$ is the number of Littlewood–Richardson tableaux with outer shape $t\lambda$, inner shape $t\mu$ and content $t\nu$. Using that count as a Schur structure constant invokes the classical Littlewood–Richardson rule. This target covers balanced triples and positive stretches. At zero stretch even an incompatible triple gives the empty tableau.
 
-| Component | Native status | Exact limit |
-| --- | --- | --- |
-| Rank-at-most-four LR/hive theorem | **KERNEL** | The actual lower-rank statement, including polynomial agreement and uniqueness, dimension at most three, constant one and strict coefficients for nonempty hives, and the zero empty case; no new mathematical rank-four coverage |
-| c₅ coefficient layer, `hbeta_c5` | **KERNEL** | At its recorded coefficient-layer scope, without the former `CoverC5` premise |
-| c₆ coefficient layer, `hbeta_c6_lib : HBeta 6` | **KERNEL**, wired into the library | The native audit reports standard axioms and 949/949 stock replay; this is reported evidence, not a fresh replay here |
-| Remaining rank-six coefficient leaves, `hbeta_c1` through `hbeta_c4` | **STATED** | Their proof gaps prevent whole-rank-six kernel certification |
-| Sparse infrastructure in `Certificates/Sparse/{Tree,Readers,Sigma}.lean` | 53 theorems **KERNEL**, reported in LAB-314 | Not root-imported; these infrastructure theorems establish no c₁–c₄ result |
+For a nonempty original hive $H$, the target gives $\deg P=d=\dim H\le10$, $P(0)=1$, and strictly positive ordinary coefficients in degrees $1$ through $d$. A point hive gives $P=1$. An empty hive gives $P=0$. The paper also discusses explicit lower bounds involving normalized face volumes and a leading-volume identity at dimension ten. Those quantitative assertions are outside the Lean target. The project compared the tableau statement again with Theorem 1.1 on 11 November, after generalizing the tableau definitions. [Paper, Theorem 1.1](../../papers/rank-six/rank-six.pdf)
 
-The native labels distinguish **KERNEL** (the theorem builds with only
-`propext`, `Classical.choice` and `Quot.sound`), **NATIVE** (compiled evaluation
-with a named additional trust boundary), **STATED** (a compiled statement with
-a `sorry` proof) and **MODULO(P)** (a proof without `sorry`, complete given the
-named hypotheses P). A component's label applies to its actual statement and dependencies; it
-does not certify the whole theorem.
+## What the maintained library proves
 
-The source cut is lab commit
-`1bc99d3e94226eb2fbcbeca711ed33041ca88b33`. Committed native citations are
-`formal/knowledge/FORMAL-LEDGER.md:16` (labels), `:87` (the c₅ transition),
-`:272` (`hbeta_c6_lib`, its reported replay and the remaining four leaves), and
-`sync/lab-outbox.md:2710–2718` (LAB-314, closed 5 November 2026). These are source
-record identifiers, not public build dependencies. The c₆ record identifies
-wired Lean commit `18bebe8`, merge `342f1a0` and label record `98c84f7`.
-No current global axiom census is asserted here.
+At revision `19a6ead1b0b7f478f377d3c0edeee43ff704623a`, the separately importable module `KttRankSix.Main.OfLeaves` supplies the following checked implication, reported on 11 November. The propositions `HBeta d` are the certificate bounds on corrected local values for the supports appropriate to coefficient degree $d$.
 
-The mathematical theorem, native component audits and external human
-mathematical review remain separate claims. Expert review is still sought.
-New rank-six publication or outreach waits for complete Lean verification and
-separate approval for the public action. The existing rank-six paper, tag and
-assets retain their historical identities.
+```text
+rank_six_positivity_of_leaves :
+  Assembly.HBeta 1 → Assembly.HBeta 2 →
+  Assembly.HBeta 3 → Assembly.HBeta 4 → Statement
+```
 
-## Scope of a complete formalization
+This proof takes exactly the four displayed inputs. The library supplies degrees five through ten, the tableau-to-hive counting relation for this formulation, the polynomial and dimension statements, and the geometric argument that turns the local bounds into strict coefficient positivity. The maintained unconditional declaration `rank_six_positivity` still depends on four named theorems `hbeta_c1` through `hbeta_c4`, each with a `sorry` placeholder. A separate rank-at-most-four theorem has a kernel-checked proof covering its full tableau/hive target, including the empty case.
 
-The following bridges must be accounted for in the complete formal theorem.
-This table describes the required scope, rather than listing every row as an
-unproved obligation in the current native library.
+## Standalone coefficient proofs
 
-| Obligation | What must be connected, without an assumed conclusion |
-| --- | --- |
-| Original combinatorial object | The concrete LR coefficient equals the original hive lattice count, with its boundary convention and dilation |
-| Coefficient interpretation | Polynomiality, actual degree, constant term, rational denominator clearing, empty and point cases |
-| Local formula | The BV coefficient identity with the original quotient lattice and metric |
-| Refined normal fan | Existence of a compatible original-ray simplicial refinement, including hidden affine equalities and lineality |
-| Primitive balance | Surjectivity of lattice restriction, saturated kernels, normalized facet measures and exact quotient conormals |
-| Realizability restriction | Every positive-weight cell has an actual physical-row branch whose universal closure has the required interior rank |
-| Finite geometry | Complete original normal domains, complete universal cone, all branches and symmetry transports |
-| Exact scalars | The scalar recurrence agrees with the mathematical BV constant, including full lattice numerators and exceptional characters |
-| Certificate arithmetic | Every required rational inequality and its complete coverage, with a verified parser and computation-to-proof bridge |
+The two records below attach to the named declarations in the returned packages, each checked against the same maintained revision. They certify two inputs of the displayed implication. Neither package has been integrated into the maintained unconditional proof.
 
-A theorem that assumes the entire LR-to-certificate connection and proves only
-nonnegativity of a weighted sum is useful as a lemma, but is not a formal proof
-of the rank-six theorem. Likewise, a checksum verifier proves file identity
-rather than the mathematical meaning or completeness of those files.
+| Date | Checked declaration | Exact type | Recorded audit |
+|---|---|---|---|
+| 20 November 2026 | `N70.C4.Wire.wire` | `KttRankSix.Assembly.HBeta 4` | 9,490 compiled modules replayed. The independent build matched the original bytes. |
+| 30 November 2026 | `N70.C3.Wire.wire` | `KttRankSix.Assembly.HBeta 3` | 22,972 compiled modules replayed. The independent build matched the original bytes. |
+
+The package label **KERNEL** records acceptance by Lean 4.34.1 with the standard dependencies `propext`, `Classical.choice` and `Quot.sound`. The audits checked the declaration's type, compared independent builds, replayed the package module roster through the same Lean kernel, and inspected dependencies. A type or axioms listing alone cannot establish this result. The pinned upstream Lean and mathlib build is part of the trust base. Its compiled imports were outside the package replay roster and were not independently rehashed. Each package audit also excluded its two inspection files from the certified source sweep and separately inspected them. The label applies to the indicated declaration in the specific package. The records do not establish a check by a second kernel of either complete declaration.
+
+At the December source revision, degrees one and two have no corresponding package label. For an unconditional kernel theorem the program still needs these two proofs, application of the four matching inputs to the maintained implication, and verification of the resulting closed theorem and its dependencies. This public repository supplies the mathematical paper, data and verification programs. The formal results above are attributed to the native project records. This documentation update ran no Lean build or replay. External human mathematical review remains open.
+
+**Record identity.** The formal records were read at revision `5161c21b00decdc1740d021ce521ce12ecbafc76` and the maintained Lean sources at `19a6ead1b0b7f478f377d3c0edeee43ff704623a`. The degree-four and degree-three package manifests have SHA-256 digests `258eb16863fd3c4f5e4fe513a6c22e77bdd7d1db006fa9840f6667384d794ac6` and `dd95b139ae8b619b3debd388395ec2e2fe85afa5c3b02e0337fc8360ee44afed`, respectively.
+
+<a id="current-native-formal-record-5-november-2026"></a>
+
+## Earlier checkpoint, 5 November 2026
+
+The November 5 record already had the rank-at-most-four result, the degree-five certificate theorem without its former coverage premise, and the integrated degree-six theorem `hbeta_c6_lib` with 949 of 949 recorded stock replays. It also reported 53 checked sparse infrastructure theorems outside the root import. The separate package declarations and the conditional assembly described above came later.
 
 <a id="closed-native-formal-evidence-through-g3"></a>
 
@@ -147,8 +123,4 @@ adoption of the complete native library. The
 [dated research record](../research-progress/README.md#qualified-native-research-and-formal-progress)
 keeps native mathematical leads and their unproved hypotheses separate.
 
-The remaining coefficient proofs must close against their target definitions
-and compose into the actual rank-six statement. No completion timeline follows
-from the landed components or the historical pilot measurements. The manuscript
-and verification guide retain the computer-assisted assurance claim for the
-mathematical proof; they do not silently treat a formal dependency as complete.
+For the maintained assembly and the later, separately audited degree-three and degree-four premises, see the December status above.

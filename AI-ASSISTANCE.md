@@ -488,15 +488,10 @@ retained when negative components challenged proposed proof mechanisms.
 The exported programs are trusted separately authored root verifiers; returned
 provider programs were kept inert and are not included here.
 
-Native Claude formalization also made concrete progress. The committed native
-record through 5 November 2026 reports the actual rank-at-most-four LR/hive
-theorem, `hbeta_c5` without a `CoverC5` premise, and the wired `hbeta_c6_lib` as
-KERNEL; the c₆ audit reports 949/949 replay. The remaining rank-six coefficient
-leaves `hbeta_c1` through `hbeta_c4` are STATED. LAB-314's 53 KERNEL sparse
-infrastructure theorems are not root-imported and establish no c₁–c₄ result.
-[The formal status page](results/rank-six-positivity/FORMALIZATION.md) gives the
-source pins and separates this current frontier from the historical G3/G4
-audits. These are attributed native reports, without a fresh native build or
-replay here. They add no new mathematical rank-four coverage and imply no
-whole-rank-six kernel certification; human review and approval for public
-action remain separate.
+## December 2026
+
+The hive-identification proof illustrates what changed under review. A Fable investigation argued that forced flat rhombi could be read from a pattern of equal boundary parts. A reader located a false statement about an untied endpoint. The corrected argument permits a completely flat line to reach that endpoint. Four fresh internal readings followed, with Opus and Codex each reading the whole proof and checking its lemmas. The all-rank conclusion applies to a feasible boundary in the relative interior of its tie face when its tie pattern passes (GT). A regular weight guarantees (GT), and Horn strictness guarantees the relative-interior hypothesis. Neither external human review nor a priority determination is recorded. [The corrected proof and examples](results/hive-identification/REGULAR-WEIGHT-THEOREM.md)
+
+The near-highest-weight argument has two fresh Codex readings, with the second model family's review outstanding. The separate search combines signed and physical counting methods and distinguishes partially recounted triples from those with a complete independent polynomial. [Flow calculation](results/near-highest/README.md) · [Search record](results/research-progress/SEARCH-EVIDENCE.md)
+
+The mathematical rank-six result, the maintained Lean implication conditional on four inputs, and the independent package checks for two of those inputs have distinct evidence. The native formal project reports kernel checks on degrees three and four in standalone packages. Four placeholders still occur in the maintained unconditional proof. The December documentation draws on those dated records. [Formalization](results/rank-six-positivity/FORMALIZATION.md)

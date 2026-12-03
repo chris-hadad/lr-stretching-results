@@ -39,6 +39,62 @@
       }
     },
     {
+      "path": "DECEMBER-2026.md",
+      "bytes": 11754,
+      "sha256": "3444ff648e3019c323bf150c49cd0cf41e18c8da9fbe7daf339d523e4ec2d219",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "Original public research chronology and explicit selected derivations.",
+        "source_evidence_paths": [
+          "methods/astra101-2026-11-05/science/SCIENCE-REPORT-v1.md",
+          "methods/astra102-2026-11-06/science/SCIENCE-REPORT-v1.md",
+          "methods/astra103-2026-11-06/science/SCIENCE-REPORT-v1.md",
+          "methods/astra104-2026-11-07/science/SCIENCE-REPORT-v1.md",
+          "methods/astra106-2026-11-20/DERIVATION.md",
+          "methods/astra106-2026-11-20/review/READINGS.json",
+          "methods/astra107-2026-11-29/SCIENCE-CUT-v1.md",
+          "methods/astra107-2026-11-29/review/READINGS.json",
+          "methods/astra108-2026-11-29/SCIENCE-CUT-v1.md",
+          "methods/astra108-2026-11-29/review/READINGS.json",
+          "methods/astra109-2026-11-29/SCIENCE-CUT-v1.md",
+          "methods/astra109-2026-11-29/review/READINGS.json",
+          "methods/astra110-2026-11-29/SCIENCE-CUT-v1.md",
+          "methods/astra110-2026-11-29/review/READINGS.json",
+          "methods/astra111-2026-11-29/SCIENCE-CUT-v1.md",
+          "methods/astra111-2026-11-29/review/READINGS.json",
+          "methods/astra112-2026-11-29/SCIENCE-CUT-v1.md",
+          "methods/astra112-2026-11-29/review/READINGS.json",
+          "methods/astra113-2026-11-29/SCIENCE-CUT-v1.md",
+          "methods/astra113-2026-11-29/review/READINGS.json",
+          "methods/astra114-2026-11-30/SCIENCE-CUT-v1.md",
+          "methods/astra114-2026-11-30/review/READINGS.json",
+          "methods/astra115-2026-11-30/SCIENCE-CUT-v1.md",
+          "methods/astra115-2026-11-30/review/READINGS.json",
+          "methods/astra116-2026-12-01/SCIENCE-CUT-v1.md",
+          "methods/astra116-2026-12-01/review/READINGS.json",
+          "methods/astra117-2026-12-02/SCIENCE-CUT-v2.md",
+          "methods/astra117-2026-12-02/review/READINGS.json",
+          "methods/astra101-2026-11-05/science/TRANSFER-DERIVATION-v1.md",
+          "methods/astra105-2026-11-10/closeout/PRECOMMIT-CHECKS-v1.json",
+          "methods/astra109-2026-11-29/constructor/CONSTRUCTION.md",
+          "methods/astra116-2026-12-01/outside/OUTSIDE.md"
+        ]
+      }
+    },
+    {
+      "path": "DECEMBER-VERIFICATION.json",
+      "bytes": 1464,
+      "sha256": "375937e04bda769cabdddbab477586db356f4f092719bd4697fd15d828793e20",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "New bounded publication readback and scope accounting.",
+        "source_evidence_paths": [
+          "methods/astra114-2026-11-30/physical/geometry.py",
+          "counterexample-search/sessions/SEARCH-004/lattice004.py"
+        ]
+      }
+    },
+    {
       "path": "DEPENDENCIES.md",
       "bytes": 2584,
       "sha256": "8ab9f79d3059f2d26965a048b1731cbfa990fd9c2bfe6cfb1ae92519c5a17d11",
@@ -103,9 +159,27 @@
       ]
     },
     {
+      "path": "RANK-SEVEN-DEGREE-SIX.md",
+      "bytes": 5096,
+      "sha256": "5cb7fe5b02979d9fc0ad3fe1500b9c9656c03db884dc4a4659b50e8568f48471",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "Original public summary of the accepted domain, finite source dependencies and public replay gap.",
+        "source_evidence_paths": [
+          "methods/astra088-2026-10-15/ACCEPTANCE.md",
+          "methods/astra088-2026-10-15/science/SEXTIC-THEOREM-v2.md",
+          "methods/astra088-2026-10-15/science/COMPLETE-COVER-TRANSFER-v1.md",
+          "methods/astra088-2026-10-15/verification/COMPLETE-ACCEPTANCE-DATA-v1.json",
+          "methods/astra091-2026-10-17/ACCEPTANCE.md",
+          "methods/astra093-2026-10-17/ACCEPTANCE.md",
+          "methods/astra094-2026-10-18/science/ESTABLISHED-RESULTS-v1.md"
+        ]
+      }
+    },
+    {
       "path": "README.md",
-      "bytes": 15820,
-      "sha256": "edbbe1c1e090055af30aadde3192d183f53d3c6d622c9338446005c1dfcaa648",
+      "bytes": 16539,
+      "sha256": "108b0234d93af7dc15bc3ead990262ef06821648a6e5beea28219d55c73aeb7f",
       "origin": {
         "repository": "lr-stretching-results",
         "source": "A83 curated explanatory update from accepted proofs",
@@ -323,8 +397,33 @@
           "previous_included_sha256": "583462b9ff80dd8a7c083a000fb18bce278cf8ac12be6b9a5c0ee55dbc16a8f8",
           "current_included_sha256": "edbbe1c1e090055af30aadde3192d183f53d3c6d622c9338446005c1dfcaa648",
           "transformation": "Current publication scope, status and navigation correction; original source pins retained."
+        },
+        {
+          "date": "2026-12-03",
+          "previous_included_sha256": "edbbe1c1e090055af30aadde3192d183f53d3c6d622c9338446005c1dfcaa648",
+          "current_included_sha256": "108b0234d93af7dc15bc3ead990262ef06821648a6e5beea28219d55c73aeb7f",
+          "transformation": "Add dated December findings and historical versus current formal status."
         }
       ]
+    },
+    {
+      "path": "SEARCH-EVIDENCE.md",
+      "bytes": 7744,
+      "sha256": "5206497f68f62b0c60910df41c4d2cbdc4ae243dfe06df54cddd2837ba520784",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "Original public exposition of complete finite inputs, selection, paired evidence, degree bounds and finite replay.",
+        "source_evidence_paths": [
+          "counterexample-search/sessions/SEARCH-001/RESULT.md",
+          "counterexample-search/sessions/SEARCH-001/RECEIPT.json",
+          "counterexample-search/sessions/SEARCH-002/RESULT.md",
+          "counterexample-search/sessions/SEARCH-002/RECEIPT.json",
+          "counterexample-search/sessions/SEARCH-003/RESULT.md",
+          "counterexample-search/sessions/SEARCH-003/RECEIPT.json",
+          "counterexample-search/sessions/SEARCH-004/RESULT.md",
+          "counterexample-search/sessions/SEARCH-004/RECEIPT.json"
+        ]
+      }
     },
     {
       "path": "VERIFICATION.json",
@@ -469,6 +568,30 @@
         },
         "prior_public_pin": null,
         "curation_status": "R2_DEPENDENCY_CLOSURE_PASSED_INTERNAL_PUBLIC_REVIEW"
+      }
+    },
+    {
+      "path": "code/check_search.py",
+      "bytes": 4762,
+      "sha256": "5adfb8856b660cd7dd85c7c794ab3208775ca96d5ad2f099997e475322e68737",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "New standard-library interpolation and arithmetic reader. The optional iscc command emits complete problems from the cumulative row chart.",
+        "source_evidence_paths": [
+          "counterexample-search/sessions/SEARCH-004/lattice004.py"
+        ]
+      }
+    },
+    {
+      "path": "code/search_tableau.py",
+      "bytes": 2602,
+      "sha256": "f5cd4d532dd359badd9d605c2842303924b18699386435460577c5000cdd7c03",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "Exact add and chart function bodies excerpted from the source physical tableau geometry module. The new header and removal of unused imports and unrelated verification routines are editorial.",
+        "source_evidence_paths": [
+          "methods/astra114-2026-11-30/physical/geometry.py"
+        ]
       }
     },
     {
@@ -844,6 +967,20 @@
         },
         "prior_public_pin": null,
         "curation_status": "R2_DEPENDENCY_CLOSURE_PASSED_INTERNAL_PUBLIC_REVIEW"
+      }
+    },
+    {
+      "path": "data/search-originals.json",
+      "bytes": 34758,
+      "sha256": "18a0c2c8312b3e33f6c82a650fcba29ae9735c26b508fbcc27b522b577e86443",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "Curated exact projection of sixteen specified rows. Reordered grade dictionaries numerically into lists, keeping each whole vector and both complete observed windows. Results are unchanged.",
+        "source_evidence_paths": [
+          "counterexample-search/sessions/SEARCH-002/RECEIPT.json",
+          "counterexample-search/sessions/SEARCH-003/RECEIPT.json",
+          "counterexample-search/sessions/SEARCH-004/RECEIPT.json"
+        ]
       }
     },
     {
@@ -1855,5 +1992,366 @@
     "path": "methods-current/SOURCE-MAP.json",
     "bytes": 92310,
     "sha256": "be2967c91f3fd93e655cd6fc101aab98b5ce97ae9ac5e5b542132dd5d2a14d83"
-  }
+  },
+  "december_source_evidence": [
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra101-2026-11-05/science/SCIENCE-REPORT-v1.md",
+      "bytes": 4494,
+      "sha256": "ace4677ff5c0d9e7712d586e1b15bf43279ec92ca5a65b0ac17df625e39c30f9"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra102-2026-11-06/science/SCIENCE-REPORT-v1.md",
+      "bytes": 3139,
+      "sha256": "4c84adab377a8d1adc14d5cffa8dd0079590fc3ed77114804bdbd5275607e322"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra103-2026-11-06/science/SCIENCE-REPORT-v1.md",
+      "bytes": 3130,
+      "sha256": "22ee092b1e4edc896554fbe7e2f09590cb9855c712793b189c4c9bdc73338e2b"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra104-2026-11-07/science/SCIENCE-REPORT-v1.md",
+      "bytes": 4033,
+      "sha256": "d8ff629a90ecf8313933c01bab8efb0b0fe7d99c49d43e443abecbddf1d5b3bd"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra106-2026-11-20/DERIVATION.md",
+      "bytes": 12141,
+      "sha256": "d036304d53a04f063c5ae14b962458cc3291c47580d6858b2e27d8e61179ea88"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra106-2026-11-20/review/READINGS.json",
+      "bytes": 5660,
+      "sha256": "39b3e927f0e2017e85e17a24610a04ec94938f65ea210d03eec61f065656be3e"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra107-2026-11-29/SCIENCE-CUT-v1.md",
+      "bytes": 2807,
+      "sha256": "6ed6d529e9a10dba480bbc3c18a3e2111d006c1a332b786f4df8d90b45a51575"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra107-2026-11-29/review/READINGS.json",
+      "bytes": 3691,
+      "sha256": "51d968fb53ad79c603a06516956a6ffe0118b5d1ba3bfd218cac618d2236560b"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra108-2026-11-29/SCIENCE-CUT-v1.md",
+      "bytes": 6385,
+      "sha256": "4e755eeeabfce39ebdbd09137cfccfa830fd46359c0b528b9843a3464774dc9c"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra108-2026-11-29/review/READINGS.json",
+      "bytes": 4318,
+      "sha256": "465b5db9de501fc689f4b2aacb280e35a88bdd7434f1aef3b400e766ad279e77"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra109-2026-11-29/SCIENCE-CUT-v1.md",
+      "bytes": 6830,
+      "sha256": "cf61eab7a5cbe203e8bc8bd87beb2e372388413e15051c179fcc2a8849453946"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra109-2026-11-29/review/READINGS.json",
+      "bytes": 6545,
+      "sha256": "af1175a792d3af3fbac25a1d0e7ab95f332317d68d98975f3cad3867295f793b"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra110-2026-11-29/SCIENCE-CUT-v1.md",
+      "bytes": 8162,
+      "sha256": "b18e87123b7a855e4f370a7e4f4881e274c8b540db4d0a2b6c49f6f7a28fd80e"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra110-2026-11-29/review/READINGS.json",
+      "bytes": 5874,
+      "sha256": "0a9b38daeca282aab4fc9f7c86d8ff662daca865380b7c3a081eec73985041aa"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra111-2026-11-29/SCIENCE-CUT-v1.md",
+      "bytes": 5970,
+      "sha256": "71656220e14f70c2663ac0f6887e89a4b406a437d57d9cd022556ece4dd08719"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra111-2026-11-29/review/READINGS.json",
+      "bytes": 5719,
+      "sha256": "f723102a29a7e0ea720373d28fbfe2636867f2c2236a47abdd355690c7fc5594"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra112-2026-11-29/SCIENCE-CUT-v1.md",
+      "bytes": 8041,
+      "sha256": "2cc12f7b4fbcc5b8e2b6a43b07b14ca6ca4857a1e463cb4113c2194bef5f9ddc"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra112-2026-11-29/review/READINGS.json",
+      "bytes": 6250,
+      "sha256": "d129c54b5347e1b05a3885cdd0b7cd35d790049b7df4565c8aee08eadd4b7717"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra113-2026-11-29/SCIENCE-CUT-v1.md",
+      "bytes": 6593,
+      "sha256": "5a41585069fa5798a5aea426ad3c168d603c006152e11aaf54de05189edf07cd"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra113-2026-11-29/review/READINGS.json",
+      "bytes": 6538,
+      "sha256": "7ecf25ba48cd3bad6b4fb93447723aba539b1aab496ba594a3f4f7638212d219"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra114-2026-11-30/SCIENCE-CUT-v1.md",
+      "bytes": 16231,
+      "sha256": "4aa383ff9f4056b9be75af6e1c019dc0912aacf8d6dda75a0e6019c55c0c7ce1"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra114-2026-11-30/review/READINGS.json",
+      "bytes": 6460,
+      "sha256": "dff51baf0d739f8d6f89e664c83bcfd006a37f2522871dadbb68c79b395183e5"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra115-2026-11-30/SCIENCE-CUT-v1.md",
+      "bytes": 11736,
+      "sha256": "22c569c0eb7fac13922359031bfa96dc9750867d05eac811f3ba86248e73c0d9"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra115-2026-11-30/review/READINGS.json",
+      "bytes": 7362,
+      "sha256": "3d31930b9d6ddc57da62a8c4dd9242d81a7048471e66898d2d88b84ae37e35a2"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra116-2026-12-01/SCIENCE-CUT-v1.md",
+      "bytes": 17900,
+      "sha256": "cda1037a5412c660d3e39374c091b476af58670d135d0eda84d6957786724650"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra116-2026-12-01/review/READINGS.json",
+      "bytes": 4722,
+      "sha256": "9eac7ecf5039f9af014fbfeb5c0c8ac73401a3aa8b3abf874db9c7fb61b0cf97"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra117-2026-12-02/SCIENCE-CUT-v2.md",
+      "bytes": 22037,
+      "sha256": "bb68ff3641019b112810c2b8deec9ce66b70b266b97245622612a81a2d054975"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra117-2026-12-02/review/READINGS.json",
+      "bytes": 4203,
+      "sha256": "952947b3a01a644818609a724e5fb68b9583ddf18bd522563d281787fbe3641f"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra101-2026-11-05/science/TRANSFER-DERIVATION-v1.md",
+      "bytes": 14869,
+      "sha256": "c420612f40977453bc9f4a782aa2213ecd4c94d65088ba673ea72a0b33f19084"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra105-2026-11-10/closeout/PRECOMMIT-CHECKS-v1.json",
+      "bytes": 9305,
+      "sha256": "9f27f132708f6973315187d30d3d8e81d83eb8712295e357951fe673c4263ade"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra109-2026-11-29/constructor/CONSTRUCTION.md",
+      "bytes": 11469,
+      "sha256": "08fabf0194a15769685e459fc728af906d87ba61cd7c8343a34edc32e30d5d95"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra116-2026-12-01/outside/OUTSIDE.md",
+      "bytes": 12631,
+      "sha256": "bf128282f3731732113180d9183f912184f3f1e5d196b65a12f46400f2f26194"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra088-2026-10-15/ACCEPTANCE.md",
+      "bytes": 8435,
+      "sha256": "cd1def44b683ab858d189d29a25952ce96b1433cee36b958551742716cb13a9b"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra088-2026-10-15/science/SEXTIC-THEOREM-v2.md",
+      "bytes": 11504,
+      "sha256": "215897271ecf4f1eec31e083fa54614342b80af889aa81a2147bb8caa8a4707c"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra088-2026-10-15/science/COMPLETE-COVER-TRANSFER-v1.md",
+      "bytes": 6280,
+      "sha256": "3cb986c1a2ffb7cf8e93e30f26ae2198272149e490f54d1c3386ecff6fb18b9b"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra088-2026-10-15/verification/COMPLETE-ACCEPTANCE-DATA-v1.json",
+      "bytes": 28322,
+      "sha256": "f7027ebfe40fd08326349e5692680384dfca1186a83bed40713e55243a6d2f56"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra091-2026-10-17/ACCEPTANCE.md",
+      "bytes": 7854,
+      "sha256": "2af0dd3d9bff2b73c129880f18290afdd9324a6ab389171f00569f7c7c369a2c"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra093-2026-10-17/ACCEPTANCE.md",
+      "bytes": 6870,
+      "sha256": "275c29683e484fbf4623bfc5e45959102e79c3bfd53c58784db1aced509d3e7e"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra094-2026-10-18/science/ESTABLISHED-RESULTS-v1.md",
+      "bytes": 8257,
+      "sha256": "daf0350bbcd1c303a85adfef89af7e0ac8f03e2c14211c3615029cc2705dfac4"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "counterexample-search/sessions/SEARCH-001/RESULT.md",
+      "bytes": 10429,
+      "sha256": "d0446294e46b79777beacc298e72a5475039120d024cd8ec52645006184e348b"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "counterexample-search/sessions/SEARCH-001/RECEIPT.json",
+      "bytes": 475532,
+      "sha256": "35c905833af3e489488fff6b0dc85324ceb0ddd3487811d8d3087b729e074343"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "counterexample-search/sessions/SEARCH-002/RESULT.md",
+      "bytes": 9027,
+      "sha256": "0909162a46ffffce66840cbf74a02a0ed610a8628a5419023afdd8be0f6c3093"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "counterexample-search/sessions/SEARCH-002/RECEIPT.json",
+      "bytes": 217175,
+      "sha256": "689a02814c89435834bb176bc13f772232cd1879de8f99fa48c558cad182dff7"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "counterexample-search/sessions/SEARCH-003/RESULT.md",
+      "bytes": 13456,
+      "sha256": "4626c41785a2552ad64360cf6a5e2cf312cf999258470db80a47544da634d69b"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "counterexample-search/sessions/SEARCH-003/RECEIPT.json",
+      "bytes": 2705551,
+      "sha256": "0f1fe438ec0e8b78d0aa045795509ee5a25e4907275b55c7f29dbfbdbb2d87fa"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "counterexample-search/sessions/SEARCH-004/RESULT.md",
+      "bytes": 9124,
+      "sha256": "5897595aa0cdcc05595af2719012f4fe0993d9f83209e48a5016ea68eac5ecbb"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "counterexample-search/sessions/SEARCH-004/RECEIPT.json",
+      "bytes": 26882,
+      "sha256": "de8b5a39a187d0552a795e5e7938c8e8f5c0a8a28beeaa254a97c5e8f8c86829"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "counterexample-search/sessions/SEARCH-004/lattice004.py",
+      "bytes": 19266,
+      "sha256": "066770a782a6c92543e81275afe47180140b902840349e1461375c07884c35ca"
+    },
+    {
+      "repository": "stretched-lr-research",
+      "commit": "7e10b2d79d10e6e8358f2018454f55afbca538d1",
+      "path": "methods/astra114-2026-11-30/physical/geometry.py",
+      "bytes": 7482,
+      "sha256": "ca356d148e01d0d40b76c7a0efd9bef5fbd5203f45a055fff390a8efd3e3079a"
+    }
+  ],
+  "december_public_dependencies": [
+    {
+      "repository": "lr-stretching-results",
+      "commit": "e81b1d3b0f5478828fb635253767c03e2595672e",
+      "path": "results/numerator-counterexample/anc/witnesses.py",
+      "bytes": 14645,
+      "sha256": "9a9d4306d98aa987ca29e942b041ee3dd0f0fb9b7996a7b288934696301845b2"
+    },
+    {
+      "repository": "lr-stretching-results",
+      "commit": "e81b1d3b0f5478828fb635253767c03e2595672e",
+      "path": "results/overlap-families/code/row_engine.py",
+      "bytes": 5301,
+      "sha256": "0f60f5a1259960e31faa6893745a50ba9637a2577cc47749f08e0ed3fd1a713c"
+    }
+  ]
 }

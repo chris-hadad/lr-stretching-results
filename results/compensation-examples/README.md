@@ -2,6 +2,8 @@
 
 These two examples distinguish a negative gain between positive LR polynomials from a negative polynomial of an auxiliary integral polytope. Neither supplies an ordinary-negative LR polynomial.
 
+For a later operation on the outer partition, a rank-eight one-box move reverses its quadratic change between adjacent gap parameters at fixed degree 11. At rank eleven the same directed move on the matched examples reverses the cubic while the quadratic change stays negative. The linked data retain both complete polynomials at every step. [Exact originals and replay](../research-progress/SEARCH-EVIDENCE.md)
+
 ## A complete LR content-transfer gain
 
 Keep the outer and first inner partitions fixed:

@@ -1,0 +1,60 @@
+{
+  "command": "python3 -B results/research-progress/code/check_search.py",
+  "status": "Passed in a fresh directory with only the needed public modules and standard-library Python.",
+  "scope": {
+    "complete_originals": 16,
+    "stored_grade_sites_in_each_model": 286,
+    "new_literal_grade_one_checks": 16,
+    "whole_vectors_reinterpolated": 16,
+    "unused_grades_per_vector": 3,
+    "ordinary_quadratic_and_cubic_moves": 8
+  },
+  "optional_iscc": {
+    "original": "SEARCH-004 N1",
+    "grades_with_generated_input_identical_to_historical_input": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "small_live_syntax_and_count_control": {
+      "triple": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "grade": 1,
+      "count": 1
+    },
+    "full_historical_model_windows_regenerated_in_this_release": false
+  },
+  "search_data_origin": "SEARCH-002, SEARCH-003 and SEARCH-004 receipt rows. Physical and primary counts retained separately. Benchmarks and projected terms have their scope in SEARCH-EVIDENCE.md.",
+  "other_scope": "The A88 and later field populations, and the source research proofs summarized in DECEMBER-2026.md, have no new numerical replay here."
+}

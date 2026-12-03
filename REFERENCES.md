@@ -205,3 +205,11 @@ compatible-cycle references retain their earlier credit.
 - [Rassart's later author edition, dated 8 March 2004](https://pi.math.cornell.edu/~rassart/pub/LRstretch.pdf), Theorem 4.1 p. 10, explicitly states total degree ≤binom(k−1,2); Corollary 4.2 p. 11 uses the sharp stretching degree. The earlier arXiv v2 omits “total” and has a factor 3 in Corollary 4.2. The author's acknowledgment credits the referees for improved bounds. Use the later edition for the sharp statement; do not describe the difference as merely a typo. The current witness degree certificates are independent of this bibliographic distinction.
 
 The new witness guides give the exact model, degree/period and source boundaries. Current bounded searches did not complete Google Scholar or MathSciNet citing-list coverage. Recent rectangular-Kostka initial-value-three work and generalized-hive integrality claims concern different statements.
+
+## Boundary geometry and highest-weight projection
+
+Allen Knutson, Terence Tao and Christopher Woodward classify the facets of the Littlewood–Richardson cone. This identifies which inequalities can cut out the minimal face of a Horn-strict boundary. [*The honeycomb model of GL(n) tensor products II*, §§3, 6, 8](https://arxiv.org/abs/math/0107011)
+
+Allen Knutson and Terence Tao prove saturation for type A. For the identification theorem it supplies an integral hive at a feasible integral boundary, permitting an integral translate of the homogeneous class lattice. [*The honeycomb model of GL(n) tensor products I*](https://arxiv.org/abs/math/9807160)
+
+For Steinberg's tensor-product formula, the Kostant partition function and their application to Littlewood–Richardson coefficients, see Étienne Rassart. These are classical antecedents of the near-highest-weight flow calculation. [*A polynomiality property for Littlewood–Richardson coefficients*, §§1–3](https://arxiv.org/abs/math/0308101)

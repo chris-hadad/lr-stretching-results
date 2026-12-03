@@ -237,19 +237,12 @@ trusted arithmetic, checked exact finite premises and retained complete
 same-coefficient compensation. Public proof maps identify exact original hashes,
 curation changes and accepted scope references without publishing private returns.
 
-Claude/native work supplied closed-session formal components and further source
-research. The [formalization account](results/rank-six-positivity/FORMALIZATION.md)
-keeps KERNEL/NATIVE/STATED and MODULO(P) separate and pins the committed native
-record through 5 November 2026. It reports the rank-at-most-four LR/hive theorem,
-c₅ without `CoverC5`, and the wired `hbeta_c6_lib` as KERNEL, with the native c₆
-audit's 949/949 replay. The remaining coefficient leaves `hbeta_c1` through
-`hbeta_c4` are STATED. LAB-314's 53 KERNEL sparse infrastructure theorems are not
-root-imported and establish no c₁–c₄ result. The dated G3/G4 accounts retain their
-historical scope. Source reports about rank-seven fields, root cones, descent,
-cubes and period control retain unproved hypotheses and unrun complements.
-Whole rank-six formalization remains incomplete. No fresh native build, replay
-or wholesale native-library adoption is part of this curation.
+## December theorem, search and formal records
 
-Internal AI review, implementation agreement, exact hash identity, human peer
-review, formal certification and worldwide novelty remain different claims.
-Research-note authorship and the existing license policy are unchanged.
+This edition uses the proof campaign through A117, the native research and verification records through Session AA, and the independent counterexample search through SEARCH-004. The dated paper and tagged source package have their own earlier cutoffs.
+
+Chris Hadad directed the research and maintains this collection. A Fable proof investigation produced the regular-weight identification argument. An early reader found a false endpoint assertion. After correction, fresh Opus and Codex readers each examined the whole proof and its individual lemmas. The recorded conditions concern the classical facet theorem for the Horn-strict implication and the integral offset for the affine chart. The public proof, examples and checker were prepared in Codex. Novelty, the proposed coefficient corollaries and external human mathematical review are open. [Hive theorem and review scope](results/hive-identification/REGULAR-WEIGHT-THEOREM.md)
+
+The Codex campaign developed the near-highest flow argument and checked its original tableau counts. The separate counterexample search supplied selected primary and independent physical count records. Their notes distinguish a mathematical proof, independent model agreement and a downstream replay of stored numbers. [Flow proof](results/near-highest/README.md) · [Selected search originals](results/research-progress/SEARCH-EVIDENCE.md)
+
+The native Lean project supplied its maintained theorem conditional on four lower-coefficient bounds and separately checked degree-three and degree-four packages. The four placeholders in the maintained unconditional assembly remain. The earlier rank-at-most-four theorem and degree-five and degree-six results retain their dated records. This edition attributes those checks to the native project. [Declarations, package identities and scope](results/rank-six-positivity/FORMALIZATION.md)

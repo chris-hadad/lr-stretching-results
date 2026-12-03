@@ -1,16 +1,13 @@
 # Versions and citation
 
-The 25 September 2026 whole-rank-six research note is in
-[the rank-six paper directory](papers/rank-six/README.md), with its theorem and
-verification scope in [the result module](results/rank-six-positivity/README.md).
-The [16-page independent-verification preprint](papers/rank-six/rank-six.pdf),
-[editable source archive](papers/rank-six/rank-six-preprint-source.tar.gz) and
-[build record](papers/rank-six/BUILD.json) belong to version
-`rank-six-2026-09-25-v1`. Use the corresponding version tag together with
-the exact source commit and the specific
-paper, proof or certificate version used. No arXiv submission, external human
-endorsement or institutional acceptance is claimed. Earlier dated archives
-remain tied to their own source commits and do not contain this later result.
+The 25 September 2026 whole-rank-six note has scientific tag `rank-six-2026-09-25-v1` (commit `2135b6b710226ea770ed27160ca85423ce592e29`). Cite the tag for the preprint and the exact version used for any verifier. [September paper, sources and build record](https://github.com/chris-hadad/lr-stretching-results/tree/rank-six-2026-09-25-v1/papers/rank-six) · [Theorem and verification scope](results/rank-six-positivity/README.md)
+
+| Download | SHA-256 |
+|---|---|
+| [25 September tagged source archive](https://github.com/chris-hadad/lr-stretching-results/blob/rank-six-2026-09-25-v1/papers/rank-six/rank-six-preprint-source.tar.gz) | `447b621aa0024d1f2276cbbc4b7fe786f99b63e41c6711d72e2968486988aa54` |
+| [28 October repacked source archive](papers/rank-six/rank-six-preprint-source.tar.gz) | `e5fedcaf2fe089c711d138f4ddd8378ef53e564dd1b433de0e748917d4c6cb1f` |
+
+The October archive changes one ancillary verifier so that it enforces the stated degree-seven through degree-nine lower bounds. The TeX sources, data in the archive and September PDF retain their original bytes. The build record documents the checks performed on each edition. [Current rank-six paper guide](papers/rank-six/README.md) · [Build and revision record](papers/rank-six/BUILD.json)
 
 This collection contains research notes, mathematical proofs, exact data and
 verification programs. Individual results have different verification and
@@ -63,4 +60,6 @@ licensing and authorship policies remain unchanged.
 
 ## Witness and corrected-scope update
 
-Cite the exact Git commit, module proof, source map and verification record for the numerator, classical stretching, compensation and identification modules, and for the current family/ambient corrections. These are separate from the immutable September rank-six paper, tag and assets. Review manuscripts and addressed drafts are prepared separately; a repository record does not establish a submitted preprint, external human review or completed formalization.
+Cite the exact Git commit, module proof, source map and verification record for the numerator, classical stretching, compensation and identification modules and for the family and ambient corrections. The September rank-six tag identifies its own scientific edition.
+
+The December theorem treats boundaries in the relative interior of their tie faces, including Horn-strict boundaries, when one weight is regular or (GT) holds on some side. Its proof and examples have a separate citation. [Regular-weight theorem](results/hive-identification/REGULAR-WEIGHT-THEOREM.md)

@@ -15,6 +15,12 @@ computational responsibilities and the limitations of the resulting evidence.
 For the broader July-to-September collaboration across models and research
 environments, see [AI assistance and the research process](AI-ASSISTANCE.md).
 
+## From a boundary tie to the full motion space
+
+Two adjacent equal parts on the boundary of a hive force a pair of original rhombi flat. A linear identity propagates flatness to the opposite pair at an interior vertex. To prove that this finite propagation finds *every* forced row, one needs a feasible system of rhombus slacks strictly positive on all the remaining edges. Under (GT), which includes one regular side, the proof constructs such slacks and passes to each boundary in the relative interior of the same tie face. The fixed pairings on the forced rows then describe the full homogeneous motion space. The worked Horn-tight control shows exactly where the relative-interior condition enters. [Definition, proof and examples](results/hive-identification/REGULAR-WEIGHT-THEOREM.md)
+
+The [near-highest-weight argument](results/near-highest/README.md) uses two distinct adjacent-gap inequalities to check the column and reading-word conditions on original tableaux. Only after these checks do the unsigned flows give the whole tensor multiplicity. The separate [search examples](results/research-progress/SEARCH-EVIDENCE.md) keep entire physical counts alongside the signed sums used in one counting model.
+
 ## From search to a finite proof
 
 1. **Fix the original question.** Use λ as the outer partition, remove trailing

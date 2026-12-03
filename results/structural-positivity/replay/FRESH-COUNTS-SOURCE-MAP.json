@@ -66,7 +66,7 @@
       "sha256": "27533720ed383df35303aa6e87f8b024327233c6fb98509273056282cd2e0016"
     }
   ],
-  "existing_public_origin": "Existing exact.py, gap_algebra.py, DEPENDENCIES.md and accepted data are reused without modification.",
+  "existing_public_origin": "Existing exact.py, gap_algebra.py and accepted data are reused without modification. Editorial updates to DEPENDENCIES.md are recorded in its publication history.",
   "files": [
     {
       "bytes": 13421,
@@ -154,11 +154,11 @@
       "sha256": "aa85413ad2a9d9007880548847cb57d8e09209c434bb4e705b4ba9e5285fae14"
     },
     {
-      "bytes": 11748,
+      "bytes": 12015,
       "candidate_path": "ACCEPTED-DEPENDENCIES.md",
       "integration": "Current editorial update to the prior exact accepted copy; candidate_path and prior digest retain historical provenance.",
       "path": "DEPENDENCIES.md",
-      "sha256": "1275470c467d3e4cacbc21efd74cc02d77788175e00e9c987c0cf36fe0d4c0d7",
+      "sha256": "68f04da5817d7f47efdac9557990fc798a5cf5f61e7f6195ca1afd598ce8e207",
       "integration_history": [
         {
           "included_sha256": "6bc2a0a618bbaca8b0043b12323400a43dc9137f75286930d7dff95e68cec864",
@@ -174,6 +174,18 @@
         {
           "previous_included_sha256": "21d75d925deb139f8bef866a94d3d73aa5e13673ddb2da5b4083326a34cac879",
           "current_included_sha256": "1275470c467d3e4cacbc21efd74cc02d77788175e00e9c987c0cf36fe0d4c0d7"
+        },
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "1275470c467d3e4cacbc21efd74cc02d77788175e00e9c987c0cf36fe0d4c0d7",
+          "current_included_sha256": "5b2f23c066923e58f8ab2a34032ace687566eea5046c341efd2b727f3c823c53",
+          "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
+        },
+        {
+          "date": "2026-11-05",
+          "previous_included_sha256": "5b2f23c066923e58f8ab2a34032ace687566eea5046c341efd2b727f3c823c53",
+          "current_included_sha256": "68f04da5817d7f47efdac9557990fc798a5cf5f61e7f6195ca1afd598ce8e207",
+          "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
         }
       ]
     }

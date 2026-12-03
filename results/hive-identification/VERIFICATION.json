@@ -1,12 +1,49 @@
 {
   "schema": "curated-module-verification/v1",
   "status": "LOCAL_REPLAY_PASSED",
-  "scope": "Seven complete controls, full original rows/lattice/pairings, twelve malformed/corrupt-input refusals. Historical Horn-roster completeness remains an input.",
+  "scope": "The receipt below covers the historical seven fixed rank-eight controls and twelve altered inputs. The regular-weight theorem and its example replay have the separate records below.",
   "receipt": {
     "repository": "stretched-lr-research",
     "path": "results/raw/SLR-PUB-HSTAR-20261105-001/replays/root-modules-fresh-v1/RESULT.json",
     "bytes": 448,
     "sha256": "9cd957dc99e4f3a3649102d353194142ce15d0a9d711a6f5d76b3b491eb7c638"
   },
-  "independent_review": "Independent internal AI review is separate from these computational receipts; the publication preparation record binds the complete review scope. No external human or Lean verification is asserted."
+  "independent_review": "Independent internal AI review is separate from these computational receipts; the publication preparation record binds the complete review scope. No external human or Lean verification is asserted.",
+  "theorem": {
+    "name": "Fixed pairings and homogeneous identification on relative interiors of tie faces passing (GT)",
+    "rank": "Every n >= 2. An untied side suffices. Weights have n parts including zeros.",
+    "proof": "REGULAR-WEIGHT-THEOREM.md",
+    "verification": "The originating Fable proof was corrected after an internal reader found an incorrect endpoint assertion. Four fresh AI readings of the corrected proof, covering the whole proof and its lemmas in both Opus and Codex, found no defect. The source project adopted the theorem as verified with conditions.",
+    "dependencies": [
+      "The real boundary-cone facet theorem of Knutson, Tao and Woodward supplies the implication from Horn strictness to the relative-interior hypothesis.",
+      "The class-indicator conclusion is homogeneous. Translating the full integer motion lattice requires an integral hive, supplied by Knutson–Tao saturation at feasible integral LR boundaries."
+    ],
+    "scope_notes": [
+      "On Horn-strict boundaries, block lengths p and q on different sides satisfy p+q <= n.",
+      "General Horn-strict identification remains open. The suggested coefficient consequences and other tie-pattern classes lie outside the reviewed theorem.",
+      "Novelty remains undetermined. The proof has no Lean formalization or external peer review."
+    ]
+  },
+  "theorem_examples": {
+    "command": "python3 -B results/hive-identification/check_theorem_examples.py",
+    "method": "Explicit integral heights, full geometric rhombus enumeration, closure, GT targets, exact full-kernel pairings and a lower bound on all proper Horn slacks from all Schubert-degree-compatible subset triples.",
+    "rank6_one_regular": {
+      "original_rows": 45,
+      "forced_rows": 12,
+      "free_classes": 4,
+      "minimum_degree_compatible_slack": 1
+    },
+    "rank6_all_sides_tied": {
+      "original_rows": 45,
+      "forced_rows": 14,
+      "free_classes": 3,
+      "minimum_degree_compatible_slack": 1
+    },
+    "rank2_horn_tight": {
+      "original_rows": 3,
+      "forced_rows": 1,
+      "closure_rows": 0,
+      "minimum_degree_compatible_slack": 0
+    }
+  }
 }

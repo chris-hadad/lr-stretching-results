@@ -10,9 +10,16 @@
     },
     {
       "path": "README.md",
-      "bytes": 3006,
-      "sha256": "2a987d557a5e926c3750feb364c1c0ea5e5b20ea2a0e2f9c25da8326dcef5505",
-      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
+      "bytes": 4261,
+      "sha256": "592c3677071ebdb036dbf3b8e92961e02f622320f5e4b1d48f0519eecc8df366",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-03",
+          "previous_included_sha256": "2a987d557a5e926c3750feb364c1c0ea5e5b20ea2a0e2f9c25da8326dcef5505",
+          "current_included_sha256": "592c3677071ebdb036dbf3b8e92961e02f622320f5e4b1d48f0519eecc8df366"
+        }
+      ]
     },
     {
       "path": "geometry-strengthening.tex",

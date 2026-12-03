@@ -1,0 +1,22 @@
+{
+  "status": "Passed selected publication controls on the staged reader and a fresh copy of the pinned public tableau counter.",
+  "command": "python3 -B results/near-highest/reproduce.py",
+  "runtime_dependencies": [
+    "Python 3.10+ standard library",
+    "results/numerator-counterexample/anc/witnesses.py"
+  ],
+  "scope": {
+    "ordered_positive_load_triples": 64,
+    "grades_per_cubic": 5,
+    "closed_three_cut_comparisons": 320,
+    "signed_grade_one_Weyl_partners": 24,
+    "literal_original_tableau_counts": 8,
+    "unbounded_sign_argument": "README.md derives the physical chart, dimension, product and short-run ordinary signs."
+  },
+  "source_reading": "Two local Codex readers, whole proof and lemma by lemma. Other-family readings for shared promotion outstanding.",
+  "exclusions": [
+    "Longer connected positive-run ordinary signs",
+    "Unrestricted KTT",
+    "Human review, formalization and priority"
+  ]
+}

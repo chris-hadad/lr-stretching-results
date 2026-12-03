@@ -15,6 +15,10 @@ finite panel, internal AI review and full exported numerical replay have
 separate evidential meanings. The [dependency record](DEPENDENCIES.md) identifies
 the exact source and reproduction boundaries for each selected theorem; those limits are not silently replaced by favorable samples.
 
+## December 2026
+
+The [December research record](DECEMBER-2026.md) follows the complete ordinary coefficient from transportation walls through fixed-inner box moves and Horn-boundary releases. The [near-highest note](../near-highest/README.md) proves positivity for an arbitrary number of short positive runs in the prefix deficits. The [search examples](SEARCH-EVIDENCE.md) give a fixed-degree quadratic reversal and a score-blind degree-15 interior with two whole counts. The [rank-seven degree-six status](RANK-SEVEN-DEGREE-SIX.md) documents the internally adopted theorem and the outstanding public certificate work. For forced hive equalities, see the [hive identification update](../hive-identification/README.md).
+
 ## Dated record
 
 | Source development | Date | Mathematical result and exact limit | Full supporting exposition |
@@ -68,7 +72,7 @@ with corner-carrier debt and metric/cube/induction obstructions retain their
 hypotheses. Polytope-level Horn factorization and local period-control shortcuts
 are unresolved. These are not independently adopted whole-rank-seven results.
 
-The [current formalization record](../rank-six-positivity/FORMALIZATION.md) distinguishes the native-reported KERNEL c5 result without CoverC5, wired KERNEL c6 with its 949/949 replay scope, and the four remaining STATED leaves hbeta_c1…hbeta_c4. The 5 November report of 53 KERNEL sparse infrastructure theorems is not root-imported and establishes no c1…c4 result. This update did not build or replay the native Lean repository; earlier G3/G4 accounts remain explicitly dated.
+On 5 November the native library reported c₅ and c₆ at KERNEL, four STATED coefficient leaves c₁ through c₄ and 53 separate sparse infrastructure theorems. On 3 December the [formalization record](../rank-six-positivity/FORMALIZATION.md) distinguishes the subsequent standalone c₃ and c₄ package wires from the obligations of the complete library theorem. The historical 949/949 replay refers to c₆. No new native Lean build was run for this research-progress page.
 
 
 A83 (12 October 2026) has a [complete low-overlap generator and three-factor boundary](../overlap-families/README.md#proposed-complete-original-generators-a83), accepted at the actual internal scientific/public review gate; no other active provider claim is promoted.

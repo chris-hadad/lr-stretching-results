@@ -12,6 +12,8 @@ and [rank-six five-coordinate theorem](../structural-positivity/proofs/pro027/02
 Their complete source certificates and original verification scopes remain
 the premises. No new replay of the historical witness arrays is claimed here.
 
+For the subsequent internally adopted bound through actual degree six at rank seven, see the [December status and certificate scope](../research-progress/RANK-SEVEN-DEGREE-SIX.md). The argument below gives the earlier degree ranges using the listed public dependencies.
+
 ## Rank six
 
 Ranks at most five are covered by Ferudun's theorem. Empty positive-stretch
@@ -45,17 +47,16 @@ the same complete strict-witness transfer forces actual degree at least five,
 again a contradiction. Hence every rank-seven polynomial of actual degree at
 most four is nonnegative.
 
-Together with the new universal c4/c5 bounds and earlier higher-index
-protection, the remaining rank-six question is c1,c2,c3 at actual degrees six
-through ten, outside all existing whole-positive terminals. This identifies a
-logical residual, not a finite or minimal feasible census. Horn-strict rank-seven
-quintics remain a separate open class.
+At the time of this September certificate, the corresponding open rank-six
+question concerned c1,c2,c3 at actual degrees six through ten outside the
+then-known whole-positive families. Horn-strict rank-seven quintics also
+remained open at that date.
 
-## Current context, 25 September 2026
+## Historical context, 25 September 2026
 
 The later [whole-rank-six theorem](../rank-six-positivity/README.md) covers
 all legal ordinary rank-at-most-six triples at every size and actual degree.
 The preceding dated low-degree argument and its original proof sources are
 preserved as a separate route. Rank-seven degree at most four remains an
-all-size consequence here; higher rank-seven degrees and unrestricted KTT
-remain open.
+all-size consequence of this particular argument. The later degree-six
+status and its public evidence boundary are recorded above.

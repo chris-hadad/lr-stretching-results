@@ -4,6 +4,18 @@ Choose a check by the mathematical question it answers. A file inventory,
 an exact scalar count and a proof of every coefficient sign provide different
 kinds of evidence.
 
+## December 2026 checks
+
+From the repository root, use Python 3.11 or later for these standard-library commands.
+
+| Command | What a successful run checks |
+| --- | --- |
+| `python3 -B results/hive-identification/check_theorem_examples.py` | Two exact rank-six fibres, the full equality kernels and the fixed pairings, plus a rank-two boundary on a proper Horn facet where tie closure misses a forced row. The proof gives the all-rank statement. |
+| `python3 -B results/near-highest/reproduce.py` | Literal tableau counts, the signed highest-weight projection, and three-cut formula controls at small integer loads and grades. |
+| `python3 -B results/research-progress/code/check_search.py` | Reconstructs the selected polynomials from stored counts, tests withheld grades and counts grade one directly. The [search note](results/research-progress/SEARCH-EVIDENCE.md) explains the coverage and the physical-count input generator. |
+
+The [formalization record](results/rank-six-positivity/FORMALIZATION.md) identifies the maintained conditional theorem and the two standalone Lean packages. These Python commands do not rebuild them.
+
 ## Main rank-six theorem
 
 Begin with the [proof and verification guide](results/rank-six-positivity/VERIFYING.md).
