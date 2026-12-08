@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 3579,
-      "sha256": "ecd044920a45e8fc96452132c4bcef4dcab2dfc6fa8980bb027e1e15ef0f18ed",
+      "bytes": 3651,
+      "sha256": "a3f298a81ee6eae152fa83021d94d36bfbce769f423a0691e14a1971fd21fe89",
       "origin": {
         "repository": "stretched-lr-research",
         "source_commit": "37fa623176a0dcabff414f54b038fc206ae13c90",
@@ -17,13 +17,19 @@
         {
           "previous_included_sha256": "3b4f97f9ad4818c9ba8e8e0209e1893efcba6e27d19f96e437a638dfd34c5518",
           "current_included_sha256": "ecd044920a45e8fc96452132c4bcef4dcab2dfc6fa8980bb027e1e15ef0f18ed"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "ecd044920a45e8fc96452132c4bcef4dcab2dfc6fa8980bb027e1e15ef0f18ed",
+          "current_included_sha256": "a3f298a81ee6eae152fa83021d94d36bfbce769f423a0691e14a1971fd21fe89",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
       "path": "LOW-DEGREE.md",
-      "bytes": 3569,
-      "sha256": "7fbfa5f652a356814c9b74e23f067cddb67d0e941826e86a1805760c2b554cdf",
+      "bytes": 3591,
+      "sha256": "4271d6f38a3b4ca03995cb6b1aef9fa5e4ddc9871ebad6db9ec941034410e296",
       "origin": {
         "repository": "stretched-lr-research",
         "source_commit": "37fa623176a0dcabff414f54b038fc206ae13c90",
@@ -42,6 +48,12 @@
           "previous_included_sha256": "b4d67ccd2c36e956bf9332313203056db969d5254482eaf2d056ac5833ea3246",
           "current_included_sha256": "7fbfa5f652a356814c9b74e23f067cddb67d0e941826e86a1805760c2b554cdf",
           "transformation": "Date September open-class statements and link the historical consequence to the later sextic status."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "7fbfa5f652a356814c9b74e23f067cddb67d0e941826e86a1805760c2b554cdf",
+          "current_included_sha256": "4271d6f38a3b4ca03995cb6b1aef9fa5e4ddc9871ebad6db9ec941034410e296",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },

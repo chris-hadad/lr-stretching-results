@@ -1,0 +1,24 @@
+{
+  "schema": "curated-recent-mathematical-module/v1",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 13034,
+      "sha256": "72af466e6d1b1a3cf20e1f627091a79c453d0fb8e87c7eb307e534557d0b9a85",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "New public record of what this project checked of an external preprint's counterexample claim, by what means and at what standing."
+      }
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 2433,
+      "sha256": "a026768a7a178dcc7b2e31153ac8b42b0bbd7a68e0b47a8c8ece60cdd0d3bcb3",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "Record-only module verification metadata: source pin, the two records' labels, readings, computations and exclusions; nothing is replayed."
+      }
+    }
+  ],
+  "scope": "Complete module membership and byte hashes. Record-only module: no program, data file or proof manuscript ships with it, and the map asserts no mathematical verification."
+}

@@ -1336,8 +1336,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6979,
-      "sha256": "84e18ae42595f3e4507f11a8ae2edbbd6ac6ca5d1f8489c3ae92438bc9d3388e",
+      "bytes": 7183,
+      "sha256": "01178ae981db1530350d437509b2bf7fbddf0146fdf31c8ff73c9c43c45c9920",
       "transformation": "Dated reusable-methods exposition with exact domains, complete small consumers, analytic and original-lattice dependencies, source/novelty boundaries and all actual omissions.",
       "origin_kind": "PUBLIC_WRAPPER_OR_EXPOSITION",
       "additional_transformations": [
@@ -1362,7 +1362,19 @@
         },
         "reason": "Root-requested descriptive part/paragraph names and positive package description; remove unexplained candidate exclusion, retain whole-rank/KTT/formal/novelty and all exact mathematical limits. Fenced content unchanged."
       },
-      "reader_wording_finalization": "Descriptive part/paragraph names retained; plural reference and line wrapping clarified, no mathematical scope or code/proof/data change."
+      "reader_wording_finalization": "Descriptive part/paragraph names retained; plural reference and line wrapping clarified, no mathematical scope or code/proof/data change.",
+      "final_edition_update": {
+        "path": "results/research-progress/methods-current/README.md",
+        "before_public_pin": {
+          "bytes": 6979,
+          "sha256": "84e18ae42595f3e4507f11a8ae2edbbd6ac6ca5d1f8489c3ae92438bc9d3388e"
+        },
+        "after_public_pin": {
+          "bytes": 7183,
+          "sha256": "01178ae981db1530350d437509b2bf7fbddf0146fdf31c8ff73c9c43c45c9920"
+        },
+        "reason": "Final edition, December 2026: the current-status pointer and the final edition's reader sentences; mathematical formulas and scopes unchanged."
+      }
     },
     {
       "path": "LITERATURE.md",
@@ -1405,8 +1417,8 @@
     },
     {
       "path": "VERIFICATION.json",
-      "bytes": 16097,
-      "sha256": "2f8055479b4e6547e8142fabeeab655b46d4a73bdd0eb0e876625b3c57aae16b",
+      "bytes": 16566,
+      "sha256": "d3bb070cd3dbe471a2867fde4b28b9c9533807a911d48fc808060f8eb7183960",
       "transformation": "Truthful prepared-only status, complete planned stage count and every important scope/novelty/geometry omission.",
       "origin_kind": "PUBLIC_WRAPPER_OR_EXPOSITION",
       "additional_transformations": [
@@ -1430,6 +1442,18 @@
           "sha256": "2f8055479b4e6547e8142fabeeab655b46d4a73bdd0eb0e876625b3c57aae16b"
         },
         "reason": "Record the complete corrected v2 normal-mode replay and retain all v1 counts/receipts and guard failure-mode evidence; no mathematical scope or final-review promotion."
+      },
+      "final_edition_pin_refresh": {
+        "path": "results/research-progress/methods-current/VERIFICATION.json",
+        "before_public_pin": {
+          "bytes": 16097,
+          "sha256": "2f8055479b4e6547e8142fabeeab655b46d4a73bdd0eb0e876625b3c57aae16b"
+        },
+        "after_public_pin": {
+          "bytes": 16566,
+          "sha256": "d3bb070cd3dbe471a2867fde4b28b9c9533807a911d48fc808060f8eb7183960"
+        },
+        "reason": "Pin refreshed at the final edition of December 2026 to the file as it has stood since 5 November 2026; earlier records remain historical."
       }
     },
     {

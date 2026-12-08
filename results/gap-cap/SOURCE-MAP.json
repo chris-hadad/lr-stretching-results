@@ -47,8 +47,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1594,
-      "sha256": "193fb2cb40e6d8f960de84621f151652648b40fa8e74ebfbf2a137755cb5c976",
+      "bytes": 1595,
+      "sha256": "dee2eeac5a3d20b370e5f0093f4e32da7340693be84729e3145c98fee8670c47",
       "origin": {
         "transformation": "New reader-facing curation and portable adapter. Correct prose spacing and distinguish fresh candidate replay from pending publication review.",
         "sources": [
@@ -70,6 +70,12 @@
         {
           "previous_included_sha256": "4f874c133dd241cba4bedb67b8f0a5e03329533a97412409ffcc1ca6b3797bcf",
           "current_included_sha256": "193fb2cb40e6d8f960de84621f151652648b40fa8e74ebfbf2a137755cb5c976"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "193fb2cb40e6d8f960de84621f151652648b40fa8e74ebfbf2a137755cb5c976",
+          "current_included_sha256": "dee2eeac5a3d20b370e5f0093f4e32da7340693be84729e3145c98fee8670c47",
+          "transformation": "Final edition, December 2026: editorial correction of a defect that predates this edition (made in its own editorial commit); mathematical content unchanged."
         }
       ]
     },

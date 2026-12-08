@@ -300,14 +300,22 @@
     },
     {
       "path": "pro027/028-ALL-RANK6-FIVE-COORDINATE-POSITIVITY.md",
-      "bytes": 13203,
-      "sha256": "0406c1368aaaf2919ba7e1e8f96e5eaeded321b6d1240ede27dda294e4159900",
+      "bytes": 13204,
+      "sha256": "20eda0f5b53fec30b8d2af13481c15251a0364777a83636ac9c1b4e6ccd1db1a",
       "editorial_baseline": {
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "bytes": 12533,
         "sha256": "5656cf9296d53b7caad7767f0b1ccb06eee4cbb9fe2abd9a3c15898020a075d5"
       },
-      "transformation": "Public mathematical exposition; original source version retained in provenance."
+      "transformation": "Public mathematical exposition; original source version retained in provenance.",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "0406c1368aaaf2919ba7e1e8f96e5eaeded321b6d1240ede27dda294e4159900",
+          "current_included_sha256": "20eda0f5b53fec30b8d2af13481c15251a0364777a83636ac9c1b4e6ccd1db1a",
+          "transformation": "Final edition, December 2026: editorial correction of a defect that predates this edition (made in its own editorial commit); mathematical content unchanged."
+        }
+      ]
     },
     {
       "path": "pro027/029-EXACT-LATTICE-ISOMETRIES-AND-FINITE-CERTIFICATE.md",

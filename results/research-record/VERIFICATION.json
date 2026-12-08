@@ -1,0 +1,24 @@
+{
+  "schema": "curated-module-verification/v1",
+  "status": "RECORD_ONLY",
+  "scope": "A dated record of the research program's lower-standing material, final as of December 2026. Each entry of README.md states its own standing and conditions. No program, data file or proof manuscript ships with this module, so nothing here is replayed.",
+  "entries": {
+    "section_1_entries": 19,
+    "conjectures": 28,
+    "not_yet_read_not_verified_or_campaign_only": 11,
+    "computations": 11,
+    "refutations": 16,
+    "mechanism_atlas": 2,
+    "methods_and_tools": 5,
+    "total": 92
+  },
+  "standing_rule": "A result read by one fresh internal AI reader, the program's standard until November 2026, is labelled 'not verified under the four-reading rule'. The four-reading rule asks for four fresh internal readings, of the whole proof and lemma by lemma, by two model families; any located defect rejects the submitted version. Section 1's 19 entries include two exceptions: R1.5, read by two readers, and R1.16, read only by the audit of the session that wrote it.",
+  "computational_replay": "None in this module.",
+  "independent_review": "Internal AI review only, at the scope each entry states. No external human review, Lean verification or novelty is asserted.",
+  "exclusions": [
+    "Results published in the main catalog and their own modules",
+    "The internal check of the external counterexample claim, recorded in results/external-counterexample-check/",
+    "Any claim of priority or historical novelty",
+    "The arguments, programs and data behind the entries, which remain in the project's research archive"
+  ]
+}

@@ -2461,8 +2461,8 @@
     {
       "module": "four-letter",
       "path": "README.md",
-      "bytes": 5738,
-      "sha256": "d81b40dae135cb5ebb76390584469e51b5a763daabb145103e766851b6ba099f",
+      "bytes": 5806,
+      "sha256": "92d2636197812574706701c567a81412bffaf43acb8f7e714dfbafd8d9bc4e1a",
       "transformation": "Dated current exposition of detached u>=s originals, gain u>=2s, connected collars and all-m low-three bounds; retain exact hypotheses, literal constructors, inherited A82 premises and open complements.",
       "origin_kind": "PUBLIC_EXPOSITION_OR_PORTABLE_WRAPPER",
       "before_public_pin": {
@@ -2487,6 +2487,18 @@
           "sha256": "d81b40dae135cb5ebb76390584469e51b5a763daabb145103e766851b6ba099f"
         },
         "reason": "Final replay-status sentence only; explicit strictly-positive coefficient language, height heading and original mathematical scope retained."
+      },
+      "final_edition_update": {
+        "path": "results/four-letter/README.md",
+        "before_public_pin": {
+          "bytes": 5738,
+          "sha256": "d81b40dae135cb5ebb76390584469e51b5a763daabb145103e766851b6ba099f"
+        },
+        "after_public_pin": {
+          "bytes": 5806,
+          "sha256": "92d2636197812574706701c567a81412bffaf43acb8f7e714dfbafd8d9bc4e1a"
+        },
+        "reason": "Final edition, December 2026: the current-status pointer and the final edition's reader sentences; mathematical formulas and scopes unchanged."
       }
     },
     {

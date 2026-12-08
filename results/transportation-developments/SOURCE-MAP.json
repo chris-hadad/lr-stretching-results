@@ -59,8 +59,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8675,
-      "sha256": "5aecc6fd2a71f52800d734b4e3ee80638981320137fed925345e0e7d0dfc0cf3",
+      "bytes": 8876,
+      "sha256": "8232242bcfa43e5dc6f2b88cb9cfccf703ea65d0e9d87627cbc89889e9b9d4bb",
       "origin": {
         "repository": "lr-stretching-results",
         "source": "A83 curated explanatory update from accepted proofs",
@@ -86,6 +86,12 @@
           "previous_included_sha256": "1094b6d923badffd7e794234a70ab88e7ac99ece64bd955e1110a8fb80a50194",
           "current_included_sha256": "5aecc6fd2a71f52800d734b4e3ee80638981320137fed925345e0e7d0dfc0cf3",
           "transformation": "Link to recent finite transportation parents."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5aecc6fd2a71f52800d734b4e3ee80638981320137fed925345e0e7d0dfc0cf3",
+          "current_included_sha256": "8232242bcfa43e5dc6f2b88cb9cfccf703ea65d0e9d87627cbc89889e9b9d4bb",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -1106,8 +1112,8 @@
     },
     {
       "path": "proofs/A59-TWO-CAP-BANDS-PROOF.md",
-      "bytes": 8660,
-      "sha256": "b2a7eebfd0f99875fc585c4997eb299caa4fb08d02fe52ca56a05f278d1e3763",
+      "bytes": 8629,
+      "sha256": "8fa432e58cd57816e03d6d31cc3a64d08eec62ab4fa25573156d4e238c5f8903",
       "origin": {
         "repository": "stretched-lr-research",
         "source": "methods/astra059-2026-09-27/root-science/TWO-CAP-BANDS-PROOF.md",
@@ -1146,7 +1152,15 @@
             "transformation": "Current actual GitHub GFM presentation; mathematical TeX sequence is exactly unchanged, all ASCII displays checked in full."
           }
         ]
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "b2a7eebfd0f99875fc585c4997eb299caa4fb08d02fe52ca56a05f278d1e3763",
+          "current_included_sha256": "8fa432e58cd57816e03d6d31cc3a64d08eec62ab4fa25573156d4e238c5f8903",
+          "transformation": "Final edition, December 2026: editorial correction of a defect that predates this edition (made in its own editorial commit); mathematical content unchanged."
+        }
+      ]
     },
     {
       "path": "proofs/A60-GROUPED-BANDS.md",

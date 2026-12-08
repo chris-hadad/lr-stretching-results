@@ -1,0 +1,24 @@
+{
+  "schema": "curated-recent-mathematical-module/v1",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 88074,
+      "sha256": "32c149a4985d6eded93572fd761efef19f314a59528bf414fe678852f51abef0",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "New public record of the research program's lower-standing results, conjectures with their status, refutations, mechanism atlas and tool findings, each at its recorded label."
+      }
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 1629,
+      "sha256": "4f192c3e8260fee432c609ad086a5751d7631d3a792ce80403021fbe14d60012",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "Record-only module verification metadata: entry counts, the standing rule and exclusions; nothing is replayed."
+      }
+    }
+  ],
+  "scope": "Complete module membership and byte hashes. Record-only module: no program, data file or proof manuscript ships with it, and the map asserts no mathematical verification."
+}

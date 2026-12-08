@@ -39,7 +39,7 @@
       "sha256": "3247de2c6e34bb449d715f2be2f69b347972c7b77a13541bc81185794900b001"
     },
     {
-      "bytes": 7338,
+      "bytes": 7317,
       "origin": {
         "repository": "stretched-lr-research",
         "source": "methods/astra010-2026-09-14/publication-docs/QUOTIENTS.md",
@@ -55,16 +55,22 @@
         ]
       },
       "path": "QUOTIENTS.md",
-      "sha256": "10435c4a4ee5498940567b29ad7cfe0dd81b89d62325128282768e208b2d94aa",
+      "sha256": "5c1d334145f761b1d06b2e7552d83f00e3535fb900227a19bc4cf49062012746",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "439e8096f0774ad98e2a46abd3687b27e0f653c082c0c5afcda2eafba6dce563",
           "current_included_sha256": "10435c4a4ee5498940567b29ad7cfe0dd81b89d62325128282768e208b2d94aa"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "10435c4a4ee5498940567b29ad7cfe0dd81b89d62325128282768e208b2d94aa",
+          "current_included_sha256": "5c1d334145f761b1d06b2e7552d83f00e3535fb900227a19bc4cf49062012746",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
-      "bytes": 5363,
+      "bytes": 5429,
       "origin": {
         "repository": "stretched-lr-research",
         "source": "methods/astra010-2026-09-14/publication-docs/README.md",
@@ -80,11 +86,17 @@
         ]
       },
       "path": "README.md",
-      "sha256": "b232cc1bd93d870802797ecca6fc5f5d3b382416c824dbf942e3da40de13930f",
+      "sha256": "b565763bea3149deb406a9cf7d5c69dce5d747fdc1724c4f88c0ef0d9d755673",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "d398a3da4b90f50ad0bd6ffe1272fb2de93976192f834ac2c5c64065ee71787c",
           "current_included_sha256": "b232cc1bd93d870802797ecca6fc5f5d3b382416c824dbf942e3da40de13930f"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "b232cc1bd93d870802797ecca6fc5f5d3b382416c824dbf942e3da40de13930f",
+          "current_included_sha256": "b565763bea3149deb406a9cf7d5c69dce5d747fdc1724c4f88c0ef0d9d755673",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },

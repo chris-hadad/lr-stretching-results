@@ -1,0 +1,41 @@
+{
+  "schema": "curated-module-verification/v1",
+  "status": "RECORD_ONLY",
+  "scope": "What this project checked of Theorem 1 (Cases A and B) of an external preprint and of two of its strip examples (84 and 96 rows), at internal standing. No program or data file ships with this module, so nothing here is replayed.",
+  "source": {
+    "citation": "Y. Xin, Counterexamples and prescribed coefficients in stretched Littlewood-Richardson polynomials, Zenodo",
+    "doi": "10.5281/zenodo.24435502",
+    "version": "1, 26 November 2026",
+    "pages": 159,
+    "pdf_sha256": "c8659f2e9af623583e90c9c1ceff55e85668eefdab7edcafae44fca6c0b7a4b5"
+  },
+  "records": {
+    "verification_work": {
+      "label": "not confirmed here",
+      "rule": "A coefficient value is confirmed only when two programs built on materially different counting models rebuild it from the raw triple."
+    },
+    "counterexample_search": {
+      "label": "verified locally",
+      "date": "2026-12-06"
+    }
+  },
+  "readings": {
+    "fresh_internal_readings": 4,
+    "model_families": ["Opus", "Codex"],
+    "no_located_defect": 4,
+    "of_which_confirmed_with_conditions": 1
+  },
+  "computations": {
+    "cases_A_and_B": "Both printed linear coefficients reproduced exactly, as reduced fractions, by three programs of the verification work, all evaluating the preprint's kind of formula (a Weyl-character sum).",
+    "second_counting_model": "Computed by one program written in this project, not independently read. Agrees with the character model at both triples for stretches 1 to 7, at the linear coefficient for 11, 22 and 33 copies on the ray through Case B, and on whole polynomials for 8 copies and fewer; it does not reach the linear coefficient at 186 or 187 copies.",
+    "strip_examples_84_and_96_rows": "One program, not yet checked by a second method."
+  },
+  "computational_replay": "None in this module.",
+  "independent_review": "Internal AI review and internal computation only. This is not a proof, a formal verification or an external review.",
+  "exclusions": [
+    "The preprint's Theorems 2-4, its other examples and the rest of its appendices (the 84-row example's printed values, in Appendix B, p. 78, were compared)",
+    "The preprint's section 1.4 evaluation at Cases A and B, its p. 10 interval-integral sum term by term, and its code",
+    "Polynomiality, which is cited",
+    "Any counting certificate for the claimed triples"
+  ]
+}

@@ -604,8 +604,8 @@
       "provenance": "Current authored reader, metadata or packaging file; no earlier mathematical source equivalence is asserted"
     },
     {
-      "included_bytes": 31276,
-      "included_sha256": "182ccd3e7f3a23ce764349d3d4e581004c474fa28f2c2b1e4a01da18ae55a8a5",
+      "included_bytes": 32146,
+      "included_sha256": "2fe573ebb6e487e4411826efa3c9d9a98ea0a6ba0d37e5c2da7d8c68c3b356b9",
       "path": "AI-ASSISTANCE.md",
       "provenance": "Authored September 14, 2026 retrospective of AI assistance and research process, grounded in project records and the research director's stated model history. No new mathematical result or execution is asserted.",
       "publication_refresh_history": [
@@ -645,6 +645,12 @@
           "previous_included_sha256": "b5418e1f0d3bffe8fbf71ca2315a1d9c2c25559e8f18ceb3967423c3595c2ba1",
           "current_included_sha256": "182ccd3e7f3a23ce764349d3d4e581004c474fa28f2c2b1e4a01da18ae55a8a5",
           "transformation": "Correct verification scope and attribution or the content-only source membership checks after internal edition review."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "182ccd3e7f3a23ce764349d3d4e581004c474fa28f2c2b1e4a01da18ae55a8a5",
+          "current_included_sha256": "2fe573ebb6e487e4411826efa3c9d9a98ea0a6ba0d37e5c2da7d8c68c3b356b9",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -703,8 +709,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "25d735d14795cbf40689dae20fb00c1e75220eede1d9cff361b1a4a7378f24a0"
       },
-      "included_bytes": 16229,
-      "included_sha256": "c546ba47244236c9274f3896265001016f4be2f05762a3080b9d90568cc0bdab",
+      "included_bytes": 16282,
+      "included_sha256": "1354c29e78417c55e84017c193c34de8818bddc169d0076ef98a24b087eda976",
       "path": "METHODS.md",
       "previous_included_sha256": "b1dc6ae5d10894e7a661ca9ed670498dcfd1405be3e8c1843e67168743d1af7c",
       "provenance": "New September 13 authored exposition, verification adapter or source-projected mathematical input; module/source maps state the exact dependencies.",
@@ -729,6 +735,12 @@
           "previous_included_sha256": "6a91873b86973942689bfea579d8d44b862a6726fe4209132939c4385a4d0e72",
           "current_included_sha256": "c546ba47244236c9274f3896265001016f4be2f05762a3080b9d90568cc0bdab",
           "transformation": "Updated reader edition, dated provenance and verification routes."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "c546ba47244236c9274f3896265001016f4be2f05762a3080b9d90568cc0bdab",
+          "current_included_sha256": "1354c29e78417c55e84017c193c34de8818bddc169d0076ef98a24b087eda976",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -739,8 +751,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "70158ea43e387e5e316b39caeb25436f3e05c7f72f070690498fa59371a2cd60"
       },
-      "included_bytes": 20096,
-      "included_sha256": "c99b6a6b622f033e0e56edea08524ae96cffaf856180e8d214cfd49ed1347e69",
+      "included_bytes": 20194,
+      "included_sha256": "6a3fe28fd987320034af2de56510dfbda6c0b11c47778de2a4dd229fb9c61351",
       "path": "PROVENANCE.md",
       "previous_included_sha256": "e818d2b962e2f3b80b88d1e1f25b110837d4e75c2e07244c16730ca0894e3809",
       "prior_included_sha256": "20b2ffcc4b075acb9d191248b128633b52b693f056cab61e8a7e90c415a72ff3",
@@ -780,14 +792,28 @@
           "previous_included_sha256": "e2d2bce69e429359ad80f77b20c891481d816eb84f8e4ea0f37b3e125249cf9b",
           "current_included_sha256": "c99b6a6b622f033e0e56edea08524ae96cffaf856180e8d214cfd49ed1347e69",
           "transformation": "Updated reader edition, dated provenance and verification routes."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "c99b6a6b622f033e0e56edea08524ae96cffaf856180e8d214cfd49ed1347e69",
+          "current_included_sha256": "6a3fe28fd987320034af2de56510dfbda6c0b11c47778de2a4dd229fb9c61351",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
-      "included_bytes": 7996,
-      "included_sha256": "e162a52535846bc4dc6175cb6df414a3f10de38bade211b1107c8452a970f364",
+      "included_bytes": 25262,
+      "included_sha256": "dda870bcd8a048ceadff0cd9614c3a558bba56cb870fa94dec437630a4d6ef68",
       "path": "PUBLICATION-CHECKS.json",
-      "provenance": "New September 13 authored exposition, verification adapter or source-projected mathematical input; module/source maps state the exact dependencies."
+      "provenance": "New September 13 authored exposition, verification adapter or source-projected mathematical input; module/source maps state the exact dependencies.",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "e162a52535846bc4dc6175cb6df414a3f10de38bade211b1107c8452a970f364",
+          "current_included_sha256": "dda870bcd8a048ceadff0cd9614c3a558bba56cb870fa94dec437630a4d6ef68",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "editorial_baseline": {
@@ -795,10 +821,18 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "a216b7595b82f3eb5164babd01f9c34f5fceab9b52949bda389ca20d82eb7102"
       },
-      "included_bytes": 3560,
-      "included_sha256": "541dded9cb6e5edf1b268efd5c4c3be72af6d75039f48bd8afba97954349f57b",
+      "included_bytes": 6360,
+      "included_sha256": "74dcce7d03c666edaf522345f813da907aedebeb2711c32aac29b4553345a6cc",
       "path": "PUBLICATION-CHECKS.md",
-      "provenance": "New September 13 authored exposition, verification adapter or source-projected mathematical input; module/source maps state the exact dependencies."
+      "provenance": "New September 13 authored exposition, verification adapter or source-projected mathematical input; module/source maps state the exact dependencies.",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "541dded9cb6e5edf1b268efd5c4c3be72af6d75039f48bd8afba97954349f57b",
+          "current_included_sha256": "74dcce7d03c666edaf522345f813da907aedebeb2711c32aac29b4553345a6cc",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "current_update": "Three-letter family update, 14 September 2026; older evidence remains unchanged.",
@@ -807,8 +841,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "573a7f8478d2c682846366fb69e6f5c480fcd4635ae9a19f87e6bc0e261fcb05"
       },
-      "included_bytes": 13600,
-      "included_sha256": "2392a77f01db2a1bde3793a6ba54ca67a17e868145530e76196f59d28bbc5c08",
+      "included_bytes": 25140,
+      "included_sha256": "ed4f5ab86b109813c395be854354cb9c8a2e9180c7b4c6e116f3c5e057d40d22",
       "path": "README.md",
       "pre_licensing_included_sha256": "2b6abf0e71abaa3319dcb2bd4fb68b09f7972c28f054809abe64a85b910860a3",
       "previous_included_sha256": "257794436e1fb28353355ee13f9766825c50fde5e4bf9c8f6971150043259a4a",
@@ -843,6 +877,12 @@
           "previous_included_sha256": "0541847a9ce4553408a4031e72dc17abcc1700ffa04e22e881c0167bfa9bfe43",
           "current_included_sha256": "2392a77f01db2a1bde3793a6ba54ca67a17e868145530e76196f59d28bbc5c08",
           "transformation": "Updated reader edition, dated provenance and verification routes."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "2392a77f01db2a1bde3793a6ba54ca67a17e868145530e76196f59d28bbc5c08",
+          "current_included_sha256": "ed4f5ab86b109813c395be854354cb9c8a2e9180c7b4c6e116f3c5e057d40d22",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ],
       "publication_update_note": "GitHub rendering compatibility: replace thirteen unsupported operatorname commands with upright function names via mathrm; use native fenced math and protected inline math so original TeX escapes survive. Mathematical expression tokens otherwise unchanged; no executable, numerical, PDF or TeX-source change."
@@ -853,8 +893,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "7f4b6f240ede2dc014e53be82dc8739a145e61b385a1b4e7ce92f9a4092bf254"
       },
-      "included_bytes": 16385,
-      "included_sha256": "5f926092af31c627ea780fefeca56a4a3f31073e00974391c05e729b4b0e1d93",
+      "included_bytes": 14335,
+      "included_sha256": "dcee1f0127a605ed3afec4ca7a045a9c43ba5b1afd65827446b658967f16ab67",
       "path": "REFERENCE-NOTES.md",
       "provenance": "New September 13 authored exposition, verification adapter or source-projected mathematical input; module/source maps state the exact dependencies.",
       "publication_refresh_history": [
@@ -872,6 +912,12 @@
           "previous_included_sha256": "bd4f866baf763e6a2464f032edf516fa03da4e1678d08810bb87fbb582d158a9",
           "current_included_sha256": "5f926092af31c627ea780fefeca56a4a3f31073e00974391c05e729b4b0e1d93",
           "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5f926092af31c627ea780fefeca56a4a3f31073e00974391c05e729b4b0e1d93",
+          "current_included_sha256": "dcee1f0127a605ed3afec4ca7a045a9c43ba5b1afd65827446b658967f16ab67",
+          "transformation": "Final edition, December 2026: editorial correction of a defect that predates this edition (made in its own editorial commit); mathematical content unchanged."
         }
       ]
     },
@@ -882,8 +928,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "9891dce9095020eab945d8490414b9bc37f2318f38153fffa7fc66ca502ab77e"
       },
-      "included_bytes": 16377,
-      "included_sha256": "3a1d0868d208ee6ec78b42bcfad7e0db303af43554078aa85cb8f68335f287ac",
+      "included_bytes": 16930,
+      "included_sha256": "10170777736c77df848a76572d447038afe4980c87164681b4f1503db87064cb",
       "path": "REFERENCES.md",
       "previous_included_sha256": "c353b2b7a5d26bc96c15a1946f16afcdd5b2f0ad4b807183591d1571511b12c3",
       "prior_included_sha256": "70b6ddf5615877548dd352fbef56554343ec4cf626e4281e27a4cce65e2b2890",
@@ -909,6 +955,12 @@
           "previous_included_sha256": "0788d69c72abafb8252a123a8c65723ffadc15a8fe46c3778150d37eb5e39e02",
           "current_included_sha256": "3a1d0868d208ee6ec78b42bcfad7e0db303af43554078aa85cb8f68335f287ac",
           "transformation": "Updated reader edition, dated provenance and verification routes."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "3a1d0868d208ee6ec78b42bcfad7e0db303af43554078aa85cb8f68335f287ac",
+          "current_included_sha256": "10170777736c77df848a76572d447038afe4980c87164681b4f1503db87064cb",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -919,8 +971,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "d96f1a8806bd468fd81739bba9b46be8be24dc37092c1c9fcc6a1b62afe7f92d"
       },
-      "included_bytes": 19712,
-      "included_sha256": "bd3626c2f3395c47c112a4eec20420d3752cd8ea9fb06025c963c9f232346dc8",
+      "included_bytes": 20112,
+      "included_sha256": "e6839370f23c6e925374d56b2ad7537a58092da2071c5195c013be2fc7883436",
       "path": "REPRODUCING.md",
       "previous_included_sha256": "fba0d28df26ad2d318c252b17e7f3222b4c474d432015867e04bdd158472653b",
       "prior_included_sha256": "dc4babcf73d54a99dc588d41ce55717c139166077dedca7dd40341a68cfef99e",
@@ -959,6 +1011,12 @@
           "previous_included_sha256": "27ca61333c25d66d2e260ebccc812e9bad3b0f08f06a6803315be2c91e24e909",
           "current_included_sha256": "bd3626c2f3395c47c112a4eec20420d3752cd8ea9fb06025c963c9f232346dc8",
           "transformation": "Updated reader edition, dated provenance and verification routes."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "bd3626c2f3395c47c112a4eec20420d3752cd8ea9fb06025c963c9f232346dc8",
+          "current_included_sha256": "e6839370f23c6e925374d56b2ad7537a58092da2071c5195c013be2fc7883436",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -969,8 +1027,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "b0bf3ed847a6ffff27add8b39cf706a9f77d73e60ce58bdd2d108fe8e1af56aa"
       },
-      "included_bytes": 26429,
-      "included_sha256": "d2be30b3cc4c7cf7c89e90c49b0b876c9a59bf7c6cf558516a6e5081054834dc",
+      "included_bytes": 35863,
+      "included_sha256": "37c6fc8dcef99515d0563cccc67100ba81c1f42b20edb48bb86da7018cfcceda",
       "path": "RESULTS.md",
       "previous_included_sha256": "0929e2a93b3cac77cecf1e8024f16d7ef2f0bee65e91eba9aaec92e9b69754ab",
       "prior_included_sha256": "e153b88b3010587b9b5df1decff7c944e73055eabd29c33eaab351d937d33cc4",
@@ -1007,6 +1065,12 @@
           "previous_included_sha256": "f68d560194903f3d2e323a7e04f0de220e6edb53b2887fe697f6509052e2206c",
           "current_included_sha256": "d2be30b3cc4c7cf7c89e90c49b0b876c9a59bf7c6cf558516a6e5081054834dc",
           "transformation": "Updated reader edition, dated provenance and verification routes."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "d2be30b3cc4c7cf7c89e90c49b0b876c9a59bf7c6cf558516a6e5081054834dc",
+          "current_included_sha256": "37c6fc8dcef99515d0563cccc67100ba81c1f42b20edb48bb86da7018cfcceda",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -1017,8 +1081,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "755c565d0bf58fc4fbcc6a886c0fa737f75c85152bc99fa4894e28e7b1144b6a"
       },
-      "included_bytes": 4784,
-      "included_sha256": "bdf4218f3a5555c3a36ea8d698e0be71470293ce43cc339d4f5834b641dc5ea2",
+      "included_bytes": 5699,
+      "included_sha256": "9edc66558eeab7452a96f18275b53df822b730962650570c71e0c81c708862a9",
       "path": "SHARING.md",
       "pre_licensing_included_sha256": "c0f2f58634baa28e4c7836eaabf03cbfa7aa5b98e6a6f136a14c9d1b7cc0f7fe",
       "previous_included_sha256": "3aa05db44671eaedb6873c921a1f5377a8861954683980cfd87737020ff5bc17",
@@ -1045,6 +1109,12 @@
           "previous_included_sha256": "98393f82b0230978958cea0b4376bf3084b942017cbbf23131ef0d2768558c47",
           "current_included_sha256": "bdf4218f3a5555c3a36ea8d698e0be71470293ce43cc339d4f5834b641dc5ea2",
           "transformation": "Dated formal-project and paper status, with historical source records preserved."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "bdf4218f3a5555c3a36ea8d698e0be71470293ce43cc339d4f5834b641dc5ea2",
+          "current_included_sha256": "9edc66558eeab7452a96f18275b53df822b730962650570c71e0c81c708862a9",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -1061,8 +1131,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "7729b13d06663899dedb7a271576ce0b2f74bb37c8f096085bb2d9c3e2200364"
       },
-      "included_bytes": 8992,
-      "included_sha256": "9cad494cb47716d422934471ea370614b8f10645846a41c0e8c5ac092f5e61c0",
+      "included_bytes": 9167,
+      "included_sha256": "2a5b104b9e21f8b3bf88a88e947d40e6eda02a781d66968896b0851c89566e18",
       "path": "papers/families-and-compensation.md",
       "previous_included_sha256": "c0518568932803bf3d39621f1c3f628dabf623b0c50c013a2c6d1a816efd51f4",
       "prior_included_sha256": "891a207b92fd74eee4128dcdb49e21012b654296842436b3dda7fd7f26132331",
@@ -1099,12 +1169,18 @@
           "previous_included_sha256": "b4e78a67a671d34ad54e3acbbdbc9f2baafcabc51ed989fce853c2e4d1473d76",
           "current_included_sha256": "9cad494cb47716d422934471ea370614b8f10645846a41c0e8c5ac092f5e61c0",
           "transformation": "Dated formal-project and paper status, with historical source records preserved."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "9cad494cb47716d422934471ea370614b8f10645846a41c0e8c5ac092f5e61c0",
+          "current_included_sha256": "2a5b104b9e21f8b3bf88a88e947d40e6eda02a781d66968896b0851c89566e18",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
-      "included_bytes": 16981,
-      "included_sha256": "e2300ef9e1d6b66584760690aa3aef5c6221ad66b9b42a164dbc9508a62d5dd4",
+      "included_bytes": 17156,
+      "included_sha256": "d9aa10709a8cdf18aa176884ba4d9f35ca8e00740da28dbb4592d8f78b94ff2c",
       "path": "papers/finite-box.md",
       "provenance": "New September 13 authored exposition, verification adapter or source-projected mathematical input; module/source maps state the exact dependencies.",
       "publication_refresh_history": [
@@ -1121,6 +1197,12 @@
           "previous_included_sha256": "11819db986cf3744604821f4fcefe2c864020a89d9ad4dfad1237d86be2cfc4c",
           "current_included_sha256": "e2300ef9e1d6b66584760690aa3aef5c6221ad66b9b42a164dbc9508a62d5dd4",
           "transformation": "Dated formal-project and paper status, with historical source records preserved."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "e2300ef9e1d6b66584760690aa3aef5c6221ad66b9b42a164dbc9508a62d5dd4",
+          "current_included_sha256": "d9aa10709a8cdf18aa176884ba4d9f35ca8e00740da28dbb4592d8f78b94ff2c",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ],
       "publication_update_note": "GitHub rendering compatibility: replace thirteen unsupported operatorname commands with upright function names via mathrm; use native fenced math and protected inline math so original TeX escapes survive. Mathematical expression tokens otherwise unchanged; no executable, numerical, PDF or TeX-source change."
@@ -1472,6 +1554,24 @@
       "included_sha256": "c2958337c4183c6bbe12659df976b51638153ef9ff947e3a143277bd973e2ae6"
     },
     {
+      "path": "results/external-counterexample-check/README.md",
+      "provenance": "Final edition, December 2026: dated record page or record-only module metadata. The module map binds the exact bytes; no mathematical verification is asserted by the map.",
+      "included_sha256": "72af466e6d1b1a3cf20e1f627091a79c453d0fb8e87c7eb307e534557d0b9a85",
+      "included_bytes": 13034
+    },
+    {
+      "path": "results/external-counterexample-check/SOURCE-MAP.json",
+      "provenance": "Final edition, December 2026: dated record page or record-only module metadata. The module map binds the exact bytes; no mathematical verification is asserted by the map.",
+      "included_sha256": "d8250d4f54dcf65be32327ea2a37b7d04b436827d2981eb4544423a37241f628",
+      "included_bytes": 1029
+    },
+    {
+      "path": "results/external-counterexample-check/VERIFICATION.json",
+      "provenance": "Final edition, December 2026: dated record page or record-only module metadata. The module map binds the exact bytes; no mathematical verification is asserted by the map.",
+      "included_sha256": "a026768a7a178dcc7b2e31153ac8b42b0bbd7a68e0b47a8c8ece60cdd0d3bcb3",
+      "included_bytes": 2433
+    },
+    {
       "editorial_baseline": {
         "bytes": 21953,
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
@@ -1489,8 +1589,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "f3d058f7e0d4a574326fbfbd84ed35904cf8961d653046bb0b7eda63f9d8e078"
       },
-      "included_bytes": 19656,
-      "included_sha256": "7f0e1972818a86b8ac4f564b7df2e6d83066a754d9e81eb59461dea818f17b14",
+      "included_bytes": 19767,
+      "included_sha256": "a6734e8afb46b7187afc40e72c1681d926d8ebe0c1ea113f2ea37475a29ddf60",
       "path": "results/families-and-obstructions/README.md",
       "previous_included_sha256": "afb15618eb69f56893e456c2f8e3db02b84653fafa186c2d2cb7027285e1e8ac",
       "prior_included_sha256": "695803bfcdb68eabd3860dd76d23bd572a7472f9350e0d25c91aaa868e4a52f8",
@@ -1516,6 +1616,12 @@
           "previous_included_sha256": "1165a8f04ab85df72254db4a9e4cb44cf7dd96c99272434bdfc9a5306a4fc117",
           "current_included_sha256": "7f0e1972818a86b8ac4f564b7df2e6d83066a754d9e81eb59461dea818f17b14",
           "transformation": "Curated result, scope, search or archive status and supporting source records."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "7f0e1972818a86b8ac4f564b7df2e6d83066a754d9e81eb59461dea818f17b14",
+          "current_included_sha256": "a6734e8afb46b7187afc40e72c1681d926d8ebe0c1ea113f2ea37475a29ddf60",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -1526,7 +1632,7 @@
         "sha256": "c47d1916d3e26926087feb1635deacb6c3a067c9ac44222f7f7e33a75b2f3ea0"
       },
       "included_bytes": 255548,
-      "included_sha256": "9f449ee77b271576331cb6c15ce249f1d6221ed0027a6fdb4b24174c873bb626",
+      "included_sha256": "73cf5f5c52df8776756e3a0146455e7668a6eb7652aa64b556a9044b17e0143a",
       "path": "results/families-and-obstructions/SOURCE-MAP.json",
       "prior_included_sha256": "4ab7695a2c1ae8b7cebc8d78771816b2fa62649cea4fce146f7575de472615d0",
       "provenance": "Current authored reader, metadata or packaging file; no earlier mathematical source equivalence is asserted",
@@ -1544,6 +1650,12 @@
           "previous_included_sha256": "485c0e66832b3497989831e648c1525d7ea2c739c4b2b61091d38f08494412a9",
           "current_included_sha256": "9f449ee77b271576331cb6c15ce249f1d6221ed0027a6fdb4b24174c873bb626",
           "date": "2026-10-12"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "9f449ee77b271576331cb6c15ce249f1d6221ed0027a6fdb4b24174c873bb626",
+          "current_included_sha256": "73cf5f5c52df8776756e3a0146455e7668a6eb7652aa64b556a9044b17e0143a",
+          "transformation": "Final edition, December 2026: editorial correction of a defect that predates this edition (made in its own editorial commit); mathematical content unchanged."
         }
       ]
     },
@@ -6345,10 +6457,18 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "8d72f1a2665a88d14d26197c8915b3399fb80957523ebbe16af0e3ca39999091"
       },
-      "included_bytes": 22047,
-      "included_sha256": "501768c696374f2fe48899fb2ad0e77a444404f986b11a0197fb1dc1d24ea94a",
+      "included_bytes": 23699,
+      "included_sha256": "1617c9bdc3db0ed3864b355dbfb4e9524c33a23414567433af9ac5ec5795a44c",
       "path": "results/families-and-obstructions/proofs/SOURCE-CUT.json",
-      "provenance": "Current authored reader, metadata or packaging file; no earlier mathematical source equivalence is asserted"
+      "provenance": "Current authored reader, metadata or packaging file; no earlier mathematical source equivalence is asserted",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "501768c696374f2fe48899fb2ad0e77a444404f986b11a0197fb1dc1d24ea94a",
+          "current_included_sha256": "1617c9bdc3db0ed3864b355dbfb4e9524c33a23414567433af9ac5ec5795a44c",
+          "transformation": "Final edition, December 2026: editorial correction of a defect that predates this edition (made in its own editorial commit); mathematical content unchanged."
+        }
+      ]
     },
     {
       "editorial_baseline": {
@@ -6982,8 +7102,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "1788c98f3437cb3af78308ef38cf1f6815ea07dd56193b84b8d63f402c4ca5be"
       },
-      "included_bytes": 34522,
-      "included_sha256": "d31a4827bea200b16fdc34abdcd6573c798b94f1151c1714f3612bd38db55043",
+      "included_bytes": 35442,
+      "included_sha256": "cabe5cbcd009109fa5b59af63721b6a8fc1aacd5692ad475bd053e77c90c423d",
       "path": "results/finite-box/FILE-MANIFEST.json",
       "prior_included_sha256": "477ee7bc238516ca70768b9ac565131ca12822b8e8e33b17c9a29e49ffc1797e",
       "provenance": "Current authored reader, metadata or packaging file; no earlier mathematical source equivalence is asserted",
@@ -6991,6 +7111,12 @@
         {
           "previous_included_sha256": "47925674d10136778a57d9ce46bd6a8036014cc558b13954b5ffc0ed9f7848e5",
           "current_included_sha256": "d31a4827bea200b16fdc34abdcd6573c798b94f1151c1714f3612bd38db55043"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "d31a4827bea200b16fdc34abdcd6573c798b94f1151c1714f3612bd38db55043",
+          "current_included_sha256": "cabe5cbcd009109fa5b59af63721b6a8fc1aacd5692ad475bd053e77c90c423d",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -7025,8 +7151,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "b9ee5efcf6c915d150e884570921ebc1d53af6a945c13bd4daf875cce39ccb0e"
       },
-      "included_bytes": 6815,
-      "included_sha256": "42a63932eccc2a05f0b13a4a5ae05eed0eedbbfadb92e285b38165c86925f422",
+      "included_bytes": 6870,
+      "included_sha256": "e68bb72a813648e8b967cf321aeb2828af5fb18e412d5bf4b44a083e35a197a1",
       "path": "results/finite-box/README.md",
       "prior_included_sha256": "e21075fdd88ef81b15f40f73029a0f421dbd4c34f0353745deda0b2fe3e4c99a",
       "source_map": "results/finite-box/SOURCE-MAP.json",
@@ -7035,6 +7161,12 @@
         {
           "previous_included_sha256": "ae3240563170318586b8e9c0e588d3ffbc209704caefa0254ae67bb2c164e6b3",
           "current_included_sha256": "42a63932eccc2a05f0b13a4a5ae05eed0eedbbfadb92e285b38165c86925f422"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "42a63932eccc2a05f0b13a4a5ae05eed0eedbbfadb92e285b38165c86925f422",
+          "current_included_sha256": "e68bb72a813648e8b967cf321aeb2828af5fb18e412d5bf4b44a083e35a197a1",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -7077,8 +7209,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "1e263731bd1f129fb9d22f0f49acd20a25bc690863b057bec064fb91b7065afb"
       },
-      "included_bytes": 12191999,
-      "included_sha256": "d5e03d7317cdfaa6db00babde0979f424eb7642141e748afdc164f7b94c8e6dc",
+      "included_bytes": 12192230,
+      "included_sha256": "ea1fe35d7adadca59bc04db598834d2e08a52bfdfac14f29733552558a3cf78f",
       "path": "results/finite-box/SOURCE-MAP.json",
       "prior_included_sha256": "7a2946b74d9937209930da224fbde24c8fe1f4b62f5f1f74e97c48625ad2145f",
       "provenance": "Current authored reader, metadata or packaging file; no earlier mathematical source equivalence is asserted",
@@ -7086,6 +7218,12 @@
         {
           "previous_included_sha256": "858800600fee60d3ad5b3ee9c20b5ad33fa4d7ca50476fcde82a92b2b24b633d",
           "current_included_sha256": "d5e03d7317cdfaa6db00babde0979f424eb7642141e748afdc164f7b94c8e6dc"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "d5e03d7317cdfaa6db00babde0979f424eb7642141e748afdc164f7b94c8e6dc",
+          "current_included_sha256": "ea1fe35d7adadca59bc04db598834d2e08a52bfdfac14f29733552558a3cf78f",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -8511,14 +8649,22 @@
     },
     {
       "path": "results/five-capacity/README.md",
-      "included_bytes": 2436,
-      "included_sha256": "b731f161ac1b2c3abecef7e13d6a2a6433ae87321a0bdcb2cd7d296cee173eb8",
-      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
+      "included_bytes": 2437,
+      "included_sha256": "98d762bb173b86e5d23d9127640a0f8d2bd699b5b13f6ce1a6f073501af92b1a",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "b731f161ac1b2c3abecef7e13d6a2a6433ae87321a0bdcb2cd7d296cee173eb8",
+          "current_included_sha256": "98d762bb173b86e5d23d9127640a0f8d2bd699b5b13f6ce1a6f073501af92b1a",
+          "transformation": "Final edition, December 2026: editorial correction of a defect that predates this edition (made in its own editorial commit); mathematical content unchanged."
+        }
+      ]
     },
     {
       "path": "results/five-capacity/SOURCE-MAP.json",
-      "included_bytes": 14603,
-      "included_sha256": "513f4afb0d99feaed13c1f559a068a8bec6330038d78e730e219d169bbaca298",
+      "included_bytes": 15055,
+      "included_sha256": "5945c2b649a645f0e5fa02498de06f2694222ebe038934f81642538e2e98cc21",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -8528,6 +8674,12 @@
         {
           "previous_included_sha256": "e6ee954dc158a7e59c39663d50d95e7bb94749decc1fa69559c62215ed4a5ccd",
           "current_included_sha256": "513f4afb0d99feaed13c1f559a068a8bec6330038d78e730e219d169bbaca298"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "513f4afb0d99feaed13c1f559a068a8bec6330038d78e730e219d169bbaca298",
+          "current_included_sha256": "5945c2b649a645f0e5fa02498de06f2694222ebe038934f81642538e2e98cc21",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -8762,8 +8914,16 @@
     {
       "path": "results/four-letter/DOCUMENTATION-ADAPTATIONS.json",
       "provenance": "PUB-HSTAR curated mathematical proof, code, complete data or current explanatory record. Nested maps retain original source pins and transformations.",
-      "included_bytes": 169367,
-      "included_sha256": "2b46ad713893ed607f2858d021d97048171a566bfcc19de9e0ff6d55b6bda217"
+      "included_bytes": 169927,
+      "included_sha256": "45eef2ef71a0aa00eab85b67501096dba95ed0a504f2586efd95c0e67cc822ff",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "2b46ad713893ed607f2858d021d97048171a566bfcc19de9e0ff6d55b6bda217",
+          "current_included_sha256": "45eef2ef71a0aa00eab85b67501096dba95ed0a504f2586efd95c0e67cc822ff",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "results/four-letter/PROOF-INDEX.md",
@@ -8781,8 +8941,8 @@
     },
     {
       "path": "results/four-letter/README.md",
-      "included_bytes": 5738,
-      "included_sha256": "d81b40dae135cb5ebb76390584469e51b5a763daabb145103e766851b6ba099f",
+      "included_bytes": 5806,
+      "included_sha256": "92d2636197812574706701c567a81412bffaf43acb8f7e714dfbafd8d9bc4e1a",
       "provenance": "A83 complete curated proof/data/checker or current explanatory record; module maps bind exact source projections.",
       "publication_refresh_history": [
         {
@@ -8795,6 +8955,12 @@
           "previous_included_sha256": "addc20da28eebec0a21d8516886a3cedfa6813c2c9189d930b1e6e027bbbf798",
           "current_included_sha256": "d81b40dae135cb5ebb76390584469e51b5a763daabb145103e766851b6ba099f",
           "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "d81b40dae135cb5ebb76390584469e51b5a763daabb145103e766851b6ba099f",
+          "current_included_sha256": "92d2636197812574706701c567a81412bffaf43acb8f7e714dfbafd8d9bc4e1a",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -8806,8 +8972,8 @@
     },
     {
       "path": "results/four-letter/SOURCE-MAP.json",
-      "included_bytes": 160713,
-      "included_sha256": "fa3009f100751849a1aabcd467c1d8a1bd7f56780b52e65fb483626f7f3066ec",
+      "included_bytes": 161727,
+      "included_sha256": "e2efb3962754a83dafb7ff1ca0d81d37a75a0abb34bb4e658a5cbbcaa3bea47c",
       "provenance": "A83 complete curated proof/data/checker or current explanatory record; module maps bind exact source projections.",
       "publication_refresh_history": [
         {
@@ -8830,6 +8996,12 @@
           "previous_included_sha256": "63244c61520309d459fa3e37beed5eba87a131ce8e31ced75df736cad258379b",
           "current_included_sha256": "fa3009f100751849a1aabcd467c1d8a1bd7f56780b52e65fb483626f7f3066ec",
           "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "fa3009f100751849a1aabcd467c1d8a1bd7f56780b52e65fb483626f7f3066ec",
+          "current_included_sha256": "e2efb3962754a83dafb7ff1ca0d81d37a75a0abb34bb4e658a5cbbcaa3bea47c",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -9714,14 +9886,22 @@
     },
     {
       "path": "results/gap-cap/README.md",
-      "included_bytes": 1594,
-      "included_sha256": "193fb2cb40e6d8f960de84621f151652648b40fa8e74ebfbf2a137755cb5c976",
-      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
+      "included_bytes": 1595,
+      "included_sha256": "dee2eeac5a3d20b370e5f0093f4e32da7340693be84729e3145c98fee8670c47",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "193fb2cb40e6d8f960de84621f151652648b40fa8e74ebfbf2a137755cb5c976",
+          "current_included_sha256": "dee2eeac5a3d20b370e5f0093f4e32da7340693be84729e3145c98fee8670c47",
+          "transformation": "Final edition, December 2026: editorial correction of a defect that predates this edition (made in its own editorial commit); mathematical content unchanged."
+        }
+      ]
     },
     {
       "path": "results/gap-cap/SOURCE-MAP.json",
-      "included_bytes": 6044,
-      "included_sha256": "e7c50ace534ddfc59360c4404579a790ec4ac6b177858d67ebbe865d4e9ec0a3",
+      "included_bytes": 6496,
+      "included_sha256": "9e6b11cfa34b8aad82103a97cfbf5baa50b7c9aa2409b1d626953b3128852ae7",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -9731,6 +9911,12 @@
         {
           "previous_included_sha256": "8a99d50b71b0048a30518c6c2f4117622c1dd4887c0c141120ccf42c9d80d360",
           "current_included_sha256": "e7c50ace534ddfc59360c4404579a790ec4ac6b177858d67ebbe865d4e9ec0a3"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "e7c50ace534ddfc59360c4404579a790ec4ac6b177858d67ebbe865d4e9ec0a3",
+          "current_included_sha256": "9e6b11cfa34b8aad82103a97cfbf5baa50b7c9aa2409b1d626953b3128852ae7",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -9766,38 +9952,56 @@
       ]
     },
     {
+      "path": "results/hive-identification/ISOLATED-TIES.md",
+      "provenance": "Final edition, December 2026: dated record page or record-only module metadata. The module map binds the exact bytes; no mathematical verification is asserted by the map.",
+      "included_sha256": "f8e99ea3830c7a7ee9606b9e3694b84445437cdb6078944a34716b6144552c01",
+      "included_bytes": 12540
+    },
+    {
       "path": "results/hive-identification/README.md",
       "provenance": "PUB-HSTAR curated mathematical proof, code, complete data or current explanatory record. Nested maps retain original source pins and transformations.",
-      "included_bytes": 10416,
-      "included_sha256": "c5e17c534f7eafed0625180c7133c9472b3fa2bafb88ab52cd06d8c6a0f942c0",
+      "included_bytes": 10872,
+      "included_sha256": "0693bb6f782ff2b64ccf796c4b084c4e420e36ff117b083cf68145ccab381883",
       "publication_refresh_history": [
         {
           "date": "2026-12-03",
           "previous_included_sha256": "584d3551b9383dca72acaae52f2b70d46aed6999fdf86d26ab6bd82b5c665f30",
           "current_included_sha256": "c5e17c534f7eafed0625180c7133c9472b3fa2bafb88ab52cd06d8c6a0f942c0",
           "transformation": "Curated regular-weight theorem, exact examples, historical controls and verification status."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "c5e17c534f7eafed0625180c7133c9472b3fa2bafb88ab52cd06d8c6a0f942c0",
+          "current_included_sha256": "0693bb6f782ff2b64ccf796c4b084c4e420e36ff117b083cf68145ccab381883",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
       "path": "results/hive-identification/REGULAR-WEIGHT-THEOREM.md",
       "provenance": "December 2026 mathematical exposition, exact checker or curated data. The module map identifies the mathematical source and verification scope.",
-      "included_sha256": "d8aabebdad2950b1dbf922083c4a9b4e6d4ab47971609635569521452e5ddb58",
-      "included_bytes": 16900,
+      "included_sha256": "ad793b1b9bce881998e4af8a9e5cf8798a7fe720d591ad6037469c7873432625",
+      "included_bytes": 18752,
       "publication_refresh_history": [
         {
           "date": "2026-12-03",
           "previous_included_sha256": "9d5c963c9dbb54186086c2113ff4caaaf83769f4f8d50ad70776dc80eb7ae6ed",
           "current_included_sha256": "d8aabebdad2950b1dbf922083c4a9b4e6d4ab47971609635569521452e5ddb58",
           "transformation": "Correct verification scope and attribution or the content-only source membership checks after internal edition review."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "d8aabebdad2950b1dbf922083c4a9b4e6d4ab47971609635569521452e5ddb58",
+          "current_included_sha256": "ad793b1b9bce881998e4af8a9e5cf8798a7fe720d591ad6037469c7873432625",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
       "path": "results/hive-identification/SOURCE-MAP.json",
       "provenance": "PUB-HSTAR curated mathematical proof, code, complete data or current explanatory record. Nested maps retain original source pins and transformations.",
-      "included_bytes": 11807,
-      "included_sha256": "5bbab88ac72871f1ddfbc390266619b029b317abeb31bdd2a4c38b0c9ccd26fd",
+      "included_bytes": 13131,
+      "included_sha256": "f834c415231c18af24b7574cd13a9ae7311060289369a6b729647813d936f51e",
       "publication_refresh_history": [
         {
           "date": "2026-11-05",
@@ -9816,6 +10020,12 @@
           "previous_included_sha256": "8d4c9c0ba1c42435bd18fbbd8e854d866c1c2be74513378084812a9a9db3bf61",
           "current_included_sha256": "5bbab88ac72871f1ddfbc390266619b029b317abeb31bdd2a4c38b0c9ccd26fd",
           "transformation": "Correct verification scope and attribution or the content-only source membership checks after internal edition review."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5bbab88ac72871f1ddfbc390266619b029b317abeb31bdd2a4c38b0c9ccd26fd",
+          "current_included_sha256": "f834c415231c18af24b7574cd13a9ae7311060289369a6b729647813d936f51e",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -11165,20 +11375,34 @@
     {
       "path": "results/numerator-counterexample/README.md",
       "provenance": "PUB-HSTAR curated mathematical proof, code, complete data or current explanatory record. Nested maps retain original source pins and transformations.",
-      "included_bytes": 2603,
-      "included_sha256": "c9e6ea3d8032e28231191e5772426ce4135360694f82c61df0165eaf48814ee2"
+      "included_bytes": 3756,
+      "included_sha256": "0a7b0f09b9dc05f593e634e42560e53ee19f57cb6a178cec66dabf2ee19e6476",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "c9e6ea3d8032e28231191e5772426ce4135360694f82c61df0165eaf48814ee2",
+          "current_included_sha256": "0a7b0f09b9dc05f593e634e42560e53ee19f57cb6a178cec66dabf2ee19e6476",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "results/numerator-counterexample/SOURCE-MAP.json",
       "provenance": "PUB-HSTAR curated mathematical proof, code, complete data or current explanatory record. Nested maps retain original source pins and transformations.",
-      "included_bytes": 5809,
-      "included_sha256": "5cb9238cc2103880ec9dd5972c65eda1833cd96a2e19e0022ac80bd35dc66fe0",
+      "included_bytes": 6316,
+      "included_sha256": "80310ac07dd2426064218e86f3a8245da82e8d9dc42c3232100b0b544b360002",
       "publication_refresh_history": [
         {
           "date": "2026-11-05",
           "previous_included_sha256": "bcef60faef56d28e19358d8e5e3bc9ffa26f0e241e19e97ed4eca17c1b3c7b7e",
           "current_included_sha256": "5cb9238cc2103880ec9dd5972c65eda1833cd96a2e19e0022ac80bd35dc66fe0",
           "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5cb9238cc2103880ec9dd5972c65eda1833cd96a2e19e0022ac80bd35dc66fe0",
+          "current_included_sha256": "80310ac07dd2426064218e86f3a8245da82e8d9dc42c3232100b0b544b360002",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -12255,8 +12479,8 @@
       }
     },
     {
-      "included_bytes": 3569,
-      "included_sha256": "7fbfa5f652a356814c9b74e23f067cddb67d0e941826e86a1805760c2b554cdf",
+      "included_bytes": 3591,
+      "included_sha256": "4271d6f38a3b4ca03995cb6b1aef9fa5e4ddc9871ebad6db9ec941034410e296",
       "origin": {
         "repository": "stretched-lr-research",
         "source": "methods/frontier028-2026-09-14/publication-docs/LOW-DEGREE.md",
@@ -12277,6 +12501,12 @@
           "previous_included_sha256": "b4d67ccd2c36e956bf9332313203056db969d5254482eaf2d056ac5833ea3246",
           "current_included_sha256": "7fbfa5f652a356814c9b74e23f067cddb67d0e941826e86a1805760c2b554cdf",
           "transformation": "Curated result, scope, search or archive status and supporting source records."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "7fbfa5f652a356814c9b74e23f067cddb67d0e941826e86a1805760c2b554cdf",
+          "current_included_sha256": "4271d6f38a3b4ca03995cb6b1aef9fa5e4ddc9871ebad6db9ec941034410e296",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -12301,8 +12531,8 @@
       ]
     },
     {
-      "included_bytes": 3579,
-      "included_sha256": "ecd044920a45e8fc96452132c4bcef4dcab2dfc6fa8980bb027e1e15ef0f18ed",
+      "included_bytes": 3651,
+      "included_sha256": "a3f298a81ee6eae152fa83021d94d36bfbce769f423a0691e14a1971fd21fe89",
       "origin": {
         "repository": "stretched-lr-research",
         "source": "methods/frontier028-2026-09-14/publication-docs/README.md",
@@ -12317,12 +12547,18 @@
         {
           "previous_included_sha256": "3b4f97f9ad4818c9ba8e8e0209e1893efcba6e27d19f96e437a638dfd34c5518",
           "current_included_sha256": "ecd044920a45e8fc96452132c4bcef4dcab2dfc6fa8980bb027e1e15ef0f18ed"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "ecd044920a45e8fc96452132c4bcef4dcab2dfc6fa8980bb027e1e15ef0f18ed",
+          "current_included_sha256": "a3f298a81ee6eae152fa83021d94d36bfbce769f423a0691e14a1971fd21fe89",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
-      "included_bytes": 3587,
-      "included_sha256": "5f2e1c9feb22536792d1f1161325d34b0b190b095b931f23d640f190fec8d106",
+      "included_bytes": 4507,
+      "included_sha256": "7ce6d18ac04e9a642ade50143bd71c18f12647a5176e4ef0085a7465f5321292",
       "path": "results/rank-six-coefficients/SOURCE-MAP.json",
       "provenance": "New reviewed rank-six result/tooling addition; exact mathematical sources and reproduction scope are stated in module maps.",
       "publication_refresh_history": [
@@ -12335,6 +12571,12 @@
           "previous_included_sha256": "98f460491e69bde959412664de6c37029f994144b7d9dc92b10f65b973f4ca19",
           "current_included_sha256": "5f2e1c9feb22536792d1f1161325d34b0b190b095b931f23d640f190fec8d106",
           "transformation": "Curated result, scope, search or archive status and supporting source records."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5f2e1c9feb22536792d1f1161325d34b0b190b095b931f23d640f190fec8d106",
+          "current_included_sha256": "7ce6d18ac04e9a642ade50143bd71c18f12647a5176e4ef0085a7465f5321292",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -12431,21 +12673,27 @@
     },
     {
       "path": "results/rank-six-positivity/README.md",
-      "included_bytes": 4865,
-      "included_sha256": "53fce6bd99231ced8f49bddef42c8263993dc4755651932b000e52a114c72513",
+      "included_bytes": 4926,
+      "included_sha256": "2c8bddb23104c1848b58e2d6507d8ddb206fb76d4baced7f74c8c68de1c8b7d7",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_update_note": "GitHub rendering compatibility: replace thirteen unsupported operatorname commands with upright function names via mathrm; use native fenced math and protected inline math so original TeX escapes survive. Mathematical expression tokens otherwise unchanged; no executable, numerical, PDF or TeX-source change.",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "156e05eb1b2b01ec223f4d21c3d0576b555ea9c21f1053baebe906dcff7de76d",
           "current_included_sha256": "53fce6bd99231ced8f49bddef42c8263993dc4755651932b000e52a114c72513"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "53fce6bd99231ced8f49bddef42c8263993dc4755651932b000e52a114c72513",
+          "current_included_sha256": "2c8bddb23104c1848b58e2d6507d8ddb206fb76d4baced7f74c8c68de1c8b7d7",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
       "path": "results/rank-six-positivity/SOURCE-MAP.json",
-      "included_bytes": 6839,
-      "included_sha256": "4b6729a4ffdd6cf8bae4558e3654136c9f3c5f6191763875d4467f22a8d68db5",
+      "included_bytes": 7299,
+      "included_sha256": "aeb53b50bf32313a987875f7cdfa57237f5f6ab3a021e619c790a1e20e66c665",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -12482,6 +12730,12 @@
           "date": "2026-12-03",
           "previous_included_sha256": "b039b4b0bcf7bb428a981a4f297f9635b6501e3e8338cf27642fe7665ab572f4",
           "current_included_sha256": "4b6729a4ffdd6cf8bae4558e3654136c9f3c5f6191763875d4467f22a8d68db5"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "4b6729a4ffdd6cf8bae4558e3654136c9f3c5f6191763875d4467f22a8d68db5",
+          "current_included_sha256": "aeb53b50bf32313a987875f7cdfa57237f5f6ab3a021e619c790a1e20e66c665",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -12544,14 +12798,20 @@
     {
       "path": "results/research-progress/DECEMBER-2026.md",
       "provenance": "December 2026 mathematical exposition, exact checker or curated data. The module map identifies the mathematical source and verification scope.",
-      "included_sha256": "3444ff648e3019c323bf150c49cd0cf41e18c8da9fbe7daf339d523e4ec2d219",
-      "included_bytes": 11754,
+      "included_sha256": "f01f26da5293e18631cee641e9a61044466a2570a3d6fa7512079f3c008bcdbe",
+      "included_bytes": 11764,
       "publication_refresh_history": [
         {
           "date": "2026-12-03",
           "previous_included_sha256": "b9e071145de47dbf5c0d1f72a621e9c9e4163e6ffd8e056ba863b7d85b324311",
           "current_included_sha256": "3444ff648e3019c323bf150c49cd0cf41e18c8da9fbe7daf339d523e4ec2d219",
           "transformation": "Correct verification scope and attribution or the content-only source membership checks after internal edition review."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "3444ff648e3019c323bf150c49cd0cf41e18c8da9fbe7daf339d523e4ec2d219",
+          "current_included_sha256": "f01f26da5293e18631cee641e9a61044466a2570a3d6fa7512079f3c008bcdbe",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -12576,6 +12836,12 @@
       ]
     },
     {
+      "path": "results/research-progress/MINIMUM-RANK-NEGATIVES.md",
+      "provenance": "Final edition, December 2026: dated record page or record-only module metadata. The module map binds the exact bytes; no mathematical verification is asserted by the map.",
+      "included_sha256": "78cbd7e41a2c86ffe44fbdae8c73e4e0071a2e51651dce0b8d8ff890fd1c164c",
+      "included_bytes": 2150
+    },
+    {
       "path": "results/research-progress/PROOF-INDEX.md",
       "included_bytes": 1218,
       "included_sha256": "ac144348af079e28dc2f7872f4de2f2f342628d63d44fb609b0cdeb4d32012bd",
@@ -12592,13 +12858,21 @@
     {
       "path": "results/research-progress/RANK-SEVEN-DEGREE-SIX.md",
       "provenance": "December 2026 mathematical exposition, exact checker or curated data. The module map identifies the mathematical source and verification scope.",
-      "included_sha256": "5cb7fe5b02979d9fc0ad3fe1500b9c9656c03db884dc4a4659b50e8568f48471",
-      "included_bytes": 5096
+      "included_sha256": "53bade67d328573683da4ad8cc4a68e61ba1b5881f69ce72ed0266aed179ebc9",
+      "included_bytes": 10433,
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5cb7fe5b02979d9fc0ad3fe1500b9c9656c03db884dc4a4659b50e8568f48471",
+          "current_included_sha256": "53bade67d328573683da4ad8cc4a68e61ba1b5881f69ce72ed0266aed179ebc9",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "results/research-progress/README.md",
-      "included_bytes": 16539,
-      "included_sha256": "108b0234d93af7dc15bc3ead990262ef06821648a6e5beea28219d55c73aeb7f",
+      "included_bytes": 16576,
+      "included_sha256": "03845b7a97b2faf3af2d19aa7748752a53b51ccf4d1bc51a9b5ef52ed69dd3ab",
       "provenance": "A83 complete curated proof/data/checker or current explanatory record; module maps bind exact source projections.",
       "publication_refresh_history": [
         {
@@ -12617,6 +12891,12 @@
           "previous_included_sha256": "edbbe1c1e090055af30aadde3192d183f53d3c6d622c9338446005c1dfcaa648",
           "current_included_sha256": "108b0234d93af7dc15bc3ead990262ef06821648a6e5beea28219d55c73aeb7f",
           "transformation": "Curated result, scope, search or archive status and supporting source records."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "108b0234d93af7dc15bc3ead990262ef06821648a6e5beea28219d55c73aeb7f",
+          "current_included_sha256": "03845b7a97b2faf3af2d19aa7748752a53b51ccf4d1bc51a9b5ef52ed69dd3ab",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -12628,8 +12908,8 @@
     },
     {
       "path": "results/research-progress/SOURCE-MAP.json",
-      "included_bytes": 117126,
-      "included_sha256": "5548ea745bdf3867f2610f147ce32d6ad7383840ed0ff3d747340a55b806d2d3",
+      "included_bytes": 120377,
+      "included_sha256": "9c503453ea906d715466996ec59cedb0a0a68b0c898a6b420e885a8f517680d2",
       "provenance": "A83 complete curated proof/data/checker or current explanatory record; module maps bind exact source projections.",
       "publication_refresh_history": [
         {
@@ -12675,6 +12955,12 @@
           "previous_included_sha256": "96547c5442c441cd0dd5ba7f6dedd07e168c6af6c08cf4adac9e4d64cf45ce4c",
           "current_included_sha256": "5548ea745bdf3867f2610f147ce32d6ad7383840ed0ff3d747340a55b806d2d3",
           "transformation": "Correct verification scope and attribution or the content-only source membership checks after internal edition review."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5548ea745bdf3867f2610f147ce32d6ad7383840ed0ff3d747340a55b806d2d3",
+          "current_included_sha256": "9c503453ea906d715466996ec59cedb0a0a68b0c898a6b420e885a8f517680d2",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -12868,14 +13154,20 @@
     {
       "path": "results/research-progress/methods-current/DOCUMENTATION-ADAPTATIONS.json",
       "provenance": "PUB-HSTAR curated mathematical proof, code, complete data or current explanatory record. Nested maps retain original source pins and transformations.",
-      "included_bytes": 91975,
-      "included_sha256": "d5f2db2d79f8184f5fb18bf17a8c9f08ffd469053ec56bf68c47a18717d47dda",
+      "included_bytes": 93149,
+      "included_sha256": "170a512143115b32c6dbb474b3689af3d76a9d6a6d12e3f220a041c76571217d",
       "publication_refresh_history": [
         {
           "date": "2026-11-05",
           "previous_included_sha256": "02120ca8ba16b65231000eb032d4efb47e0c17ffa5c8deeee8760b1ed2cab269",
           "current_included_sha256": "d5f2db2d79f8184f5fb18bf17a8c9f08ffd469053ec56bf68c47a18717d47dda",
           "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "d5f2db2d79f8184f5fb18bf17a8c9f08ffd469053ec56bf68c47a18717d47dda",
+          "current_included_sha256": "170a512143115b32c6dbb474b3689af3d76a9d6a6d12e3f220a041c76571217d",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -12888,8 +13180,16 @@
     {
       "path": "results/research-progress/methods-current/README.md",
       "provenance": "PUB-HSTAR curated mathematical proof, code, complete data or current explanatory record. Nested maps retain original source pins and transformations.",
-      "included_bytes": 6979,
-      "included_sha256": "84e18ae42595f3e4507f11a8ae2edbbd6ac6ca5d1f8489c3ae92438bc9d3388e"
+      "included_bytes": 7183,
+      "included_sha256": "01178ae981db1530350d437509b2bf7fbddf0146fdf31c8ff73c9c43c45c9920",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "84e18ae42595f3e4507f11a8ae2edbbd6ac6ca5d1f8489c3ae92438bc9d3388e",
+          "current_included_sha256": "01178ae981db1530350d437509b2bf7fbddf0146fdf31c8ff73c9c43c45c9920",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "results/research-progress/methods-current/REPRODUCING.md",
@@ -12900,14 +13200,20 @@
     {
       "path": "results/research-progress/methods-current/SOURCE-MAP.json",
       "provenance": "PUB-HSTAR curated mathematical proof, code, complete data or current explanatory record. Nested maps retain original source pins and transformations.",
-      "included_bytes": 92310,
-      "included_sha256": "be2967c91f3fd93e655cd6fc101aab98b5ce97ae9ac5e5b542132dd5d2a14d83",
+      "included_bytes": 93324,
+      "included_sha256": "4c581bc04cdc3728808c2d1610c8fd53f3cfb30a9a8b947ddc206561bd3de35f",
       "publication_refresh_history": [
         {
           "date": "2026-11-05",
           "previous_included_sha256": "e22165827b0426fb6588b835cba07bd0d896bfb261ed385291245ed74673f24d",
           "current_included_sha256": "be2967c91f3fd93e655cd6fc101aab98b5ce97ae9ac5e5b542132dd5d2a14d83",
           "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "be2967c91f3fd93e655cd6fc101aab98b5ce97ae9ac5e5b542132dd5d2a14d83",
+          "current_included_sha256": "4c581bc04cdc3728808c2d1610c8fd53f3cfb30a9a8b947ddc206561bd3de35f",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -13394,6 +13700,24 @@
           "round": "R2"
         }
       ]
+    },
+    {
+      "path": "results/research-record/README.md",
+      "provenance": "Final edition, December 2026: dated record page or record-only module metadata. The module map binds the exact bytes; no mathematical verification is asserted by the map.",
+      "included_sha256": "32c149a4985d6eded93572fd761efef19f314a59528bf414fe678852f51abef0",
+      "included_bytes": 88074
+    },
+    {
+      "path": "results/research-record/SOURCE-MAP.json",
+      "provenance": "Final edition, December 2026: dated record page or record-only module metadata. The module map binds the exact bytes; no mathematical verification is asserted by the map.",
+      "included_sha256": "0f472faf395bb770617783ca9259c043becb58b61ea5836eb3942f7c417a62ab",
+      "included_bytes": 1045
+    },
+    {
+      "path": "results/research-record/VERIFICATION.json",
+      "provenance": "Final edition, December 2026: dated record page or record-only module metadata. The module map binds the exact bytes; no mathematical verification is asserted by the map.",
+      "included_sha256": "4f192c3e8260fee432c609ad086a5751d7631d3a792ce80403021fbe14d60012",
+      "included_bytes": 1629
     },
     {
       "path": "results/root-square/PROOF-INDEX.md",
@@ -14728,8 +15052,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "42ea735e00b1c47d043a2dc4d0bc47bab9a09fc49c3e9cb8601ea2f88b53af45"
       },
-      "included_bytes": 9237,
-      "included_sha256": "5f47b5b5a7dc0f193242ea5cf174df80ce2f9f7f3c29e6f6add11e2a0d89061f",
+      "included_bytes": 9309,
+      "included_sha256": "aac6c3710c9f9ab4759cb13f4373475939ba26fe49d03fba9f95bc17e534ad2b",
       "path": "results/structural-positivity/README.md",
       "prior_included_sha256": "4dcf1d654d1ea0018569da7f59bb4e0f80e53f42fe1798d7ef09c09647d54cd2",
       "provenance": "Current authored reader, metadata or packaging file; no earlier mathematical source equivalence is asserted",
@@ -14752,6 +15076,12 @@
           "previous_included_sha256": "753bb0446e40107ce00692eabbe02febb5cdd5f47251e0e53eaa7045de4e4ec0",
           "current_included_sha256": "5f47b5b5a7dc0f193242ea5cf174df80ce2f9f7f3c29e6f6add11e2a0d89061f",
           "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5f47b5b5a7dc0f193242ea5cf174df80ce2f9f7f3c29e6f6add11e2a0d89061f",
+          "current_included_sha256": "aac6c3710c9f9ab4759cb13f4373475939ba26fe49d03fba9f95bc17e534ad2b",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -14761,8 +15091,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "c18f9aebee1d4efe9b3b9e2b4705ef38114c893e167cccbe229011b91b9068a4"
       },
-      "included_bytes": 29870,
-      "included_sha256": "b571578168320cec8665af04ace20b2fdccc4ed9bfb5e59b3da2e1a7c92133bd",
+      "included_bytes": 30369,
+      "included_sha256": "c1501bb20d027e328d55b80756bf58c313e33586192b8ac9abcafc8ff9354677",
       "path": "results/structural-positivity/SOURCE-MAP.json",
       "prior_included_sha256": "d502ccdd987255b01d0ac70082e5392b1d82b0ef8b9264333b90f2b702910b1a",
       "provenance": "Current authored reader, metadata or packaging file; no earlier mathematical source equivalence is asserted",
@@ -14786,6 +15116,12 @@
           "previous_included_sha256": "12407701374bd8dfefd2f03838b8656a7e4b983616d049d3139c97514d3a5a7d",
           "current_included_sha256": "b571578168320cec8665af04ace20b2fdccc4ed9bfb5e59b3da2e1a7c92133bd",
           "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "b571578168320cec8665af04ace20b2fdccc4ed9bfb5e59b3da2e1a7c92133bd",
+          "current_included_sha256": "c1501bb20d027e328d55b80756bf58c313e33586192b8ac9abcafc8ff9354677",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -14807,10 +15143,18 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "3272e35572796b35a9853762fd6a160148e4db1cc3e0a18f86f43beb427ff146"
       },
-      "included_bytes": 22127,
-      "included_sha256": "37f220102d929ceff93f6ef1c5d73cb6889b1b8e68af053b82ac331decbdbecf",
+      "included_bytes": 22626,
+      "included_sha256": "a43b855c87c10f2a5d7e2564795baf041e4dbfcd4e8c7ec9700914c130b91862",
       "path": "results/structural-positivity/proofs/SOURCE-CUT.json",
-      "provenance": "Current authored reader, metadata or packaging file; no earlier mathematical source equivalence is asserted"
+      "provenance": "Current authored reader, metadata or packaging file; no earlier mathematical source equivalence is asserted",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "37f220102d929ceff93f6ef1c5d73cb6889b1b8e68af053b82ac331decbdbecf",
+          "current_included_sha256": "a43b855c87c10f2a5d7e2564795baf041e4dbfcd4e8c7ec9700914c130b91862",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "editorial_baseline": {
@@ -15142,11 +15486,19 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "5656cf9296d53b7caad7767f0b1ccb06eee4cbb9fe2abd9a3c15898020a075d5"
       },
-      "included_bytes": 13203,
-      "included_sha256": "0406c1368aaaf2919ba7e1e8f96e5eaeded321b6d1240ede27dda294e4159900",
+      "included_bytes": 13204,
+      "included_sha256": "20eda0f5b53fec30b8d2af13481c15251a0364777a83636ac9c1b4e6ccd1db1a",
       "path": "results/structural-positivity/proofs/pro027/028-ALL-RANK6-FIVE-COORDINATE-POSITIVITY.md",
       "source_map": "results/structural-positivity/SOURCE-MAP.json",
-      "source_pointer": "/files/27"
+      "source_pointer": "/files/27",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "0406c1368aaaf2919ba7e1e8f96e5eaeded321b6d1240ede27dda294e4159900",
+          "current_included_sha256": "20eda0f5b53fec30b8d2af13481c15251a0364777a83636ac9c1b4e6ccd1db1a",
+          "transformation": "Final edition, December 2026: editorial correction of a defect that predates this edition (made in its own editorial commit); mathematical content unchanged."
+        }
+      ]
     },
     {
       "editorial_baseline": {
@@ -15651,8 +16003,8 @@
       ]
     },
     {
-      "included_bytes": 5636,
-      "included_sha256": "2112a82bf2ad290a645bac768ff393767ba0c25195ee74e696e6142e8959881f",
+      "included_bytes": 5697,
+      "included_sha256": "ee813ec44eb4930e58e3836e214e008eeb318b8540ae823fe5e71a86796bdb28",
       "path": "results/three-letter-rank-six/README.md",
       "provenance": "Curated three-letter mathematical source or exact module source map.",
       "source_commit": "e24055454487052a4c7b4e735801ae0804acd546",
@@ -15686,12 +16038,18 @@
           "previous_included_sha256": "9ec24a3908cec16af1c7d8d61d2bcd096039f64e55467017e016823b22f89d0c",
           "current_included_sha256": "2112a82bf2ad290a645bac768ff393767ba0c25195ee74e696e6142e8959881f",
           "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "2112a82bf2ad290a645bac768ff393767ba0c25195ee74e696e6142e8959881f",
+          "current_included_sha256": "ee813ec44eb4930e58e3836e214e008eeb318b8540ae823fe5e71a86796bdb28",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
-      "included_bytes": 6117,
-      "included_sha256": "1a1c3caab2f298649047c3766b0e3560a0eb8d9fae9a60c8fb3d1ae8b0e4d7c4",
+      "included_bytes": 6577,
+      "included_sha256": "254f166980eda74d9c73ad4e7d5ebab2c7b4d83f90c3c61b9d1b8b6d32cb0f79",
       "path": "results/three-letter-rank-six/SOURCE-MAP.json",
       "provenance": "Curated three-letter mathematical source or exact module source map.",
       "publication_refresh_history": [
@@ -15714,6 +16072,12 @@
           "previous_included_sha256": "e770678b1dcb08a015bbfe98f16a302ade46b210781f28268c28e397c68b4cfa",
           "current_included_sha256": "1a1c3caab2f298649047c3766b0e3560a0eb8d9fae9a60c8fb3d1ae8b0e4d7c4",
           "transformation": "Current publication correction/addition; historical source identity and immutable release assets retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "1a1c3caab2f298649047c3766b0e3560a0eb8d9fae9a60c8fb3d1ae8b0e4d7c4",
+          "current_included_sha256": "254f166980eda74d9c73ad4e7d5ebab2c7b4d83f90c3c61b9d1b8b6d32cb0f79",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -15759,8 +16123,8 @@
     },
     {
       "current_update": "14 September whole-family update, with unchanged older numerical evidence retained.",
-      "included_bytes": 7338,
-      "included_sha256": "10435c4a4ee5498940567b29ad7cfe0dd81b89d62325128282768e208b2d94aa",
+      "included_bytes": 7317,
+      "included_sha256": "5c1d334145f761b1d06b2e7552d83f00e3535fb900227a19bc4cf49062012746",
       "path": "results/transport-capped/QUOTIENTS.md",
       "previous_included_sha256": "5bb1e9ba36015e275493ca5234888b2be970c6b2597ee1c036a377811ba5591f",
       "provenance": "New 14 September whole-family mathematical source or exact module source map.",
@@ -15768,13 +16132,19 @@
         {
           "previous_included_sha256": "439e8096f0774ad98e2a46abd3687b27e0f653c082c0c5afcda2eafba6dce563",
           "current_included_sha256": "10435c4a4ee5498940567b29ad7cfe0dd81b89d62325128282768e208b2d94aa"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "10435c4a4ee5498940567b29ad7cfe0dd81b89d62325128282768e208b2d94aa",
+          "current_included_sha256": "5c1d334145f761b1d06b2e7552d83f00e3535fb900227a19bc4cf49062012746",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
       "current_update": "14 September whole-family update, with unchanged older numerical evidence retained.",
-      "included_bytes": 5363,
-      "included_sha256": "b232cc1bd93d870802797ecca6fc5f5d3b382416c824dbf942e3da40de13930f",
+      "included_bytes": 5429,
+      "included_sha256": "b565763bea3149deb406a9cf7d5c69dce5d747fdc1724c4f88c0ef0d9d755673",
       "path": "results/transport-capped/README.md",
       "previous_included_sha256": "c1585817f7c98d22876d18fd39aa6c5f6533275cfcfd84559e5636bbd0978ec6",
       "provenance": "New 14 September whole-family mathematical source or exact module source map.",
@@ -15782,13 +16152,19 @@
         {
           "previous_included_sha256": "d398a3da4b90f50ad0bd6ffe1272fb2de93976192f834ac2c5c64065ee71787c",
           "current_included_sha256": "b232cc1bd93d870802797ecca6fc5f5d3b382416c824dbf942e3da40de13930f"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "b232cc1bd93d870802797ecca6fc5f5d3b382416c824dbf942e3da40de13930f",
+          "current_included_sha256": "b565763bea3149deb406a9cf7d5c69dce5d747fdc1724c4f88c0ef0d9d755673",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
       "current_update": "14 September whole-family update, with unchanged older numerical evidence retained.",
-      "included_bytes": 6508,
-      "included_sha256": "2b7b48aab8fb20a5d53cb76166167f3a4a73490467d0e87cb9dc45b4b06f2ab3",
+      "included_bytes": 7428,
+      "included_sha256": "5e250d6b040e7ae63a3bdd4754652e56ffa4de60ebe9f13870d4f5885fe48e0e",
       "path": "results/transport-capped/SOURCE-MAP.json",
       "previous_included_sha256": "91f79b5fe74ac558d649e3b04b228960d962fc31d1b8f60fe07735fe61b365a7",
       "provenance": "New 14 September whole-family mathematical source or exact module source map.",
@@ -15796,6 +16172,12 @@
         {
           "previous_included_sha256": "82fb53a883d87262bc75bd0608adb4ddf709b61805e055c8107ebd4987b59975",
           "current_included_sha256": "2b7b48aab8fb20a5d53cb76166167f3a4a73490467d0e87cb9dc45b4b06f2ab3"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "2b7b48aab8fb20a5d53cb76166167f3a4a73490467d0e87cb9dc45b4b06f2ab3",
+          "current_included_sha256": "5e250d6b040e7ae63a3bdd4754652e56ffa4de60ebe9f13870d4f5885fe48e0e",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -16109,8 +16491,8 @@
     },
     {
       "path": "results/transportation-developments/README.md",
-      "included_bytes": 8675,
-      "included_sha256": "5aecc6fd2a71f52800d734b4e3ee80638981320137fed925345e0e7d0dfc0cf3",
+      "included_bytes": 8876,
+      "included_sha256": "8232242bcfa43e5dc6f2b88cb9cfccf703ea65d0e9d87627cbc89889e9b9d4bb",
       "provenance": "A83 complete curated proof/data/checker or current explanatory record; module maps bind exact source projections.",
       "publication_refresh_history": [
         {
@@ -16123,13 +16505,19 @@
           "previous_included_sha256": "1094b6d923badffd7e794234a70ab88e7ac99ece64bd955e1110a8fb80a50194",
           "current_included_sha256": "5aecc6fd2a71f52800d734b4e3ee80638981320137fed925345e0e7d0dfc0cf3",
           "transformation": "Curated result, scope, search or archive status and supporting source records."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5aecc6fd2a71f52800d734b4e3ee80638981320137fed925345e0e7d0dfc0cf3",
+          "current_included_sha256": "8232242bcfa43e5dc6f2b88cb9cfccf703ea65d0e9d87627cbc89889e9b9d4bb",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     {
       "path": "results/transportation-developments/SOURCE-MAP.json",
-      "included_bytes": 174832,
-      "included_sha256": "51f617e57eb36c4bd92e25d21d1c21cc247a5e0594e1579fc71c92c5be251492",
+      "included_bytes": 175791,
+      "included_sha256": "4c17289895ffc6a168a518b6a7182b99465a235b41d6fb63b31a1d7dd89a8afc",
       "provenance": "A83 complete curated proof/data/checker or current explanatory record; module maps bind exact source projections.",
       "publication_refresh_history": [
         {
@@ -16178,6 +16566,12 @@
           "previous_included_sha256": "d428db853cb5ccb818221124f50e0a7f9123af47a409013c7ff3fcadef780632",
           "current_included_sha256": "51f617e57eb36c4bd92e25d21d1c21cc247a5e0594e1579fc71c92c5be251492",
           "transformation": "Curated result, scope, search or archive status and supporting source records."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "51f617e57eb36c4bd92e25d21d1c21cc247a5e0594e1579fc71c92c5be251492",
+          "current_included_sha256": "4c17289895ffc6a168a518b6a7182b99465a235b41d6fb63b31a1d7dd89a8afc",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -16492,8 +16886,8 @@
     },
     {
       "path": "results/transportation-developments/proofs/A59-TWO-CAP-BANDS-PROOF.md",
-      "included_bytes": 8660,
-      "included_sha256": "b2a7eebfd0f99875fc585c4997eb299caa4fb08d02fe52ca56a05f278d1e3763",
+      "included_bytes": 8629,
+      "included_sha256": "8fa432e58cd57816e03d6d31cc3a64d08eec62ab4fa25573156d4e238c5f8903",
       "provenance": "A83 complete curated proof/data/checker or current explanatory record; module maps bind exact source projections.",
       "publication_refresh_history": [
         {
@@ -16510,6 +16904,12 @@
           "previous_included_sha256": "84d65993c613757bc71940836da6c391b54616464dd81f9461691a00e50d35b2",
           "current_included_sha256": "b2a7eebfd0f99875fc585c4997eb299caa4fb08d02fe52ca56a05f278d1e3763",
           "round": "R2"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "b2a7eebfd0f99875fc585c4997eb299caa4fb08d02fe52ca56a05f278d1e3763",
+          "current_included_sha256": "8fa432e58cd57816e03d6d31cc3a64d08eec62ab4fa25573156d4e238c5f8903",
+          "transformation": "Final edition, December 2026: editorial correction of a defect that predates this edition (made in its own editorial commit); mathematical content unchanged."
         }
       ]
     },
@@ -17643,8 +18043,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "1f895a27276d5acb4d88a2c373a94f47ffa4723716fec40c2f55e8ae3036499b"
       },
-      "included_bytes": 230435,
-      "included_sha256": "8ae18ad5152cc797bd275764b4afd3bf7a02d68b15bf3075e1dd065f2c4a2ae8",
+      "included_bytes": 231955,
+      "included_sha256": "2d23d81e323e268b2d73385cfa955aad9f25c2ad236bc2372ccd4c6a232d27da",
       "path": "tooling/SOURCE-UPDATE.json",
       "pre_licensing_included_sha256": "0617793a3cc1b4123e2a7c8795df40ea753c612e35ac8f955510dceb5e660b5b",
       "previous_included_sha256": "86f2f85c35b098751ff977c479d199e9298bf898c864378fba54b90d1ac2386d",
@@ -17696,6 +18096,12 @@
           "previous_included_sha256": "b2a54c2696ae8593b3e40ec7bf701c083205dfe2dafb9835c7fbc62773dc97c9",
           "current_included_sha256": "8ae18ad5152cc797bd275764b4afd3bf7a02d68b15bf3075e1dd065f2c4a2ae8",
           "date": "2026-10-28"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "8ae18ad5152cc797bd275764b4afd3bf7a02d68b15bf3075e1dd065f2c4a2ae8",
+          "current_included_sha256": "2d23d81e323e268b2d73385cfa955aad9f25c2ad236bc2372ccd4c6a232d27da",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -21145,8 +21551,8 @@
     },
     {
       "path": "verification/check_recent_sources.py",
-      "included_bytes": 2276,
-      "included_sha256": "5d371fb058b9d1020af6c67ad0adffcb708365497404d375adcdfba6ac92609b",
+      "included_bytes": 2332,
+      "included_sha256": "9adf1ac1d7fb9bf5d60d65b51b84e054a8d05b122b02498f6eca147179f0e863",
       "provenance": "A83 complete curated proof/data/checker or current explanatory record; module maps bind exact source projections.",
       "publication_refresh_history": [
         {
@@ -21172,6 +21578,12 @@
           "previous_included_sha256": "6720d0d074ff957d5b1f383ff0c864ef63ebb3aff05985314aef9118b1b8cd8f",
           "current_included_sha256": "5d371fb058b9d1020af6c67ad0adffcb708365497404d375adcdfba6ac92609b",
           "transformation": "Correct verification scope and attribution or the content-only source membership checks after internal edition review."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5d371fb058b9d1020af6c67ad0adffcb708365497404d375adcdfba6ac92609b",
+          "current_included_sha256": "9adf1ac1d7fb9bf5d60d65b51b84e054a8d05b122b02498f6eca147179f0e863",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -21200,7 +21612,7 @@
     "results/families-and-obstructions": {
       "bytes": 255548,
       "path": "results/families-and-obstructions/SOURCE-MAP.json",
-      "sha256": "9f449ee77b271576331cb6c15ce249f1d6221ed0027a6fdb4b24174c873bb626",
+      "sha256": "73cf5f5c52df8776756e3a0146455e7668a6eb7652aa64b556a9044b17e0143a",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "8dce283a1e361559b7ada551daa9e18d4887e170f34cabd3533ed935619efa3e",
@@ -21215,24 +21627,36 @@
           "previous_included_sha256": "485c0e66832b3497989831e648c1525d7ea2c739c4b2b61091d38f08494412a9",
           "current_included_sha256": "9f449ee77b271576331cb6c15ce249f1d6221ed0027a6fdb4b24174c873bb626",
           "date": "2026-10-12"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "9f449ee77b271576331cb6c15ce249f1d6221ed0027a6fdb4b24174c873bb626",
+          "current_included_sha256": "73cf5f5c52df8776756e3a0146455e7668a6eb7652aa64b556a9044b17e0143a",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     "results/finite-box": {
-      "bytes": 12191999,
+      "bytes": 12192230,
       "path": "results/finite-box/SOURCE-MAP.json",
-      "sha256": "d5e03d7317cdfaa6db00babde0979f424eb7642141e748afdc164f7b94c8e6dc",
+      "sha256": "ea1fe35d7adadca59bc04db598834d2e08a52bfdfac14f29733552558a3cf78f",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "858800600fee60d3ad5b3ee9c20b5ad33fa4d7ca50476fcde82a92b2b24b633d",
           "current_included_sha256": "d5e03d7317cdfaa6db00babde0979f424eb7642141e748afdc164f7b94c8e6dc"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "d5e03d7317cdfaa6db00babde0979f424eb7642141e748afdc164f7b94c8e6dc",
+          "current_included_sha256": "ea1fe35d7adadca59bc04db598834d2e08a52bfdfac14f29733552558a3cf78f",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     "results/rank-six-coefficients": {
-      "bytes": 3587,
+      "bytes": 4507,
       "path": "results/rank-six-coefficients/SOURCE-MAP.json",
-      "sha256": "5f2e1c9feb22536792d1f1161325d34b0b190b095b931f23d640f190fec8d106",
+      "sha256": "7ce6d18ac04e9a642ade50143bd71c18f12647a5176e4ef0085a7465f5321292",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "a8131539690ba6a6f0307e2034f8957bd3fffd82abc589ccb9b2f1ccdead570e",
@@ -21242,13 +21666,19 @@
           "date": "2026-12-03",
           "previous_included_sha256": "98f460491e69bde959412664de6c37029f994144b7d9dc92b10f65b973f4ca19",
           "current_included_sha256": "5f2e1c9feb22536792d1f1161325d34b0b190b095b931f23d640f190fec8d106"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5f2e1c9feb22536792d1f1161325d34b0b190b095b931f23d640f190fec8d106",
+          "current_included_sha256": "7ce6d18ac04e9a642ade50143bd71c18f12647a5176e4ef0085a7465f5321292",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     "results/structural-positivity": {
-      "bytes": 29870,
+      "bytes": 30369,
       "path": "results/structural-positivity/SOURCE-MAP.json",
-      "sha256": "b571578168320cec8665af04ace20b2fdccc4ed9bfb5e59b3da2e1a7c92133bd",
+      "sha256": "c1501bb20d027e328d55b80756bf58c313e33586192b8ac9abcafc8ff9354677",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "420a93baae3922b6e68f3f6efcc8e4cdccc5efae18dc98bfdceb30f414dd7d74",
@@ -21267,6 +21697,12 @@
           "date": "2026-11-05",
           "previous_included_sha256": "12407701374bd8dfefd2f03838b8656a7e4b983616d049d3139c97514d3a5a7d",
           "current_included_sha256": "b571578168320cec8665af04ace20b2fdccc4ed9bfb5e59b3da2e1a7c92133bd"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "b571578168320cec8665af04ace20b2fdccc4ed9bfb5e59b3da2e1a7c92133bd",
+          "current_included_sha256": "c1501bb20d027e328d55b80756bf58c313e33586192b8ac9abcafc8ff9354677",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -21296,9 +21732,9 @@
       ]
     },
     "results/three-letter-rank-six": {
-      "bytes": 6117,
+      "bytes": 6577,
       "path": "results/three-letter-rank-six/SOURCE-MAP.json",
-      "sha256": "1a1c3caab2f298649047c3766b0e3560a0eb8d9fae9a60c8fb3d1ae8b0e4d7c4",
+      "sha256": "254f166980eda74d9c73ad4e7d5ebab2c7b4d83f90c3c61b9d1b8b6d32cb0f79",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "1e0b8898a29aa143ab6454decf69e501a768b3eaff66127d9279fcdf6cd1f112",
@@ -21318,24 +21754,36 @@
           "date": "2026-11-05",
           "previous_included_sha256": "e770678b1dcb08a015bbfe98f16a302ade46b210781f28268c28e397c68b4cfa",
           "current_included_sha256": "1a1c3caab2f298649047c3766b0e3560a0eb8d9fae9a60c8fb3d1ae8b0e4d7c4"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "1a1c3caab2f298649047c3766b0e3560a0eb8d9fae9a60c8fb3d1ae8b0e4d7c4",
+          "current_included_sha256": "254f166980eda74d9c73ad4e7d5ebab2c7b4d83f90c3c61b9d1b8b6d32cb0f79",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     "results/transport-capped": {
-      "bytes": 6508,
+      "bytes": 7428,
       "path": "results/transport-capped/SOURCE-MAP.json",
-      "sha256": "2b7b48aab8fb20a5d53cb76166167f3a4a73490467d0e87cb9dc45b4b06f2ab3",
+      "sha256": "5e250d6b040e7ae63a3bdd4754652e56ffa4de60ebe9f13870d4f5885fe48e0e",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "82fb53a883d87262bc75bd0608adb4ddf709b61805e055c8107ebd4987b59975",
           "current_included_sha256": "2b7b48aab8fb20a5d53cb76166167f3a4a73490467d0e87cb9dc45b4b06f2ab3"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "2b7b48aab8fb20a5d53cb76166167f3a4a73490467d0e87cb9dc45b4b06f2ab3",
+          "current_included_sha256": "5e250d6b040e7ae63a3bdd4754652e56ffa4de60ebe9f13870d4f5885fe48e0e",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     "tooling": {
-      "bytes": 230435,
+      "bytes": 231955,
       "path": "tooling/SOURCE-UPDATE.json",
-      "sha256": "8ae18ad5152cc797bd275764b4afd3bf7a02d68b15bf3075e1dd065f2c4a2ae8",
+      "sha256": "2d23d81e323e268b2d73385cfa955aad9f25c2ad236bc2372ccd4c6a232d27da",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "ae4b49a6ebcdbcea8d43041adfdb9d1371fb956bc8d68a4ec57b804415ff088a",
@@ -21382,6 +21830,12 @@
           "previous_included_sha256": "b2a54c2696ae8593b3e40ec7bf701c083205dfe2dafb9835c7fbc62773dc97c9",
           "current_included_sha256": "8ae18ad5152cc797bd275764b4afd3bf7a02d68b15bf3075e1dd065f2c4a2ae8",
           "date": "2026-10-28"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "8ae18ad5152cc797bd275764b4afd3bf7a02d68b15bf3075e1dd065f2c4a2ae8",
+          "current_included_sha256": "2d23d81e323e268b2d73385cfa955aad9f25c2ad236bc2372ccd4c6a232d27da",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -21426,8 +21880,16 @@
     },
     "results/five-capacity": {
       "path": "results/five-capacity/SOURCE-MAP.json",
-      "bytes": 14603,
-      "sha256": "513f4afb0d99feaed13c1f559a068a8bec6330038d78e730e219d169bbaca298"
+      "bytes": 15055,
+      "sha256": "5945c2b649a645f0e5fa02498de06f2694222ebe038934f81642538e2e98cc21",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "513f4afb0d99feaed13c1f559a068a8bec6330038d78e730e219d169bbaca298",
+          "current_included_sha256": "5945c2b649a645f0e5fa02498de06f2694222ebe038934f81642538e2e98cc21",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     "results/five-height-hives": {
       "path": "results/five-height-hives/SOURCE-MAP.json",
@@ -21436,8 +21898,16 @@
     },
     "results/gap-cap": {
       "path": "results/gap-cap/SOURCE-MAP.json",
-      "bytes": 6044,
-      "sha256": "e7c50ace534ddfc59360c4404579a790ec4ac6b177858d67ebbe865d4e9ec0a3"
+      "bytes": 6496,
+      "sha256": "9e6b11cfa34b8aad82103a97cfbf5baa50b7c9aa2409b1d626953b3128852ae7",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "e7c50ace534ddfc59360c4404579a790ec4ac6b177858d67ebbe865d4e9ec0a3",
+          "current_included_sha256": "9e6b11cfa34b8aad82103a97cfbf5baa50b7c9aa2409b1d626953b3128852ae7",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     "results/layered-triangle": {
       "path": "results/layered-triangle/SOURCE-MAP.json",
@@ -21451,8 +21921,8 @@
     },
     "results/rank-six-positivity": {
       "path": "results/rank-six-positivity/SOURCE-MAP.json",
-      "bytes": 6839,
-      "sha256": "4b6729a4ffdd6cf8bae4558e3654136c9f3c5f6191763875d4467f22a8d68db5",
+      "bytes": 7299,
+      "sha256": "aeb53b50bf32313a987875f7cdfa57237f5f6ab3a021e619c790a1e20e66c665",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "b1b2d65177a4bb713a4dfb720cf3a2d38c805a1c8c1e9cb7137535ca6df43227",
@@ -21482,6 +21952,12 @@
           "date": "2026-12-03",
           "previous_included_sha256": "b039b4b0bcf7bb428a981a4f297f9635b6501e3e8338cf27642fe7665ab572f4",
           "current_included_sha256": "4b6729a4ffdd6cf8bae4558e3654136c9f3c5f6191763875d4467f22a8d68db5"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "4b6729a4ffdd6cf8bae4558e3654136c9f3c5f6191763875d4467f22a8d68db5",
+          "current_included_sha256": "aeb53b50bf32313a987875f7cdfa57237f5f6ab3a021e619c790a1e20e66c665",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -21546,8 +22022,8 @@
     },
     "results/transportation-developments": {
       "path": "results/transportation-developments/SOURCE-MAP.json",
-      "bytes": 174832,
-      "sha256": "51f617e57eb36c4bd92e25d21d1c21cc247a5e0594e1579fc71c92c5be251492",
+      "bytes": 175791,
+      "sha256": "4c17289895ffc6a168a518b6a7182b99465a235b41d6fb63b31a1d7dd89a8afc",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "147684c2da11c8d7d81920f7bdb66042dc9e91dfa4d2cf4b5288cff368b7b7ce",
@@ -21573,6 +22049,12 @@
           "date": "2026-12-03",
           "previous_included_sha256": "d428db853cb5ccb818221124f50e0a7f9123af47a409013c7ff3fcadef780632",
           "current_included_sha256": "51f617e57eb36c4bd92e25d21d1c21cc247a5e0594e1579fc71c92c5be251492"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "51f617e57eb36c4bd92e25d21d1c21cc247a5e0594e1579fc71c92c5be251492",
+          "current_included_sha256": "4c17289895ffc6a168a518b6a7182b99465a235b41d6fb63b31a1d7dd89a8afc",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -21617,8 +22099,8 @@
     },
     "results/four-letter": {
       "path": "results/four-letter/SOURCE-MAP.json",
-      "bytes": 160713,
-      "sha256": "fa3009f100751849a1aabcd467c1d8a1bd7f56780b52e65fb483626f7f3066ec",
+      "bytes": 161727,
+      "sha256": "e2efb3962754a83dafb7ff1ca0d81d37a75a0abb34bb4e658a5cbbcaa3bea47c",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "e88b3f6f575d9ce08cd093b4d7e592d3f21c8392724d04db464212cde40cba58",
@@ -21629,13 +22111,19 @@
           "date": "2026-11-05",
           "previous_included_sha256": "63244c61520309d459fa3e37beed5eba87a131ce8e31ced75df736cad258379b",
           "current_included_sha256": "fa3009f100751849a1aabcd467c1d8a1bd7f56780b52e65fb483626f7f3066ec"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "fa3009f100751849a1aabcd467c1d8a1bd7f56780b52e65fb483626f7f3066ec",
+          "current_included_sha256": "e2efb3962754a83dafb7ff1ca0d81d37a75a0abb34bb4e658a5cbbcaa3bea47c",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     "results/research-progress": {
       "path": "results/research-progress/SOURCE-MAP.json",
-      "bytes": 117126,
-      "sha256": "5548ea745bdf3867f2610f147ce32d6ad7383840ed0ff3d747340a55b806d2d3",
+      "bytes": 120377,
+      "sha256": "9c503453ea906d715466996ec59cedb0a0a68b0c898a6b420e885a8f517680d2",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "937718d67d8ebb2165f8bcd3c5497bd0f1d999c7bf21c9fae9bd6e98dd7bc5a4",
@@ -21666,6 +22154,12 @@
           "date": "2026-12-03",
           "previous_included_sha256": "96547c5442c441cd0dd5ba7f6dedd07e168c6af6c08cf4adac9e4d64cf45ce4c",
           "current_included_sha256": "5548ea745bdf3867f2610f147ce32d6ad7383840ed0ff3d747340a55b806d2d3"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5548ea745bdf3867f2610f147ce32d6ad7383840ed0ff3d747340a55b806d2d3",
+          "current_included_sha256": "9c503453ea906d715466996ec59cedb0a0a68b0c898a6b420e885a8f517680d2",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -21715,8 +22209,8 @@
     },
     "results/hive-identification": {
       "path": "results/hive-identification/SOURCE-MAP.json",
-      "bytes": 11807,
-      "sha256": "5bbab88ac72871f1ddfbc390266619b029b317abeb31bdd2a4c38b0c9ccd26fd",
+      "bytes": 13131,
+      "sha256": "f834c415231c18af24b7574cd13a9ae7311060289369a6b729647813d936f51e",
       "publication_refresh_history": [
         {
           "date": "2026-11-05",
@@ -21732,30 +22226,48 @@
           "date": "2026-12-03",
           "previous_included_sha256": "8d4c9c0ba1c42435bd18fbbd8e854d866c1c2be74513378084812a9a9db3bf61",
           "current_included_sha256": "5bbab88ac72871f1ddfbc390266619b029b317abeb31bdd2a4c38b0c9ccd26fd"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5bbab88ac72871f1ddfbc390266619b029b317abeb31bdd2a4c38b0c9ccd26fd",
+          "current_included_sha256": "f834c415231c18af24b7574cd13a9ae7311060289369a6b729647813d936f51e",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     "results/numerator-counterexample": {
       "path": "results/numerator-counterexample/SOURCE-MAP.json",
-      "bytes": 5809,
-      "sha256": "5cb9238cc2103880ec9dd5972c65eda1833cd96a2e19e0022ac80bd35dc66fe0",
+      "bytes": 6316,
+      "sha256": "80310ac07dd2426064218e86f3a8245da82e8d9dc42c3232100b0b544b360002",
       "publication_refresh_history": [
         {
           "date": "2026-11-05",
           "previous_included_sha256": "bcef60faef56d28e19358d8e5e3bc9ffa26f0e241e19e97ed4eca17c1b3c7b7e",
           "current_included_sha256": "5cb9238cc2103880ec9dd5972c65eda1833cd96a2e19e0022ac80bd35dc66fe0"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5cb9238cc2103880ec9dd5972c65eda1833cd96a2e19e0022ac80bd35dc66fe0",
+          "current_included_sha256": "80310ac07dd2426064218e86f3a8245da82e8d9dc42c3232100b0b544b360002",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
     "results/research-progress/methods-current": {
       "path": "results/research-progress/methods-current/SOURCE-MAP.json",
-      "bytes": 92310,
-      "sha256": "be2967c91f3fd93e655cd6fc101aab98b5ce97ae9ac5e5b542132dd5d2a14d83",
+      "bytes": 93324,
+      "sha256": "4c581bc04cdc3728808c2d1610c8fd53f3cfb30a9a8b947ddc206561bd3de35f",
       "publication_refresh_history": [
         {
           "date": "2026-11-05",
           "previous_included_sha256": "e22165827b0426fb6588b835cba07bd0d896bfb261ed385291245ed74673f24d",
           "current_included_sha256": "be2967c91f3fd93e655cd6fc101aab98b5ce97ae9ac5e5b542132dd5d2a14d83"
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "be2967c91f3fd93e655cd6fc101aab98b5ce97ae9ac5e5b542132dd5d2a14d83",
+          "current_included_sha256": "4c581bc04cdc3728808c2d1610c8fd53f3cfb30a9a8b947ddc206561bd3de35f",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -21768,6 +22280,16 @@
       "path": "results/near-highest/SOURCE-MAP.json",
       "bytes": 2709,
       "sha256": "501f2877a752eef8397dbe831ab273d3aa4ef01a34ca5f349fa5f1653aea672c"
+    },
+    "results/external-counterexample-check": {
+      "path": "results/external-counterexample-check/SOURCE-MAP.json",
+      "bytes": 1029,
+      "sha256": "d8250d4f54dcf65be32327ea2a37b7d04b436827d2981eb4544423a37241f628"
+    },
+    "results/research-record": {
+      "path": "results/research-record/SOURCE-MAP.json",
+      "bytes": 1045,
+      "sha256": "0f472faf395bb770617783ca9259c043becb58b61ea5836eb3942f7c417a62ab"
     }
   },
   "schema": "curated-repository-source-map-v2",

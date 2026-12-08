@@ -148,8 +148,8 @@
     },
     {
       "code_source_mappings": [],
-      "included_bytes": 6815,
-      "included_sha256": "42a63932eccc2a05f0b13a4a5ae05eed0eedbbfadb92e285b38165c86925f422",
+      "included_bytes": 6870,
+      "included_sha256": "e68bb72a813648e8b967cf321aeb2828af5fb18e412d5bf4b44a083e35a197a1",
       "origin_labels": [],
       "role": "curated_document_or_evidence",
       "source_records": [],
@@ -165,6 +165,10 @@
         {
           "previous_included_sha256": "ae3240563170318586b8e9c0e588d3ffbc209704caefa0254ae67bb2c164e6b3",
           "current_included_sha256": "42a63932eccc2a05f0b13a4a5ae05eed0eedbbfadb92e285b38165c86925f422"
+        },
+        {
+          "previous_included_sha256": "42a63932eccc2a05f0b13a4a5ae05eed0eedbbfadb92e285b38165c86925f422",
+          "current_included_sha256": "e68bb72a813648e8b967cf321aeb2828af5fb18e412d5bf4b44a083e35a197a1"
         }
       ]
     },

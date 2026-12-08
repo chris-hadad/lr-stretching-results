@@ -13,13 +13,21 @@
     },
     {
       "path": "README.md",
-      "bytes": 2603,
-      "sha256": "c9e6ea3d8032e28231191e5772426ce4135360694f82c61df0165eaf48814ee2",
+      "bytes": 3756,
+      "sha256": "0a7b0f09b9dc05f593e634e42560e53ee19f57cb6a178cec66dabf2ee19e6476",
       "origin": {
         "repository": "lr-stretching-results",
         "source_state": "Authored in PUB-HSTAR from the complete cited evidence; no older source equivalence asserted.",
         "transformation": "Original public exposition, portable driver or verification metadata."
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "c9e6ea3d8032e28231191e5772426ce4135360694f82c61df0165eaf48814ee2",
+          "current_included_sha256": "0a7b0f09b9dc05f593e634e42560e53ee19f57cb6a178cec66dabf2ee19e6476",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "VERIFICATION.json",

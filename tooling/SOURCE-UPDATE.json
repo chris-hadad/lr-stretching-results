@@ -51,7 +51,7 @@
       "transformation": "Public exposition and precise source references; original mathematical statements, executable code and numerical inputs retained."
     },
     {
-      "bytes": 5363,
+      "bytes": 6180,
       "editorial_baseline": {
         "bytes": 2906,
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
@@ -73,8 +73,9 @@
       "path": "CURRENT-SOURCES.md",
       "previous_included_sha256": "6b13e686b507cd3546243c80bcb97387d9c911cfc17169f5760726d39d6828db",
       "prior_included_sha256": "6ad9349fea88b0ce73ca818ccb8543d2824a1c8ad383d7be010c49711c3c7154",
-      "sha256": "bdbfdfcd6115ea8cd544541c3afccb4193c4c44142ef2e48bafb5ba8685cfdb8",
+      "sha256": "2bfebb8a3b33f549ba96b27dc9a97558fa8a6bd14400ea3c960eea8e6c6d9cbb",
       "transformation": "Current navigation/source explanation for the rank-six addition; prior mathematical/executable bytes retained elsewhere at their original identities.",
+      "publication_update_note": "Pin refreshed at the final edition of December 2026 to the file as it has stood since 3 December 2026; the earlier refresh history and source identities remain historical.",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "519160c397accdc4009cb664708e9243b0849e82356e9bb59e7e8793a46558d5",
@@ -129,8 +130,8 @@
       ]
     },
     {
-      "bytes": 13370,
-      "current_update": "Three-letter family reader/source integration, 14 September 2026.",
+      "bytes": 14147,
+      "current_update": "Three-letter family reader/source integration, 14 September 2026; pin refreshed at the final edition, December 2026 (see publication_update_note).",
       "editorial_baseline": {
         "bytes": 7737,
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
@@ -162,8 +163,9 @@
           }
         ]
       },
-      "sha256": "df28b906db87101795e3d7714bcc6630447d27e10286539e079902a15ab66301",
+      "sha256": "2356d3c14bbb7519eef8d7a334056ed4f017219fab05a7fa2f5a719d6663051a",
       "transformation": "Current navigation/source explanation for the rank-six addition; prior mathematical/executable bytes retained elsewhere at their original identities.",
+      "publication_update_note": "Pin refreshed at the final edition of December 2026 to the file as it has stood since 3 December 2026; the earlier refresh history and source identities remain historical.",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "45c8e865eb154c7a044bd3d306529dbc1ee5ea269c74129759356b4b2daa060c",
@@ -304,7 +306,7 @@
       "transformation": "Authored standalone packaging, API documentation, example or bounded verification interface; no mathematical kernel edits."
     },
     {
-      "bytes": 10098,
+      "bytes": 11546,
       "isolation_adaptation": {
         "change": "Explicit local library search path for the published isolated Python invocation; mathematical checks unchanged.",
         "prior_sha256": "0ea05f7fa3359ba6d603ed6a61183a0e1ca6609f0d0124f61499be1173e88e25"
@@ -317,8 +319,9 @@
         "source_sha256": "0ea05f7fa3359ba6d603ed6a61183a0e1ca6609f0d0124f61499be1173e88e25"
       },
       "path": "check_rank8_data.py",
-      "sha256": "bb6d0eaf7e4fb8201d7888c8d9b2ca51bd5a2823cc8dff84cd3bcb59748c0390",
-      "transformation": "Authored standalone packaging, API documentation, example or bounded verification interface; no mathematical kernel edits."
+      "sha256": "0f02950955758e7a5d36a7a2852647e908e5d61f5262dd48f76a7de1d4d4014f",
+      "transformation": "Authored standalone packaging, API documentation, example or bounded verification interface; no mathematical kernel edits.",
+      "publication_update_note": "Pin refreshed at the final edition of December 2026 to the file as it has stood since 3 December 2026; earlier source identities remain historical."
     },
     {
       "bytes": 2702,
@@ -2447,9 +2450,10 @@
     },
     {
       "path": "structural_certificates/DEPENDENCIES.md",
-      "bytes": 4431,
-      "sha256": "91997c95cddfdacbdfe90ca76df8d9a6fa1765b3c4789a8a0edf5a658d36a785",
-      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
+      "bytes": 5014,
+      "sha256": "2324bd0d6d068e696b876c1bec1019c75b4f286ec49041d7e8a5e07fb978aa4a",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_update_note": "Pin refreshed at the final edition of December 2026 to the file as it has stood since 5 November 2026; earlier source identities remain historical."
     },
     {
       "path": "structural_certificates/JOBS.json",
@@ -2459,9 +2463,10 @@
     },
     {
       "path": "structural_certificates/README.md",
-      "bytes": 5154,
-      "sha256": "4a4d48fc8fb4af9dcf985d4de96e788821534a0cb720e6cfbefb150544bf601c",
+      "bytes": 5737,
+      "sha256": "a76d3230c7b9fe9133cd4dc3fa7aa73f8b2d6f86a515ae648a1525c9ee6682d0",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_update_note": "Pin refreshed at the final edition of December 2026 to the file as it has stood since 5 November 2026; the earlier refresh history and source identities remain historical.",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "a46f8de20049b57e7beb1255c0b9be7746d5032b4c3c31ceb2cd1b93b6701d8c",
@@ -2475,9 +2480,10 @@
     },
     {
       "path": "structural_certificates/SOURCE-MAP.json",
-      "bytes": 10953,
-      "sha256": "13072f62334587e54e4b7df847cf75876ac1325068d9b96a5303d75eb0a85f85",
+      "bytes": 11479,
+      "sha256": "8c56853e2765224ab144df8d137da1f53101ef4ee208833b6bb9f20f7c56b5b6",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_update_note": "Pin refreshed at the final edition of December 2026 to the file as it has stood since 5 November 2026; the earlier refresh history and source identities remain historical.",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "56d9f1a622c10ed84a981f6dda559c09cf557171479e81edc43440f074dfbd75",
@@ -4107,13 +4113,17 @@
   "transport_certificate_update": {
     "module_maps": {
       "results/transport-capped": {
-        "bytes": 6508,
+        "bytes": 7428,
         "path": "results/transport-capped/SOURCE-MAP.json",
-        "sha256": "2b7b48aab8fb20a5d53cb76166167f3a4a73490467d0e87cb9dc45b4b06f2ab3",
+        "sha256": "5e250d6b040e7ae63a3bdd4754652e56ffa4de60ebe9f13870d4f5885fe48e0e",
         "publication_refresh_history": [
           {
             "previous_included_sha256": "82fb53a883d87262bc75bd0608adb4ddf709b61805e055c8107ebd4987b59975",
             "current_included_sha256": "2b7b48aab8fb20a5d53cb76166167f3a4a73490467d0e87cb9dc45b4b06f2ab3"
+          },
+          {
+            "previous_included_sha256": "2b7b48aab8fb20a5d53cb76166167f3a4a73490467d0e87cb9dc45b4b06f2ab3",
+            "current_included_sha256": "5e250d6b040e7ae63a3bdd4754652e56ffa4de60ebe9f13870d4f5885fe48e0e"
           }
         ]
       },

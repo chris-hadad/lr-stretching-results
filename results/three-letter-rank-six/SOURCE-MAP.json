@@ -51,7 +51,7 @@
       ]
     },
     {
-      "bytes": 5636,
+      "bytes": 5697,
       "origin": {
         "repository": "stretched-lr-research",
         "source": "methods/astra011-2026-09-14/publication-docs/README-FINAL.md",
@@ -72,7 +72,7 @@
         ]
       },
       "path": "README.md",
-      "sha256": "2112a82bf2ad290a645bac768ff393767ba0c25195ee74e696e6142e8959881f",
+      "sha256": "ee813ec44eb4930e58e3836e214e008eeb318b8540ae823fe5e71a86796bdb28",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "9f3e714a3dddade84e2582034dfba492122c9d93e124ad276d830cdb4744bf37",
@@ -93,6 +93,12 @@
           "previous_included_sha256": "9ec24a3908cec16af1c7d8d61d2bcd096039f64e55467017e016823b22f89d0c",
           "current_included_sha256": "2112a82bf2ad290a645bac768ff393767ba0c25195ee74e696e6142e8959881f",
           "transformation": "Current publication scope, source, status or reproduction correction; original mathematical/source pins retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "2112a82bf2ad290a645bac768ff393767ba0c25195ee74e696e6142e8959881f",
+          "current_included_sha256": "ee813ec44eb4930e58e3836e214e008eeb318b8540ae823fe5e71a86796bdb28",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },

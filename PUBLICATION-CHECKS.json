@@ -161,5 +161,362 @@
   },
   "full_convenience_facade_executed": false,
   "external_human_review_inferred": false,
-  "edition_review": "EDITION-REVIEW.md"
+  "edition_review": "EDITION-REVIEW.md",
+  "final_edition": {
+    "schema": "researcher-edition-checks-v1",
+    "date": "2026-12-08",
+    "starting_source_commit": "232e72c4574ae54cdabe83e3bbf065e970cf2c95",
+    "scope": "Final edition: the repository's self-checks, run on 7\u20138 December 2026 (local time) on the edition's final content before publication, from the repository root, each under a 600-second wall limit and a 4,096 MB memory cap with one thread. No new science; no finite-box or rank-six scientific replay.",
+    "checks": [
+      {
+        "name": "root-map-regen-check",
+        "command": "Session check outside the repository: dry run of the source-map regeneration from the previous edition; no row left to move",
+        "exit_code": 0,
+        "elapsed_seconds": 1.446,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "40a6689a433fa0a27f4d05fcffe564f29dbfa0473c7445e70b3257d7a84822eb",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "source-maps-independent",
+        "command": "Session check outside the repository: the independent read-only comparison of the root map and every module map with a path/bytes/sha256 file list, with a failing exit on any mismatch",
+        "exit_code": 0,
+        "elapsed_seconds": 1.437,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "5c701c998809353195d4f07703c8231255a55850de82148084a4bc4005b7d4b2",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "root-map-membership",
+        "command": "Session check outside the repository: root SOURCE-MAP.json rows against every tracked file, and its module_source_maps entries",
+        "exit_code": 0,
+        "elapsed_seconds": 1.467,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "6fa11fda2e76fe6c7d9c352ea795ac2f14be888aed62be508f6772c5b2ca1cf3",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "pin-walk",
+        "command": "Session check outside the repository: every SHA-256 pin beside a file path in every tracked JSON file, any form, compared with the file; histories and source records excluded",
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "exit_code": 0,
+        "elapsed_seconds": 4.49,
+        "output_sha256": "f25e79edcce804f3db6e2989fa483c88254a396d67c5717c0dcadf93ca887bfc",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "stale-pins",
+        "command": "Session check outside the repository: no pin still holds the previous edition's hash of a file this edition changed, and every pin beside a path matches its file",
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "exit_code": 0,
+        "elapsed_seconds": 6.516,
+        "output_sha256": "8be9cc4433f1c036889670432067950702340aa1e5343fa30b26e1298b360a59",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-two-row-inner",
+        "command": "python3 -B verification/check_recent_sources.py --module two-row-inner",
+        "exit_code": 0,
+        "elapsed_seconds": 0.409,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "fb2119720516f0c96ba17645dd6d2d9caef07a4ba8111b666d3f4dc505e50655",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-transportation-developments",
+        "command": "python3 -B verification/check_recent_sources.py --module transportation-developments",
+        "exit_code": 0,
+        "elapsed_seconds": 0.426,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "7d5cd8a28b2d21009771ed82507221734e7feb7f81d0b75f2f648c4441148381",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-overlap-families",
+        "command": "python3 -B verification/check_recent_sources.py --module overlap-families",
+        "exit_code": 0,
+        "elapsed_seconds": 0.425,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "b1ee853a797998a361d159e4fe2e229f112887f9fc7e0a1bbbdab73e99212394",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-root-square",
+        "command": "python3 -B verification/check_recent_sources.py --module root-square",
+        "exit_code": 0,
+        "elapsed_seconds": 0.421,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "cc9cd108aaabb0b1154e2b784bb5993d2a7978f5d432d1f6ef0b6c771659eb89",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-four-letter",
+        "command": "python3 -B verification/check_recent_sources.py --module four-letter",
+        "exit_code": 0,
+        "elapsed_seconds": 0.413,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "00b27209efd914b0941e81e7620f6ecb946a6651de91dd33a7845421cdb48f18",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-research-progress",
+        "command": "python3 -B verification/check_recent_sources.py --module research-progress",
+        "exit_code": 0,
+        "elapsed_seconds": 0.426,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "b20064dbc02ff69f784e8eadc316a95797fa0e231f5d9f23ff44892f2a13eccc",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-numerator-counterexample",
+        "command": "python3 -B verification/check_recent_sources.py --module numerator-counterexample",
+        "exit_code": 0,
+        "elapsed_seconds": 0.426,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "e3ac714adb45e83de937a449d939c343f2602b522efb829bb85782130259f76f",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-classical-stretching",
+        "command": "python3 -B verification/check_recent_sources.py --module classical-stretching",
+        "exit_code": 0,
+        "elapsed_seconds": 0.42,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "024a1e229092902b31eae464cf02e24a5aa5ed5263a3f288dbaf6b9a706f6ab5",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-compensation-examples",
+        "command": "python3 -B verification/check_recent_sources.py --module compensation-examples",
+        "exit_code": 0,
+        "elapsed_seconds": 0.41,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "438b8fd88417a8515a0f7c4da9576f9e4b7e5c0ddb644b092ae3d2fc361f9bfc",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-hive-identification",
+        "command": "python3 -B verification/check_recent_sources.py --module hive-identification",
+        "exit_code": 0,
+        "elapsed_seconds": 0.418,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "b947ca5fe84f54f8386500d901d093fedae06cbd8fafd5864062dd66cc23f4e2",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-near-highest",
+        "command": "python3 -B verification/check_recent_sources.py --module near-highest",
+        "exit_code": 0,
+        "elapsed_seconds": 0.427,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "37c488347f3847276068e5578a997464c31b3ce9a53243b912f586bc47218428",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-research-record",
+        "command": "python3 -B verification/check_recent_sources.py --module research-record",
+        "exit_code": 0,
+        "elapsed_seconds": 0.411,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "359635cdb7c30396e3bd1b67a737c58784e7cf690d4f92918a1e43322010a1d7",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "module-external-counterexample-check",
+        "command": "python3 -B verification/check_recent_sources.py --module external-counterexample-check",
+        "exit_code": 0,
+        "elapsed_seconds": 0.426,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "c8f57fc10c0d2baa874fbfe2958c1736844d1f9de0eeec0d66e6b4b22bf80bf7",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "unit-check-recent-sources",
+        "command": "cd verification && python3 -B -m unittest -q test_check_recent_sources",
+        "exit_code": 0,
+        "elapsed_seconds": 0.421,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_sha256": "2d7ed453c1936d7e31a7327b250db943387be15123cfcb1c4b2f46df44443d5b"
+      },
+      {
+        "name": "rank8-data",
+        "command": "python3 -B tooling/check_rank8_data.py",
+        "exit_code": 0,
+        "elapsed_seconds": 0.452,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "f679ed5f149e41c299a7182e3e9871a46059251b66559b6a2396afa9bb77af2c",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "reproduce",
+        "command": "python3 -B reproduce.py",
+        "exit_code": 0,
+        "elapsed_seconds": 11.578,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "83f21e6dc45a8a8c595f208b3ecdf5dda768eb8686bb72f39bf51f2af4c66e65",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "sign-completion",
+        "command": "python3 -B examples/sign_completion.py",
+        "exit_code": 0,
+        "elapsed_seconds": 0.408,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "5ce789b6a283f70d9ac777f5038d9a018383aae4bbc862af041a42dbec69868c",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "numerator-reproduce",
+        "command": "python3 -B results/numerator-counterexample/reproduce.py",
+        "exit_code": 0,
+        "elapsed_seconds": 6.498,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "80b06315788cf1321bce7baa3b950cfd28e02b8c6fde87f0a220650a77d1fb95",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "hive-theorem-examples",
+        "command": "python3 -B results/hive-identification/check_theorem_examples.py",
+        "exit_code": 0,
+        "elapsed_seconds": 0.418,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "d583ea98d78fa3cd0d3f3b678fe9c507e1943f06884e1dffdf837deea1d6e5b3",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "hive-reproduce",
+        "command": "python3 -B results/hive-identification/reproduce.py",
+        "exit_code": 0,
+        "elapsed_seconds": 2.464,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "cfd75288cdc4082d31b3cef39c473647b05665ccb4f9510089dc86ce92fdcdc9",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "methods-current-authenticate",
+        "command": "python3 -B: load results/research-progress/methods-current/reproduce.py and call its authenticate() on the module directory (no scientific step)",
+        "exit_code": 0,
+        "elapsed_seconds": 0.428,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "5221826e1b22d20c2534c229b604fb26d1d003f4dbdd8909cc09c450c0106e27",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "tests-pin",
+        "command": "python3 -B: compare the sha256 of the three test files with tests/VERIFICATION.json",
+        "exit_code": 0,
+        "elapsed_seconds": 0.419,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "51d843d6249a1bfe2af43eb2cc360b09471247163738df6a0a8c1db4d5c8d806",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "test-entrypoints",
+        "command": "python3 -B tests/test_publication_entrypoints.py -q",
+        "exit_code": 0,
+        "elapsed_seconds": 3.472,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_sha256": "a47050b55c55387178e5f0f9396cdc13c52db84406add8ae06c34442ec9129db"
+      },
+      {
+        "name": "test-runtime",
+        "command": "python3 -B tests/test_publication_runtime.py -q",
+        "exit_code": 0,
+        "elapsed_seconds": 2.49,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_sha256": "1fb7bbd4ec351be6dc727ccdb7c42bb086ce64c4422d471bd947458f428b0189"
+      },
+      {
+        "name": "test-signal-paths",
+        "command": "python3 -B tests/test_publication_signal_paths.py -q",
+        "exit_code": 0,
+        "elapsed_seconds": 11.558,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_sha256": "f7c8bffb221efa9b2d466ec7ff5a1fb8eda64520bc6cc4b42cbff8f061f7419c"
+      },
+      {
+        "name": "diff-check",
+        "command": "git diff --check 232e72c",
+        "exit_code": 0,
+        "elapsed_seconds": 0.416,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "f041c1a5022be3f23c0b1123b3b398fbf36189d13a808fc33def4f40468bc907",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "links-anchors",
+        "command": "Session check outside the repository: every relative link and heading anchor in the Markdown files changed since the previous edition",
+        "exit_code": 0,
+        "elapsed_seconds": 0.423,
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "output_sha256": "2f1a93812da89c10c4e665e901ad55c27040709faf97b1a201fe3b15c920f4b1",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "marker-grep",
+        "command": "Session check outside the repository: census of editorial markers in every Markdown and JSON file, judging the search's own exit code (a search error fails); no marker may remain",
+        "timed_out": false,
+        "owned_process_group_exited": true,
+        "exit_code": 0,
+        "elapsed_seconds": 2.471,
+        "output_sha256": "6f3ca3d3e6f841c642eb8728bef296347f6315a7b11e324308e6ba6c1fee4128",
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "not_run": {
+      "results/research-progress/methods-current/reproduce.py": "Its scientific steps need Sage; only its source authentication was run."
+    },
+    "external_human_review_inferred": false,
+    "rerun_after_record": {
+      "checks": "the full set",
+      "result": "All checks were run again after this record was written; same exit codes and the same counts."
+    },
+    "counts": {
+      "tracked_files_bound": 2450,
+      "module_map_entries": 44,
+      "modules_checked": 13,
+      "changed_markdown_files": 38,
+      "relative_links_and_anchors": 828,
+      "module_map_rows_compared_independently": 1337,
+      "module_map_rows_skipped_independently": 794,
+      "json_pins_walked": 5959,
+      "json_files_walked": 1215
+    }
+  }
 }

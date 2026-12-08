@@ -40,8 +40,8 @@
     },
     {
       "path": "DECEMBER-2026.md",
-      "bytes": 11754,
-      "sha256": "3444ff648e3019c323bf150c49cd0cf41e18c8da9fbe7daf339d523e4ec2d219",
+      "bytes": 11764,
+      "sha256": "f01f26da5293e18631cee641e9a61044466a2570a3d6fa7512079f3c008bcdbe",
       "origin": {
         "repository": "lr-stretching-results",
         "transformation": "Original public research chronology and explicit selected derivations.",
@@ -79,7 +79,15 @@
           "methods/astra109-2026-11-29/constructor/CONSTRUCTION.md",
           "methods/astra116-2026-12-01/outside/OUTSIDE.md"
         ]
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "3444ff648e3019c323bf150c49cd0cf41e18c8da9fbe7daf339d523e4ec2d219",
+          "current_included_sha256": "f01f26da5293e18631cee641e9a61044466a2570a3d6fa7512079f3c008bcdbe",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "DECEMBER-VERIFICATION.json",
@@ -160,8 +168,8 @@
     },
     {
       "path": "RANK-SEVEN-DEGREE-SIX.md",
-      "bytes": 5096,
-      "sha256": "5cb7fe5b02979d9fc0ad3fe1500b9c9656c03db884dc4a4659b50e8568f48471",
+      "bytes": 10433,
+      "sha256": "53bade67d328573683da4ad8cc4a68e61ba1b5881f69ce72ed0266aed179ebc9",
       "origin": {
         "repository": "lr-stretching-results",
         "transformation": "Original public summary of the accepted domain, finite source dependencies and public replay gap.",
@@ -174,12 +182,20 @@
           "methods/astra093-2026-10-17/ACCEPTANCE.md",
           "methods/astra094-2026-10-18/science/ESTABLISHED-RESULTS-v1.md"
         ]
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "5cb7fe5b02979d9fc0ad3fe1500b9c9656c03db884dc4a4659b50e8568f48471",
+          "current_included_sha256": "53bade67d328573683da4ad8cc4a68e61ba1b5881f69ce72ed0266aed179ebc9",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "README.md",
-      "bytes": 16539,
-      "sha256": "108b0234d93af7dc15bc3ead990262ef06821648a6e5beea28219d55c73aeb7f",
+      "bytes": 16576,
+      "sha256": "03845b7a97b2faf3af2d19aa7748752a53b51ccf4d1bc51a9b5ef52ed69dd3ab",
       "origin": {
         "repository": "lr-stretching-results",
         "source": "A83 curated explanatory update from accepted proofs",
@@ -403,6 +419,12 @@
           "previous_included_sha256": "edbbe1c1e090055af30aadde3192d183f53d3c6d622c9338446005c1dfcaa648",
           "current_included_sha256": "108b0234d93af7dc15bc3ead990262ef06821648a6e5beea28219d55c73aeb7f",
           "transformation": "Add dated December findings and historical versus current formal status."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "108b0234d93af7dc15bc3ead990262ef06821648a6e5beea28219d55c73aeb7f",
+          "current_included_sha256": "03845b7a97b2faf3af2d19aa7748752a53b51ccf4d1bc51a9b5ef52ed69dd3ab",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -985,8 +1007,8 @@
     },
     {
       "path": "methods-current/DOCUMENTATION-ADAPTATIONS.json",
-      "bytes": 91975,
-      "sha256": "d5f2db2d79f8184f5fb18bf17a8c9f08ffd469053ec56bf68c47a18717d47dda",
+      "bytes": 93149,
+      "sha256": "170a512143115b32c6dbb474b3689af3d76a9d6a6d12e3f220a041c76571217d",
       "origin": {
         "repository": "lr-stretching-results",
         "source": "methods-current/SOURCE-MAP.json",
@@ -998,6 +1020,12 @@
           "previous_included_sha256": "02120ca8ba16b65231000eb032d4efb47e0c17ffa5c8deeee8760b1ed2cab269",
           "current_included_sha256": "d5f2db2d79f8184f5fb18bf17a8c9f08ffd469053ec56bf68c47a18717d47dda",
           "transformation": "Current publication scope, status and navigation correction; original source pins retained."
+        },
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "d5f2db2d79f8184f5fb18bf17a8c9f08ffd469053ec56bf68c47a18717d47dda",
+          "current_included_sha256": "170a512143115b32c6dbb474b3689af3d76a9d6a6d12e3f220a041c76571217d",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -1013,13 +1041,21 @@
     },
     {
       "path": "methods-current/README.md",
-      "bytes": 6979,
-      "sha256": "84e18ae42595f3e4507f11a8ae2edbbd6ac6ca5d1f8489c3ae92438bc9d3388e",
+      "bytes": 7183,
+      "sha256": "01178ae981db1530350d437509b2bf7fbddf0146fdf31c8ff73c9c43c45c9920",
       "origin": {
         "repository": "lr-stretching-results",
         "source": "methods-current/SOURCE-MAP.json",
         "transformation": "Current complete methods supplement; its nested map preserves every original source identity, exact curation and executed-input binding."
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "84e18ae42595f3e4507f11a8ae2edbbd6ac6ca5d1f8489c3ae92438bc9d3388e",
+          "current_included_sha256": "01178ae981db1530350d437509b2bf7fbddf0146fdf31c8ff73c9c43c45c9920",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "methods-current/REPRODUCING.md",
@@ -1985,13 +2021,30 @@
           }
         ]
       }
+    },
+    {
+      "path": "MINIMUM-RANK-NEGATIVES.md",
+      "bytes": 2150,
+      "sha256": "78cbd7e41a2c86ffe44fbdae8c73e4e0071a2e51651dce0b8d8ff890fd1c164c",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "Final edition, December 2026: file added to the module."
+      }
     }
   ],
   "scope": "Complete current mathematical proof/data/checker membership; original identities, curation and scientific/internal-review status distinct.",
   "current_supplement_map": {
     "path": "methods-current/SOURCE-MAP.json",
-    "bytes": 92310,
-    "sha256": "be2967c91f3fd93e655cd6fc101aab98b5ce97ae9ac5e5b542132dd5d2a14d83"
+    "bytes": 93324,
+    "sha256": "4c581bc04cdc3728808c2d1610c8fd53f3cfb30a9a8b947ddc206561bd3de35f",
+    "publication_refresh_history": [
+      {
+        "date": "2026-12-08",
+        "previous_included_sha256": "be2967c91f3fd93e655cd6fc101aab98b5ce97ae9ac5e5b542132dd5d2a14d83",
+        "current_included_sha256": "4c581bc04cdc3728808c2d1610c8fd53f3cfb30a9a8b947ddc206561bd3de35f",
+        "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+      }
+    ]
   },
   "december_source_evidence": [
     {

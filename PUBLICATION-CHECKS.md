@@ -43,3 +43,33 @@ Primary mathematical citations were checked against the stated source
 versions. These computational and source checks are distinct from external
 human mathematical review. The [review record](EDITION-REVIEW.md) describes the scope of the independent
 AI review and a corrected provenance attribution.
+
+## Final edition, 8 December 2026
+
+The checks below were run on 7–8 December 2026 (local time) on the final content
+of this edition, before publication, from the repository root on a 24-GiB Apple
+Silicon host. Each command ran under a 600-second wall limit and a 4,096 MB
+memory cap with one thread. The `final_edition` entry of
+[the exact check record](PUBLICATION-CHECKS.json) lists each command, its exit
+code, elapsed time and output hashes. Every check below exited successfully.
+The full set of checks was run again after this record was written, with the
+same results.
+
+| Check | Actual completed scope |
+|---|---|
+| Root source map | All 2,450 tracked files other than the map match their rows, the rows are exactly the tracked files, and all 44 module-map entries match; about 1 second |
+| Module source maps | `verification/check_recent_sources.py` passes for all 13 listed modules, including the new research-record and check-record modules, each in under two seconds; its 9 unit tests pass. An independent read-only checker compared the 1,337 rows of the 36 module maps (overlapping the 13) that list files by path, size and SHA-256, with no mismatch; it skips 794 rows in other forms and 7 maps without such a list. A walk that reads every form compared all 5,959 pins that stand beside a file path in the repository's 1,215 JSON files, map histories and source records aside, with no mismatch; about 5 seconds |
+| Rank-eight data | `tooling/check_rank8_data.py` complete: 253 coefficient identities against the recorded data; about 1 second |
+| Five established modules | `reproduce.py` reproduced all five; about 12 seconds |
+| Quintic illustration | `examples/sign_completion.py`; under a second |
+| Changed modules' checkers | Numerator witness `reproduce.py` passed (about 6 seconds); the identification theorem's example checker (three cases) and the module's `reproduce.py` (seven fixed cases and its corruption controls) passed (under a second and about 2 seconds); the methods supplement's source authentication covered its 55 files |
+| Publication failure controls | The three test files match their pins in `tests/VERIFICATION.json`; 6, 8 and 5 tests pass (about 3, 2 and 12 seconds) |
+| Whitespace | `git diff --check` against the 3 December edition is clean |
+| Links | 828 relative links and heading anchors in the 38 Markdown files this edition changes resolve |
+| Markers | No editorial marker remains in any Markdown or JSON file; the search's own exit code is judged, so a search error fails |
+
+Not run: the methods supplement's scientific replay, which needs Sage.
+
+These are byte, membership, software and recorded-data checks. They do not
+replace the mathematical verification routes of each module, and they are
+distinct from external human mathematical review.

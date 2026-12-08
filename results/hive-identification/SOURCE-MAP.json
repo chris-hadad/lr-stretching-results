@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 10416,
-      "sha256": "c5e17c534f7eafed0625180c7133c9472b3fa2bafb88ab52cd06d8c6a0f942c0",
+      "bytes": 10872,
+      "sha256": "0693bb6f782ff2b64ccf796c4b084c4e420e36ff117b083cf68145ccab381883",
       "origin": {
         "path": "results/hive-identification/README.md",
         "source_path": "methods/astra100-2026-10-31/science/IC-DERIVATION-v1.md",
@@ -18,12 +18,20 @@
           "current_public_sha256": "c5e17c534f7eafed0625180c7133c9472b3fa2bafb88ab52cd06d8c6a0f942c0",
           "change": "Add the reviewed regular-weight theorem and distinguish its proof and examples from the earlier algebraic reduction and seven controls."
         }
+      ],
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "c5e17c534f7eafed0625180c7133c9472b3fa2bafb88ab52cd06d8c6a0f942c0",
+          "current_included_sha256": "0693bb6f782ff2b64ccf796c4b084c4e420e36ff117b083cf68145ccab381883",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
       ]
     },
     {
       "path": "REGULAR-WEIGHT-THEOREM.md",
-      "bytes": 16900,
-      "sha256": "d8aabebdad2950b1dbf922083c4a9b4e6d4ab47971609635569521452e5ddb58",
+      "bytes": 18752,
+      "sha256": "ad793b1b9bce881998e4af8a9e5cf8798a7fe720d591ad6037469c7873432625",
       "origin": {
         "repository": "slr-lab",
         "mathematical_source": "Project proof and verification examples for the regular-weight theorem.",
@@ -31,7 +39,15 @@
         "reviewed_proof_reading_copy_sha256": "f8c8682d6d7ab0ac4d4d655069c1188fa002243bc96f7ca922b16fa793fd86c6",
         "transformation": "Original public exposition of the corrected project proof, its assumptions and its worked examples. External facet and saturation theorems are attributed in the text.",
         "public_adaptation_repository": "lr-stretching-results"
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-08",
+          "previous_included_sha256": "d8aabebdad2950b1dbf922083c4a9b4e6d4ab47971609635569521452e5ddb58",
+          "current_included_sha256": "ad793b1b9bce881998e4af8a9e5cf8798a7fe720d591ad6037469c7873432625",
+          "transformation": "Final edition, December 2026: current-status pointer, research record, external check record and dated record updates; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "VERIFICATION.json",
@@ -198,6 +214,15 @@
         "source_sha256": "43e2770765f11f829068016f34f5c26d09af1908a3e4dd2ecc71a0124072679a",
         "included_sha256": "12a2b52d9974391e70548b95c1d12906b2232a42b16ccba6c2ab524700cd70c5",
         "transformation": "Port pin readers to package-relative contained inputs, select full mathematical data instead of private custody dependencies; mathematical checks and all 12 corruptions unchanged."
+      }
+    },
+    {
+      "path": "ISOLATED-TIES.md",
+      "bytes": 12540,
+      "sha256": "f8e99ea3830c7a7ee9606b9e3694b84445437cdb6078944a34716b6144552c01",
+      "origin": {
+        "repository": "lr-stretching-results",
+        "transformation": "Final edition, December 2026: file added to the module."
       }
     }
   ],
