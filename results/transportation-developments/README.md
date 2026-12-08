@@ -4,7 +4,8 @@ These results concern complete nonnegative tables and their entire ordinary
 LR lifts. They preserve all physical zero margins, labels, original offsets,
 supported intersections and actual degrees. They supplement the earlier
 [all-margin 4-by-5 theorem](../transport-four-by-five/README.md).
-Whole rank seven and unrestricted KTT remain open.
+Whole rank seven remains open; for unrestricted KTT positivity see
+[Current status](../../README.md#current-status).
 
 The [December research record](../research-progress/DECEMBER-2026.md#from-balanced-tables-to-absolute-ordinary-coefficients) gives the all-margin tableau constructor, the distinction between a complete finite parent and its quotient, and the explicit cap family on which the absolute quadratic has second differences of both signs.
 

@@ -3,8 +3,9 @@
 This supplement provides terminal-field constructions, correlated-coset
 composition, exact original-preserving maps, coefficient certificates and two
 complete closed fan-cell examples. All 13 selected methods replay stages passed
-from a fresh corrected export on 5 November 2026. Whole rank seven and
-unrestricted KTT remain open. The checks retain their stated analytic and
+from a fresh corrected export on 5 November 2026. Whole rank seven remains
+open; for unrestricted KTT positivity see
+[Current status](../../../README.md#current-status). The checks retain their stated analytic and
 geometric premises; formal certification and worldwide novelty remain separate
 questions. Exact verification status is in [VERIFICATION.json](VERIFICATION.json).
 

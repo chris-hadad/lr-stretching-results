@@ -106,9 +106,10 @@ records rather than complete standalone execution packages. Their dependency
 maps identify that remaining work. No missing premise becomes a theorem merely
 because a program prints success.
 
-External mathematical review, novelty assessment and FrontierMath's treatment
-of the result remain open. The strongest immediate contribution is a specific,
-checkable result with methods other researchers can scrutinize and extend.
+External mathematical review and novelty assessment remain open; the FrontierMath
+problem from which the work began has since been removed from Epoch's list. The strongest
+immediate contribution is a specific, checkable result with methods other
+researchers can scrutinize and extend.
 
 ## From a smaller full model to an unbounded family
 

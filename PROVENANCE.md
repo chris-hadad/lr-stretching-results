@@ -191,8 +191,9 @@ A17 and the inherited coefficient results supplied the higher-index signs.
 The Opus/Fable wildcard sequence and A54 verification have the distinct roles
 given above. The exact finite field and complete checks are available for
 inspection through the new module; a source map or hash authenticates bytes
-but does not replace its mathematical proof. Rank seven and unrestricted KTT
-remain open. No worldwide-priority or human-review claim is made.
+but does not replace its mathematical proof. Whole rank seven remains open;
+for unrestricted KTT positivity see [Current status](README.md#current-status).
+No worldwide-priority or human-review claim is made.
 
 ## Transportation and capped-family certificates, 14 September 2026
 
@@ -239,7 +240,7 @@ curation changes and accepted scope references without publishing private return
 
 ## December theorem, search and formal records
 
-This edition uses the proof campaign through A117, the native research and verification records through Session AA, and the independent counterexample search through SEARCH-004. The dated paper and tagged source package have their own earlier cutoffs.
+This final edition uses the proof campaign through A124, the native research and verification records through the program's close in December 2026, and the independent counterexample search through SEARCH-005. The dated paper and tagged source package have their own earlier cutoffs.
 
 Chris Hadad directed the research and maintains this collection. A Fable proof investigation produced the regular-weight identification argument. An early reader found a false endpoint assertion. After correction, fresh Opus and Codex readers each examined the whole proof and its individual lemmas. The recorded conditions concern the classical facet theorem for the Horn-strict implication and the integral offset for the affine chart. The public proof, examples and checker were prepared in Codex. Novelty, the proposed coefficient corollaries and external human mathematical review are open. [Hive theorem and review scope](results/hive-identification/REGULAR-WEIGHT-THEOREM.md)
 

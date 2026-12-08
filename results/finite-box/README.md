@@ -6,7 +6,8 @@ stretched Littlewood–Richardson polynomial is nonnegative. The computer-assist
 mathematical review and exact computational checks. A later
 [whole-rank-six theorem](../rank-six-positivity/README.md) covers rank at most six
 at every size; the rank-seven finite-box component remains distinct. Whole
-rank-seven and unrestricted KTT positivity remain open.
+rank seven remains open; for unrestricted KTT positivity see
+[Current status](../../README.md#current-status).
 
 Start with the [research-note draft](../../papers/finite-box.md) for a connected
 account. Read [the detailed proof](PROOF.md), [the audit map](REVIEWER-GUIDE.md), and

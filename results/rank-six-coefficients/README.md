@@ -34,8 +34,9 @@ extend that protection to c4 and c5 without an area cutoff or a restriction to
 selected hives. The [actual-degree consequences](LOW-DEGREE.md) close degree at most five
 at rank six and degree at most four at rank seven. At the time of this
 certificate, c1,c2,c3 at actual degrees six through ten required further
-arguments. The later whole theorem supplies them; unrestricted KTT and
-rank seven remain open.
+arguments. The later whole theorem supplies them. Whole rank seven remains
+open; for unrestricted KTT positivity see
+[Current status](../../README.md#current-status).
 
 The proof uses complete normal-cycle compensation. It retains raw negative
 local constants and modifies them by a field whose entire weighted correction

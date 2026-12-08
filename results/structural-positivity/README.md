@@ -10,7 +10,8 @@ For the current all-size whole-rank-six conclusion, see the separate
 [rank-six result](../rank-six-positivity/README.md). Its first-coefficient
 argument uses the complete original normal cycle, saturated lattices and
 realizability pruning. The structural sources below retain their own domains
-and verification scopes; rank seven and unrestricted KTT remain open.
+and verification scopes. Whole rank seven remains open; for unrestricted KTT
+positivity see [Current status](../../README.md#current-status).
 
 The [standalone family replay](replay/README.md) provides exact two-row proof
 checks and the original gap-three and transportation algebra from historical

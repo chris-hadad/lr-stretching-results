@@ -10,7 +10,8 @@ The [whole-rank-six theorem](../rank-six-positivity/README.md), accepted on
 25 September 2026, gives ordinary coefficient nonnegativity at every size
 through rank six. The family and obstruction records below remain useful for
 their explicit formulas, higher-rank scope and warnings about auxiliary
-negativity. Rank seven and unrestricted KTT remain open.
+negativity. Whole rank seven remains open; for unrestricted KTT positivity see
+[Current status](../../README.md#current-status).
 
 [ACCEPTED-SCOPES.json](ACCEPTED-SCOPES.json) preserves the precise mathematical
 claims and verification levels. [SOURCE-MAP.json](SOURCE-MAP.json) binds the
@@ -23,7 +24,7 @@ are not new executions of a portable checker. The [tool collection](../../toolin
 provides usable counters and selected complete polynomial/certificate interfaces.
 The [finite-box module](../finite-box/README.md) has its own exhaustive replay.
 
-Two later records extend the range of this index. The [December degree-six status](../research-progress/RANK-SEVEN-DEGREE-SIX.md) explains the internally adopted rank-seven bound and the independent public certificate still needed. The [near-highest research note](../near-highest/README.md) gives a direct all-rank proof for a different, explicitly recognizable family.
+Two later records extend the range of this index. The [December degree-six status](../research-progress/RANK-SEVEN-DEGREE-SIX.md) explains the rank-seven bound accepted in the proof campaign's record, whose complete certificate was not exported before the program ended. The [near-highest research note](../near-highest/README.md) gives a direct all-rank proof for a different, explicitly recognizable family.
 
 ## Positivity at arbitrary size
 

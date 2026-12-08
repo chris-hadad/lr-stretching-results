@@ -85,8 +85,9 @@ Additional antecedents for the new structural results include:
   coefficient. The authors credit Raman Sanyal for the observation and proof.
   That additivity is an established input to the transport argument.
 
-The [posted FrontierMath problem](https://epoch.ai/frontiermath/open-problems/stretched-lr-coefficients)
-defines the finite bounds addressed by the box theorem. Epoch's
+The [FrontierMath problem](https://epoch.ai/frontiermath/open-problems/stretched-lr-coefficients),
+since removed from Epoch's open-problem list, defined the finite bounds
+addressed by the box theorem. Epoch's
 [FAQ](https://epoch.ai/frontiermath/open-problems/about/faq) says that it cannot
 adjudicate nonexistence claims and relies on the mathematical community.
 The computational verification recorded here is separate from mathematical
@@ -213,3 +214,7 @@ Allen Knutson, Terence Tao and Christopher Woodward classify the facets of the L
 Allen Knutson and Terence Tao prove saturation for type A. For the identification theorem it supplies an integral hive at a feasible integral boundary, permitting an integral translate of the homogeneous class lattice. [*The honeycomb model of GL(n) tensor products I*](https://arxiv.org/abs/math/9807160)
 
 For Steinberg's tensor-product formula, the Kostant partition function and their application to Littlewood–Richardson coefficients, see Étienne Rassart. These are classical antecedents of the near-highest-weight flow calculation. [*A polynomiality property for Littlewood–Richardson coefficients*, §§1–3](https://arxiv.org/abs/math/0308101)
+
+## External counterexample claim, December 2026
+
+- Y. Xin, *Counterexamples and prescribed coefficients in stretched Littlewood–Richardson polynomials*, Zenodo, version 1, 26 November 2026, [doi:10.5281/zenodo.24435502](https://doi.org/10.5281/zenodo.24435502). Its Theorem 1 claims triples with a negative linear coefficient. What was and was not checked of that claim here is stated under [Current status](README.md#current-status) and in the [check record](results/external-counterexample-check/README.md).

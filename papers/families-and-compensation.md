@@ -1,5 +1,7 @@
 # Positive families, coefficient compensation and open questions
 
+*Note, 8 December 2026: this paper records the work on its date. For the current status of the KTT positivity conjecture, see [Current status](../README.md#current-status).*
+
 This companion note connects the [finite-box result](finite-box.md) with
 unbounded positive families and known obstacles to general positivity arguments.
 The central question is how complete LR counts compensate for negative local

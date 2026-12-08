@@ -37,8 +37,8 @@ including the license companion supplied with the versioned downloads.
 
 The September 13 archives remain dated editions. The later rank-six coefficient and three-letter family
 modules are included in the current Git source and are not added retroactively to
-those archives. Results are shared incrementally at their verified scopes;
-subsequent corrections and extensions retain identifiable prior versions.
+those archives. Until the final edition, results were shared incrementally at their verified
+scopes, and corrections and extensions retained identifiable prior versions.
 
 For the complete three-letter result, cite the exact source commit together
 with the [theorem](tooling/three_letter_certificates/PROOF.md), mathematical
@@ -63,3 +63,7 @@ licensing and authorship policies remain unchanged.
 Cite the exact Git commit, module proof, source map and verification record for the numerator, classical stretching, compensation and identification modules and for the family and ambient corrections. The September rank-six tag identifies its own scientific edition.
 
 The December theorem treats boundaries in the relative interior of their tie faces, including Horn-strict boundaries, when one weight is regular or (GT) holds on some side. Its proof and examples have a separate citation. [Regular-weight theorem](results/hive-identification/REGULAR-WEIGHT-THEOREM.md)
+
+## Citing the final edition
+
+This collection is the final record of a research program that ended in December 2026. It is no longer updated, except for the status of the Lean formalization of the rank-six theorem and a dated correction to the [current status](README.md#current-status) paragraph and the [check record](results/external-counterexample-check/README.md). The final commit is tagged `final-edition-2026-12-08`. To cite the final edition, give the repository name, that tag and its commit, the module or research-note title and the access date. Results in the [research record](results/research-record/README.md) are cited at the label each entry carries. Arguments, programs and data that these pages describe as held in the research archive are available from the author on request: open an issue on this repository (https://github.com/chris-hadad/lr-stretching-results/issues).

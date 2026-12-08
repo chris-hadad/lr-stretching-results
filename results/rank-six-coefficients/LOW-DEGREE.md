@@ -12,7 +12,7 @@ and [rank-six five-coordinate theorem](../structural-positivity/proofs/pro027/02
 Their complete source certificates and original verification scopes remain
 the premises. No new replay of the historical witness arrays is claimed here.
 
-For the subsequent internally adopted bound through actual degree six at rank seven, see the [December status and certificate scope](../research-progress/RANK-SEVEN-DEGREE-SIX.md). The argument below gives the earlier degree ranges using the listed public dependencies.
+For the subsequent bound through actual degree six at rank seven, accepted in the proof campaign's record, see the [December status and certificate scope](../research-progress/RANK-SEVEN-DEGREE-SIX.md). The argument below gives the earlier degree ranges using the listed public dependencies.
 
 ## Rank six
 

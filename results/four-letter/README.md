@@ -81,8 +81,8 @@ Its actual same-height d=0 parent is the paid detached original. The proof keeps
 all 208 occurrences, 65 unbounded kernel maps, every finite bridge index and
 all adverse/master terms. These three coefficient bounds do not assert
 complete natural-boundary positivity at higher degrees or a whole physical c4
-theorem. The lower returning region, whole rank seven and unrestricted KTT
-remain open.
+theorem. The lower returning region and whole rank seven remain open; for
+unrestricted KTT positivity see [Current status](../../README.md#current-status).
 
 ## Portable reproduction and provenance
 

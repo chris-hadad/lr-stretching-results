@@ -16,8 +16,9 @@ P(t)=c^(t lambda)_(t mu,t nu), len(lambda)<=6, len(nu)<=3,
 and its image under inner symmetry. It closes the complete three-letter
 slice as a standalone family theorem. The later
 [whole-rank-six result](../rank-six-positivity/README.md) covers all legal
-ordinary rank-at-most-six triples; rank seven and unrestricted
-King-Tollu-Toumazet positivity remain open.
+ordinary rank-at-most-six triples. Whole rank seven remains open; for
+unrestricted King-Tollu-Toumazet positivity see
+[Current status](../../README.md#current-status).
 
 The [complete proof](../../tooling/three_letter_certificates/PROOF.md) starts
 from a [full row-letter model](../../tooling/three_letter_certificates/MODEL.md)

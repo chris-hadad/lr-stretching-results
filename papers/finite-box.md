@@ -1,5 +1,7 @@
 # Ordinary-coefficient nonnegativity for Littlewood–Richardson stretching through length seven and area thirty
 
+*Note, 8 December 2026: this paper records the work on its date. For the current status of the KTT positivity conjecture, see [Current status](../README.md#current-status).*
+
 Research-note draft, 13 September 2026. Prepared within Chris Hadad's
 AI-assisted research project; contribution and verification roles are given in
 [PROVENANCE.md](../PROVENANCE.md). External mathematical review is sought.

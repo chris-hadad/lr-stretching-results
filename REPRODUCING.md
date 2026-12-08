@@ -38,6 +38,8 @@ The established standalone commands below retain their own scopes and can be
 used independently. An older module's statement that it did not close rank six
 records its original contribution, not the current overall mathematical frontier.
 
+Dated documents in this collection — proof files, source notes, verification records, novelty assessments and papers — record what was known on their date. Where one says that unrestricted KTT positivity is open, that no negative coefficient is known, or which research directions come next, [Current status](README.md#current-status) supersedes it. The research program ended in December 2026.
+
 ## A first local run
 
 Obtain a source snapshot at a specific Git commit. From its root, use Python

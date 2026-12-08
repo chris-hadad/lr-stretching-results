@@ -27,7 +27,8 @@ finite checks and the integrated mathematical review have passed.
 
 This is a computer-assisted proof with exact arithmetic and independent
 implementations. It is not a proof-assistant formalization or a claim of human
-peer review. Rank seven and unrestricted KTT positivity remain open.
+peer review. Whole rank seven remains open; for unrestricted KTT positivity see
+[Current status](../../README.md#current-status).
 
 ## Read and verify
 

@@ -7,7 +7,8 @@ from pathlib import Path
 MODULES = (
     "two-row-inner", "transportation-developments", "overlap-families", "root-square",
     "four-letter", "research-progress", "numerator-counterexample", "classical-stretching",
-    "compensation-examples", "hive-identification", "near-highest",
+    "compensation-examples", "hive-identification", "near-highest", "research-record",
+    "external-counterexample-check",
 )
 
 

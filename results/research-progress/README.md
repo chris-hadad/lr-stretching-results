@@ -3,8 +3,8 @@
 This dated record preserves every material A55-A83 development and the stronger FR044 two-row-inner result, then adds the selected later results below. It preserves complete parents and
 separates family theorems, operation laws, components, bounded evidence and
 failed sufficient criteria. The earlier rank-six scientific release remains
-the same theorem and asset set. Whole rank seven and unrestricted KTT are open;
-no complete ordinary-negative LR candidate has been accepted.
+the same theorem and asset set. Whole rank seven remains open. For unrestricted
+KTT positivity, see [Current status](../../README.md#current-status).
 
 The coherent complete packages are [two-row inner](../two-row-inner/README.md),
 [transportation](../transportation-developments/README.md),
@@ -17,7 +17,7 @@ the exact source and reproduction boundaries for each selected theorem; those li
 
 ## December 2026
 
-The [December research record](DECEMBER-2026.md) follows the complete ordinary coefficient from transportation walls through fixed-inner box moves and Horn-boundary releases. The [near-highest note](../near-highest/README.md) proves positivity for an arbitrary number of short positive runs in the prefix deficits. The [search examples](SEARCH-EVIDENCE.md) give a fixed-degree quadratic reversal and a score-blind degree-15 interior with two whole counts. The [rank-seven degree-six status](RANK-SEVEN-DEGREE-SIX.md) documents the internally adopted theorem and the outstanding public certificate work. For forced hive equalities, see the [hive identification update](../hive-identification/README.md).
+The [December research record](DECEMBER-2026.md) follows the complete ordinary coefficient from transportation walls through fixed-inner box moves and Horn-boundary releases. The [near-highest note](../near-highest/README.md) proves positivity for an arbitrary number of short positive runs in the prefix deficits. The [search examples](SEARCH-EVIDENCE.md) give a fixed-degree quadratic reversal and a score-blind degree-15 interior with two whole counts. The [rank-seven degree-six status](RANK-SEVEN-DEGREE-SIX.md) documents the theorem accepted in the proof campaign's record, whose complete certificate was not exported before the program ended. For forced hive equalities, see the [hive identification update](../hive-identification/README.md).
 
 ## Dated record
 
@@ -103,4 +103,4 @@ mathematical proof. These routes are explicit additions; the old default
 | A100 identification reduction | [Coordinatewise algebra and fixed-rhombus pairing](../hive-identification/README.md), with a complete seven-control checker. The universal Horn-strict lemma remains open. |
 | Numerator and classical stretching | [Rank-eight numerator](../numerator-counterexample/README.md) and [type-C3/B3 witnesses](../classical-stretching/README.md), with primary conjecture versions, raw-input independent models and exact degree/period certificates. |
 
-Broader new proof packages retain their own formal-verification and publication gates. This selected public update does not convert internal certificate compression, native research reports, provider hypotheses or finite samples into a new rank-seven or unrestricted KTT announcement. Further work remains directed at whole-rank mechanisms and complete counterexamples.
+Broader new proof packages retain their own formal-verification and publication gates. This selected public update does not convert internal certificate compression, native research reports, provider hypotheses or finite samples into a new rank-seven or unrestricted KTT announcement. The research program ended in December 2026; this record is final.

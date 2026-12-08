@@ -12,7 +12,8 @@ LR family below with at most four capacities. Coefficients through actual
 degree are strictly positive; a point has polynomial one. These are all-margin,
 all-area family results. A later
 [whole-rank-six theorem](../rank-six-positivity/README.md) covers the ordinary
-rank-six cases at every size; whole rank seven and unrestricted KTT remain open.
+rank-six cases at every size. Whole rank seven remains open; for unrestricted
+KTT positivity see [Current status](../../README.md#current-status).
 
 | Entire object | Ordinary LR realization | Complete certificate |
 | --- | --- | --- |

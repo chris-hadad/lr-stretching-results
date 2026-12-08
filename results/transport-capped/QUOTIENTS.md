@@ -68,4 +68,4 @@ stated stabilization and size threshold. Quotient positivity alone does not
 establish positivity for an arbitrary initial parent. The later
 [whole-rank-six theorem](../rank-six-positivity/README.md) separately protects
 all legal initial ordinary-rank-at-most-six parents. General rank-seven
-parents and unrestricted KTT remain open.
+parents remain open.
