@@ -9,6 +9,8 @@ open; for unrestricted KTT positivity see
 geometric premises; formal certification and worldwide novelty remain separate
 questions. Exact verification status is in [VERIFICATION.json](VERIFICATION.json).
 
+Proof-file headers that say 'pending' record the state when each file was written; the accepted scope is the one stated on this page.
+
 | Part | Complete selected method | Exact boundary |
 | --- | --- | --- |
 | Terminal fields | [Full-codimension field](proofs/full-codimension-field.md) and [product terminal composition](proofs/product-terminal-composition.md), with every tuple/support/dependent complement, primitive divisor and shared field | q=d for the terminal. Product blocks require one integral orthogonal lattice-and-metric split and every lower block field; q<d and actual hive face-volume realization do not follow |

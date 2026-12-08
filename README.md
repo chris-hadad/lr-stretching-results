@@ -98,6 +98,8 @@ The detached four-letter original has strictly positive coefficients through deg
 These results extend complete positive families to unbounded ranks, each on its
 stated family.
 
+The [complete low-overlap generators](results/overlap-families/README.md) include the earlier union hg=0 OR b=c and the later unequal two-single subcover, each with its exact long/tail floors, complete fixed parents and whole gains.
+
 [The dated progress and obstruction record](results/research-progress/README.md)
 preserves the A55-A83 history and adds the selected later family, obstruction and identification results, with qualified native/formal progress.
 Each new module states its complete proof dependencies and precise portable
@@ -203,6 +205,3 @@ Software and executable examples are available under [MIT](LICENSE).
 Research notes, proofs, documentation and data are available under
 [CC BY 4.0](LICENSES/CC-BY-4.0.txt). See [licensing and attribution](LICENSING.md)
 for the scopes, release archives and credit information.
-
-
-The [complete low-overlap generators](results/overlap-families/README.md) include the earlier union hg=0 OR b=c and the later unequal two-single subcover, each with its exact long/tail floors, complete fixed parents and whole gains.

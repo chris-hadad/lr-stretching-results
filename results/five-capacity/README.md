@@ -32,7 +32,7 @@ computes every exact BV value; and verifies all 7,830 corrected q7 inequalities,
 It retains all 5,509 dependent cases. Small corruption controls distinguish
 missing normals, wrong lattices, changed values and broken sparse fields.
 
-Historical component costs total roughly twenty seconds for the961 BV values
+Historical component costs total roughly twenty seconds for the 961 BV values
 and a few seconds for the complete geometry/field. This portable edition is
 freshly replayed in the private candidate; independent publication review remains required. The theorem is accepted
 A13 mathematics; no provider program, discovery LP, or hidden campaign path is

@@ -59,6 +59,8 @@ On the relative interior of a tie face, the boundary ties determine all forced r
 | [Four-letter original cover](results/four-letter/README.md) | m >= 3, s > 0, u >= s with every ordinary coefficient strictly positive, physical rank m+4 and degree 3m+3; complete positive height gains start at u >= 2s | Full original chart, all ballot families/capacities, two arithmetic representations and complete finite/free-variable certificates |
 | Closed rank-seven family | λ = (a,a,b,b,c,d,e) as the outer partition, μ = (f,f,g,g,h,h,i), ν = (j,j,j,k,l,m,n), any nonnegative integers with each side weakly decreasing and \|λ\| = \|μ\| + \|ν\|: every ordinary coefficient is nonnegative; one family, not all of rank seven | Accepted in the proof campaign's record, computer-assisted: members of actual degree seven by a finite certificate that a second, independent implementation replayed in full in December 2026 (two internal readings, no located defect), members of degree at most six by the rank-seven degree-six result; certificate held in the research archive, not exported ([status note](results/research-progress/RANK-SEVEN-DEGREE-SIX.md#the-december-2026-accuracy-check)) |
 
+The [A83 complete low-overlap generator and three-factor boundary](results/overlap-families/README.md#complete-original-generators-a83) retain their exact union, auxiliary and actual-gain scopes, accepted at the actual internal scientific/public review gate.
+
 The [dated record](results/research-progress/README.md) includes the restricted
 c2 results, stable quotient, affine/tournament constructions, complete normal
 components and compensated method obstructions. Its native research entries remain
@@ -188,6 +190,3 @@ verification; the rank-six formalization continues. The regular-weight
 identification result has internal mathematical review and no Lean
 formalization. Journal suitability and novelty require external assessment;
 neither follows from internal review.
-
-
-The [A83 complete low-overlap generator and three-factor boundary](results/overlap-families/README.md#proposed-complete-original-generators-a83) retain their exact union, auxiliary and actual-gain scopes, accepted at the actual internal scientific/public review gate.

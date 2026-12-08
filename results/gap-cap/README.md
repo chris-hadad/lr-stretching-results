@@ -17,7 +17,7 @@ with F_1=F_2=1. [All-rank proof](AREA-BOUND.md). Rank six gives 36H and 65 piece
 Empty and overlapping pieces are allowed; these are not coefficient chambers.
 
 Rational denominators remain unbounded. This is not a reduction to integer
-outer area at most36 or any finite global search. The result is a whole-count
+outer area at most 36 or any finite global search. The result is a whole-count
 normalization theorem, not unrestricted KTT positivity.
 
 ```sh

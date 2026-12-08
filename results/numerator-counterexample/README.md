@@ -19,7 +19,7 @@ python3 -B results/numerator-counterexample/reproduce.py
 
 Python 3.11 or later and the standard library suffice. The command regenerates all 84 hive inequalities and their saturated affine chart, checks the degree certificate, counts LR tableaux and hive points from the raw partitions at t=0,...,12, and reconstructs the exact coefficients. Values 0,...,6 determine the polynomial under the proved degree bound; values 7,...,12 are unused checks. The two counters share only the raw partitions. The retained historical checker has a narrower scope documented in [ancillary notes](anc/README.log).
 
-The numerator itself was already published in matrix semi-invariant theory: see [Makam, Section 6](https://arxiv.org/pdf/1510.08420) and [Domokos–Drensky](https://arxiv.org/pdf/1101.3178). The review manuscript explains its LR identification. A bounded search found no earlier explicit LR/KTT refutation, but Google Scholar/MathSciNet coverage is incomplete and worldwide novelty is not asserted.
+The numerator itself was already published in matrix semi-invariant theory: see [Makam, Section 6](https://arxiv.org/pdf/1510.08420) and [Domokos–Drensky](https://arxiv.org/pdf/1101.3178). A bounded search found no earlier explicit LR/KTT refutation, but Google Scholar/MathSciNet coverage is incomplete and worldwide novelty is not asserted.
 
 The older [corrected census statement](anc/census-statement.log) is reported context only. Its ranks and bounds apply to reduced forms, it distinguishes G1 from full-numerator coverage, and its large spools are outside this minimal package. No large census was repeated for this update, and no census is a premise of the witness.
 

@@ -182,8 +182,7 @@ KEEP the uniform complete count reduction, CHANGE the factor-sign architecture
 to grouped sectors or a joint reserve, and retain no-absorber/interacting-overlap
 parents as competing general routes. The balanced arbitrary-cap K-2 theorem
 is an independent whole-original reserve result; it does not sign (1) in
-general. Whole rank seven and general KTT remain open; candidate count stays
-zero and
+general. Whole rank seven and general KTT remain open.
 
 The source title Pro046 U06 two-cap operator concerns a different balanced
 two-overlap count with two short factors and all remaining caps at least

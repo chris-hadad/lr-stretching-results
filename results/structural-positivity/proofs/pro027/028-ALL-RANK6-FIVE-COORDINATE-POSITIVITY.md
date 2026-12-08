@@ -98,7 +98,7 @@ No nonnegative h-star, full reflection, unique-first-interior shortcut, or coord
 
 Four new entire LR parents have 32 matching whole-hive/literal-LR sites and 24 matching coefficients, with two unused positive checks each. Their actual degree five and codegree one were fixed by explicit complete strict integer witnesses before fitting. Independent Newton reconstruction agrees with primary Lagrange reconstruction. The four vectors are distinct. Two of these parents also have complete original/corrected edge sums matching their independent LR c1, with 447 complete primitive balance equations. Their purpose is to challenge the geometric theorem and full LR bridge, not to infer all-size signs from four vectors.
 
-No new identification with original area-thirty cases is supplied; the previously established coverage remains4554. The 1155 patterns outside this criterion, rank-seven five-coordinate classes, actual quartics/quintics with larger coordinate bounds, and higher-rank signs remain open at their stated scopes.
+No new identification with original area-thirty cases is supplied; the previously established coverage remains 4554. The 1155 patterns outside this criterion, rank-seven five-coordinate classes, actual quartics/quintics with larger coordinate bounds, and higher-rank signs remain open at their stated scopes.
 
 ## Source and certificate locations
 

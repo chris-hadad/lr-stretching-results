@@ -46,6 +46,8 @@ empty positions and closed walls retained. Its mathematical dependency chain is
    empty-singleton residue and the all-reversed crossing orientation.
 4. [Whole transportation and LR bridge](proofs/TRANSPORT-C1.md).
 
+Proof-file headers that say 'pending' record the state when each file was written; the accepted scope is the one stated on this page.
+
 The wall/residue antecedents and their operative hypotheses are linked in the
 [reference notes](../../REFERENCE-NOTES.md#transportation-wall-and-residue-inputs).
 No arbitrary higher-coefficient sign follows from this first-jet theorem.
