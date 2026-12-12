@@ -29,7 +29,7 @@ This is a computer-assisted proof with exact arithmetic and independent
 implementations. It is not a proof-assistant formalization or a claim of human
 peer review. A Lean formalization of the theorem was ended on 11 December 2026,
 before it reached an unconditional kernel-checked proof: Lean's kernel accepts
-the theorem, stated as positivity alone, as a consequence of four certificate
+the theorem, stated for the tableau count as positivity alone, as a consequence of four certificate
 statements, two of which are kernel-checked in separate packages under the
 limits their records state; no record shows those packages applied to the
 theorem ([status at the stop](FORMALIZATION.md)). The

@@ -49,14 +49,18 @@ synthetic receipts, without compiling or running the components.
 
 ## Restore the complete numerical data
 
-The version is **rank-six-2026-09-25-v1**. Its nine files
+The data's version is **rank-six-2026-09-25-v1**, unchanged since September: the
+amended edition of December 2026 (tag `rank-six-2026-12-v2`) uses the same data,
+and its code carries the corrected margin checks described in the
+[verification guide](../../results/rank-six-positivity/VERIFYING.md#the-corrected-verifier).
+Its nine files
 `rank-six-data-01.tar.gz` through `rank-six-data-09.tar.gz` contain 1,842
 mathematical inputs. [DATA-ASSETS.json](DATA-ASSETS.json) supplies every archive
 and member size and SHA-256. Total download is **4,985,772,426 bytes**; the
 restored tree is **14,054,651,154 bytes**. Allow at least 30 GB free for archives,
 restored inputs and ordinary checking outputs; optional producer regeneration
-needs additional space. These assets accompany the versioned repository release
-on its [releases page](https://github.com/chris-hadad/lr-stretching-results/releases).
+needs additional space. These assets are attached to the release
+[rank-six-2026-09-25-v1](https://github.com/chris-hadad/lr-stretching-results/releases/tag/rank-six-2026-09-25-v1).
 The old finite-box archives and the separate 4×5 companion are different datasets.
 
 Download all nine archives into one directory, then:
@@ -142,6 +146,7 @@ separate complete driver. Those implementation scopes are kept explicit.
 
 The programs use bounded owned child groups and fresh output, and refuse
 incomplete coverage. Preserve failed or interrupted work before diagnosing it.
-The [formalization assessment](../../results/rank-six-positivity/FORMALIZATION.md)
-states the remaining proof-assistant obligations. No human peer review or
+The [formalization status page](../../results/rank-six-positivity/FORMALIZATION.md)
+states what Lean's kernel checked before the formalization ended, and what it
+never checked. No human peer review or
 kernel-checked whole theorem is asserted by these execution records.

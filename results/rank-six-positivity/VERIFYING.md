@@ -75,6 +75,23 @@ completed actual ranges and passed cancellation/partial-result controls;
 the complete 455-range scientific run used the separately recorded full driver.
 The verification record preserves those distinctions and source equivalence.
 
+The nine data archives are unchanged since September. They are assets of the release [`rank-six-2026-09-25-v1`](https://github.com/chris-hadad/lr-stretching-results/releases/tag/rank-six-2026-09-25-v1); the release `rank-six-2026-12-v2` of the amended edition attaches no data, and its code uses the same [asset manifest](../../tooling/whole_rank_six/DATA-ASSETS.json), which is labelled with the September version.
+
+## The corrected verifier
+
+The paper's first edition was released on 25 September 2026 with the tag `rank-six-2026-09-25-v1`; its amended edition of December 2026 has the tag `rank-six-2026-12-v2`. A reading of the published package during the Lean formalization found four defects in its verifier:
+
+1. The c2 replay checked that the corrected values were nonnegative, not that they reached ε₂ = 1/200,000,000.
+2. The c7–c9 checks required each value to be positive, not to reach ε₇–ε₉.
+3. The c2 replay added signed violation counts, so a +1 and a −1 could cancel and pass.
+4. The c3 analytic check had the same pattern, checking its counts only as totals.
+
+Beside them were gaps in the record: the c2 margin certificate was neither shipped nor cited, the c3 field result was not shipped, and the c3–c5 exact minima were not recorded in the whole-rank verification record. All four defects are fixed in the code at the tag `rank-six-2026-12-v2`, and the gaps in the record are filled; the September release still carries the earlier verifier. Every margin holds. The c2 minimum is about 1.7558 times ε₂, established from the c2 certificate, whose range minima were recomputed, and each of the c7, c8 and c9 minima equals its bound exactly. Every shipped c2 receipt reports zero violations. Under the corrected checks, the small c6–c9 command was run again from the repacked source archive on 28 October 2026 and passed, and the recorded c2 range results were refolded to the exact minimum; the exact c2 sweep was not run again. The [formalization status page](FORMALIZATION.md#what-the-formalization-found-in-the-published-proof-and-package) gives the account of record.
+
+**How to read the verification record.** [VERIFICATION.json](../../tooling/whole_rank_six/VERIFICATION.json) is labelled `"version": "rank-six-2026-09-25-v1"` and `"as_of": "2026-09-25"`, but it also records the margin gates added on 28 October 2026 (each with its `margin_gate_added` date) and the c3–c5 minima recorded then. It is a record and is kept as written: read each entry by its own dated fields, not by the file's label.
+
+**A gap in the record.** The record's entry for the linear certificate (`evidence.c1_full`) cites a run receipt, `results/runs/SLR-PUB-RANK-SIX-20260925-001/c1-complete-001/RESULT.json`, that is not in this repository, and its recorded status, `PASS_COMPLETE_C1_GEOMETRY_FIELD_AND_EXTENSIONS`, differs from the status the shipped wrapper `c1.py` writes, `PASS_COMPLETE_C1_SUPPLIED_SCALAR_CERTIFICATE`. The exact minimum the record gives is the one shown above; a reader confirms it by running the c1 command of the [complete field checks](../../tooling/whole_rank_six/README.md#check-all-coefficient-fields).
+
 ## What the trust boundaries mean
 
 File hashes establish identity. Supplied-scalar field checks establish exact
@@ -88,7 +105,7 @@ controls. Failed or interrupted runs cannot yield complete coverage. These
 tests seek plausible failure modes; their success is not a guarantee against
 every possible implementation error.
 
-The mathematical proof received independent internal AI review, including the geometric strengthening. External human peer review remains open. The result's main verification is this computer-assisted proof. A Lean formalization of the theorem was ended on 11 December 2026, before it reached an unconditional kernel-checked proof. Lean's kernel accepts the theorem's tableau-count polynomial statement, which is positivity alone without the quantitative bounds, as a consequence of four finite certificate statements, for c₁ to c₄; the library proves those for c₅ to c₁₀, and its public form holds no placeholder. The statements for c₄ and c₃ are kernel-checked in separate packages under the limits their records state, and no record shows those packages applied to the conditional theorem. c₂'s certificate was built twice and never audited, and carries no label; c₁'s was never built. The formalization page gives the statement, each coefficient's label and record, and what Lean never checked. [Formalization status](FORMALIZATION.md)
+The mathematical proof received independent internal AI review, including the geometric strengthening. External human peer review remains open. The result's main verification is this computer-assisted proof. A Lean formalization of the theorem was ended on 11 December 2026, before it reached an unconditional kernel-checked proof. Lean's kernel accepts the theorem's tableau-count polynomial statement, which is positivity alone without the quantitative bounds, as a consequence of four finite certificate statements, for c₁ to c₄; the library proves those for c₅ to c₁₀, and its public form holds no placeholder. The statements for c₄ and c₃ are kernel-checked in separate packages under the limits their records state, and no record shows those packages applied to the conditional theorem. c₂'s certificate was built twice and never audited, and carries no label; c₁'s was never built as a Lean proof. The formalization page gives the statement, each coefficient's label and record, and what Lean never checked. [Formalization status](FORMALIZATION.md)
 
 The [Lean library](https://github.com/chris-hadad/KttRankSix) is published at that exact status, at the tag `public-form`, under the Apache-2.0 licence.
 

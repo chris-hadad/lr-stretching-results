@@ -1,6 +1,6 @@
 # Versions and citation
 
-The rank-six paper has two editions. The amended edition of December 2026 has the release tag `rank-six-2026-12-v2`; cite that tag for the preprint. The 25 September 2026 whole-rank-six note keeps its scientific tag `rank-six-2026-09-25-v1` (commit `2135b6b710226ea770ed27160ca85423ce592e29`) and stays citable as that edition. Cite the exact version used for any verifier. [Amended paper, sources and build record](papers/rank-six/README.md) · [September paper, sources and build record](https://github.com/chris-hadad/lr-stretching-results/tree/rank-six-2026-09-25-v1/papers/rank-six) · [Theorem and verification scope](results/rank-six-positivity/README.md)
+The rank-six paper has two editions (the 28 October repack of the September source archive changed one ancillary verifier only). The amended edition of December 2026 has the release tag `rank-six-2026-12-v2`; cite that tag for the preprint. The 25 September 2026 whole-rank-six note keeps its scientific tag `rank-six-2026-09-25-v1` (commit `2135b6b710226ea770ed27160ca85423ce592e29`) and stays citable as that edition. Cite the exact version used for any verifier. [Amended paper, sources and build record](papers/rank-six/README.md) · [September paper, sources and build record](https://github.com/chris-hadad/lr-stretching-results/tree/rank-six-2026-09-25-v1/papers/rank-six) · [Theorem and verification scope](results/rank-six-positivity/README.md)
 
 | Download | SHA-256 |
 |---|---|

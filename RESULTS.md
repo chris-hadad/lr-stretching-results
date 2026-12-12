@@ -190,7 +190,7 @@ the Lean formalization at its end. It is no longer updated, except for a dated
 correction to [Current status](README.md#current-status) and the [check record](results/external-counterexample-check/README.md). The rank-six theorem
 is published as a computer-assisted proof; its Lean formalization was ended on
 11 December 2026, before it reached an unconditional kernel-checked proof, and
-no journal submission is announced. The regular-weight
+no journal submission has been made. The regular-weight
 identification result has internal mathematical review and no Lean
 formalization. Journal suitability and novelty require external assessment;
 neither follows from internal review.

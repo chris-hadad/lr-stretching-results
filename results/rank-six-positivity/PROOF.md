@@ -302,4 +302,4 @@ It does not prove unrestricted KTT, positivity for arbitrary formal polytopes,
 monotonicity, concavity, or an explicit positive tableau formula.
 
 [Verification and costs](VERIFYING.md) · [Contribution map](CONTRIBUTIONS.md) ·
-[Formalization obligations](FORMALIZATION.md)
+[Formalization status at the stop](FORMALIZATION.md)
