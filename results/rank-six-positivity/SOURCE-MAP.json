@@ -15,9 +15,21 @@
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
     },
     {
+      "path": "FORMAL-LABEL-DEGREE-3.md",
+      "bytes": 39952,
+      "sha256": "05006e7c8836ff7b4d6fe991008d522b679fa2f9a55cfdc60723fc7bdb7dd5df",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
+    },
+    {
+      "path": "FORMAL-LABEL-DEGREE-4.md",
+      "bytes": 31349,
+      "sha256": "21392b2af1212f61dcfa62d8ed5f31ec681ef33d374b5a8a7ed7c467b25bdaa1",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
+    },
+    {
       "path": "FORMALIZATION.md",
-      "bytes": 11133,
-      "sha256": "32e4d9f67b0e77cf9a4d537ca140d3cafd114363e3d7167bcee4d3ddb4100eb7",
+      "bytes": 44136,
+      "sha256": "c8f55742a601ac1af3d621212d462e1f2bacf914f38dd4d3f25d48e0cea60248",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -45,6 +57,12 @@
           "date": "2026-12-03",
           "previous_included_sha256": "c4ae6d1c991c67de811a781d142174e69cf43d71f08fe1c0ac2cd956d368236f",
           "current_included_sha256": "32e4d9f67b0e77cf9a4d537ca140d3cafd114363e3d7167bcee4d3ddb4100eb7"
+        },
+        {
+          "date": "2026-12-11",
+          "previous_included_sha256": "32e4d9f67b0e77cf9a4d537ca140d3cafd114363e3d7167bcee4d3ddb4100eb7",
+          "current_included_sha256": "c8f55742a601ac1af3d621212d462e1f2bacf914f38dd4d3f25d48e0cea60248",
+          "transformation": "Status of record at the stop of the Lean formalization, December 2026: the formalization page rewritten from the formal project's records, and two label records added in public form; mathematical results keep their stated scopes."
         }
       ]
     },
