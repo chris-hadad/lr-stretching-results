@@ -42,7 +42,8 @@ We prove coefficient positivity at partition length at most six by an exact
 computer-assisted argument for stretched Littlewood--\allowbreak Richardson
 polynomials. This is the case of length at most six, with explicit lower
 bounds, of the King--Tollu--Toumazet positivity conjecture, for which a recent
-preprint reports counterexamples of length 372 and 374.
+preprint reports counterexamples: in its main theorem at length 372 and 374,
+and in further examples at lengths down to 73.
 The argument uses the original hive lattice at every boundary and actual
 dimension. Its decisive step is a realizability restriction on a complete
 refined normal-cycle certificate: a normal support whose universal tight-row
@@ -52,8 +53,8 @@ balanced coefficient identity is retained. In rank six this permits an exact
 rational correction of every contributing edge weight and yields
 \(c_1\geq (1/2000000)\sum_E\vol(E)\).
 We assemble the higher-coefficient certificates in the same conventions and
-give a small independent computation of the top coefficients. The complete
-finite checks establish strict positivity of every coefficient through the
+give a small independent computation of the top coefficients. Together with
+the analytic argument, the complete finite checks establish strict positivity of every coefficient through the
 actual degree for a nonempty hive. We separate the geometric
 proof, exact finite premises, certificate verification, and regeneration costs.
 The account also explains the scalar-compression and lattice algorithms that
@@ -62,9 +63,10 @@ and the limits of their independent checks.
 We additionally prove a constructive legal-realization converse for retained
 physical branches and give a complete 103-identity presentation of rank-six
 hive-face closure, certified by short propositional proofs.
-This edition adds an account of why positivity is forced through length six
-although the linear coefficient is reported negative at high length, states
-steps that the first edition used without stating them, and records the
+This edition adds an account of which parts of the argument hold at every
+length, what length six supplies, and what a negative linear coefficient at
+some length would imply for the method; states and justifies steps that the
+first edition used without stating them; and records the
 status of a Lean formalization that ended before an unconditional
 kernel-checked proof.
 \end{abstract}
@@ -84,7 +86,11 @@ do not prove it.
 The coefficients discussed here are its ordinary monomial
 coefficients, rather than its values at integers or coefficients in a binomial
 basis. The King--Tollu--Toumazet conjecture \cite{ktt} asserts their nonnegativity without
-a restriction on the partition lengths. A recent preprint reports
+a restriction on the partition lengths. The trimmed length of a partition is
+its number of nonzero parts, and the rank of a triple is the maximum trimmed
+length of \(\lambda,\mu,\nu\); when \(c^\lambda_{\mu,\nu}>0\), \(\mu\) and \(\nu\) lie
+inside \(\lambda\), so the rank is the number of parts, or rows, of
+\(\lambda\). A recent preprint reports
 counterexamples at high rank; Section~\ref{sec:status} records what is known
 of that claim.
 
@@ -134,7 +140,8 @@ already uses exact normal corrections and the closure relations of two-face
 polygons. The present work builds on that geometric approach and the
 Berline--Vergne local Euler--Maclaurin formula \cite{bv}.
 Pointwise nonnegativity of the uncorrected local weights is unavailable:
-negative local weights occur even on actual hives in the five-part case.
+negative local weights occur even on actual hives in the five-part case
+(an edge of local value \(-347/109824\) \cite[Proposition~11]{ferudun}).
 Thus positive integer counts, polynomiality, and positivity of the highest
 coefficients do not by themselves settle the remaining coefficients.
 
@@ -172,7 +179,8 @@ Euler--Maclaurin, lattice, reciprocity, and finite Fourier methods; no claim
 to have originated those classical methods is intended.
 
 The finite-box result for seven parts and outer size at most thirty is a
-separate theorem. The collection preserves its proof and compares the
+separate theorem. The collection of results that accompanies this paper (the
+results repository) preserves its proof and compares the
 recent finite-cover preprint of Ghodsi \cite{ghodsi}. Neither bounded result
 is a premise of Theorem~\ref{thm:main}. The theorem here leaves ordinary
 rank seven open. Section~\ref{sec:status} records the status of unrestricted
@@ -207,11 +215,20 @@ concern the preprint's Theorem~1; its Theorems~2--4 were not checked.
 What the present paper contributes to this question is a lower bound: by
 Theorem~\ref{thm:main}, a triple with a negative coefficient has rank at
 least seven. The least rank at which an ordinary coefficient can be negative
-is unknown. The preprint's smallest claimed example has 73 rows, and the
+is unknown. Negative linear coefficients are also claimed far below rank
+372. The preprint's smallest claimed example has 73 rows: it is one of the
+further examples of its Appendix~B, not part of Theorem~1, and the preprint
+places its linear coefficient in \((-5,-4)\) \cite[\S B.1.3]{xin}. The
 preprint does not determine the least number of rows at which a negative
-coefficient occurs. For that example the counterexample search checked the
-shape, the dimension of its polytope and the sign of the value deposited
-with the preprint; it did not recompute that value.
+coefficient occurs. For the 73-row example the counterexample search checked
+the shape, the dimension of its polytope and the sign of the value deposited
+with the preprint; it did not recompute that value. For two other examples
+of the preprint, with 84 and 96 rows, one program written in the
+verification work computes the whole polynomial and finds the linear
+coefficient negative, about \(-20.758\) and \(-643.537\), agreeing with every
+value the preprint prints for them; this is one program, not yet checked by
+a second method \cite{checkrecord}, and these examples are kept apart from
+Theorem~1.
 Section~\ref{sec:forced} explains which parts of the argument hold at every
 rank, and why positivity through rank six is forced by a finite certificate
 even though the linear coefficient is reported negative at high rank.
@@ -400,7 +417,9 @@ nonzero-weight cell corresponds to one facet \(F\) of \(G\) near
 Restriction \(L^*\to M_G^*\) is surjective because \(M_G\) is saturated;
 its kernel is \(L^*\cap\operatorname{span}\tau\). For the primitive
 facet conormal \(u\),
-\(\operatorname{covol}(M_F)=\operatorname{covol}(M_G)\|u\|\).
+\(\operatorname{covol}(M_F)=\operatorname{covol}(M_G)\|u\|\), where
+\(M_F=L\cap\operatorname{lin}(F-F)\) and \(\operatorname{covol}\) is the
+Euclidean volume of a fundamental domain.
 Indeed, extend a basis of its kernel by a lattice vector with \(u(v)=1\);
 the extra perpendicular height is \(1/\|u\|\). The Euclidean facet
 balance formula, divided by the common covolume, is exactly
@@ -593,7 +612,7 @@ normal-image coordinates \(y=Nx\), the induced metric of
 Section~\ref{sec:model}: the quotient of \(\R^{10}\) by \(\ker N\), with the
 quotient norm, is isometric to \(\R^q\) with the norm
 \((y^TQy)^{1/2}\), since the shortest \(x\) with \(Nx=y\) is
-\(N^TG^{-1}y\).
+\(N^TG^{-1}y\). (In this section \(I\) denotes this index, not a support.)
 Let \(d_i\) be the least positive integer with \(d_i e_i\in\Lambda\),
 and \(\mathcal F=\Lambda\cap\prod_i[0,d_i)\). Unique reduction modulo
 the primitive axes gives
@@ -614,6 +633,23 @@ the renormalized generating function of a cone satisfies the defining
 recursion of the local functions of \cite{bv}, and for simplicial cones this
 is \cite[Remark~4.2]{bvasym}. This projection precedes any one-variable
 specialization. A Laurent constant on a generic ray is a different operation.
+
+Two properties of \(R_Q\) are used below. On the rational functions that
+occur here, the decomposition of \cite[Theorem~7.3]{bvasym} that defines
+\(R_Q\) writes a function as a polynomial plus sums of terms
+\(P/\prod_jv_j^{n_j}\), with the \(v_j\) linearly independent, every
+\(n_j>0\), and \(P\) a polynomial in linear forms \(Q\)-orthogonal to the
+\(v_j\) \cite[Lemma~7.6]{bvasym}. Such terms are polar germs in the sense
+of \cite[Definition~2.3]{gpz}, so by the uniqueness in
+\cite[Corollary~4.18]{gpz} \(R_Q\) is the projection onto holomorphic germs
+along polar germs, and it is multiplicative on orthogonally variate germs
+\cite[Corollary~4.20]{gpz}: \(R_Q(fg)=R_Q(f)R_Q(g)\) when \(f\) depends only
+on linear forms in a subspace and \(g\) only on forms \(Q\)-orthogonal to
+it. Second, the summands of that decomposition are spanned by homogeneous
+functions, so by uniqueness \(R_Q\) sends a homogeneous function to a
+homogeneous function of the same degree. A homogeneous polynomial of
+negative degree is zero, so \(R_Q\) vanishes on homogeneous rational
+functions of negative degree.
 With \(B_a(x)\) the Bernoulli polynomial in
 \(ze^{xz}/(e^z-1)=\sum_{a\geq0}B_a(x)z^a/a!\), put
 \[
@@ -626,6 +662,16 @@ Then the following finite formula specifies every scalar without a cache:
  \sum_{\substack{a\in\Z_{\geq0}^q\\|a|=q}}
  W(a)\,T\bigl(\{i:a_i=0\},(\max(a_i-1,0))_i\bigr).
 \end{equation}
+To derive it, expand each factor of \eqref{eq:series} with the Bernoulli
+generating function,
+\(e^{p_ic_i}/(1-e^{d_ic_i})=-(d_ic_i)^{-1}\sum_{a\geq0}B_a(p_i/d_i)(d_ic_i)^a/a!\).
+Hence \(S(c)=((-1)^q/\prod_id_i)\sum_aW(a)\prod_ic_i^{a_i-1}\), and the part
+of total degree zero is the sum over \(|a|=q\). For such \(a\), the monomial
+\(\prod_ic_i^{a_i-1}\) is \(\prod_{i\notin U}c_i^{e_i}/\prod_{i\in U}c_i\) with
+\(U=\{i:a_i=0\}\) and \(e=(\max(a_i-1,0))_i\), and \(|e|=|U|\). Define
+\(T(U,e)\) as \(R_Q\) of this monomial, a constant since \(R_Q\) preserves
+degree; linearity of \(R_Q\) gives \eqref{eq:direct}, and \(T\) satisfies
+the following recursion.
 Here \(T(\varnothing,0)=1\). If \(j\notin U\), \(e_j>0\) and
 \(|e|=|U|\), set \(b=Q_{UU}^{-1}Q_{Uj}\) and use
 \begin{equation}\label{eq:projection}
@@ -636,7 +682,15 @@ and its orthogonal remainder. In every remainder term, expand the other
 factors into the same two spaces. The denominator-space factor has negative
 homogeneous degree, whose holomorphic projection is zero. Orthogonal
 multiplicativity \cite[Corollary~4.20]{gpz} kills that term. The projected part cancels one denominator
-and yields \eqref{eq:projection}. Induction finishes the proof.
+and yields \eqref{eq:projection}. Induction finishes the proof. In detail,
+\(b=Q_{UU}^{-1}Q_{Uj}\) gives the coefficients of the projection of \(c_j\)
+onto the span of the forms \(c_i\), \(i\in U\), for the metric \(Q\); each
+term \(b_ic_i\) cancels the denominator \(c_i\) and gives
+\(T(U\setminus\{i\},e-\mathbf e_j)\). In a term containing the orthogonal
+remainder, the factor in forms orthogonal to the denominator span is a
+polynomial of degree at least one, and the whole term has degree zero, so
+the factor in the denominator span is homogeneous of negative degree; by the
+two properties above, \(R_Q\) of the term is zero.
 
 An independent implementation uses the full Euler--Maclaurin recurrence.
 For \(T\) a row subset, write \(I_T=[\Z^T:N_T\Z^{10}]\) and
@@ -652,20 +706,20 @@ Choose a common generic vector \(w\), and set
 \end{equation}
 The quotient covectors are compatible restrictions of the same specialization;
 all negative Laurent coefficients cancel. The reason is the local
-Euler--Maclaurin recursion. Let \(K_T\) be the closed orthant of \(\R^T\)
+Euler--Maclaurin recursion. Let \(\mathcal O_T\) be the closed orthant of \(\R^T\)
 with the lattice \(\Lambda_T=N_T\Z^{10}\) and the metric \(Q_T=G_T^{-1}\),
 whose dual metric on covectors is \(G_T\), and let \(\phi_T\) be the local
 function of \cite[Proposition~12]{bv} for this cone, so that
 \(\alpha_T=\phi_T(0)\) by the definition in Section~\ref{sec:model}; the
 local functions depend only on the rational space, its lattice and its
-scalar product. The faces of \(K_T\) are the coordinate orthants
+scalar product. The faces of \(\mathcal O_T\) are the coordinate orthants
 \(F_U=\R^U_{\geq0}\), \(U\subseteq T\); put \(J=T\setminus U\). Projection to
 the coordinates in \(J\) maps \(\Z^T\) onto \(\Z^J\) with kernel \(\Z^U\), and
 \(\Lambda_T\) onto \(\Lambda_J\) with kernel \(\Lambda_T\cap\R^U\), so
 \([\Z^U:\Lambda_T\cap\R^U]=I_T/I_J\). With the Lebesgue measure on \(\R^U\)
 normalized by \(\Lambda_T\cap\R^U\), as in \cite{bv}, the integral of
 \(e^{\langle\xi,x\rangle}\) over \(F_U\) is therefore
-\((-1)^{|U|}I_J/(I_T\prod_{i\in U}\xi_i)\). The transverse cone of \(K_T\)
+\((-1)^{|U|}I_J/(I_T\prod_{i\in U}\xi_i)\). The transverse cone of \(\mathcal O_T\)
 along \(F_U\) is its projection, the orthant of \(\R^J\) with the image
 lattice \(\Lambda_J\); its dual space \((\R^U)^\perp\) carries the restriction
 \(G_J\) of \(G_T\), so its local function is \(\phi_J\), extended to all
@@ -673,7 +727,7 @@ covectors by orthogonal projection. For the metric \(G_T\) that projection
 sends \(sc_T\) to the covector with \(J\)-coordinates
 \(G_J^{-1}(G_Tsc_T)_J=sG_J^{-1}w_J=sc_J\). So, with
 \(\mu_T(s)=\phi_T(sc_T)\), the recursion \cite[Proposition~12, equation~(9)]{bv}
-for \(K_T\), with the vertex term isolated, is \eqref{eq:forward}, and
+for \(\mathcal O_T\), with the vertex term isolated, is \eqref{eq:forward}, and
 \(\mu_\varnothing=1\) is \cite[Proposition~12(b)]{bv}; genericity of \(w\)
 makes every \(c_{T,i}\) nonzero. Each \(\phi_T\) is analytic near zero
 \cite[Proposition~18]{bv}, so \(\mu_T\) is analytic in \(s\), the negative
@@ -702,12 +756,12 @@ Nested orthogonal projection proves the last recurrence by cancelling one
 numerator factor. If \(\mathbf1\in\Lambda\), closed/open reciprocity
 gives \(S(-c)=-e^{\ell(c)}S(c)\). Here closed/open reciprocity is Stanley's
 reciprocity theorem for rational cones \cite[Theorem~1]{bs}: for a coset
-\(a+\Lambda\) with \(a\in\Z^q\) and the closed orthant \(K\), the sum of \(e^{\langle
-c,p\rangle}\) over \((a+\Lambda)\cap K\), evaluated at \(-c\), is
-\((-1)^q\) times the sum over \((-a+\Lambda)\cap K^\circ\) evaluated at
+\(a+\Lambda\) with \(a\in\Z^q\) and the closed orthant \(\mathcal O\), the sum of
+\(e^{\langle c,p\rangle}\) over \((a+\Lambda)\cap\mathcal O\), evaluated at \(-c\), is
+\((-1)^q\) times the sum over \((-a+\Lambda)\cap\mathcal O^\circ\) evaluated at
 \(c\), as rational functions (apply the theorem in a basis of \(\Lambda\)).
 For \(a=0\) and \(\mathbf1\in\Lambda\), the integral points of \(\Lambda\) in
-the open orthant are \(\mathbf1+(\Lambda\cap K)\), and \(q\) is odd. Apply \(R_Q\), insert the complete
+the open orthant are \(\mathbf1+(\Lambda\cap\mathcal O)\), and \(q\) is odd. Apply \(R_Q\), insert the complete
 local recurrence, and compare degree zero. A proper germ of positive
 degree is orthogonal to the denominator variables and has zero contribution;
 the surviving expression is
@@ -720,24 +774,65 @@ the surviving expression is
 Thus at \(q=9\) there are 511 proper terms, and only lower constants are
 required. Original lattice membership is essential.
 
+In detail, write the recursion of \cite[Proposition~12]{bv} for the orthant
+at an unspecialized covector \(c\), as in the derivation of
+\eqref{eq:forward}:
+\(S(c)=\sum_{J\subseteq T}\phi_J(c)\,\theta_{T\setminus J}(c)\), where
+\(\theta_U(c)=(-1)^{|U|}(I_{T\setminus U}/I_T)/\prod_{i\in U}c_i\) and
+\(\phi_J\), extended by orthogonal projection, depends only on linear forms
+\(Q\)-orthogonal to the \(c_i\) with \(i\in U=T\setminus J\). By
+\cite[Definition~7.13 and Theorem~7.15]{bvasym}, \(R_Q(S)=\phi_T\); the
+decomposition defining \(R_Q\) is preserved by \(c\mapsto-c\), so the
+constant term of \(R_Q(S(-c))\) is \(\alpha_T\). On the other side,
+\(-e^{\ell(c)}S(c)=-\sum_Je^{\ell(c)}\phi_J(c)\theta_{T\setminus J}(c)\).
+The term \(J=T\) is holomorphic with constant term \(-\alpha_T\). For
+\(J\subsetneq T\), write \(\ell(c)=\langle c,p_U\rangle+\langle c,r_U\rangle\),
+where \(p_U\) is the \(Q\)-orthogonal projection of \(\mathbf1\) onto the span
+of the \(e_i\) with \(i\in U\), so that
+\(\langle c,p_U\rangle=\sum_{i\in U}a_i(U)c_i\), and \(r_U\) is orthogonal to
+that span. By multiplicativity, \(R_Q\) of the term is
+\(e^{\langle c,r_U\rangle}\phi_J(c)\,R_Q(e^{\langle c,p_U\rangle}\theta_U(c))\),
+and the last factor is holomorphic, since \(R_Q\) kills its parts of
+negative degree. So the constant term of the product is \(\alpha_J\) times
+\((-1)^{|U|}(I_J/I_T)R_Q\bigl((\sum_{i\in U}a_i(U)c_i)^{|U|}/\prod_{i\in U}c_i\bigr)/|U|!\).
+That value of \(R_Q\) is \(K(U)\): writing one factor of the power as
+\(\sum_{i\in U}a_i(U)c_i\) cancels \(c_i\), and in the remaining power the
+form \(\sum_{l\in U}a_l(U)c_l\) differs from \(\sum_{l\in U\setminus\{i\}}a_l(U\setminus\{i\})c_l\)
+by a form \(Q\)-orthogonal to the \(c_l\) with \(l\in U\setminus\{i\}\), since
+projecting \(p_U\) onto the smaller span gives \(p_{U\setminus\{i\}}\); every
+term containing that form is killed by \(R_Q\). This is the recurrence for
+\(K\). Comparing constant terms gives
+\(\alpha_T=-\alpha_T-\sum_{J\subsetneq T}(-1)^{|T\setminus J|}(I_J/I_T)\alpha_J
+K(T\setminus J)/|T\setminus J|!\), which is \eqref{eq:odd}.
+
 For general \(\Lambda\), let \(S_a\) be the closed orthant sum on
 \(a+\Lambda\), and \(D=S_0-S_{-\mathbf1}\). The two coset reciprocity
 identities give \(D(-c)=e^{\ell(c)}D(c)\). They are the same theorem for
 \(a=0\) and \(a=-\mathbf1\): since \(\Lambda\subset\Z^q\), the points of
 \(\Lambda\) and of \(\mathbf1+\Lambda\) in the open orthant are
-\(\mathbf1+((-\mathbf1+\Lambda)\cap K)\) and \(\mathbf1+(\Lambda\cap K)\),
+\(\mathbf1+((-\mathbf1+\Lambda)\cap\mathcal O)\) and \(\mathbf1+(\Lambda\cap\mathcal O)\),
 so \(S_0(-c)=-e^{\ell(c)}S_{-\mathbf1}(c)\) and
 \(S_{-\mathbf1}(-c)=-e^{\ell(c)}S_0(c)\) for odd \(q\). So instead
 \begin{equation}\label{eq:defect}
  \alpha_T=A_T+\tfrac12R_Q(D^{[0]}).
 \end{equation}
+Indeed \(S_0(-c)=-e^{\ell(c)}S_{-\mathbf1}(c)=-e^{\ell(c)}S_0(c)+e^{\ell(c)}D(c)\),
+so the computation above acquires on the right the constant term of
+\(R_Q(e^{\ell(c)}D(c))=R_Q(D(-c))\). Since \(R_Q\) preserves degree and the
+part of \(D(-c)\) of degree zero is \(D^{[0]}(c)\), that constant term is
+\(R_Q(D^{[0]})\); halving gives \eqref{eq:defect}.
+
 Let \(\widehat H\) be the character group of \(H=\Z^q/\Lambda\).
 For \(z_i=\chi(e_i)\), character orthogonality makes the defect explicit:
 \begin{equation}\label{eq:characters}
  D(c)=\frac1I\sum_{\chi\in\widehat H}
  \left(1-\prod_i z_i\right)\prod_i(1-z_i e^{c_i})^{-1}.
 \end{equation}
-All characters, their actual axis phases and the factor \(1/I\) are
+Indeed the indicator of \(\Lambda\) in \(\Z^q\) is
+\(p\mapsto I^{-1}\sum_\chi\chi(p)\), with \(\chi(p)=\prod_iz_i^{p_i}\), and that
+of \(-\mathbf1+\Lambda\) is \(p\mapsto I^{-1}\sum_\chi\chi(\mathbf1)\chi(p)\), with
+\(\chi(\mathbf1)=\prod_iz_i\); summing either over the orthant gives a product
+of geometric series. All characters, their actual axis phases and the factor \(1/I\) are
 retained. Terms with \(\prod_i z_i=1\) vanish. The other terms are
 evaluated exactly in a cyclotomic field, or by complete rational Galois
 traces followed by \eqref{eq:projection}.
@@ -760,6 +855,17 @@ a field seeded at support-orbit representatives includes every stabilizer:
 \begin{equation}\label{eq:field}
  \beta_I=\alpha_I+\frac{B_I n}{6D}.
 \end{equation}
+Here \(n\) (a vector, not the rank) is the field's vector of integer
+coordinates: on each representative \((q-1)\)-support \(J\) it lists the
+coordinates, in the basis \(M_J\), of an integral functional \(\nu_J\); \(D\)
+is a fixed positive integer (\(D=10^{10}\) for \(c_1\), as
+below); and \(B_I\) is the integer row for which
+\(B_In=\sum_g\sum_J\nu_J(u_{gI/J})\), over the six isometries \(g\) and the
+facet supports \(J\) of \(gI\) that are representatives. Reindexing by
+\(J=gJ'\) shows that \eqref{eq:field} is \eqref{eq:beta} for the single
+rational field \(h_{J'}=(6D)^{-1}\sum_{g:\,gJ'\text{ a representative}}\nu_{gJ'}\circ g\),
+the average over the six-element group of the seeded fields, so
+Proposition~\ref{prop:identity} applies to it.
 Formula~\eqref{eq:field} is the orbit-averaged convention for the
 \(c_1,\ldots,c_5\) fields. The \(c_6\) certificate instead lists its
 381 literal support functionals directly, with denominator \(10^{12}\),
@@ -825,20 +931,29 @@ The full roster is generated from every independent eight-support orbit:
 extend by each absent normal, test independence in its saturated two-coordinate
 kernel, and canonicalize under all six actions. Conversely, every independent
 nine-support has an independent deleted eight-face, so some extension
-produces its orbit. The verifier checks the complete eight-domain, every
-extension, duplicate identity, deleted face, multiplicity and source join.
-A row count by itself would not prove coverage.
-The chain starts at seven normals. The \(c_3\) verification enumerates all
-\(\binom{42}{q}\) subsets of the 42 directions for every \(1\leq q\leq7\),
-checks independence at each orbit's canonical representative and transports
-it to every subset of the orbit; the independent seven-support orbits,
-2,999,563 of them, are the domain of \(c_3\). The check of the linear
-certificate takes the complete seven-normal roster as its premise; the two
-checks read the same roster files, bound by identical SHA-256 digests in
-their input manifests. From that roster it generates and checks the eight-normal roster (the domain of
-\(c_2\)) and then the nine-normal roster by the extension check above.
-Every deleted face of an independent support is independent, so each step
-reaches every independent support of the next size.
+produces its orbit. The verifier checks the eight-domain, every
+extension, duplicate identity, multiplicity and source join; a separate
+check of each deleted face is not made, since the weighted incidence
+identities below imply it. A row count by itself would not prove coverage.
+The chain starts at seven normals, and the shipped programs establish the
+following. The \(c_3\) verification enumerates all \(\binom{42}{q}\) subsets of
+the 42 directions for every \(1\leq q\leq7\), checks independence at each
+orbit's canonical representative and transports it to every subset of the
+orbit; and it checks that each of the 2,999,563 rows of the seven-normal
+roster, the domain of \(c_3\), is the canonical representative of an
+independent seven-support orbit, in increasing order. The check of the
+linear certificate reads the seven-normal roster from files whose recorded
+SHA-256 digests are those the \(c_3\) verification reads. On that roster it
+checks that every independent extension of a seven-normal row lies in the
+eight-normal roster (the domain of \(c_2\)), and every independent extension
+of an eight-normal row in the nine-normal roster, together with the weighted
+incidence identities: counted with orbit multiplicities, the extensions
+number eight times the literal eight-normal supports of the eight-normal
+roster, and nine times the literal nine-normal supports of the nine-normal
+roster. It compares those numbers of literal supports, 62,868,270 and
+163,364,983, with stored totals. No shipped program compares the
+enumeration's count of independent seven-normal orbits with the roster's
+2,999,563 rows.
 
 \subsection{The higher certificates and a small strengthening}
 For \(c_2,\ldots,c_6\), the rational fields constrain every independent
@@ -990,9 +1105,9 @@ only the standard axioms \code{propext}, \code{Classical.choice} and
 \code{HBeta 1} through \code{HBeta 4} it proves \code{Statement}, and it has
 no further hypotheses. The library's support test is not the retention
 condition~\eqref{eq:retained}; the formal records state that the supports
-it admits form a set narrower than or equal to the retained set. At degree
-six that containment was computed over every support, with no exception; at
-degrees one to five the records rest on samples. \code{Statement} counts
+it admits form a set narrower than or equal to the retained set. For
+\code{HBeta 6} that containment was computed over every support, with no
+exception; for \code{HBeta 1} to \code{HBeta 5} the records rest on samples. \code{Statement} counts
 Littlewood--Richardson tableaux, and identifying that count with the Schur
 structure constant is the Littlewood--Richardson rule, which the library
 does not prove; and \code{Statement} assumes \(|\lambda|=|\mu|+|\nu|\) and
@@ -1076,7 +1191,8 @@ So Lean does not confirm the quantitative lower bounds, including the
 abstract's bound on \(c_1\); \(c_{10}=\vol(H)\); the Littlewood--Richardson
 rule; the realization converse of Theorem~\ref{thm:realization}; or the
 completeness of the closure calculus of Theorem~\ref{thm:closure-calculus}.
-A separate rank-at-most-four theorem has a kernel-checked proof of its full
+A separate theorem of the library, the statement for partitions with at
+most four parts, has a kernel-checked proof of its full tableau and hive
 target, with no placeholder beneath it.
 
 \emph{Trust base.} Every label rests on Lean's kernel at version 4.34.1, one
@@ -1296,10 +1412,12 @@ statements of \cite{bv}, \cite{bvasym}, \cite{gpz}, \cite{rassart},
 Lemma~\ref{lem:fan}, the facts on normal cones, Minkowski's relation, the
 identification of the computed primitive generators, and the summation step
 (Section~\ref{sec:balance}); the equality-set fact and the orthogonality
-test (Section~\ref{sec:pruning}); the induced metric, a derivation of
-the forward recurrence~\eqref{eq:forward} and closed/open reciprocity
-(Section~\ref{sec:scalar}); and the orbit invariance and the
-base of the coverage chain (Section~\ref{sec:finite}); and Hadamard's
+test (Section~\ref{sec:pruning}); the induced metric, the two properties of
+\(R_Q\), derivations of the scalar formulas
+\eqref{eq:direct}--\eqref{eq:characters}, and closed/open reciprocity
+(Section~\ref{sec:scalar}); the definition of the terms of~\eqref{eq:field},
+the orbit invariance and the base of the coverage chain
+(Section~\ref{sec:finite}); and Hadamard's
 inequality in the proof of Theorem~\ref{thm:realization}.
 \item The verification section points to this edition's package and its
 corrected verifier, and names the four defects found in the first edition's
