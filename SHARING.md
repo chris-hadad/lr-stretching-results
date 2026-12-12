@@ -1,11 +1,11 @@
 # Versions and citation
 
-The 25 September 2026 whole-rank-six note has scientific tag `rank-six-2026-09-25-v1` (commit `2135b6b710226ea770ed27160ca85423ce592e29`). Cite the tag for the preprint and the exact version used for any verifier. [September paper, sources and build record](https://github.com/chris-hadad/lr-stretching-results/tree/rank-six-2026-09-25-v1/papers/rank-six) · [Theorem and verification scope](results/rank-six-positivity/README.md)
+The rank-six paper has two editions. The amended edition of December 2026 has the release tag `rank-six-2026-12-v2`; cite that tag for the preprint. The 25 September 2026 whole-rank-six note keeps its scientific tag `rank-six-2026-09-25-v1` (commit `2135b6b710226ea770ed27160ca85423ce592e29`) and stays citable as that edition. Cite the exact version used for any verifier. [Amended paper, sources and build record](papers/rank-six/README.md) · [September paper, sources and build record](https://github.com/chris-hadad/lr-stretching-results/tree/rank-six-2026-09-25-v1/papers/rank-six) · [Theorem and verification scope](results/rank-six-positivity/README.md)
 
 | Download | SHA-256 |
 |---|---|
 | [25 September tagged source archive](https://github.com/chris-hadad/lr-stretching-results/blob/rank-six-2026-09-25-v1/papers/rank-six/rank-six-preprint-source.tar.gz) | `447b621aa0024d1f2276cbbc4b7fe786f99b63e41c6711d72e2968486988aa54` |
-| [28 October repacked source archive](papers/rank-six/rank-six-preprint-source.tar.gz) | `e5fedcaf2fe089c711d138f4ddd8378ef53e564dd1b433de0e748917d4c6cb1f` |
+| [28 October repacked source archive](https://github.com/chris-hadad/lr-stretching-results/blob/final-edition-2026-12-08/papers/rank-six/rank-six-preprint-source.tar.gz) | `e5fedcaf2fe089c711d138f4ddd8378ef53e564dd1b433de0e748917d4c6cb1f` |
 
 The October archive changes one ancillary verifier so that it enforces the stated degree-seven through degree-nine lower bounds. The TeX sources, data in the archive and September PDF retain their original bytes. The build record documents the checks performed on each edition. [Current rank-six paper guide](papers/rank-six/README.md) · [Build and revision record](papers/rank-six/BUILD.json)
 
@@ -20,9 +20,11 @@ also uses data release `finite-box-2026-09-12-v1` and its
 are unchanged. Source and offline bundles identify the source commit they
 contain; later prose editions need the corresponding source snapshot.
 
-The rank-six preprint is authored by Chris Hadad and prepared for independent
-mathematical verification. A later revised edition may incorporate further
-contributions, with authorship based on those contributions and mutual agreement.
+The rank-six preprint is authored by Chris Hadad. Its September edition was
+prepared for independent mathematical verification, and its amended edition of
+December 2026 updates it for the external counterexample claim. A later edition,
+if any, may incorporate further contributions, with authorship based on those
+contributions and mutual agreement.
 Research contributions and AI assistance are documented in
 [PROVENANCE.md](PROVENANCE.md) and [METHODS.md](METHODS.md).
 
@@ -66,4 +68,4 @@ The December theorem treats boundaries in the relative interior of their tie fac
 
 ## Citing the final edition
 
-This collection is the final record of a research program that ended in December 2026. Its last planned update, in December 2026, brought the amended rank-six paper and the status of the rank-six theorem's Lean formalization at its end. It is no longer updated, except for a dated correction to the [current status](README.md#current-status) paragraph and the [check record](results/external-counterexample-check/README.md). The final commit is tagged `final-edition-2026-12-08`. To cite the final edition, give the repository name, that tag and its commit, the module or research-note title and the access date. Results in the [research record](results/research-record/README.md) are cited at the label each entry carries. Arguments, programs and data that these pages describe as held in the research archive are available from the author on request: open an issue on this repository (https://github.com/chris-hadad/lr-stretching-results/issues).
+This collection is the final record of a research program that ended in December 2026. Its last planned update, in December 2026, brought the amended rank-six paper and the status of the rank-six theorem's Lean formalization at its end. It is no longer updated, except for a dated correction to the [current status](README.md#current-status) paragraph and the [check record](results/external-counterexample-check/README.md). The edition of 8 December 2026 is tagged `final-edition-2026-12-08` and stays citable as that edition. The December 2026 update, with the amended rank-six paper, is tagged `rank-six-2026-12-v2`. To cite the collection, give the repository name, the tag of the edition you used and its commit, the module or research-note title and the access date. Results in the [research record](results/research-record/README.md) are cited at the label each entry carries. Arguments, programs and data that these pages describe as held in the research archive are available from the author on request: open an issue on this repository (https://github.com/chris-hadad/lr-stretching-results/issues).

@@ -240,7 +240,7 @@ curation changes and accepted scope references without publishing private return
 
 ## December theorem, search and formal records
 
-This final edition uses the proof campaign through A124, the native research and verification records through the program's close in December 2026, and the independent counterexample search through SEARCH-005. The dated paper and tagged source package have their own earlier cutoffs.
+The final edition and its December 2026 update use the proof campaign through A124, the native research and verification records through the program's close in December 2026, and the independent counterexample search through SEARCH-005. Each edition of the paper, with its tagged source package, has its own date and cutoff.
 
 Chris Hadad directed the research and maintains this collection. A Fable proof investigation produced the regular-weight identification argument. An early reader found a false endpoint assertion. After correction, fresh Opus and Codex readers each examined the whole proof and its individual lemmas. The recorded conditions concern the classical facet theorem for the Horn-strict implication and the integral offset for the affine chart. The public proof, examples and checker were prepared in Codex. Novelty, the proposed coefficient corollaries and external human mathematical review are open. [Hive theorem and review scope](results/hive-identification/REGULAR-WEIGHT-THEOREM.md)
 
