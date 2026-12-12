@@ -17,20 +17,34 @@
 \newcommand{\pos}{\operatorname{pos}}\newcommand{\rank}{\operatorname{rank}}
 \newcommand{\relint}{\operatorname{relint}}\newcommand{\cl}{\operatorname{cl}}
 \newcommand{\eps}{\varepsilon}
+% The amended edition. Each string below is defined once and used through its
+% macro. The first two are PROPOSED until the repository and the release exist.
+\newcommand{\leanrepo}{https://github.com/chris-hadad/KttRankSix}% PROPOSED
+\newcommand{\editiontag}{rank-six-2026-12-v2}% PROPOSED
+\newcommand{\editionline}{This edition is the text of 25 September 2026,
+amended in December 2026. Appendix~\ref{app:amendments} lists what the
+amendment changed.}
+% Lean identifiers and file names, set in the text font so that the offline
+% Tectonic build of the first edition's record has every font it needs.
+\newcommand{\code}[1]{\textup{#1}}
+\newcommand{\resultsblob}{https://github.com/chris-hadad/lr-stretching-results/blob/\editiontag}
 \title{Coefficient positivity of stretched Littlewood--Richardson polynomials\\
 for partitions of length at most six}
 \author{Chris Hadad}
-\date{25 September 2026}
+\date{25 September 2026, amended December 2026}
 \begin{document}
 \maketitle
 \begin{center}\small
-Preprint prepared for independent mathematical verification.
+\editionline
 \end{center}
 \begin{abstract}
 \setlength{\emergencystretch}{1em}
 We prove coefficient positivity at partition length at most six by an exact
 computer-assisted argument for stretched Littlewood--\allowbreak Richardson
-polynomials. The argument uses the original hive lattice at every boundary and actual
+polynomials. This is the case of length at most six, with explicit lower
+bounds, of the King--Tollu--Toumazet positivity conjecture, for which a recent
+preprint reports counterexamples of length 372 and 374.
+The argument uses the original hive lattice at every boundary and actual
 dimension. Its decisive step is a realizability restriction on a complete
 refined normal-cycle certificate: a normal support whose universal tight-row
 closure has excessive interior rank cannot carry a face of the required
@@ -49,6 +63,11 @@ and the limits of their independent checks.
 We additionally prove a constructive legal-realization converse for retained
 physical branches and give a complete 103-identity presentation of rank-six
 hive-face closure, certified by short propositional proofs.
+This edition adds an account of why positivity is forced through length six
+although the linear coefficient is reported negative at high length, states
+steps that the first edition used without stating them, and records the
+status of a Lean formalization that ended before an unconditional
+kernel-checked proof.
 \end{abstract}
 \tableofcontents
 
@@ -60,10 +79,14 @@ For positive integers \(t\), write
  P_{\lambda,\mu,\nu}(t)=c^{t\lambda}_{t\mu,t\nu}.
 \]
 These values agree with a polynomial in \(t\) by stretching polynomiality
-\cite{rassart}. The coefficients discussed here are its ordinary monomial
+\cite[Corollary~4.2]{rassart}. King, Tollu and Toumazet record this fact
+with references to its proofs \cite[Theorem~2.5]{ktt}; they do not prove it.
+The coefficients discussed here are its ordinary monomial
 coefficients, rather than its values at integers or coefficients in a binomial
 basis. The King--Tollu--Toumazet conjecture \cite{ktt} asserts their nonnegativity without
-a restriction on the partition lengths.
+a restriction on the partition lengths. A recent preprint reports
+counterexamples at high rank; Section~\ref{sec:status} records what is known
+of that claim.
 
 \begin{theorem}[Rank-six coefficient positivity]\label{thm:main}
 Suppose that the maximum trimmed length of \(\lambda,\mu,\nu\) is at most
@@ -101,10 +124,11 @@ with
 \left(\frac1{144},\frac1{9},\frac1{2}\right).
 \end{aligned}
 \]
-When \(d=10\), \(c_{10}=\vol(H)\). When \(d<k\), both the coefficient
+When \(d=10\), \(c_{10}=\vol(H)\), by the Ehrhart facts recalled in
+Section~\ref{sec:model}. When \(d<k\), both the coefficient
 and the face sum in \eqref{eq:bounds} vanish.
 
-\subsection{Why a further step was needed}
+\subsection{Why a further step was needed}\label{sec:why}
 Ferudun proved positivity through length five \cite{ferudun}. His proof
 already uses exact normal corrections and the closure relations of two-face
 polygons. The present work builds on that geometric approach and the
@@ -151,8 +175,46 @@ The finite-box result for seven parts and outer size at most thirty is a
 separate theorem. The collection preserves its proof and compares the
 recent finite-cover preprint of Ghodsi \cite{ghodsi}. Neither bounded result
 is a premise of Theorem~\ref{thm:main}. The theorem here leaves ordinary
-rank seven and unrestricted KTT positivity open. Novelty comparisons are
+rank seven open. Section~\ref{sec:status} records the status of unrestricted
+KTT positivity. Novelty comparisons are
 bounded literature checks, not a claim of exhaustive worldwide priority.
+
+\subsection{The general conjecture since the first edition}\label{sec:status}
+A preprint by Xin \cite{xin} claims triples whose linear coefficient is
+negative, with outer partitions of 372 and 374 parts (its Theorem~1). If that
+is correct, the King--Tollu--Toumazet positivity conjecture is false. The
+examples, their construction and their proofs are the preprint's.
+
+Two checks of that theorem were made in the project that produced this
+paper, and their records use different words \cite{checkrecord}. The project's
+verification work records the claim as ``not confirmed here''. Its rule,
+fixed before any result, confirms a coefficient value only when two programs
+built on materially different counting models rebuild it from the raw
+triple. Three separately written programs reproduce both printed linear
+coefficients exactly, and all three evaluate the preprint's kind of formula,
+a Weyl-character sum. A program built on a different counting model agrees
+with them on the counts at both triples for stretches \(1\) to \(7\) and
+does not reach the linear coefficient. The project's counterexample search
+records the claim as ``verified locally'': two programs of its own regenerate
+both coefficients exactly. Measured against the verification work's rule,
+those two programs are further implementations of the preprint's model, not
+a second model. Four internal AI readings of the preprint's proof, by two
+model families, located no defect, and nothing computed in either check
+contradicts the claim. These checks are internal: they are not a proof, a
+formal verification or an external review. They concern the preprint's
+Theorem~1; its Theorems~2--4 were not checked.
+
+What the present paper contributes to this question is a lower bound: by
+Theorem~\ref{thm:main}, a triple with a negative coefficient has rank at
+least seven. The least rank at which an ordinary coefficient can be negative
+is unknown. The preprint's smallest claimed example has 73 rows, and the
+preprint does not determine the least number of rows at which a negative
+coefficient occurs. For that example the counterexample search checked the
+shape, the dimension of its polytope and the sign of the value deposited
+with the preprint; it did not recompute that value.
+Section~\ref{sec:forced} explains which parts of the argument hold at every
+rank, and why positivity through rank six is forced by a finite certificate
+even though the linear coefficient is reported negative at high rank.
 
 \section{Original hive, lattice, and local constants}\label{sec:model}
 Put \(T_6=\{(i,j)\in\Z_{\geq0}^2:i+j\leq6\}\), and pad all partitions
@@ -181,11 +243,38 @@ physical row preimages. Equal directions do not identify their boundary
 offsets.
 
 The hive correspondence identifies the integer points of \(H_b\) with
-the LR coefficient \cite{kt}; homogeneous boundary scaling gives
+the LR coefficient \cite[Appendix~2]{kt}. In the boundary form used here it
+is \cite[Proposition~2.2]{rassart}, after the two hive coordinates are
+exchanged and Rassart's triple, whose outer partition is his \(\nu\), is
+written \((\mu,\nu,\lambda)\) in the present notation; his three families of
+hive conditions are the three rhombus types, and his integral hives have
+nonnegative entries, as every integer
+point of \(H_b\) does: for fixed \(i\) the heights \(h(i,j)\) are a
+discretely concave function of \(j\), by the identity
+\(A_{i,j-1}+B_{i+1,j-1}=2h(i,j)-h(i,j-1)-h(i,j+1)\) of
+Section~\ref{sec:realization}, with nonnegative boundary values at both ends.
+Homogeneous boundary scaling gives
 \(H_{tb}=tH_b\) for \(t>0\). Stretching polynomiality implies that its Ehrhart
 quasipolynomial has period one. The actual degree is \(\dim H_b\), which
 may be smaller than ten. Padding is carried out in this original model;
 no coordinate upper bound is substituted for the actual dimension.
+The polytope \(H_b\) is bounded: its recession cone is zero. The argument,
+given for every rank in the paragraph of the proof of
+Theorem~\ref{thm:realization} that begins ``The hive is bounded'', uses only
+the rhombus inequalities, so the sections below do not depend on that
+theorem. Its vertices are rational, since the rows and the boundary values
+are integral.
+
+The actual degree and the constant term rest on three classical facts for a
+lattice polytope \(Q\) (see, for example, \cite[Section~1]{fmp}): its Ehrhart
+polynomial has degree \(\dim Q\), its leading coefficient is the relative
+volume of \(Q\), normalized by the lattice in its affine span, and its
+constant term is one. For a rational hive polytope they apply to an integral
+dilate and are transferred by \eqref{eq:scaling} below. The constant term,
+the vanishing of the coefficients above the actual degree, and the identity
+\(c_d(H)=\vol(H)\) at the actual degree \(d\), in particular
+\(c_{10}=\vol(H)\) when \(d=10\), come from these facts and not from
+Section~\ref{sec:balance}, whose lemmas assume \(1\leq k<m\).
 
 For a rational hive polytope, choose a positive integer \(s\) clearing all its
 vertices. Its integral dilate satisfies
@@ -211,6 +300,22 @@ For actual integral faces the local Euler--Maclaurin formula expresses
 The precise analytic inputs are \cite[Propositions 12--13, Definition 22,
 Corollary 23, Theorem 26]{bv}: quotient and ambient/subspace compatibility,
 dual solid subdivision additivity, and the local coefficient formula.
+In detail, Proposition~12 defines the local functions by their recursion;
+Definition~22 and Corollary~23 give the dual form and its additivity under
+subdivision; and Theorem~26 is the local formula for a polytope. Theorem~26
+has no solidity hypothesis, so Proposition~13 (ambient/subspace
+compatibility) is not needed for the local formula itself; it enters only in
+the remark on nonpointed coarse cones in the proof of
+Proposition~\ref{prop:identity}. The same work supplies further statements
+the argument uses: lattice-translation invariance and equivariance under
+lattice-preserving isometries \cite[Theorem~20(a),(b)]{bv}, analyticity of
+the local functions at zero \cite[Proposition~18, Theorem~19(a)]{bv}, and
+the extraction of Ehrhart coefficients from the local formula
+\cite[Definition~25, Remark~28, Corollary~30(a)]{bv}. These statements
+concern the local values of \cite{bv}; that they equal the values the
+certificate computes, \(R_Q(S^{[0]})\) in Section~\ref{sec:scalar}, is
+\cite[Definition~7.13 and Theorem~7.15]{bvasym}, and for simplicial cones
+\cite[Remark~4.2]{bvasym}.
 Section~\ref{sec:balance} gives the complete argument needed to use
 simplicial constants without assuming the original polytope is simple or
 full-dimensional.
@@ -235,7 +340,13 @@ Replace each inequality \(b_r+\langle n_r,x\rangle\geq0\) by
 generic and \(\delta>0\) sufficiently small. The perturbed polytope is
 full-dimensional, because any point of \(P\) now satisfies every row
 strictly. It has the same zero recession cone and is bounded. Genericity
-avoids the finite affine circuit degeneracies, so it is simple.
+avoids the finite affine circuit degeneracies, so it is simple. Explicitly,
+it suffices that \(c\cdot a\neq0\) for every circuit \(c\) of the row normals,
+parallel physical rows included, and that \(\delta\) avoid the finitely many
+values \(-(c\cdot b)/(c\cdot a)\): a dependent set of rows tight at one point
+contains a circuit \(c\) with \(c\cdot b+\delta\,c\cdot a=0\). For hive rows
+the proof of Theorem~\ref{thm:realization} makes a choice of this kind
+explicitly, with an explicit amplitude.
 
 Every perturbed vertex is given by an independent \(m\)-row basis of
 original inequalities. There are only finitely many such bases. For every
@@ -248,6 +359,11 @@ Parallel physical rows retain their separate offsets; genericity selects
 at most one over a fixed oriented normal on a simple face.
 No lattice count of the perturbed polytope is used.
 \end{proof}
+The proof gives more than the statement, and Lemma~\ref{lem:support} uses
+it: each \(q\)-cell of \(\Gamma\) is spanned by the normals of \(q\) original
+rows, its defining rows, one over each of its directions; each relaxed
+vertex has a limiting actual vertex at which its whole basis is tight; and
+the relaxed vertex cone lies in the normal cone of that actual vertex.
 
 For \(\sigma\in\Gamma\) of dimension \(q\), assign weight
 \(w_\sigma=\vol(F)\) when \(\relint\sigma\) lies in the normal cone
@@ -266,6 +382,16 @@ For every \((q-1)\)-cone \(\tau\) of \(\Gamma\),
 \end{equation}
 \end{lemma}
 \begin{proof}
+We use three standard facts on normal cones: \(\dim C_F=m-\dim F\);
+\(\operatorname{span}C_G=\operatorname{lin}(G-G)^\perp\); and if \(F\) is a
+facet of \(G\), then \(C_G\) is a facet of \(C_F\). Indeed \(C_F\) is the
+dual of the tangent cone of \(P\) at a relative-interior point of \(F\),
+whose lineality space is \(\operatorname{lin}(F-F)\), so
+\(\operatorname{span}C_F=\operatorname{lin}(F-F)^\perp\); and for a facet
+\(F\) of \(G\), \(C_G=C_F\cap\operatorname{lin}(G-G)^\perp\) is the face of
+\(C_F\) on which \(\langle\cdot,g-f\rangle\) vanishes, for any \(g\in
+G\setminus F\) and \(f\in F\), of dimension one less.
+
 If \(\relint\tau\) lies in a coarse cone of dimension \(q-1\), that
 cone corresponds to an actual \((k+1)\)-face \(G\). Each adjacent
 nonzero-weight cell corresponds to one facet \(F\) of \(G\) near
@@ -277,7 +403,11 @@ facet conormal \(u\),
 Indeed, extend a basis of its kernel by a lattice vector with \(u(v)=1\);
 the extra perpendicular height is \(1/\|u\|\). The Euclidean facet
 balance formula, divided by the common covolume, is exactly
-\eqref{eq:balance}. An overall reversal from outward to inward normals
+\eqref{eq:balance}. That formula is Minkowski's relation for \(G\): the
+Euclidean facet volumes \(\operatorname{vol}_{\R}(F)\) times the outer unit
+facet normals \(\nu_F\) in \(\operatorname{lin}(G-G)\) sum to zero, since for each constant vector
+field \(v\) on the affine hull of \(G\) the divergence theorem gives
+\(\sum_F\operatorname{vol}_{\R}(F)\langle v,\nu_F\rangle=0\). An overall reversal from outward to inward normals
 does not change the zero sum.
 
 If \(\relint\tau\) lies inside a coarse \(q\)-cone, exactly two adjacent
@@ -294,10 +424,26 @@ of the original normal matrix. In its coordinates,
 \begin{equation}\label{eq:primitive}
  u_{I/J}=\frac{M_J^T n_i}{\gcd\text{ of all coordinates of }M_J^T n_i}.
 \end{equation}
-Independence makes the denominator positive. Define
+Independence makes the denominator positive. Because the columns of
+\(M_J\) are a basis of the saturated lattice \(L\cap\ker N_J\), restriction
+to that lattice maps \(L^*\) onto its dual with kernel
+\(L^*\cap\operatorname{span}(n_j:j\in J)\), as in the proof of
+Lemma~\ref{lem:balance}. In the coordinates of \(M_J\) this identifies
+\(L^*/(L^*\cap\operatorname{span}\sigma_J)\) with \(\Z^{k+1}\), carrying
+\(n_i\) to \(M_J^Tn_i\). So \eqref{eq:primitive} is the primitive generator
+\(u_{\sigma/\tau}\) of \eqref{eq:balance} for \(\sigma=\sigma_I\) and
+\(\tau=\sigma_J\); Section~\ref{sec:finite} certifies the saturation of each
+\(M_J\) used. Define
 \begin{equation}\label{eq:beta}
  \beta_I=\alpha_I+\sum_{J\text{ a facet support of }I}h_J(u_{I/J}).
 \end{equation}
+
+Here and below a \(q\)-cell \(\sigma\) of \(\Gamma\) is the cone \(\sigma_I\)
+spanned by the normals of its \(q\) directions \(I\)
+(Lemma~\ref{lem:fan}), and \(\alpha_\sigma\), \(\beta_\sigma\) mean
+\(\alpha_I\), \(\beta_I\). The facets \(\tau\) of \(\sigma\) are the cones
+\(\sigma_J\) of the facet supports \(J\) of \(I\), with
+\(u_{\sigma/\tau}=u_{I/J}\).
 
 \begin{proposition}[Correction identity]\label{prop:identity}
 For every such rational field \(h\),
@@ -324,8 +470,13 @@ If \(\beta_I\geq\eps>0\) on every independent \(q\)-support, then
 \end{corollary}
 \begin{proof}
 All weights are nonnegative. Every actual \(k\)-face has at least one
-top-dimensional normal subdivision cell. Sum \eqref{eq:identity}; use
-\eqref{eq:scaling} for rational \(P\).
+top-dimensional normal subdivision cell: its normal cone \(C_F\) has
+dimension \(q\), and \(\Gamma\) refines the normal fan, so some \(q\)-cell of
+\(\Gamma\) has its relative interior in \(C_F\) and receives the weight
+\(\vol(F)\). Sum \eqref{eq:identity}; use
+\eqref{eq:scaling} for rational \(P\). Explicitly,
+\(\sum_\sigma w_\sigma\beta_\sigma\geq\eps\sum_\sigma w_\sigma
+\geq\eps\sum_{\dim F=k}\vol(F)\).
 \end{proof}
 This is a sufficient field criterion. Failure to find such a field does
 not exhibit a polytope, much less a whole LR polynomial, with a negative
@@ -369,7 +520,11 @@ is constant on \(F\) and, being zero at \(v\), is tight on all of \(F\).
 
 Let \(T(F)\) consist of all original rows tight on \(F\), including
 every hidden affine equality. Then
-\(S\subset T(F)\) and \(\rank_x T(F)=m-\dim F=q\).
+\(S\subset T(F)\) and \(\rank_x T(F)=m-\dim F=q\). The second equality is
+the equality-set fact of polyhedral theory: \(F\) is the set of points of
+\(P_b\) at which every row of \(T(F)\) vanishes, and at a
+relative-interior point of \(F\) every other row is strictly positive, so
+\(F\) and the affine subspace cut out by \(T(F)\) have the same dimension.
 A relative-interior point \((b,x)\) of \(F\) lies in \(C_S\).
 Every row in \(\cl(S)\) vanishes there. Its restriction to \(F\) is a
 nonnegative affine function, so vanishing at a relative-interior point
@@ -416,7 +571,9 @@ closure predicate used below.
 
 For nine independent normals, compute an exact nonzero kernel vector
 \(w\in\Q^{10}\). Condition~\eqref{eq:retained} is equivalent to every
-closure row being orthogonal to \(w\). All branches over the three repeated
+closure row being orthogonal to \(w\): the nine normals span
+\(w^\perp\), and \(\cl(S)\supset S\), so the closure normals have rank nine
+exactly when all of them lie in \(w^\perp\). All branches over the three repeated
 directions are checked. The six barycentric coordinate permutations preserve
 physical rows, the cone, the original lattice and its metric. Thus the
 predicate is invariant under that six-element group.
@@ -430,6 +587,12 @@ coordinates use
  \Lambda=N\Z^{10},\quad I=[\Z^q:\Lambda],\quad
  G=NN^T,\quad Q=G^{-1}.
 \]
+Here \(Q\) is the metric that the standard metric of \(L\) induces on the
+normal-image coordinates \(y=Nx\), the induced metric of
+Section~\ref{sec:model}: the quotient of \(\R^{10}\) by \(\ker N\), with the
+quotient norm, is isometric to \(\R^q\) with the norm
+\((y^TQy)^{1/2}\), since the shortest \(x\) with \(Nx=y\) is
+\(N^TG^{-1}y\).
 Let \(d_i\) be the least positive integer with \(d_i e_i\in\Lambda\),
 and \(\mathcal F=\Lambda\cap\prod_i[0,d_i)\). Unique reduction modulo
 the primitive axes gives
@@ -443,9 +606,12 @@ indices alone need not identify the full image lattice. Type reuse must
 verify its original columns and exact row/ambient transport.
 
 Let \(R_Q\) be the degree-preserving holomorphic projection for metric
-\(Q\). The local constant is
+\(Q\) \cite[Definition~7.9]{bvasym}. The local constant is
 \(\alpha_N=R_Q(S^{[0]})\), where \([0]\) means total homogeneous degree
-zero \cite{bvasym,gpz}. This projection precedes any one-variable
+zero \cite{bvasym,gpz}: by \cite[Definition~7.13 and Theorem~7.15]{bvasym}
+the renormalized generating function of a cone satisfies the defining
+recursion of the local functions of \cite{bv}, and for simplicial cones this
+is \cite[Remark~4.2]{bvasym}. This projection precedes any one-variable
 specialization. A Laurent constant on a generic ray is a different operation.
 With \(B_a(x)\) the Bernoulli polynomial in
 \(ze^{xz}/(e^z-1)=\sum_{a\geq0}B_a(x)z^a/a!\), put
@@ -468,7 +634,7 @@ To prove it, split \(c_j\) into its projection on the denominator span
 and its orthogonal remainder. In every remainder term, expand the other
 factors into the same two spaces. The denominator-space factor has negative
 homogeneous degree, whose holomorphic projection is zero. Orthogonal
-multiplicativity kills that term. The projected part cancels one denominator
+multiplicativity \cite[Corollary~4.20]{gpz} kills that term. The projected part cancels one denominator
 and yields \eqref{eq:projection}. Induction finishes the proof.
 
 An independent implementation uses the full Euler--Maclaurin recurrence.
@@ -484,7 +650,11 @@ Choose a common generic vector \(w\), and set
  \mu_{T\setminus U}(s).
 \end{equation}
 The quotient covectors are compatible restrictions of the same specialization;
-all negative Laurent coefficients cancel. Multiplying by \(s^{|T|}\)
+all negative Laurent coefficients cancel. That cancellation is asserted
+here without proof. Formula~\eqref{eq:forward} is not a premise of the
+argument, which specifies every constant by \eqref{eq:direct}; it underlies
+an independent implementation used as a cross-check
+(Section~\ref{sec:finite}). Multiplying by \(s^{|T|}\)
 reduces scalar extraction to finite polynomial arithmetic. Higher Taylor
 coefficients needed by larger supports are retained to the required degree.
 
@@ -499,7 +669,14 @@ define
 \]
 Nested orthogonal projection proves the last recurrence by cancelling one
 numerator factor. If \(\mathbf1\in\Lambda\), closed/open reciprocity
-gives \(S(-c)=-e^{\ell(c)}S(c)\). Apply \(R_Q\), insert the complete
+gives \(S(-c)=-e^{\ell(c)}S(c)\). Here closed/open reciprocity is Stanley's
+reciprocity theorem for rational cones \cite[Theorem~1]{bs}: for a coset
+\(a+\Lambda\) and the closed orthant \(K\), the sum of \(e^{\langle
+c,p\rangle}\) over \((a+\Lambda)\cap K\), evaluated at \(-c\), is
+\((-1)^q\) times the sum over \((-a+\Lambda)\cap K^\circ\) evaluated at
+\(c\), as rational functions (apply the theorem in a basis of \(\Lambda\)).
+For \(a=0\) and \(\mathbf1\in\Lambda\), the integral points of \(\Lambda\) in
+the open orthant are \(\mathbf1+(\Lambda\cap K)\), and \(q\) is odd. Apply \(R_Q\), insert the complete
 local recurrence, and compare degree zero. A proper germ of positive
 degree is orthogonal to the denominator variables and has zero contribution;
 the surviving expression is
@@ -514,7 +691,12 @@ required. Original lattice membership is essential.
 
 For general \(\Lambda\), let \(S_a\) be the closed orthant sum on
 \(a+\Lambda\), and \(D=S_0-S_{-\mathbf1}\). The two coset reciprocity
-identities give \(D(-c)=e^{\ell(c)}D(c)\), so instead
+identities give \(D(-c)=e^{\ell(c)}D(c)\). They are the same theorem for
+\(a=0\) and \(a=-\mathbf1\): since \(\Lambda\subset\Z^q\), the points of
+\(\Lambda\) and of \(\mathbf1+\Lambda\) in the open orthant are
+\(\mathbf1+((-\mathbf1+\Lambda)\cap K)\) and \(\mathbf1+(\Lambda\cap K)\),
+so \(S_0(-c)=-e^{\ell(c)}S_{-\mathbf1}(c)\) and
+\(S_{-\mathbf1}(-c)=-e^{\ell(c)}S_0(c)\) for odd \(q\). So instead
 \begin{equation}\label{eq:defect}
  \alpha_T=A_T+\tfrac12R_Q(D^{[0]}).
 \end{equation}
@@ -551,10 +733,23 @@ Formula~\eqref{eq:field} is the orbit-averaged convention for the
 \(c_1,\ldots,c_5\) fields. The \(c_6\) certificate instead lists its
 381 literal support functionals directly, with denominator \(10^{12}\),
 and uses \eqref{eq:beta} without an additional averaging factor.
+The orbit reduction rests on an invariance: for each of the six coordinate
+isometries \(g\), the corrected value of the averaged field satisfies
+\(\beta_{gI}=\beta_I\). Indeed \(g\) permutes the original rows and
+preserves the lattice and the metric, so \(\alpha_{gI}=\alpha_I\) by the
+equivariance of the local functions under lattice-preserving isometries
+\cite[Theorem~20(b)]{bv}; \(g\) carries each primitive generator
+\(u_{I/J}\) to \(u_{gI/gJ}\); and the averaged field is equivariant, so it
+carries each correction term of \(\beta_I\) to the corresponding term of
+\(\beta_{gI}\). Together with the invariance of the retention predicate
+(Section~\ref{sec:pruning}), this is why checking orbit representatives
+checks every support.
 At each support, the kernel matrix \(M\) has an integer left inverse
 \(A\) satisfying \(NM=0\) and \(AM=I\), and the expected rational
 rank, or equivalently verifies full rank and gcd one of its maximal minors.
-This proves that its column lattice is the full saturated kernel.
+This proves that its column lattice is the full saturated kernel, which is
+what makes the computed generator \eqref{eq:primitive} equal to the
+primitive generator of Lemma~\ref{lem:balance} (Section~\ref{sec:balance}).
 Every restricted conormal is divided by the gcd of all its coordinates.
 The complete original-normal action is checked against any stored sparse
 matrix action; agreement of only floating residuals is insufficient.
@@ -602,6 +797,15 @@ nine-support has an independent deleted eight-face, so some extension
 produces its orbit. The verifier checks the complete eight-domain, every
 extension, duplicate identity, deleted face, multiplicity and source join.
 A row count by itself would not prove coverage.
+The chain starts at seven normals. The \(c_3\) verification enumerates all
+\(\binom{42}{q}\) subsets of the 42 directions for every \(q\leq7\) and
+classifies each as dependent or independent; the independent seven-support
+orbits, 2,999,563 of them, are the domain of \(c_3\). The check of the
+linear certificate takes the complete seven-normal roster as its premise,
+and from it generates and checks the eight-normal roster (the domain of
+\(c_2\)) and then the nine-normal roster by the extension check above.
+Every deleted face of an independent support is independent, so each step
+reaches every independent support of the next size.
 
 \subsection{The higher certificates and a small strengthening}
 For \(c_2,\ldots,c_6\), the rational fields constrain every independent
@@ -626,8 +830,10 @@ The linear certificate and Theorem~\ref{thm:pruned} establish
 Corollary~\ref{cor:all-support} establish it for \(2\leq k\leq6\).
 The small uncorrected certificates establish it for \(7\leq k\leq9\).
 Every nonempty polytope of dimension at least \(k\) has an actual
-\(k\)-face of positive normalized volume. The leading ten-dimensional
-coefficient is its volume. Thus all coefficients through actual degree
+\(k\)-face of positive normalized volume, since a polytope has faces of
+every dimension from zero to its own and a \(k\)-face has positive
+\(k\)-dimensional volume. The leading ten-dimensional
+coefficient is its volume, by the Ehrhart facts of Section~\ref{sec:model}. Thus all coefficients through actual degree
 are positive. Section~\ref{sec:model} supplies constant one, actual degree,
 padding, rational scaling and the empty/point cases. No generic-boundary
 assumption or limiting transfer across chambers is needed.
@@ -655,13 +861,43 @@ output before accepting a pass. Reproduce from the distributed source/data
 copy, not from paths in the private research workspace.
 \end{enumerate}
 
-The accompanying package is version \emph{rank-six-2026-09-25-v1} in the
-\href{https://github.com/chris-hadad/lr-stretching-results/releases/tag/rank-six-2026-09-25-v1}{public source
+The accompanying package for this edition is version \emph{\editiontag} in the
+\href{https://github.com/chris-hadad/lr-stretching-results/releases/tag/\editiontag}{public source
 repository and release archives}. Its
-\href{https://github.com/chris-hadad/lr-stretching-results/blob/rank-six-2026-09-25-v1/results/rank-six-positivity/VERIFYING.md}{rank-six verification guide}
+\href{\resultsblob/results/rank-six-positivity/VERIFYING.md}{rank-six verification guide}
 gives the exact commands, source and data manifests, complete coverage reports,
 measured costs and negative controls. The proof and the small geometric
 certificate can be inspected before downloading the large numerical assets.
+
+This edition's package carries a corrected verifier. A reading of the
+published package during the formalization of Section~\ref{sec:formal}
+found four defects in its verifier, all now fixed. First, the \(c_2\) replay
+checked that the corrected values were nonnegative, not that they reached
+\(\eps_2=1/200{,}000{,}000\). Second, the checks for \(c_7\), \(c_8\) and
+\(c_9\) required each value to be positive, not to reach \(\eps_7\),
+\(\eps_8\) and \(\eps_9\). Third, the \(c_2\) replay added signed violation
+counts across its ranges, so a \(+1\) and a \(-1\) could cancel and pass.
+Fourth, the \(c_3\) analytic check had the same pattern, checking its counts
+only as totals. Beside them were gaps in the record: the \(c_2\) margin
+certificate was neither shipped nor cited, the \(c_3\) field result was not
+shipped, and the exact minima for \(c_3\), \(c_4\) and \(c_5\) were not
+recorded. The corrected verifier requires the exact minimum of the \(c_2\)
+corrected values, folded over all its range results, to be at least
+\(\eps_2\), and records it; it requires the \(c_7\), \(c_8\) and \(c_9\)
+minima to be at least their bounds; it requires nonnegative counts and zero
+violations in every \(c_2\) range result, and \(c_3\) counts equal to their
+range's, before any total is formed; and it ships the \(c_2\) certificate and
+the \(c_3\) field result and records the \(c_3\) to \(c_5\) minima. Every
+margin holds. The \(c_2\) minimum is \(1.7558\) times \(\eps_2\), established
+from the \(c_2\) certificate, whose range minima were recomputed; each of the
+\(c_7\), \(c_8\) and \(c_9\) minima equals its bound exactly. Under the
+corrected checks the complete \(c_6\)--\(c_9\) check was run again and
+passes, and the recorded \(c_2\) range results were refolded to the exact
+minimum; the exact \(c_2\) sweep was not run again, and no other phase is
+recorded as run again under the corrected checks. The first edition's
+package, release
+\href{https://github.com/chris-hadad/lr-stretching-results/releases/tag/rank-six-2026-09-25-v1}{rank-six-2026-09-25-v1},
+carries the earlier verifier.
 
 The fast route rechecks geometry, original action and inequalities using
 supplied exact scalar data. Full regeneration additionally establishes those
@@ -693,24 +929,220 @@ compiler, integer/rational libraries, operating system and hardware.
 Independent implementations reduce shared implementation risk but do not
 replace an audit of the common mathematical specification.
 
-\subsection{Formal verification}
-No Lean, Coq or HOL verification of the whole theorem is claimed. A useful
-formalization must connect the concrete LR coefficient to the original hive
-count, prove the polynomial/coefficient interpretation, formalize the
-saturated-lattice normal-cycle and pruning arguments, and certify the exact
-finite computation. Proving only that a nonnegative weighted sum is
-nonnegative while assuming this entire connection would leave the central
-obligation untouched. The accompanying formalization assessment separates
-these obligations and identifies the exact certificate predicates suitable
-for a small kernel-checked arithmetic layer.
-The new closure certificate offers a concrete first target: Lean's standard
-library has a sound LRAT checker to which the RUP additions can be exported
-with ordered unit-propagation hints. That route has been investigated but
-not compiled or kernel-checked here. A successful finite CNF check would
-still require the formula interpretation, closure sandwich and remaining
-LR/BV bridge to be formalized.
+\subsection{Formal verification}\label{sec:formal}
+No Lean, Coq or HOL verification of the whole theorem is claimed.
+A Lean~4 formalization of Theorem~\ref{thm:main} ran from September 2026
+and was ended on 11 December 2026, before it reached an unconditional
+kernel-checked proof. The theorem is proved by the computer-assisted
+argument of this paper, and that argument is its main verification.
+The status of record is the formalization page of the results repository
+\cite{formalization}; the library, KttRankSix, on Lean 4.34.1, is at
+\expandafter\url\expandafter{\leanrepo} (tag \code{public-form}).
+
+\emph{The theorem Lean's kernel accepts.} It is the conditional theorem
+\[
+ \code{rank\_six\_positivity\_of\_leaves} :
+ \code{HBeta 1}\to\code{HBeta 2}\to\code{HBeta 3}\to\code{HBeta 4}
+ \to\code{Statement}.
+\]
+Here \code{Statement} is the library's form of Theorem~\ref{thm:main},
+and \code{HBeta}~\(d\) asserts a positive rational \(\eps\) and a
+correction field satisfying the library's balance condition whose corrected
+local value is at least \(\eps\) on every set of \(10-d\) of the 45 hive rows
+that the library's support test admits. The theorem is labelled
+KERNEL as a declaration, meaning accepted by Lean's kernel with
+only the standard axioms \code{propext}, \code{Classical.choice} and
+\code{Quot.sound}, and MODULO its four hypotheses: it proves
+\code{Statement} exactly when \code{HBeta 1} through \code{HBeta 4}
+are proved, and it assumes nothing else. The library's support test is not
+the retention condition~\eqref{eq:retained}; the formal records state that
+the supports it admits form a set narrower than or equal to the retained
+set, a containment computed over every support at degree six and estimated
+from samples at degrees one to five. \code{Statement} counts
+Littlewood--Richardson tableaux, and identifying that count with the Schur
+structure constant is the Littlewood--Richardson rule, which the library
+does not prove; it assumes \(|\lambda|=|\mu|+|\nu|\) and asserts agreement
+only for \(t\geq1\).
+
+\emph{Status by coefficient.} The bounds for \(c_{10}\), \(c_9\), \(c_8\),
+\(c_7\), \(c_6\) and \(c_5\) are kernel-checked in the library
+(KERNEL): \(c_7\), \(c_8\), \(c_9\) at exactly \(\eps_7\), \(\eps_8\),
+\(\eps_9\) with the zero field, \(c_6\) at \(\eps_6=1/3000\) with the
+published \(c_6\) field, and \(c_5\) at \(\eps_5=1/2{,}000{,}000\); at
+\(\dim H=10\) the library proves \(c_{10}>0\), not \(c_{10}=\vol(H)\). The
+certificates for \(c_4\) and \(c_3\) are KERNEL in their own packages,
+built on a rented server outside the library, under the limits their label
+records state. The certificate for \(c_2\) was built twice and never audited,
+and carries no label. The certificate for \(c_1\) was never built in
+production form. The packages are held by the project and are not
+published.
+
+\emph{The four limits of the stop.} (1) The certificate for \(c_1\) was never
+built as a Lean proof: Lean's kernel evaluated pieces of it only in
+measurement runs, at most about 6 per cent of its check pieces in the
+batches the project's close-out read, and the modules that would assemble
+them into a proof of \code{HBeta 1} were never built. (2) The certificate
+for \(c_2\) was built twice and never audited: 1,228 of its 60,724 compiled
+modules have no passing replay receipt. (3) No record shows the audited
+\(c_4\) and \(c_3\) certificates applied to the conditional theorem, so the
+theorem with its four hypotheses discharged by proofs has never met Lean's
+kernel. (4) The Lean statement is positivity alone. It does not contain the
+lower bounds~\eqref{eq:bounds}, among them the bound on \(c_1\) in the
+abstract; even a finished formalization would have left those bounds to the
+computer-assisted proof.
+
+\emph{What Lean checked, and what it does not confirm.} Where Lean took a
+different route from the argument of this paper, the paper's own argument
+for that step is not what Lean checked.
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\textwidth}
+>{\raggedright\arraybackslash}p{0.36\textwidth}
+>{\raggedright\arraybackslash}p{0.3\textwidth}@{}}
+\toprule
+Step of this paper & Kernel-checked in Lean & Not confirmed \\\midrule
+\endhead
+\bottomrule
+\endlastfoot
+LR coefficient as the hive lattice-point count & tableaux correspond to hive
+integer points, and the counts agree under balance & the LR rule \\
+Polynomiality, by Rassart's theorem & one rational polynomial per balanced
+triple, by a different route & Rassart's chamber polynomiality; the paper's
+polynomiality statement as such \\
+Degree equal to dimension, constant term one & yes & leading coefficient
+equal to volume \\
+Local formula (first equality of \eqref{eq:identity}) & yes, with the local
+value defined directly; no Berline--Vergne statement is used & the cited
+Berline--Vergne statements \\
+Refined normal fan (Lemma~\ref{lem:fan}) & not formalized: replaced by a
+finite set of lexicographically feasible bases & the refinement as stated
+\\
+Primitive balance (second equality of \eqref{eq:identity}) & yes, by finite
+algebra & that the weights are the normalized face volumes (computed only)
+\\
+Support lemma and pruned bound & yes, with one fixed relaxation & the form
+of the bound with \(\sum\vol(F)\) \\
+Closure & the nine representative refutations and the soundness of rule
+closure & completeness of the closure calculus, the 45 transports, ray
+completeness and the minimality-six half \\
+Exact local values & yes & the paper's further formulas for them (computed
+and re-derived on paper only) \\
+Certificates & \(c_{10}\), \(c_7\)--\(c_9\), \(c_6\), \(c_5\) in the
+library; \(c_4\), \(c_3\) in packages & \(c_2\) and \(c_1\) \\
+Summation and a positive face & the algebraic weight is positive for
+\(1\leq k\leq\dim H\) & face volumes \\
+Boundedness of the hive & an explicit box containing every point of the
+library's presentation of the hive &
+the recession-cone form \\
+\end{longtable}
+So Lean does not confirm the quantitative lower bounds, including the
+abstract's bound on \(c_1\); \(c_{10}=\vol(H)\); the Littlewood--Richardson
+rule; the realization converse of Theorem~\ref{thm:realization}; or the
+completeness of the closure calculus of Theorem~\ref{thm:closure-calculus}.
+A separate rank-at-most-four theorem has a kernel-checked proof of its full
+target, with no placeholder beneath it.
+
+\emph{Trust base.} Every label rests on Lean's kernel at version 4.34.1, one
+implementation, with repeated builds and \code{leanchecker} replays as
+same-kernel redundancy and no independent kernel; on the integrity of the
+machines that built and replayed (a rented server without ECC memory, and
+the laboratory's laptop); and on the Lean toolchain as installed. Mathlib's
+compiled files were downloaded from Mathlib's cache and never rebuilt or
+re-checked by the project, so a wrong proof inside them would not be caught
+by any of these checks.
+
+\emph{What the formalization found.} No error in the published mathematics
+is on record, and no reading in the formalization located a step of this
+paper that is wrong as written. It found the four verifier defects described
+above, and about twenty steps that the first edition used without stating
+or citing them; this edition states each of them (Appendix~\ref{app:amendments}).
+The first edition named Lean's standard-library LRAT checker as a first
+target for the closure certificate. That route does not give a kernel check:
+at Lean 4.34.1 the kernel's reduction stops at an opaque platform operation
+(\code{System.Platform.getNumBits}), the LRAT parsers are declared
+\code{partial}, and Lean's core gives only a compiled (NATIVE)
+check. The formalization used instead a structurally recursive 45-bit mask
+and trie checker, proved sound, with the nine representative refutations
+kernel-checked.
 
 \section{Mathematical and computational implications}
+\subsection{Why positivity is forced through rank six}\label{sec:forced}
+The argument has two layers. One holds for the hive polytope at every rank;
+the other is a finite fact about rank six.
+
+\emph{What holds at every rank.} Section~\ref{sec:balance} states the
+refinement lemma, the balance lemma and the correction identity,
+Proposition~\ref{prop:identity}, for any nonempty bounded rational polytope
+in \(\Z^m\) given by integral normals from a fixed list, with a polynomial
+counting function for the coefficient statements, and for every
+\(1\leq k<m\). Section~\ref{sec:pruning} states the support lemma,
+Lemma~\ref{lem:support}, and the sign certificate,
+Theorem~\ref{thm:pruned}, for any homogeneous polyhedral family with fixed
+rows. Theorem~\ref{thm:realization}, the legal-realization converse, is
+stated and proved for hives at every rank \(n\geq3\), and its proof shows
+that the hive polytope is bounded at every rank. These statements apply to
+the hive family of rank \(n\), with \(m=(n-1)(n-2)/2\) interior coordinates:
+the counting function of each nonempty member is a polynomial, because the
+hive correspondence \cite[Appendix~2]{kt} and stretching polynomiality
+\cite[Corollary~4.2]{rassart}, which Section~\ref{sec:model} uses, are both
+stated for any number of parts. So at every rank, and for every rational
+field \(h\), \(c_k\) is a sum of corrected local values \(\beta_I\) weighted
+by nonnegative face volumes, and only retained supports carry weight. The
+identity places no condition on the sign of any \(\beta_I\).
+
+\emph{What rank six supplies.} The rest is finite, exactly checked data
+about rank six: the hive model of Section~\ref{sec:model}, with its 45 rows
+and 42 directions; the closure description of Section~\ref{sec:pruning}
+(the 166 rays, or the 103-identity calculus of
+Theorem~\ref{thm:closure-calculus}, which concerns the rank-six rhombi
+only); and the certificates of Section~\ref{sec:finite}, which give, for
+each \(k\), the supports to be signed, a rational correction field, and the
+bound \(\beta_I\geq\eps_k\) on every one of them. For \(c_1\) these are the
+13,325,662 retained orbit rows and the field of Section~\ref{sec:finite};
+for \(c_2\) to \(c_6\), fields on every independent support; for \(c_7\),
+\(c_8\) and \(c_9\), no correction, since the local values themselves are at
+least \(1/144\), \(1/9\) and \(1/2\). The coefficient identity turns that
+certificate into the lower bounds~\eqref{eq:bounds}, in particular
+\(c_1\geq(1/2000000)\sum_E\vol(E)\). Positivity at rank at most six is
+therefore not termwise. Negative local weights already occur on actual hives
+with five parts (Section~\ref{sec:why}), and
+the \(c_1\) field leaves the corrected value negative on 2,695,883 of the
+excluded orbit rows (Section~\ref{sec:finite}); those supports carry zero
+weight by Lemma~\ref{lem:support}. What forces \(c_k>0\) is the identity,
+which holds for every field, together with a finite certificate that one
+field is at least \(\eps_k\) on every support that can carry weight.
+
+\emph{The reported counterexamples.} Since the identity and the support
+lemma are stated at every rank, they give the following conditional.
+
+\begin{remark}\label{rem:no-field}
+Let \(n\geq4\) and \(m=(n-1)(n-2)/2\). Suppose that some triple of rank
+\(n\) has a negative linear coefficient. Then no rational field \(h\) of the
+kind in \eqref{eq:beta}, with \(k=1\), has \(\beta_I\geq0\) on every
+retained independent \((m-1)\)-support \(I\) of the rank-\(n\) hive family.
+\end{remark}
+\begin{proof}
+If one had, then for every nonempty member \(P_b\) of the family,
+Proposition~\ref{prop:identity} with \(k=1\) gives
+\(c_1(P_b)=\sum_\sigma w_\sigma\beta_\sigma\), where every weight is
+nonnegative and, by Lemma~\ref{lem:support}, every cell of positive weight
+has a retained support; so \(c_1(P_b)\geq0\). The hive polytope of the
+given triple is nonempty, since its polynomial is not zero, and its Ehrhart
+polynomial is the triple's stretched Littlewood--Richardson polynomial
+(Section~\ref{sec:model}). This contradicts the hypothesis.
+\end{proof}
+If the triples reported in \cite{xin} have negative linear coefficients,
+the remark applies at ranks 372 and 374: no correction of the kind the proof
+uses exists there, even without a positive margin.
+
+\emph{What is not known.} Nothing in the proof decides rank seven, or any
+rank between seven and the reported examples. Whether a field of this kind
+exists at rank seven is not known, and, as noted after
+Corollary~\ref{cor:all-support}, failing to find one would not exhibit a
+negative coefficient. The remark says nothing about the least rank at which
+such fields cease to exist, and this paper offers no explanation of the
+mechanism behind the reported negative coefficients beyond citing the
+preprint.
+
+\subsection{Reuse of the methods}
 Realizability pruning is available for any homogeneous fixed-row polyhedral
 family with the local coefficient formula. Its utility in another family
 depends on proving the original support implication, computing a complete
@@ -770,15 +1202,68 @@ credit percentages. AI review is distinct from external human mathematical
 review. Established mathematics and the named researchers retain their
 explicit attribution.
 
+The amended edition continues this practice. The Lean formalization of
+Section~\ref{sec:formal} and its audits were produced by AI models, in
+Claude-based and Codex sessions, under Chris Hadad's direction; he set its
+goals and made its decisions, and its audits were made by sessions that had
+not written the code they audited. This amendment was likewise drafted by an
+AI model under his direction, and its changed mathematical sentences and its
+citations were read afresh by AI models of two families, one of them Codex.
+Describing these contributions does not assign authorship to AI systems,
+and independent AI review is evidence only within its stated scope; it is
+not external human review. External human review remains open.
+
+\section*{Acknowledgments}
+The author thanks Alper Ferudun for correspondence on the rank-six result.
+
+\appendix
+\section{What this edition changes}\label{app:amendments}
+This edition is the text of 25 September 2026 with the following additions,
+made in December 2026. No theorem's statement, hypothesis or constant and no
+step of a proof was changed; where a proof used a step without stating it,
+the step is now stated, with a citation, a pointer to its proof in the paper,
+or a short argument.
+\begin{enumerate}
+\item The status of the general conjecture: Xin's preprint and the project's
+two checks of it (Section~\ref{sec:status}), with the abstract and the
+introduction brought into line.
+\item An account of why positivity is forced through rank six, separating
+what holds at every rank from the finite rank-six data, with one conditional
+remark on the reported counterexamples (Section~\ref{sec:forced}).
+\item Steps the first edition used without stating or citing them: the
+Ehrhart facts and hive boundedness (Section~\ref{sec:model}); the precise
+statements of \cite{bv}, \cite{bvasym}, \cite{gpz}, \cite{rassart},
+\cite{kt} and \cite{ktt} that are used; the genericity and the internals of
+Lemma~\ref{lem:fan}, the facts on normal cones, Minkowski's relation, the
+identification of the computed primitive generators, and the summation step
+(Section~\ref{sec:balance}); the equality-set fact and the orthogonality
+test (Section~\ref{sec:pruning}); the induced metric and closed/open
+reciprocity (Section~\ref{sec:scalar}); and the orbit invariance and the
+base of the coverage chain (Section~\ref{sec:finite}); and Hadamard's
+inequality in the proof of Theorem~\ref{thm:realization}.
+\item The verification section points to this edition's package and its
+corrected verifier, and names the four defects found in the first edition's
+verifier (Section~\ref{sec:verification}).
+\item The formal-verification subsection is rewritten from the status of
+record of the Lean formalization (Section~\ref{sec:formal}).
+\item The statement on AI assistance, and the acknowledgments.
+\end{enumerate}
+
 \begin{thebibliography}{99}
 \raggedright
+\bibitem{bs} M. Beck and F. Sottile,
+\emph{Irrational proofs for three theorems of Stanley},
+\href{https://arxiv.org/abs/math/0501359v4}{arXiv:math/0501359v4}.
 \bibitem{bv} N. Berline and M. Vergne,
 \emph{Local Euler--Maclaurin formula for polytopes},
 \href{https://arxiv.org/abs/math/0507256v3}{arXiv:math/0507256v3}.
 \bibitem{bvasym} N. Berline and M. Vergne,
 \emph{Local asymptotic Euler--Maclaurin expansion for Riemann sums over a
 semi-rational polyhedron},
-\href{https://arxiv.org/abs/1502.01671}{arXiv:1502.01671}.
+\href{https://arxiv.org/abs/1502.01671v2}{arXiv:1502.01671v2}.
+\bibitem{fmp} L. Ferroni, A. H. Morales and G. Panova,
+\emph{Skew shapes, Ehrhart positivity and beyond},
+\href{https://arxiv.org/abs/2503.16403v3}{arXiv:2503.16403v3}.
 \bibitem{ferudun} A. Ferudun,
 \emph{Positivity of stretched Littlewood--Richardson coefficients for
 partitions of length at most five},
@@ -790,10 +1275,19 @@ Littlewood--Richardson polynomials in the seven-row, size-thirty box},
 \bibitem{gpz} L. Guo, S. Paycha and B. Zhang,
 \emph{A conical approach to Laurent expansions for multivariate meromorphic
 germs with linear poles}, Pacific J. Math. 307 (2020), 159--196;
-\href{https://arxiv.org/abs/1501.00426v2}{arXiv:1501.00426v2}.
+\href{https://arxiv.org/abs/1501.00426v2}{arXiv:1501.00426v2}; statement
+numbers are cited as in the arXiv version.
+\bibitem{checkrecord} \emph{An internal check of an external counterexample
+claim}, page \code{results/external-counterexample-check/README.md} of the
+repository \code{lr-stretching-results}, release \code{\editiontag},
+\href{\resultsblob/results/external-counterexample-check/README.md}{online}.
+\bibitem{formalization} \emph{Formal verification of rank-six coefficient
+positivity}, page \code{results/rank-six-positivity/FORMALIZATION.md} of the
+repository \code{lr-stretching-results}, release \code{\editiontag},
+\href{\resultsblob/results/rank-six-positivity/FORMALIZATION.md}{online}.
 \bibitem{kt} A. Knutson and T. Tao,
 \emph{The honeycomb model of GL(n) tensor products I: proof of the saturation
-conjecture}, \href{https://arxiv.org/abs/math/9807160}{arXiv:math/9807160}.
+conjecture}, \href{https://arxiv.org/abs/math/9807160v4}{arXiv:math/9807160v4}.
 \bibitem{ktt} R. C. King, C. Tollu and F. Toumazet,
 \emph{The hive model and the polynomial nature of stretched
 Littlewood--Richardson coefficients}, S\'eminaire Lotharingien de Combinatoire
@@ -805,6 +1299,11 @@ CRM Proceedings and Lecture Notes 34 (2004), 99--112.
 \bibitem{rassart} E. Rassart,
 \emph{A polynomiality property for Littlewood--Richardson coefficients},
 J. Combin. Theory Ser. A 107 (2004), 161--179;
-\href{https://arxiv.org/abs/math/0308101}{arXiv:math/0308101}.
+\href{https://arxiv.org/abs/math/0308101v2}{arXiv:math/0308101v2}; statement
+numbers are cited as in the arXiv version.
+\bibitem{xin} Y. Xin,
+\emph{Counterexamples and prescribed coefficients in stretched
+Littlewood--Richardson polynomials}, Zenodo, version 1, 26 November 2026,
+\href{https://doi.org/10.5281/zenodo.24435502}{doi:10.5281/zenodo.24435502}.
 \end{thebibliography}
 \end{document}

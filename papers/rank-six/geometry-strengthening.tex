@@ -79,7 +79,11 @@ Every \(d_r>0\); on \(S\), \(n_sy+d_s=0\), and off \(S\),
 
 Each primitive integral circuit of the interior normals has coefficients
 of magnitude at most \(B\): use signed maximal minors and Hadamard's
-inequality, since every normal has Euclidean norm at most two. For such a
+inequality, since every normal has Euclidean norm at most two. (Hadamard's
+inequality bounds the absolute value of a determinant by the product of the
+Euclidean norms of its rows: the determinant's absolute value is the product
+of the lengths of the Gram--Schmidt vectors of the rows, and each of those is
+at most the length of its row.) For such a
 circuit \(c\), \(c\cdot a\) is an integer. If nonzero, the perturbation
 has magnitude at most \(B\tau/(1-\tau)<1/2\) and cannot cancel it.
 If zero, the first nonzero power of \(\tau\) dominates all later terms by
