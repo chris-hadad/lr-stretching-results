@@ -88,7 +88,9 @@ controls. Failed or interrupted runs cannot yield complete coverage. These
 tests seek plausible failure modes; their success is not a guarantee against
 every possible implementation error.
 
-The mathematical proof received independent internal AI review, including the geometric strengthening. External human peer review remains open. As of 3 December 2026, Lean has a checked implication from four finite certificate statements to the rank-six tableau-count polynomial theorem. The degree-four and degree-three inputs have separate package-level kernel proofs, both awaiting integration. The maintained unconditional theorem still reaches all four placeholders. The formalization page gives the precise target, the two outstanding package proofs and the verification evidence. [Formalization status](FORMALIZATION.md)
+The mathematical proof received independent internal AI review, including the geometric strengthening. External human peer review remains open. The result's main verification is this computer-assisted proof. A Lean formalization of the theorem was ended on 11 December 2026, before it reached an unconditional kernel-checked proof. Lean's kernel accepts the theorem's tableau-count polynomial statement, which is positivity alone without the quantitative bounds, as a consequence of four finite certificate statements, for c₁ to c₄; the library proves those for c₅ to c₁₀, and its public form holds no placeholder. The statements for c₄ and c₃ are kernel-checked in separate packages under the limits their records state, and no record shows those packages applied to the conditional theorem. c₂'s certificate was built twice and never audited, and carries no label; c₁'s was never built. The formalization page gives the statement, each coefficient's label and record, and what Lean never checked. [Formalization status](FORMALIZATION.md)
+
+The [Lean library](https://github.com/chris-hadad/KttRankSix) is published at that exact status, at the tag `public-form`, under the Apache-2.0 licence.
 
 To report an issue, give the source version, exact claim or row, command and observed output.
 

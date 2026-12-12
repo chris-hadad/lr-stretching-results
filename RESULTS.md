@@ -64,8 +64,9 @@ The [A83 complete low-overlap generator and three-factor boundary](results/overl
 The [dated record](results/research-progress/README.md) includes the restricted
 c2 results, stable quotient, affine/tournament constructions, complete normal
 components and compensated method obstructions. Its native research entries remain
-qualified source reports; [formalization](results/rank-six-positivity/FORMALIZATION.md)
-still stops short of the whole rank-six theorem.
+qualified source reports. The Lean [formalization](results/rank-six-positivity/FORMALIZATION.md)
+was ended on 11 December 2026, short of an unconditional kernel-checked proof
+of the rank-six theorem.
 
 ## Positive families at arbitrary size
 
@@ -183,10 +184,13 @@ individual domains and open complements.
 - The identification property at every Horn-strict boundary, beyond the identification theorem's class, conjectured in the [research record, R2.17](results/research-record/README.md#r2-17).
 
 The research program that produced this collection ended in December 2026. The
-collection records its findings at their stated evidence level and is no longer
-updated, except for the status of the Lean formalization and a dated correction
-to [Current status](README.md#current-status) and the [check record](results/external-counterexample-check/README.md). The journal track requires Lean
-verification; the rank-six formalization continues. The regular-weight
+collection records its findings at their stated evidence level. Its last planned
+update, in December 2026, brought the amended rank-six paper and the status of
+the Lean formalization at its end. It is no longer updated, except for a dated
+correction to [Current status](README.md#current-status) and the [check record](results/external-counterexample-check/README.md). The rank-six theorem
+is published as a computer-assisted proof; its Lean formalization was ended on
+11 December 2026, before it reached an unconditional kernel-checked proof, and
+no journal submission is announced. The regular-weight
 identification result has internal mathematical review and no Lean
 formalization. Journal suitability and novelty require external assessment;
 neither follows from internal review.

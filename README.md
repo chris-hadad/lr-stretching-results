@@ -11,14 +11,14 @@ are always nonnegative. This repository is the record of an AI-assisted research
 
 ## Current status
 
-*8 December 2026.* A preprint by Y. Xin, *Counterexamples and prescribed coefficients in stretched Littlewood–Richardson polynomials* (Zenodo, version 1, 26 November 2026, [doi:10.5281/zenodo.24435502](https://doi.org/10.5281/zenodo.24435502)), claims triples whose linear coefficient is negative, with outer partitions of 372 and 374 parts (its Theorem 1). If that is correct, the King–Tollu–Toumazet positivity conjecture is false.
+*12 December 2026.* A preprint by Y. Xin, *Counterexamples and prescribed coefficients in stretched Littlewood–Richardson polynomials* (Zenodo, version 1, 26 November 2026, [doi:10.5281/zenodo.24435502](https://doi.org/10.5281/zenodo.24435502)), claims triples whose linear coefficient is negative, with outer partitions of 372 and 374 parts (its Theorem 1). If that is correct, the King–Tollu–Toumazet positivity conjecture is false.
 
 Two checks were made in this project, and their records use different words.
 
 - The counterexample search (Codex) records the claim as "verified locally": two programs of its own regenerate both coefficients exactly.
 - The verification work (Claude-based) records it as "not confirmed here": its rule asks for two programs built on different counting models. Every program that reaches these coefficients uses the preprint's kind of formula. A program built on a different counting model agrees with those programs on the counts at both triples for stretches 1 to 7 and does not reach the linear coefficient.
 
-Four internal AI readings of the proof, in two model families, located no defect. Nothing computed here contradicts the claim. [The check record](results/external-counterexample-check/README.md) states what was and was not checked. The results proved here keep their stated scopes; the claimed examples lie far above rank six. The research program has ended. The [Lean formalization](results/rank-six-positivity/FORMALIZATION.md) of the rank-six theorem continues.
+Four internal AI readings of the proof, in two model families, located no defect. Nothing computed here contradicts the claim. [The check record](results/external-counterexample-check/README.md) states what was and was not checked. The results proved here keep their stated scopes; the claimed examples lie far above rank six. The research program has ended. The rank-six theorem is proved by its computer-assisted proof, which is the result's main verification. A [Lean formalization](results/rank-six-positivity/FORMALIZATION.md) of it was ended on 11 December 2026, before it reached an unconditional kernel-checked proof; the [Lean library](https://github.com/chris-hadad/KttRankSix) is published at that exact status under the Apache-2.0 licence.
 
 ## Main result
 
@@ -51,7 +51,7 @@ Each result holds on the scope beside it, at the standing beside it. "Internal A
 
 | Result | Scope | Standing | Details |
 |---|---|---|---|
-| Every ordinary coefficient is nonnegative, and strictly positive through the actual degree for nonempty hives; the linear coefficient is at least 1/2,000,000 times the total actual lattice edge length | Every triple whose three partitions have at most six parts, at every size and boundary | Computer-assisted proof with exact arithmetic and independent implementations; independent internal AI review. In Lean, the maintained proof derives the theorem from four certificate statements, two of which are kernel-checked in separate packages | [Rank six](results/rank-six-positivity/README.md) |
+| Every ordinary coefficient is nonnegative, and strictly positive through the actual degree for nonempty hives; the linear coefficient is at least 1/2,000,000 times the total actual lattice edge length | Every triple whose three partitions have at most six parts, at every size and boundary | Computer-assisted proof with exact arithmetic and independent implementations; independent internal AI review. A Lean formalization, ended on 11 December 2026, has no unconditional proof: Lean's kernel accepts the positivity statement, without the quantitative bounds, only as a consequence of four certificate statements, for c₁ to c₄; those for c₄ and c₃ are kernel-checked in separate packages under the limits their records state, and no record shows them applied to that theorem ([status at the stop](results/rank-six-positivity/FORMALIZATION.md), [Lean library](https://github.com/chris-hadad/KttRankSix)) | [Rank six](results/rank-six-positivity/README.md) |
 | Every ordinary coefficient is nonnegative | Partitions with at most seven parts and outer size at most 30 | Computer-assisted proof with independent AI-assisted review and exact checks; uses Ferudun's rank-five theorem as a premise | [Finite box](results/finite-box/README.md) |
 | Every ordinary coefficient is nonnegative | Rank at most seven and actual degree at most four, at every size (degree at most three has a separate complete certificate) | Public proofs and certificates | [Low degree](results/rank-six-coefficients/LOW-DEGREE.md) · [Actual cubics](results/families-and-obstructions/README.md#positivity-at-arbitrary-size) |
 | Every ordinary coefficient is nonnegative | Rank at most seven and actual degree at most six, at every size | Accepted in the proof campaign's record, computer-assisted; re-checked in part in December 2026 (two internal readings, no located defect; [what was and was not re-checked](results/research-progress/RANK-SEVEN-DEGREE-SIX.md#the-december-2026-accuracy-check)); the complete certificate is held in the research archive and was not exported before the program ended | [Status note](results/research-progress/RANK-SEVEN-DEGREE-SIX.md) |
@@ -84,7 +84,9 @@ A separate [type-C3 stretching witness and type-B3 period-four example](results/
 
 [Complete compensation examples](results/compensation-examples/README.md) retain positive LR endpoints around a negative transfer gain and the full lattice of auxiliary negative Ehrhart polynomials.
 
-The [ambient coefficient band](results/structural-positivity/proofs/A006-ALL-RANK-AMBIENT.md) holds for every n≥6, with a repaired rank-floor argument and a self-contained [finite-gate replay](tooling/ambient_band/README.md). Its historical 34-roster computation still covers ranks 6–12. The maintained Lean proof derives the rank-six target from four explicit certificate bounds. Separate packages now have kernel-checked proofs for the degree-three and degree-four bounds. The maintained unconditional theorem still has four placeholders, and the degree-one and degree-two packages remain open. [Formal statement and dated records](results/rank-six-positivity/FORMALIZATION.md)
+The [ambient coefficient band](results/structural-positivity/proofs/A006-ALL-RANK-AMBIENT.md) holds for every n≥6, with a repaired rank-floor argument and a self-contained [finite-gate replay](tooling/ambient_band/README.md). Its historical 34-roster computation still covers ranks 6–12.
+
+The Lean formalization of the rank-six theorem was ended on 11 December 2026, before it reached an unconditional kernel-checked proof. Lean's kernel accepts the theorem, stated as positivity alone without the paper's quantitative bounds, as a consequence of four certificate statements, for the coefficients c₁ to c₄; the library proves the statements for c₅ to c₁₀. Its public form holds no placeholder: the earlier unconditional theorem and every statement whose proof was a placeholder were removed, and the four open statements are hypotheses of the top theorem. The statements for c₄ and c₃ are kernel-checked in separate packages under the limits their records state, and no record shows those packages applied to the conditional theorem. c₂'s certificate was built twice and never audited, and carries no label; c₁'s was never built. [Formal statement and status at the stop](results/rank-six-positivity/FORMALIZATION.md) · [Lean library](https://github.com/chris-hadad/KttRankSix)
 
 ## Developments after the rank-six release
 
@@ -192,9 +194,10 @@ arguments; external human mathematical review is still sought, and an offer of
 review or a question can be made by opening an issue on this repository
 (https://github.com/chris-hadad/lr-stretching-results/issues). No institutional
 endorsement or historical novelty determination is implied. This collection is
-the final record of a research program that ended in December 2026. It is no
-longer updated, except for the status of the Lean formalization of the rank-six
-theorem, which continues, and a dated correction to the
+the final record of a research program that ended in December 2026. Its last
+planned update, in December 2026, brought the amended rank-six paper and the
+status of the rank-six theorem's Lean formalization at its end. It is no longer
+updated, except for a dated correction to the
 [current status](#current-status) paragraph and the [check record](results/external-counterexample-check/README.md). Dated documents in this collection record what was known on their date; where one says that unrestricted KTT positivity is open, that no negative coefficient is known, or which research directions come next, [Current status](#current-status) supersedes it. See [versions and citation](SHARING.md) for citing a precise
 research note, source snapshot or dataset.
 

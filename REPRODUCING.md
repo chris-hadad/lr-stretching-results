@@ -14,7 +14,7 @@ From the repository root, use Python 3.11 or later for these standard-library co
 | `python3 -B results/near-highest/reproduce.py` | Literal tableau counts, the signed highest-weight projection, and three-cut formula controls at small integer loads and grades. |
 | `python3 -B results/research-progress/code/check_search.py` | Reconstructs the selected polynomials from stored counts, tests withheld grades and counts grade one directly. The [search note](results/research-progress/SEARCH-EVIDENCE.md) explains the coverage and the physical-count input generator. |
 
-The [formalization record](results/rank-six-positivity/FORMALIZATION.md) identifies the maintained conditional theorem and the two standalone Lean packages. These Python commands do not rebuild them.
+The [formalization record](results/rank-six-positivity/FORMALIZATION.md) gives the status of the rank-six theorem's Lean formalization, ended on 11 December 2026: the conditional theorem Lean's kernel accepts, and the two standalone packages for the degree-four and degree-three certificates, which are held by the project and not published. The [Lean library](https://github.com/chris-hadad/KttRankSix) is published at its exact status under the Apache-2.0 licence, at the tag `public-form`; its README gives the standard build commands, which the project did not itself run in that form. These Python commands rebuild none of it.
 
 ## Main rank-six theorem
 

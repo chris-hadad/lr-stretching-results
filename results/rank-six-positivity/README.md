@@ -27,7 +27,14 @@ finite checks and the integrated mathematical review have passed.
 
 This is a computer-assisted proof with exact arithmetic and independent
 implementations. It is not a proof-assistant formalization or a claim of human
-peer review. Whole rank seven remains open; for unrestricted KTT positivity see
+peer review. A Lean formalization of the theorem was ended on 11 December 2026,
+before it reached an unconditional kernel-checked proof: Lean's kernel accepts
+the theorem, stated as positivity alone, as a consequence of four certificate
+statements, two of which are kernel-checked in separate packages under the
+limits their records state ([status at the stop](FORMALIZATION.md)). The
+[Lean library](https://github.com/chris-hadad/KttRankSix) is published at that
+exact status, at the tag `public-form`, under the Apache-2.0 licence. Whole rank
+seven remains open; for unrestricted KTT positivity see
 [Current status](../../README.md#current-status).
 
 ## Read and verify
@@ -39,7 +46,7 @@ peer review. Whole rank seven remains open; for unrestricted KTT positivity see
 | Explore the strengthened geometry | [Legal realization, the 103-identity closure calculus and exact witness API](GEOMETRY.md) |
 | Check the finite premises | [Verification guide](VERIFYING.md) and [portable tools](../../tooling/whole_rank_six/README.md) |
 | Understand what changed | [Contributions and source lineage](CONTRIBUTIONS.md), [related work and novelty limits](NOVELTY.md) |
-| Inspect formal-verification obligations | [Formalization assessment](FORMALIZATION.md) |
+| See what Lean's kernel checked | [Formalization status at the stop](FORMALIZATION.md) and the [Lean library](https://github.com/chris-hadad/KttRankSix) |
 
 ## Why the realizability restriction matters
 
