@@ -31,7 +31,8 @@ peer review. A Lean formalization of the theorem was ended on 11 December 2026,
 before it reached an unconditional kernel-checked proof: Lean's kernel accepts
 the theorem, stated as positivity alone, as a consequence of four certificate
 statements, two of which are kernel-checked in separate packages under the
-limits their records state ([status at the stop](FORMALIZATION.md)). The
+limits their records state; no record shows those packages applied to the
+theorem ([status at the stop](FORMALIZATION.md)). The
 [Lean library](https://github.com/chris-hadad/KttRankSix) is published at that
 exact status, at the tag `public-form`, under the Apache-2.0 licence. Whole rank
 seven remains open; for unrestricted KTT positivity see
