@@ -850,6 +850,40 @@
       "changed_markdown_files": 15,
       "relative_links_and_anchors": 424
     },
-    "external_human_review_inferred": false
+    "external_human_review_inferred": false,
+    "rerun_after_record": {
+      "checked_commit": "7e59e9323a0ea922c022e681aa45719aa5a8317b",
+      "checks": "the full set above, through the same wrapper",
+      "result": "Every check exited 0 again. Every output was byte-identical to the first run's except the links check, which then covered 16 Markdown files (this record's own page added) and 430 relative links and anchors, all resolving.",
+      "elapsed_seconds": {
+        "source-maps": 5.649,
+        "module-two-row-inner": 0.542,
+        "module-transportation-developments": 0.552,
+        "module-overlap-families": 0.549,
+        "module-root-square": 0.535,
+        "module-four-letter": 0.551,
+        "module-research-progress": 0.544,
+        "module-numerator-counterexample": 0.537,
+        "module-classical-stretching": 0.536,
+        "module-compensation-examples": 0.554,
+        "module-hive-identification": 0.546,
+        "module-near-highest": 0.576,
+        "module-research-record": 0.545,
+        "module-external-counterexample-check": 0.554,
+        "unit-check-recent-sources": 0.539,
+        "rank8-data": 1.567,
+        "reproduce": 11.704,
+        "sign-completion": 0.554,
+        "roster-count": 43.095,
+        "roster-count-tests": 105.913,
+        "tests-pin": 0.55,
+        "test-entrypoints": 3.62,
+        "test-runtime": 2.576,
+        "test-signal-paths": 12.722,
+        "diff-check": 0.538,
+        "links-anchors": 0.557,
+        "marker-grep": 1.692
+      }
+    }
   }
 }

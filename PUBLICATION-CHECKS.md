@@ -98,6 +98,11 @@ exited successfully.
 | Links | 424 relative links and heading anchors in the 15 Markdown files changed since the final edition resolve |
 | Markers | No editorial marker remains in any tracked Markdown or JSON file; the search's own exit code is judged, so a search error fails |
 
+The full set of checks was run again after this record was written, through
+the same wrapper: every check exited successfully, with byte-identical output
+except the links check, which then also covered this page (16 Markdown files,
+430 relative links and anchors, all resolving).
+
 Not run: the methods supplement's scientific replay, which needs Sage, and the
 checks of the numerator-witness and identification modules, which this update
 does not change; the rank-six complete field checks and scalar regeneration,
