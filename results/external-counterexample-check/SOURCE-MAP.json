@@ -3,12 +3,20 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 13034,
-      "sha256": "72af466e6d1b1a3cf20e1f627091a79c453d0fb8e87c7eb307e534557d0b9a85",
+      "bytes": 13134,
+      "sha256": "7f42768e39f5a651fdd4e3569dd9f1815a09750d2341ae287cdae25aef880dfe",
       "origin": {
         "repository": "lr-stretching-results",
         "transformation": "New public record of what this project checked of an external preprint's counterexample claim, by what means and at what standing."
-      }
+      },
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-12",
+          "previous_included_sha256": "72af466e6d1b1a3cf20e1f627091a79c453d0fb8e87c7eb307e534557d0b9a85",
+          "current_included_sha256": "7f42768e39f5a651fdd4e3569dd9f1815a09750d2341ae287cdae25aef880dfe",
+          "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "VERIFICATION.json",

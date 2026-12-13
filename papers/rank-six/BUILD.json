@@ -1,16 +1,16 @@
 {
   "schema": "rank-six-paper-build-v1",
-  "status": "PASS_COMPLETE_SOURCE_ARCHIVE_BUILD_ANCILLARY_REPLAY_AND_VISUAL_QA",
-  "version": "rank-six-2026-09-25-v1",
-  "pages": 16,
-  "all_pages_visually_inspected": true,
-  "final_render_exactly_matches_visually_inspected_pages": true,
-  "compiler": "Tectonic 0.17.0, offline cached untrusted mode",
+  "status": "PASS_SOURCE_ARCHIVE_BUILD_AND_COMPLETE_ANCILLARY_REPLAY",
+  "version": "rank-six-2026-12-v2",
+  "pages": 26,
+  "all_pages_visually_inspected": false,
+  "final_render_exactly_matches_visually_inspected_pages": null,
+  "compiler": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026), three passes",
   "compiler_warnings": 0,
-  "pdf_sha256": "743058e010a91d52995b2f8b4d3e1c2cfc64d3791c4fc3ca8768130e0735c1ee",
-  "pdf_bytes": 142934,
-  "source_archive_sha256": "e5fedcaf2fe089c711d138f4ddd8378ef53e564dd1b433de0e748917d4c6cb1f",
-  "source_archive_bytes": 3253876,
+  "pdf_sha256": "579eaf3c7ea9cc37fbc57350c42482b75274d3c01540ad2271b157428bafd60c",
+  "pdf_bytes": 570826,
+  "source_archive_sha256": "fd25fbc4663ca0e6adda85a5c26ca88379e2dfdf35acb385fa9dda76b827b227",
+  "source_archive_bytes": 3269779,
   "source_archive_members": {
     "anc/CLOSURE-CERTIFICATE.json": {
       "bytes": 254843,
@@ -97,12 +97,12 @@
       "sha256": "3bf7bf2eff36d5d17117bb9d9080b9130b6f00e5c957ec5c769aedfa0cd401b4"
     },
     "geometry-strengthening.tex": {
-      "bytes": 9498,
-      "sha256": "42a348f2dad0110f226c65fa263acba7ee48d8c24cde9485413af41839729c37"
+      "bytes": 9773,
+      "sha256": "0284d79ec5c56f9c39c13ac38a02ddac41bdb4b4f6c74d66a63a71fdd39f9787"
     },
     "rank-six.tex": {
-      "bytes": 42896,
-      "sha256": "979109a7520da2990c0a3d925b43cfbc38493a93d2177f2cff676a60a4e392d2"
+      "bytes": 91604,
+      "sha256": "03403d01184464e75ba9de362cf07a984d7919cbc3cc8d2a972e2656d80b5ebc"
     }
   },
   "ancillary_checks": [
@@ -140,6 +140,49 @@
       ],
       "all_ancillary_checks_repeated": false,
       "pdf_rebuilt": false
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "rank-six-2026-12-v2",
+      "changed_members": [
+        "geometry-strengthening.tex",
+        "rank-six.tex"
+      ],
+      "reason": "The amended edition of December 2026: the two TeX files replaced by the amended text (its Appendix A lists the changes; no theorem's statement, hypothesis or constant and no step of a proof was changed). The 21 ancillary members, all data, and the archive procedure are unchanged.",
+      "prior_archive_sha256": "e5fedcaf2fe089c711d138f4ddd8378ef53e564dd1b433de0e748917d4c6cb1f",
+      "prior_archive_bytes": 3253876,
+      "unchanged_members_byte_identical": true,
+      "archive_metadata": "Same member order, ustar headers, mode 0644, uid/gid 0, empty owner names, mtime 0, gzip level 9 with mtime 0; before repacking, the prior (28 October) archive was reproduced byte-for-byte by the same procedure (SHA-256 e5fedcaf2fe089c711d138f4ddd8378ef53e564dd1b433de0e748917d4c6cb1f)",
+      "ancillary_checks_repeated": [
+        "all closure identities and RUP refutations (verify_closure.py), PASS_COMPLETE_POSITIVE_CLOSURE_CERTIFICATE, about 2.6 seconds",
+        "complete minimum-six exhaustion (minimum_six.cpp, compiled with c++ -std=c++17 -O3), PASS_COMPLETE_MINIMUM_SIX_EXHAUSTION over 1,385,980 seeds, about 1.6 seconds including compilation",
+        "constructive controls (test_constructive_hive_closure.py), PASS, under a second",
+        "complete c6-c9 finite premises (small_rank_six/verify.py small), PASS_COMPLETE_SMALL_COMPONENTS with c7, c8 and c9 exact minima 1/144, 1/9 and 1/2 equal to their bounds, about 36 seconds"
+      ],
+      "ancillary_checks_source": "each run from the extracted repacked archive, on the 24-GiB Apple Silicon publication host, 12 December 2026",
+      "all_ancillary_checks_repeated": true,
+      "pdf_rebuilt": true,
+      "pdf_build": {
+        "compiler": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026), pdflatex -interaction=nonstopmode -halt-on-error, three passes",
+        "built_by": "the paper's writing seat, from the committed TeX at commit 890742f; the committed PDF is that build",
+        "pages": 26,
+        "third_pass": "exit 0; no error line, no rerun request, no undefined reference, no overfull or underfull box",
+        "source_archive_rebuild": "The two TeX files extracted from this archive were built again by the same command (three passes, exit 0, 26 pages, no warning); the result differs from the committed PDF in 66 bytes, all inside the document information dates and the file identifier that pdfTeX writes"
+      },
+      "pages_inspected": "The writing seat read every page of a 25-page build made before three one-line fixes, and afterwards only the pages each later change fell on: pages 15, 16, 18 and 25 of a 26-page build, then pages 18 and 19 of the next two builds, the last of which is the committed PDF. Not every page of the committed PDF was inspected",
+      "prior_top_level": {
+        "status": "PASS_COMPLETE_SOURCE_ARCHIVE_BUILD_ANCILLARY_REPLAY_AND_VISUAL_QA",
+        "version": "rank-six-2026-09-25-v1",
+        "pages": 16,
+        "all_pages_visually_inspected": true,
+        "final_render_exactly_matches_visually_inspected_pages": true,
+        "compiler": "Tectonic 0.17.0, offline cached untrusted mode",
+        "compiler_warnings": 0,
+        "pdf_sha256": "743058e010a91d52995b2f8b4d3e1c2cfc64d3791c4fc3ca8768130e0735c1ee",
+        "pdf_bytes": 142934,
+        "source_archive_sha256": "e5fedcaf2fe089c711d138f4ddd8378ef53e564dd1b433de0e748917d4c6cb1f",
+        "source_archive_bytes": 3253876
+      }
     }
   ]
 }

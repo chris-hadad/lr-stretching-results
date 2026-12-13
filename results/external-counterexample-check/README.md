@@ -73,7 +73,7 @@ The program's transfer-matrix identity is proved within this project and not ind
 - The interval-integral sum on p. 10, and its integration, were not checked term by term.
 - The preprint's own code was not run or read.
 - Polynomiality is a cited theorem, not re-proved.
-- The preprint's Theorems 2–4, its other examples (including the 73-row one and those with a negative quadratic or cubic coefficient) and the rest of its appendices were not checked.
+- The preprint's Theorems 2–5, its other examples (including the 73-row one and those with a negative quadratic or cubic coefficient) and the rest of its appendices were not checked. *(Corrected 12 December 2026: this line said "Theorems 2–4"; the preprint states five theorems.)*
 - The preprint's other pages were inventoried, not verified.
 - The containment check did not compare the preprint's other examples with the theorems here, and did not search for triples with the same polynomial outside the twelve presentations of the four.
 - No program built on a different counting model reaches the two linear coefficients, and no counting certificate was assembled for these triples.

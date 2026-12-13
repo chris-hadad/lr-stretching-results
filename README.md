@@ -166,7 +166,10 @@ requests. Neither reproduces the finite-box theorem.
 For the complete small rank-six components, use
 `python3 -B tooling/whole_rank_six/verify.py small --out /path/to/new-small-run`
 with C++17 and GMP. This checks c6–c9; it does not certify the lower-coefficient
-components. The [main verification guide](results/rank-six-positivity/VERIFYING.md)
+components. `python3 -B tooling/whole_rank_six/roster_count/verify.py --out /path/to/new-roster-count`,
+with Python and a C compiler, counts the supports the linear certificate is
+indexed by from the paper's definitions and compares them with the published
+numbers; it computes no scalar or field. The [main verification guide](results/rank-six-positivity/VERIFYING.md)
 separates this short route from the larger original-action checks and full
 scalar regeneration. [REPRODUCING.md](REPRODUCING.md) gives the distinct routes
 for the earlier finite box, families and other independent modules.

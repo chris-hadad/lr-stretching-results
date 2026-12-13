@@ -1,5 +1,7 @@
 # Proof of rank-six coefficient positivity
 
+*Note of 12 December 2026.* This page is the proof account of September 2026, unchanged except for this note and one link label. The [amended paper](../../papers/rank-six/README.md) of December 2026 states and cites steps this page leaves implicit (its Appendix A lists them), without changing any statement, hypothesis, constant or step of the proof. Three differences between this page and the amended paper: Section 2 below starts from a bounded integral polytope, where the paper's Section 3 allows a bounded rational polytope whose Ehrhart counting function is a polynomial; Section 4's account of coverage does not name the chain's base, which the paper now does (the exhaustive enumeration of all subsets of at most seven directions in the c3 verification, and the seven-normal roster that the linear certificate's coverage pass starts from); and Section 4 also calls the premise its small verification replaces a "top-four computational premise", where the paper says "a rank-uniform top-coefficient catalog", neither naming the catalog.
+
 This is the complete geometric implication and coefficient assembly. The
 [manuscript](../../papers/rank-six/rank-six.tex) also derives the scalar
 recurrences and their odd-dimensional acceleration. The [verification guide](VERIFYING.md)

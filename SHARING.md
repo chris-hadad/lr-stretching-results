@@ -6,8 +6,9 @@ The rank-six paper has two editions (the 28 October repack of the September sour
 |---|---|
 | [25 September tagged source archive](https://github.com/chris-hadad/lr-stretching-results/blob/rank-six-2026-09-25-v1/papers/rank-six/rank-six-preprint-source.tar.gz) | `447b621aa0024d1f2276cbbc4b7fe786f99b63e41c6711d72e2968486988aa54` |
 | [28 October repacked source archive](https://github.com/chris-hadad/lr-stretching-results/blob/final-edition-2026-12-08/papers/rank-six/rank-six-preprint-source.tar.gz) | `e5fedcaf2fe089c711d138f4ddd8378ef53e564dd1b433de0e748917d4c6cb1f` |
+| [December 2026 amended source archive](papers/rank-six/rank-six-preprint-source.tar.gz) | `fd25fbc4663ca0e6adda85a5c26ca88379e2dfdf35acb385fa9dda76b827b227` |
 
-The October archive changes one ancillary verifier so that it enforces the stated degree-seven through degree-nine lower bounds. The TeX sources, data in the archive and September PDF retain their original bytes. The build record documents the checks performed on each edition. [Current rank-six paper guide](papers/rank-six/README.md) · [Build and revision record](papers/rank-six/BUILD.json)
+The October archive changes one ancillary verifier so that it enforces the stated degree-seven through degree-nine lower bounds. The TeX sources, data in the archive and September PDF retain their original bytes. The December 2026 archive replaces the two TeX files with the amended text and changes nothing else. The build record documents the checks performed on each edition. [Current rank-six paper guide](papers/rank-six/README.md) · [Build and revision record](papers/rank-six/BUILD.json)
 
 This collection contains research notes, mathematical proofs, exact data and
 verification programs. Individual results have different verification and
@@ -22,7 +23,11 @@ contain; later prose editions need the corresponding source snapshot.
 
 The rank-six preprint is authored by Chris Hadad. Its September edition was
 prepared for independent mathematical verification, and its amended edition of
-December 2026 updates it for the external counterexample claim. A later edition,
+December 2026 adds the status of the general conjecture after an external
+counterexample claim, states steps the first edition used without stating them,
+and records the corrected verifier, the new roster-count check and the end of the
+Lean formalization; no theorem's statement, hypothesis or constant and no step of
+a proof was changed. A later edition,
 if any, may incorporate further contributions, with authorship based on those
 contributions and mutual agreement.
 Research contributions and AI assistance are documented in
