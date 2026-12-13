@@ -884,6 +884,79 @@
         "links-anchors": 0.557,
         "marker-grep": 1.692
       }
+    },
+    "identifier_update": {
+      "date": "2026-12-13",
+      "checked_commit": "0260288a86daf8eaa7493dbbea4a79cc35eb5e16",
+      "change": "Before publication, the Lean library's commit ids on the formalization status page, the two label pages and in the paper (one token, Section 7.1) were replaced by those of its public repository; the paper's PDF was rebuilt and its source archive repacked with the amended rank-six.tex and nothing else changed (papers/rank-six/BUILD.json, its entry of 2026-12-13); and the pages' provision on dated corrections was widened to the paper's identifiers.",
+      "checks": "the full set above, through the same wrapper, on the content of the checked commit",
+      "result": "Every check exited 0. Every output was byte-identical to that of the rerun after the record, except the test runners' reported times: the source maps check again bound 2,457 tracked files, 44 module-map entries, 1,716 module-map rows and 3,261 pins in 1,216 JSON files, and the links check again covered 16 Markdown files and 430 relative links and anchors, all resolving.",
+      "elapsed_seconds": {
+        "source-maps": 10.201,
+        "module-two-row-inner": 1.051,
+        "module-transportation-developments": 1.088,
+        "module-overlap-families": 1.073,
+        "module-root-square": 1.037,
+        "module-four-letter": 1.049,
+        "module-research-progress": 1.079,
+        "module-numerator-counterexample": 1.048,
+        "module-classical-stretching": 1.09,
+        "module-compensation-examples": 1.057,
+        "module-hive-identification": 1.039,
+        "module-near-highest": 1.052,
+        "module-research-record": 1.041,
+        "module-external-counterexample-check": 1.084,
+        "unit-check-recent-sources": 1.083,
+        "rank8-data": 1.06,
+        "reproduce": 22.34,
+        "sign-completion": 1.066,
+        "roster-count": 81.286,
+        "roster-count-tests": 199.045,
+        "tests-pin": 1.045,
+        "test-entrypoints": 5.076,
+        "test-runtime": 3.096,
+        "test-signal-paths": 15.266,
+        "diff-check": 1.049,
+        "links-anchors": 1.081,
+        "marker-grep": 2.125
+      },
+      "archive_ancillary_checks": [
+        {
+          "name": "archive-anc-closure",
+          "command": "from the extracted repacked source archive's anc/: python3 -B verify_closure.py --certificate CLOSURE-CERTIFICATE.json --atlas atlas.json --out <fresh>",
+          "exit_code": 0,
+          "elapsed_seconds": 5.227,
+          "result": "PASS_COMPLETE_POSITIVE_CLOSURE_CERTIFICATE"
+        },
+        {
+          "name": "archive-anc-minimum-six",
+          "command": "c++ -std=c++17 -O3 minimum_six.cpp, then the program on the closure check's EXHAUSTION.txt",
+          "exit_code": 0,
+          "elapsed_seconds": 3.127,
+          "result": "PASS_COMPLETE_MINIMUM_SIX_EXHAUSTION, 1,385,980 seeds"
+        },
+        {
+          "name": "archive-anc-constructive",
+          "command": "python3 -B test_constructive_hive_closure.py --certificate CLOSURE-CERTIFICATE.json --atlas atlas.json --verification-receipt <closure RESULT.json>",
+          "exit_code": 0,
+          "elapsed_seconds": 1.127,
+          "result": "PASS"
+        },
+        {
+          "name": "archive-anc-small",
+          "command": "python3 -B small_rank_six/verify.py small --out <fresh>",
+          "exit_code": 0,
+          "elapsed_seconds": 67.466,
+          "result": "PASS_COMPLETE_SMALL_COMPONENTS; c7, c8, c9 minima 1/144, 1/9, 1/2 equal to their bounds"
+        },
+        {
+          "name": "archive-pdflatex",
+          "command": "the two TeX files extracted from the repacked archive: pdflatex -interaction=nonstopmode -halt-on-error, three passes (TeX Live 2026)",
+          "exit_code": 0,
+          "elapsed_seconds": 3.173,
+          "result": "26 pages, no error, rerun request, undefined reference or warning on the third pass"
+        }
+      ]
     }
   }
 }

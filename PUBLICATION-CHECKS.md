@@ -103,6 +103,17 @@ the same wrapper: every check exited successfully, with byte-identical output
 except the links check, which then also covered this page (16 Markdown files,
 430 relative links and anchors, all resolving).
 
+On 13 December 2026, before publication, the Lean library's commit ids on the
+formalization pages and in the paper were replaced by those of its public
+repository, and the paper's PDF and source archive were rebuilt (the
+[build record](papers/rank-six/BUILD.json) gives the new hashes). The full set
+of checks was run again on that content through the same wrapper, with the
+four ancillary checks and the pdfLaTeX build from the repacked archive: every
+check exited successfully, with output byte-identical to the rerun's except the
+test runners' reported times, and the archive's TeX files built to 26 pages with
+no warning on the third pass. The `identifier_update` part of the
+`amended_edition` entry gives the commit checked and each elapsed time.
+
 Not run: the methods supplement's scientific replay, which needs Sage, and the
 checks of the numerator-witness and identification modules, which this update
 does not change; the rank-six complete field checks and scalar regeneration,
