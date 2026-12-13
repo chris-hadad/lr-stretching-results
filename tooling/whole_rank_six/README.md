@@ -9,7 +9,7 @@ the depth of computation you want. All commands run locally and install nothing.
 | [Closure calculus and witnesses](closure/README.md) | Exact closure for every physical row set; constructive legal boundaries and edges | Python 3.11+, standard library; about 5 seconds |
 | Original cone and boundary examples | All 45 rhombi, 166 rays and six isometries; edge, padded interval, empty and point examples | Python 3.11+, standard library; about 3.5 seconds |
 | Small coefficient components | Complete c6–c9 finite premises, with independent scalar algorithms | Python, C++17, GMP; about 96 seconds |
-| [Support roster counts](#count-the-support-roster-from-the-definitions) | Every count of independent normal sets and their orbits, from the definitions; the retained total of the linear certificate | Python and a C compiler; about 42 seconds |
+| [Support roster counts](#count-the-support-roster-from-the-definitions) | Counts of the independent sets of one to nine normal directions and of their orbits, from the definitions; the retained nine-normal orbit total of the linear certificate | Python and a C compiler; about 42 seconds |
 | Complete supplied-scalar fields | Geometry, original primitive action and exact inequalities for c1–c5 | Versioned numerical data plus Python/C++17/GMP; tens of minutes |
 | [Complete scalar regeneration](scalars/README.md) and [lower chain](lower/README.md) | Every analytic scalar premise and its complete lower dependencies | Same data and tools; substantial computation, with measured costs below |
 
@@ -51,23 +51,31 @@ synthetic receipts, without compiling or running the components.
 ## Count the support roster from the definitions
 
 The lower bound for the linear coefficient is a sum over supports: independent
-sets of the hive's 42 interior normal directions. The c1 command below checks
-that every eight- and nine-normal support is reached from a stored roster of
-2,999,563 seven-normal orbit rows; its coverage status,
+sets of the hive's 42 interior normal directions. The programs below that
+check it count those supports from stored data. The lower chain's topology step
+counts the independent sets of up to seven directions from the stored atlas and
+support tables, but its wrapper checks only that step's status and range, so
+its seven-normal count is not compared with 2,999,563. The c1 command's
+coverage step counts the eight- and nine-normal supports from the supplied
+rosters, and `c1.py` compares those totals with the published 62,868,270 and
+163,364,983. It checks that every such support is reached from the stored
+roster of 2,999,563 seven-normal orbit rows; its status,
 `PASS_COMPLETE_EXTENSIONS_GIVEN_COMPLETE_Q7`, means complete, given that the
-roster is. The lower chain enumerates every set of up to seven directions, but
-its wrapper checks only that enumeration's status and range, and `c1.py`
-compares the eight- and nine-normal totals with printed constants. This check
-computes those numbers from the paper's definitions, with no stored data:
+roster is. This check computes these numbers from the paper's definitions, with
+no stored data, and compares them with the published ones:
 
 ```sh
 python3 -B tooling/whole_rank_six/roster_count/verify.py --out /path/to/new-roster-count
 ```
 
 It needs Python and a C compiler (`cc`, or `--cc /path/to/compiler`), with no
-GMP and no download. It took 42 seconds on the publication host, with a peak
-of about 2 MB for the counting program. It compiles
-[roster_count.c](roster_count/roster_count.c), which builds the hive of the
+GMP and no download. The program is plain C99; it has been compiled and run
+only with Apple Clang 21 on macOS (Apple Silicon). It took 42 seconds on the
+publication host, with a peak of about 2 MB for the counting program. Before
+compiling, the wrapper checks the program's source and the closure certificate
+against the SHA-256 pins in [INPUTS.json](roster_count/INPUTS.json), refuses
+any difference, and compiles only the verified copy. The program,
+[roster_count.c](roster_count/roster_count.c), builds the hive of the
 paper's Section 2: the 28 heights of the triangle, its 45 rhombus inequalities
 (two unit triangles sharing an edge, obtuse corners minus acute corners, checked
 against the paper's explicit A, B and C rhombi), the ten interior coordinates,
@@ -96,8 +104,9 @@ and that each of its 103 identities is an exact equality. Then, for each of the
 27,230,728 nine-normal orbits and each of the 46,327,714 physical branches over
 them, it decides retention (the closure's normals have rank nine) twice: with
 the closure bounded above by the heights and below by the identities. The two
-bounds must retain the same rows on every branch, and their total must be
-13,325,662; a disagreement is reported with its first instance.
+bounds must give the same retention decision on every branch. An orbit is
+retained when at least one of its branches is, and the retained orbit total
+must be 13,325,662. A disagreement is reported with its first instance.
 
 The check does not read or validate the roster files of the numerical data
 release. It establishes the numbers that the roster's row count and the
@@ -107,9 +116,13 @@ a control with one recorded number changed, a control with one rhombus row
 altered, a control without the six-row identity (the lower bound then retains
 106 orbits the upper bound excludes, and the check reports the first), an
 independent slow Python enumeration of the sets of at most three directions,
-and the wrapper's refusals; it takes under two minutes. The check was
-added in the amended edition of December 2026, after a reading of the paper
-found that no shipped program computed these counts.
+and the refusals: optimized Python, an unusable output directory, a changed
+source or certificate, a missing or failing compiler, a counter that fails
+after writing, a truncated report, and malformed input to the counting
+program. It takes under two minutes. The check was added in the amended edition
+of December 2026, after a reading of the paper found that no shipped program
+computed these counts from the paper's definitions with no stored data and
+compared them with the published numbers.
 
 The c1 run's receipt, which [VERIFICATION.json](VERIFICATION.json) cites under
 `evidence.c1_full` by its path in the project's research archive, is now

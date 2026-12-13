@@ -8,8 +8,9 @@
  * directions among them, and the six barycentric coordinate permutations.
  * Then, for q = 1..9, count exactly the independent q-subsets of the
  * directions and their orbits under the six permutations.  Independence is
- * decided by an integer kernel basis, updated by fraction-free elimination
- * with every product and difference checked for 64-bit overflow.
+ * decided by a basis of the rational kernel of the chosen directions, kept as
+ * integer vectors and updated by fraction-free elimination, with every
+ * product, sum and difference checked for 64-bit overflow (see visit()).
  *
  * Part 2 (only with --closure FILE).  FILE is a plain transcription, written
  * by verify.py, of the repository's CLOSURE-CERTIFICATE.json: its points, its
@@ -33,6 +34,7 @@
  * --perturb-row is a control only: it adds one to the coefficient of h(2,2)
  * in rhombus row R after the rows are built, so that the geometry is wrong.
  */
+#include <errno.h>
 #include <limits.h>
 #include <stdint.h>
 #include <stdio.h>
@@ -114,7 +116,7 @@ static int RM[NG][MAXROWS];             /* row maps */
 static int DMAP[NG][MAXDIR];            /* direction maps */
 
 static int point_at(int i, int j) {
-    if (i < 0 || j < 0 || i + j > N) return -1;
+    if (i < 0 || i > N || j < 0 || j > N - i) return -1;
     return ptindex[i][j];
 }
 
@@ -396,8 +398,23 @@ static int CCONC[MAXCLAUSES];            /* conclusion row */
 static long long slacks_checked, identity_coordinate_checks;
 static int nidentities, identities_2_2, identities_3_3, identities_other;
 
+/* Input integers are read as tokens and converted with range checks; no value
+   outside [-INPUT_BOUND, INPUT_BOUND] is accepted, so later products cannot
+   meet an unchecked conversion. */
+#define INPUT_BOUND 1000000L
+
 static void read_int(FILE *f, int *value, const char *what) {
-    if (fscanf(f, "%d", value) != 1) refuse(what);
+    char token[32], *end;
+    if (fscanf(f, "%31s", token) != 1) refuse(what);
+    errno = 0;
+    long v = strtol(token, &end, 10);
+    if (end == token || *end || errno == ERANGE || v < -INPUT_BOUND || v > INPUT_BOUND) refuse(what);
+    *value = (int)v;
+}
+
+static void read_count(FILE *f, int *value, int low, int high, const char *what) {
+    read_int(f, value, what);
+    if (*value < low || *value > high) refuse(what);
 }
 
 static void expect_word(FILE *f, const char *word) {
@@ -413,7 +430,7 @@ static void load_closure(const char *path) {
 
     /* Points: the certificate's order, mapped onto this program's points. */
     expect_word(f, "points");
-    read_int(f, &count, "point count");
+    read_count(f, &count, 0, NPTS, "point count");
     if (count != NPTS) refuse("the certificate does not list 28 points");
     int to_mine[NPTS], hit[NPTS] = {0};
     for (int k = 0; k < NPTS; k++) {
@@ -427,7 +444,7 @@ static void load_closure(const char *path) {
 
     /* Rows: each must be one of this program's rhombus forms, bijectively. */
     expect_word(f, "rows");
-    read_int(f, &count, "row count");
+    read_count(f, &count, 0, MAXROWS, "row count");
     if (count != nrows) refuse("the certificate's row count differs from the model's");
     int row_to_mine[MAXROWS], row_hit[MAXROWS] = {0};
     for (int r = 0; r < count; r++) {
@@ -444,7 +461,7 @@ static void load_closure(const char *path) {
 
     /* Heights: every one must satisfy all rhombus inequalities. */
     expect_word(f, "heights");
-    read_int(f, &nheights, "height count");
+    read_count(f, &nheights, 1, MAXHEIGHTS, "height count");
     if (nheights < 1 || nheights > MAXHEIGHTS) refuse("height count out of range");
     height_words = (nheights + 63) / 64;
     memset(TIGHT, 0, sizeof TIGHT);
@@ -466,7 +483,7 @@ static void load_closure(const char *path) {
 
     /* Identities: disjoint unit-coefficient sides with equal sums on all 28 heights. */
     expect_word(f, "identities");
-    read_int(f, &nidentities, "identity count");
+    read_count(f, &nidentities, 0, MAXCLAUSES, "identity count");
     nclauses = 0;
     for (int t = 0; t < nidentities; t++) {
         int size[2], members[2][MAXROWS];
@@ -474,7 +491,7 @@ static void load_closure(const char *path) {
         int sum[2][NPTS];
         memset(sum, 0, sizeof sum);
         for (int side = 0; side < 2; side++) {
-            read_int(f, &size[side], "identity side size");
+            read_count(f, &size[side], 1, MAXROWS, "identity side size");
             if (size[side] < 1 || size[side] > nrows) refuse("identity side size");
             for (int m = 0; m < size[side]; m++) {
                 int r, coefficient;
@@ -510,6 +527,11 @@ static void load_closure(const char *path) {
             }
     }
     expect_word(f, "end");
+    {
+        char extra;
+        if (fscanf(f, " %c", &extra) != EOF) refuse("closure input continues after its end marker");
+    }
+    if (ferror(f)) refuse("closure input read error");
     fclose(f);
     closure_loaded = 1;
 }
@@ -612,7 +634,21 @@ static int lex_compare(const int *a, const int *b, int q) {
     return 0;
 }
 
-/* s[0..q-1] is independent; K holds dim = 10 - q integer vectors spanning its kernel. */
+/* s[0..q-1] is independent, and K[0..dim-1], dim = 10 - q, is a basis of the
+   rational kernel {x in Q^10 : <n_s, x> = 0 for every s in s[0..q-1]}, stored as
+   integer vectors.  (This is a basis over Q, not a basis of the saturated
+   integer kernel; only rank is decided here.)
+   Adding direction j: put t_i = <n_j, K_i>.  If every t_i is zero, n_j is
+   orthogonal to the whole kernel, hence in the span of s, and s + {j} is
+   dependent.  Otherwise take the first i = p with t_p != 0 and form, for
+   every i != p, K'_i = t_p K_i - t_i K_p.  Each K'_i is orthogonal to n_j
+   (t_p t_i - t_i t_p = 0) and to every n_s (as K_i and K_p are).  The dim - 1
+   vectors are linearly independent: a relation sum c_i K'_i = 0 reads
+   sum c_i t_p K_i - (sum c_i t_i) K_p = 0, and since the K_i are independent
+   and t_p != 0, every c_i = 0.  The kernel of s + {j} has dimension dim - 1,
+   so the K'_i are a basis of it.  Dividing a vector by the gcd of its
+   coordinates rescales it by a nonzero rational and changes neither its
+   orthogonality nor the span. */
 static void visit(int q, ll K[][NINT], int dim) {
     if (q > 0) {
         literal[q]++;
@@ -687,8 +723,10 @@ int main(int argc, char **argv) {
         if (!strcmp(argv[a], "--closure") && a + 1 < argc) closure_path = argv[++a];
         else if (!strcmp(argv[a], "--perturb-row") && a + 1 < argc) {
             char *end;
-            long r = strtol(argv[++a], &end, 10);
-            if (*end || r < 0 || r >= MAXROWS) refuse("--perturb-row needs a row number");
+            const char *text = argv[++a];
+            errno = 0;
+            long r = strtol(text, &end, 10);
+            if (end == text || *end || errno == ERANGE || r < 0 || r >= MAXROWS) refuse("--perturb-row needs a row number");
             perturbed_row = (int)r;
         } else refuse("usage: roster_count [--closure FILE] [--perturb-row R]");
     }

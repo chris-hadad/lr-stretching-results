@@ -2690,8 +2690,8 @@
     },
     {
       "path": "whole_rank_six/README.md",
-      "bytes": 14388,
-      "sha256": "48ece0e58f0b07bd25c1bf01020bf9448ff9397bb0f4da67f61b7e6b8c0900d3",
+      "bytes": 15422,
+      "sha256": "b67f254f4d65d8754e51feb97269430a8f5e2a8d935217e75f2653b055baad92",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -2707,6 +2707,11 @@
         {
           "previous_included_sha256": "1a91f8184bdf64f16249af373c896fb5245eac57db3f0a8d3edd0c62c43bd311",
           "current_included_sha256": "48ece0e58f0b07bd25c1bf01020bf9448ff9397bb0f4da67f61b7e6b8c0900d3",
+          "date": "2026-12-12"
+        },
+        {
+          "previous_included_sha256": "48ece0e58f0b07bd25c1bf01020bf9448ff9397bb0f4da67f61b7e6b8c0900d3",
+          "current_included_sha256": "b67f254f4d65d8754e51feb97269430a8f5e2a8d935217e75f2653b055baad92",
           "date": "2026-12-12"
         }
       ]
@@ -2749,8 +2754,8 @@
     },
     {
       "path": "whole_rank_six/VERIFICATION.json",
-      "bytes": 17087,
-      "sha256": "eb9065066348477673e0a358df73de0df160c2bdaeba4754a811fee1fd8f633d",
+      "bytes": 17793,
+      "sha256": "b39b670432a31568edec12127694b9fab85d4fe44bee305167a7c1f8645e9db3",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -2780,6 +2785,11 @@
         {
           "previous_included_sha256": "8e4ba41c97855b60bcf0840ba01af9c39eca0dfb51ecf8e6131922141066001c",
           "current_included_sha256": "eb9065066348477673e0a358df73de0df160c2bdaeba4754a811fee1fd8f633d",
+          "date": "2026-12-12"
+        },
+        {
+          "previous_included_sha256": "eb9065066348477673e0a358df73de0df160c2bdaeba4754a811fee1fd8f633d",
+          "current_included_sha256": "b39b670432a31568edec12127694b9fab85d4fe44bee305167a7c1f8645e9db3",
           "date": "2026-12-12"
         }
       ]
@@ -3709,16 +3719,30 @@
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
     },
     {
-      "path": "whole_rank_six/roster_count/roster_count.c",
-      "bytes": 31554,
-      "sha256": "2aa217834e1edd7702df089366077f10054ece285381f9c75a7068f3f808d57e",
+      "path": "whole_rank_six/roster_count/INPUTS.json",
+      "bytes": 565,
+      "sha256": "1f8a430664576a08a75a0b2c947367e47949176ec53af8ebcc64063a99a68f6b",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
-      "publication_update_note": "Added in the amended edition of December 2026: the support-roster count check, which computes the independent normal-set and orbit counts from the paper's definitions and the retained nine-normal total from the closure certificate."
+      "publication_update_note": "Added in the amended edition of December 2026: the SHA-256 pins of the support-roster count check's source and of the closure certificate, checked before compilation."
+    },
+    {
+      "path": "whole_rank_six/roster_count/roster_count.c",
+      "bytes": 33589,
+      "sha256": "9d3d141197fc0281aaa54bd3f958d19fa8e3ee74f2203bd6bffe8e1bdbd2c31b",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_update_note": "Added in the amended edition of December 2026: the support-roster count check, which computes the independent normal-set and orbit counts from the paper's definitions and the retained nine-normal total from the closure certificate.",
+      "publication_refresh_history": [
+        {
+          "previous_included_sha256": "2aa217834e1edd7702df089366077f10054ece285381f9c75a7068f3f808d57e",
+          "current_included_sha256": "9d3d141197fc0281aaa54bd3f958d19fa8e3ee74f2203bd6bffe8e1bdbd2c31b",
+          "date": "2026-12-12"
+        }
+      ]
     },
     {
       "path": "whole_rank_six/roster_count/test_roster_count.py",
-      "bytes": 16150,
-      "sha256": "26d4fcf729e7e84b2de48a5eb601ce638c180ad129fb72288a8d13e79e8d7675",
+      "bytes": 23167,
+      "sha256": "f60cddfae856c9d262341f1b4f7fdbbb3317ebd41c4d93a6e35c6327cc2c4735",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_update_note": "Added in the amended edition of December 2026: the support-roster count check, which computes the independent normal-set and orbit counts from the paper's definitions and the retained nine-normal total from the closure certificate.",
       "publication_refresh_history": [
@@ -3726,15 +3750,27 @@
           "previous_included_sha256": "dba31e448768cf139664617f4a9ec518f911a65afc8bc7fc25a2f95385ccf4ce",
           "current_included_sha256": "26d4fcf729e7e84b2de48a5eb601ce638c180ad129fb72288a8d13e79e8d7675",
           "date": "2026-12-12"
+        },
+        {
+          "previous_included_sha256": "26d4fcf729e7e84b2de48a5eb601ce638c180ad129fb72288a8d13e79e8d7675",
+          "current_included_sha256": "f60cddfae856c9d262341f1b4f7fdbbb3317ebd41c4d93a6e35c6327cc2c4735",
+          "date": "2026-12-12"
         }
       ]
     },
     {
       "path": "whole_rank_six/roster_count/verify.py",
-      "bytes": 17619,
-      "sha256": "a5928057ebc4fda366eec906f4763db48cc25786e107e3f96d25b38797b8c921",
+      "bytes": 20413,
+      "sha256": "ec9c9a408c379bf327ccdc9bf593b0b01a917e371b3c2039a4f6f713f69353d4",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
-      "publication_update_note": "Added in the amended edition of December 2026: the support-roster count check, which computes the independent normal-set and orbit counts from the paper's definitions and the retained nine-normal total from the closure certificate."
+      "publication_update_note": "Added in the amended edition of December 2026: the support-roster count check, which computes the independent normal-set and orbit counts from the paper's definitions and the retained nine-normal total from the closure certificate.",
+      "publication_refresh_history": [
+        {
+          "previous_included_sha256": "a5928057ebc4fda366eec906f4763db48cc25786e107e3f96d25b38797b8c921",
+          "current_included_sha256": "ec9c9a408c379bf327ccdc9bf593b0b01a917e371b3c2039a4f6f713f69353d4",
+          "date": "2026-12-12"
+        }
+      ]
     },
     {
       "path": "whole_rank_six/runtime.py",

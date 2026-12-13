@@ -7,6 +7,7 @@ control and the weakened-identity control), under two minutes on the publication
 """
 from __future__ import annotations
 
+import hashlib
 import importlib.util
 import json
 import os
@@ -26,12 +27,75 @@ spec = importlib.util.spec_from_file_location('roster_count_verify', VERIFY)
 driver = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(driver)
 
+# The wrapper allows 300 s to compile and 3,600 s to count; the outer deadline covers both and cleanup.
+WRAPPER_DEADLINE = 300 + 3600 + 300
 
-def run_wrapper(*arguments, env=None, timeout=3600):
-    """Run verify.py as a reader would, returning the completed process."""
-    return subprocess.run([sys.executable, '-B', str(VERIFY), *map(str, arguments)],
-                          capture_output=True, text=True, timeout=timeout,
-                          env=os.environ.copy() if env is None else env)
+
+def run_wrapper(*arguments, env=None, timeout=WRAPPER_DEADLINE):
+    """Run verify.py as a reader would, returning the completed process.
+
+    At the deadline the wrapper is sent SIGTERM, so that it stops its owned
+    process group and writes its failed receipt, and is waited for before the
+    timeout is raised: no counting process outlives the test.
+    """
+    process = subprocess.Popen([sys.executable, '-B', str(VERIFY), *map(str, arguments)],
+                               stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+                               env=os.environ.copy() if env is None else env)
+    try:
+        stdout, stderr = process.communicate(timeout=timeout)
+    except subprocess.TimeoutExpired:
+        process.send_signal(signal.SIGTERM)
+        try:
+            process.communicate(timeout=60)
+        except subprocess.TimeoutExpired:
+            process.kill()
+            process.communicate()
+        raise
+    return subprocess.CompletedProcess(process.args, process.returncode, stdout, stderr)
+
+
+def run_in_process(arguments, fake_run_owned, expected=None, inputs=None):
+    """Run the wrapper's main() with its child processes replaced by fake_run_owned.
+
+    Returns:
+        The exception main() raised (or None) and the RESULT.json it wrote (or None).
+    """
+    handlers = {sig: signal.getsignal(sig) for sig in (signal.SIGTERM, signal.SIGINT)}
+    patches = [patch.object(driver, 'run_owned', side_effect=fake_run_owned),
+               patch.object(sys, 'argv', ['verify.py', *map(str, arguments)]), patch('builtins.print')]
+    if expected is not None:
+        patches.append(patch.object(driver, 'EXPECTED', expected))
+    if inputs is not None:
+        patches.append(patch.object(driver, 'INPUTS', inputs))
+    error = None
+    try:
+        for p in patches:
+            p.start()
+        try:
+            driver.main()
+        except BaseException as caught:  # noqa: BLE001 - the test inspects it
+            error = caught
+    finally:
+        for p in reversed(patches):
+            p.stop()
+        for sig, handler in handlers.items():
+            signal.signal(sig, handler)
+    out = Path(arguments[arguments.index('--out') + 1])
+    result = json.loads((out / 'RESULT.json').read_text(encoding='utf-8')) if (out / 'RESULT.json').exists() else None
+    return error, result
+
+
+def replaying(record_bytes, compile_exit=0, count_exit=0, calls=None):
+    """A fake run_owned: the compiler does nothing, the counter writes record_bytes."""
+    def fake(command, stdout, stderr, timeout, env):
+        name = Path(command[0]).name
+        if calls is not None:
+            calls.append(name)
+        if name == 'roster_count':
+            stdout.write(record_bytes)
+            return {'argv': command, 'exit': count_exit, 'owned_process_group_exited': True}
+        return {'argv': command, 'exit': compile_exit, 'owned_process_group_exited': True}
+    return fake
 
 
 class FullCheck(unittest.TestCase):
@@ -59,10 +123,23 @@ class FullCheck(unittest.TestCase):
         self.assertEqual(len(rows), len(driver.EXPECTED) + 2)
         self.assertTrue(all(row['agrees'] for row in rows))
         self.assertTrue(self.result['all_completed_command_groups_exited'])
+        pins = json.loads(driver.INPUTS.read_text(encoding='utf-8'))['files']
+        self.assertEqual(self.result['verified_inputs'], pins)
+        compiled = (self.out / 'roster_count.c').read_bytes()
+        self.assertEqual(hashlib.sha256(compiled).hexdigest(), pins[driver.SOURCE_NAME]['sha256'])
+
+    def test_every_literal_and_orbit_total_is_gated(self):
+        for q in range(1, 10):
+            for kind in ('literal', 'orbits'):
+                with self.subTest(name=f'{kind}.q{q}'):
+                    self.assertIn(f'{kind}.q{q}', driver.EXPECTED)
+        ungated = self.result['computed_without_public_record']
+        self.assertFalse([k for k in ungated if k.startswith(('literal.', 'orbits.'))])
 
     def test_changed_expected_number_fails_naming_it(self):
         values = driver.computed_numbers(self.record)
-        for name in ('orbits.q7', 'literal.q8', 'literal.q9', 'closure.retained_upper', 'dependent.q3'):
+        for name in ('orbits.q7', 'literal.q8', 'literal.q9', 'closure.retained_upper', 'dependent.q3',
+                     'literal.q5', 'literal.q6', 'orbits.q4', 'orbits.q1'):
             with self.subTest(name=name):
                 expected = dict(driver.EXPECTED)
                 value, source = expected[name]
@@ -73,32 +150,78 @@ class FullCheck(unittest.TestCase):
 
     def test_changed_expected_number_fails_end_to_end(self):
         """The whole wrapper, with the accepted run's program output replayed, refuses one changed number."""
-        record_bytes = self.record_bytes
+        for name in ('orbits.q7', 'literal.q5'):
+            with self.subTest(name=name), tempfile.TemporaryDirectory() as scratch:
+                expected = dict(driver.EXPECTED)
+                value, source = expected[name]
+                expected[name] = (value + 1, source)
+                error, result = run_in_process(['--out', Path(scratch) / 'changed'], replaying(self.record_bytes),
+                                               expected=expected)
+                self.assertIsInstance(error, ValueError)
+                self.assertIn(f'{name} computed {value} but the package records {value + 1}', str(error))
+                self.assertEqual(result['status'], 'FAILED')
+                self.assertEqual((result['part_one_status'], result['part_two_status']), ('DISAGREES', 'AGREES'))
 
-        def replay(command, stdout, stderr, timeout, env):
-            if Path(command[0]).name == 'roster_count':
-                stdout.write(record_bytes)
-            return {'argv': command, 'exit': 0, 'owned_process_group_exited': True}
-
-        expected = dict(driver.EXPECTED)
-        expected['orbits.q7'] = (2999564, expected['orbits.q7'][1])
-        handlers = {sig: signal.getsignal(sig) for sig in (signal.SIGTERM, signal.SIGINT)}
+    def test_compiler_exiting_nonzero_refused_before_counting(self):
+        calls = []
         with tempfile.TemporaryDirectory() as scratch:
-            out = Path(scratch) / 'changed'
-            try:
-                with patch.object(driver, 'run_owned', side_effect=replay), \
-                        patch.object(driver, 'EXPECTED', expected), \
-                        patch.object(sys, 'argv', ['verify.py', '--out', str(out)]), \
-                        patch('builtins.print'):
-                    with self.assertRaisesRegex(ValueError, 'orbits.q7 computed 2999563 but the package records 2999564'):
-                        driver.main()
-            finally:
-                for sig, handler in handlers.items():
-                    signal.signal(sig, handler)
-            result = json.loads((out / 'RESULT.json').read_text(encoding='utf-8'))
-            self.assertEqual(result['status'], 'FAILED')
-            self.assertEqual(result['part_one_status'], 'DISAGREES')
-            self.assertEqual(result['part_two_status'], 'AGREES')
+            error, result = run_in_process(['--out', Path(scratch) / 'out'],
+                                           replaying(self.record_bytes, compile_exit=1, calls=calls))
+        self.assertIsInstance(error, ValueError)
+        self.assertIn('component refused: compile', str(error))
+        self.assertEqual(calls, ['cc'])
+        self.assertEqual(result['status'], 'FAILED')
+        self.assertEqual([c['label'] for c in result['commands']], ['compile'])
+
+    def test_counter_crashing_after_output_refused(self):
+        with tempfile.TemporaryDirectory() as scratch:
+            error, result = run_in_process(['--out', Path(scratch) / 'out'],
+                                           replaying(self.record_bytes, count_exit=-11))
+        self.assertIsInstance(error, ValueError)
+        self.assertIn('component refused: count', str(error))
+        self.assertEqual(result['status'], 'FAILED')
+        self.assertIsNone(result['part_one_status'])
+
+    def test_truncated_counting_report_refused(self):
+        with tempfile.TemporaryDirectory() as scratch:
+            error, result = run_in_process(['--out', Path(scratch) / 'out'],
+                                           replaying(self.record_bytes[:len(self.record_bytes) // 2]))
+        self.assertIsInstance(error, json.JSONDecodeError)
+        self.assertEqual(result['status'], 'FAILED')
+        self.assertIsNone(result['part_one_status'])
+
+    def test_undetected_control_is_named(self):
+        """If the perturbed geometry agreed with part one, the control says so explicitly."""
+        with tempfile.TemporaryDirectory() as scratch:
+            error, result = run_in_process(['--out', Path(scratch) / 'out', '--control', 'perturb-row'],
+                                           replaying(self.record_bytes))
+        self.assertIsInstance(error, ValueError)
+        self.assertIn('control undetected', str(error))
+        self.assertEqual(result['status'], 'FAILED_CONTROL_UNDETECTED')
+        self.assertEqual((result['part_one_status'], result['part_two_status']), ('AGREES', 'NOT_RUN'))
+
+    def test_closure_reader_refuses_malformed_input(self):
+        """The counting program's own reader refuses bad tokens, out-of-range values and trailing input."""
+        lines = (self.out / 'closure-input.txt').read_text(encoding='utf-8').splitlines()
+        first_point = lines.index('points 28') + 1
+        cases = {
+            'trailing input': (lines + ['7'], 'continues after its end marker'),
+            'huge integer': (lines[:first_point] + ['99999999999999999999 0'] + lines[first_point + 1:], 'REFUSED: point'),
+            'value beyond the input bound': (lines[:first_point] + ['2147483647 2147483647'] + lines[first_point + 1:], 'REFUSED: point'),
+            'point outside the triangle': (lines[:first_point] + ['6 1'] + lines[first_point + 1:], 'points are not T_6'),
+            'not a number': (lines[:first_point] + ['0 x'] + lines[first_point + 1:], 'REFUSED: point'),
+            'height count out of range': ([('heights 100000' if l.startswith('heights ') else l) for l in lines], 'height count'),
+        }
+        with tempfile.TemporaryDirectory() as scratch:
+            for label, (content, message) in cases.items():
+                with self.subTest(case=label):
+                    path = Path(scratch) / 'closure.txt'
+                    path.write_text('\n'.join(content) + '\n', encoding='utf-8')
+                    process = subprocess.run([str(self.out / 'roster_count'), '--closure', str(path)],
+                                             capture_output=True, text=True, timeout=60)
+                    self.assertEqual(process.returncode, 2)
+                    self.assertIn(message, process.stderr)
+                    self.assertEqual(process.stdout, '')
 
     def test_weakened_lower_bound_reports_first_disagreement(self):
         """Without the six-row identity the identity closure is too small on some branches; the check must say where."""
@@ -119,30 +242,13 @@ class FullCheck(unittest.TestCase):
         self.assertGreater(closure['retained_lower'], closure['retained_upper'])
         first = closure['first_disagreement']
         self.assertEqual((first['retained_upper'], first['retained_lower']), (False, True))
-
-        def replay(command, stdout, stderr, timeout, env):
-            if Path(command[0]).name == 'roster_count':
-                stdout.write(record_bytes)
-            return {'argv': command, 'exit': 0, 'owned_process_group_exited': True}
-
-        handlers = {sig: signal.getsignal(sig) for sig in (signal.SIGTERM, signal.SIGINT)}
         with tempfile.TemporaryDirectory() as scratch:
-            out = Path(scratch) / 'weakened'
-            try:
-                with patch.object(driver, 'run_owned', side_effect=replay), \
-                        patch.object(sys, 'argv', ['verify.py', '--out', str(out)]), \
-                        patch('builtins.print'):
-                    with self.assertRaises(ValueError) as caught:
-                        driver.main()
-            finally:
-                for sig, handler in handlers.items():
-                    signal.signal(sig, handler)
-            message = str(caught.exception)
-            self.assertIn('closure.retained_lower computed', message)
-            self.assertIn('closure.branch_disagreements computed', message)
-            self.assertIn('first disagreement of the two closure bounds: ' + json.dumps(first), message)
-            result = json.loads((out / 'RESULT.json').read_text(encoding='utf-8'))
-            self.assertEqual((result['part_one_status'], result['part_two_status']), ('AGREES', 'DISAGREES'))
+            error, result = run_in_process(['--out', Path(scratch) / 'weakened'], replaying(record_bytes))
+        message = str(error)
+        self.assertIn('closure.retained_lower computed', message)
+        self.assertIn('closure.branch_disagreements computed', message)
+        self.assertIn('first disagreement of the two closure bounds: ' + json.dumps(first), message)
+        self.assertEqual((result['part_one_status'], result['part_two_status']), ('AGREES', 'DISAGREES'))
 
     def test_small_cases_match_an_independent_enumeration(self):
         """q <= 3 by a slow Python enumeration, built from the paper's A, B, C formulas."""
@@ -155,6 +261,7 @@ class FullCheck(unittest.TestCase):
             with self.subTest(q=q):
                 self.assertEqual(small['literal'][q], driver.EXPECTED[f'literal.q{q}'][0])
                 self.assertEqual(small['dependent'][q], driver.EXPECTED[f'dependent.q{q}'][0])
+                self.assertEqual(small['orbits'][q], driver.EXPECTED[f'orbits.q{q}'][0])
                 self.assertEqual(small['literal'][q], counts['literal'][q - 1])
                 self.assertEqual(small['orbits'][q], counts['orbits'][q - 1])
 
@@ -165,15 +272,18 @@ class Controls(unittest.TestCase):
             out = Path(scratch) / 'perturbed'
             process = run_wrapper('--out', out, '--control', 'perturb-row')
             self.assertNotEqual(process.returncode, 0)
-            self.assertIn('mismatch:', process.stderr)
+            self.assertIn('perturbed-geometry control, refused as it must be', process.stderr)
             result = json.loads((out / 'RESULT.json').read_text(encoding='utf-8'))
             self.assertEqual(result['status'], 'FAILED')
             self.assertEqual(result['control'], 'perturb-row')
+            self.assertEqual((result['part_one_status'], result['part_two_status']), ('DISAGREES', 'NOT_RUN'))
+            self.assertIsNone(result['part_two_retained_total_from_closure_certificate'])
+            self.assertNotIn('closure.', result['reason'])
             rows = {row['name']: row for row in result['part_one_counts_from_definitions']}
             self.assertFalse(rows['geometry.rows_match_paper_formulas']['agrees'])
             self.assertFalse(rows['geometry.group_acts_on_rows']['agrees'])
             # The literal counts themselves move: the comparison is not vacuous.
-            for q in (2, 3, 4, 7, 8, 9):
+            for q in (2, 3, 4, 5, 6, 7, 8, 9):
                 with self.subTest(q=q):
                     self.assertFalse(rows[f'literal.q{q}']['agrees'])
                     self.assertIn(f'literal.q{q} computed', process.stderr)
@@ -220,14 +330,24 @@ class Refusals(unittest.TestCase):
         self.assertIn('keep generated output outside the source tree', process.stderr)
         self.assertFalse(out.exists())
 
-    def test_changed_certificate_refused(self):
-        with tempfile.TemporaryDirectory() as scratch:
-            out = Path(scratch) / 'out'
-            with patch.object(driver, 'CERTIFICATE_SHA256', '0' * 64), \
-                    patch.object(sys, 'argv', ['verify.py', '--out', str(out)]):
-                with self.assertRaisesRegex(ValueError, 'closure certificate differs from the recorded SHA-256'):
-                    driver.main()
-            self.assertFalse(out.exists())
+    def test_drifted_source_or_certificate_refused(self):
+        """A pin that no longer matches the bytes refuses before anything is written or compiled."""
+        pins = json.loads(driver.INPUTS.read_text(encoding='utf-8'))
+        for name in (driver.SOURCE_NAME, driver.CERTIFICATE_NAME):
+            with self.subTest(name=name), tempfile.TemporaryDirectory() as scratch:
+                changed = json.loads(json.dumps(pins))
+                changed['files'][name]['sha256'] = '0' * 64
+                manifest = Path(scratch) / 'INPUTS.json'
+                manifest.write_text(json.dumps(changed), encoding='utf-8')
+                out = Path(scratch) / 'out'
+                calls = []
+                with patch.object(driver, 'INPUTS', manifest), \
+                        patch.object(driver, 'run_owned', side_effect=replaying(b'', calls=calls)), \
+                        patch.object(sys, 'argv', ['verify.py', '--out', str(out)]):
+                    with self.assertRaisesRegex(ValueError, 'changed input: ' + name):
+                        driver.main()
+                self.assertFalse(out.exists())
+                self.assertEqual(calls, [])
 
     def test_missing_compiler_refused(self):
         with tempfile.TemporaryDirectory() as scratch:

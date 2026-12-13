@@ -306,11 +306,11 @@
   },
   "roster_count": {
     "added": "2026-12-12",
-    "added_because": "A reading of the amended paper found that no shipped program computed the seven-normal orbit count compared with the roster row count, or the eight- and nine-normal totals c1.py requires; each was held by matching printed numbers.",
+    "added_because": "Earlier programs count these supports from stored data: the lower chain's topology step counts the independent sets of up to seven directions from the stored atlas and support tables, and its wrapper does not compare the seven-normal count with 2999563; the coverage step counts the eight- and nine-normal supports from the supplied rosters, which c1.py compares with the published totals. A reading of the amended paper found that no shipped program computed these counts from the paper's definitions with no stored data and compared them with the published numbers.",
     "command": "python3 -B tooling/whole_rank_six/roster_count/verify.py --out <fresh directory>",
     "status": "PASS_COMPLETE_ROSTER_COUNT",
     "scope": "Part one builds the rank-six hive model from the paper's definitions with no stored data and counts exactly, for q = 1..9, the independent q-subsets of the 42 interior normal directions and their orbits under the six barycentric permutations. Part two reads closure/CLOSURE-CERTIFICATE.json, checks its heights and identities, and counts the retained nine-normal orbits with the closure bounded above by the heights and below by the identities. The roster files of the numerical data release are not read.",
-    "recorded_numbers_compared": 47,
+    "recorded_numbers_compared": 55,
     "internal_identities_checked": [
       "orbit sizes sum to the literal count",
       "Burnside: stabilizer orders sum to six times the orbit count"
@@ -348,12 +348,15 @@
       "branch_disagreements": 0
     },
     "source_sha256": {
-      "roster_count/roster_count.c": "2aa217834e1edd7702df089366077f10054ece285381f9c75a7068f3f808d57e",
-      "roster_count/verify.py": "a5928057ebc4fda366eec906f4763db48cc25786e107e3f96d25b38797b8c921"
+      "roster_count/roster_count.c": "9d3d141197fc0281aaa54bd3f958d19fa8e3ee74f2203bd6bffe8e1bdbd2c31b",
+      "roster_count/verify.py": "ec9c9a408c379bf327ccdc9bf593b0b01a917e371b3c2039a4f6f713f69353d4",
+      "roster_count/INPUTS.json": "1f8a430664576a08a75a0b2c947367e47949176ec53af8ebcc64063a99a68f6b"
     },
-    "elapsed_seconds": 42.25,
+    "elapsed_seconds": 42.54,
     "counting_program_peak_rss_bytes": 1835008,
-    "host": "the host recorded under host; Python 3.14.8, Apple Clang 21",
+    "source_pins": "roster_count/INPUTS.json pins the source and the closure certificate; the wrapper refuses any difference and compiles only the verified copy",
+    "compiler": "Apple Clang 21 on macOS (Apple Silicon); the program is plain C99 and no other compiler has been run",
+    "host": "the host recorded under host; Python 3.14.8",
     "whole_rank_six_verified": false
   }
 }

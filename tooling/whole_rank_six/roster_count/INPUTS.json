@@ -1,0 +1,14 @@
+{
+  "schema": "rank-six-roster-count-inputs-v1",
+  "scope": "The two inputs of roster_count/verify.py, by path below tooling/whole_rank_six. The certificate digest is the one VERIFICATION.json records as geometry.closure_certificate_sha256.",
+  "files": {
+    "roster_count/roster_count.c": {
+      "bytes": 33589,
+      "sha256": "9d3d141197fc0281aaa54bd3f958d19fa8e3ee74f2203bd6bffe8e1bdbd2c31b"
+    },
+    "closure/CLOSURE-CERTIFICATE.json": {
+      "bytes": 254843,
+      "sha256": "b7bf252262130fab5b98047df8ef37b2a59da42b19708650b9048f403acd460c"
+    }
+  }
+}

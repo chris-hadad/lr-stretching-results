@@ -8,7 +8,9 @@ directions and their orbits for q = 1..9. Part two reads one small file, the
 repository's closure certificate, and counts the retained nine-normal orbits
 with the closure bounded above by its feasible heights and below by its
 positive identities. Every computed number is compared with the number the
-public package rests on (EXPECTED below); any difference refuses.
+public package rests on (EXPECTED below); any difference refuses. The source
+and the certificate are checked against their pins in INPUTS.json before
+anything runs, and only the verified bytes are compiled.
 """
 from __future__ import annotations
 
@@ -28,69 +30,88 @@ PACKAGE = HERE.parent
 sys.path.insert(0, str(PACKAGE))
 from runtime import run_owned  # noqa: E402
 
-SOURCE = HERE / 'roster_count.c'
-CERTIFICATE = PACKAGE / 'closure' / 'CLOSURE-CERTIFICATE.json'
-# The certificate's SHA-256 as VERIFICATION.json records it (geometry.closure_certificate_sha256).
-CERTIFICATE_SHA256 = 'b7bf252262130fab5b98047df8ef37b2a59da42b19708650b9048f403acd460c'
+SOURCE_NAME = 'roster_count/roster_count.c'
+CERTIFICATE_NAME = 'closure/CLOSURE-CERTIFICATE.json'
+# The pinned inputs, by path below tooling/whole_rank_six: the counting program's
+# source and the closure certificate (whose SHA-256 VERIFICATION.json records as
+# geometry.closure_certificate_sha256). Both are checked before anything runs.
+INPUTS = HERE / 'INPUTS.json'
 STATUS = 'PASS_COMPLETE_ROSTER_COUNT'
 
-# The paper is papers/rank-six/rank-six.tex with geometry-strengthening.tex;
-# page numbers are those of the September 2026 PDF, whose definitions and counts
-# the amended edition keeps. VERIFICATION.json means tooling/whole_rank_six/VERIFICATION.json.
+# Sources. "paper" is papers/rank-six/rank-six.tex with geometry-strengthening.tex,
+# cited by section title and LaTeX label, which the amended edition keeps;
+# "the table" is the table of finite sign domains in Section "Finite certificates
+# and assembly" (sec:finite). VERIFICATION.json is tooling/whole_rank_six/VERIFICATION.json;
+# COEFFICIENTS is results/rank-six-coefficients/VERIFICATION.json, the c4/c5 receipt.
 # Each entry: the number the public package rests on, and where it is printed or required.
+MODEL = 'paper, Section "Original hive, lattice, and local constants" (sec:model)'
+PRUNING = 'paper, Section "Realizability pruning" (sec:pruning)'
+LINEAR = 'paper, Section "Finite certificates and assembly", subsection "The linear certificate"'
+HIGHER = 'paper, Section "Finite certificates and assembly", subsection "The higher certificates and a small strengthening"'
+CALCULUS = 'paper, Theorem "Positive closure calculus" (thm:closure-calculus) and its proof'
+FIRST_HERE = ('VERIFICATION.json roster_count.orbit_rows.{q}, first recorded by this check; '
+              'test_roster_count.py confirms it by an independent Python enumeration')
 EXPECTED = {
-    # Part one: the hive model, from Section 2 "Original hive, lattice, and local constants".
-    'geometry.points': (28, 'paper Section 2 (p. 4): T_6 = {(i,j) : i+j <= 6}'),
-    'geometry.rows': (45, 'paper Section 2 (p. 4): "All 45 inequalities are kept"; VERIFICATION.json geometry.physical_rows'),
-    'geometry.interior_coordinates': (10, 'paper Section 2 (p. 4): the ten free coordinates'),
-    'geometry.row_form_rank': (25, 'paper Section 4 (p. 7): 28 heights, affine lineality three; VERIFICATION.json geometry.gauged_dimension'),
-    'geometry.directions': (42, 'paper Section 2 (p. 4): "42 distinct oriented primitive normal directions"; VERIFICATION.json geometry.distinct_interior_normals'),
-    'geometry.shared_directions': (3, 'paper Section 2 (p. 4): "Three directions have two physical row preimages"'),
-    'geometry.max_rows_per_direction': (2, 'paper Section 2 (p. 4): two physical row preimages at most'),
-    'geometry.group_order': (6, 'paper Section 4 (p. 7): the six barycentric coordinate permutations; VERIFICATION.json geometry.integral_isometries'),
-    'geometry.rows_match_paper_formulas': (True, 'paper Theorem 4.3 proof (geometry-strengthening.tex): the A, B, C rhombi'),
-    'geometry.interior_order_matches_paper': (True, 'paper Section 2 (p. 4): (1,1),(1,2),(1,3),(1,4),(2,1),(2,2),(2,3),(3,1),(3,2),(4,1)'),
-    'geometry.directions_primitive': (True, 'paper Section 2 (p. 4): primitive normal directions'),
-    'geometry.group_closed': (True, 'paper Section 4 (p. 7): a six-element group'),
-    'geometry.group_distinct': (True, 'paper Section 4 (p. 7): a six-element group'),
-    'geometry.group_isometric': (True, 'paper Section 4 (p. 7): the permutations preserve the lattice and its metric'),
-    'geometry.group_acts_on_rows': (True, 'paper Section 4 (p. 7): the permutations preserve physical rows'),
+    # Part one: the hive model.
+    'geometry.points': (28, MODEL + ': T_6 = {(i,j) : i+j <= 6}'),
+    'geometry.rows': (45, MODEL + ': "All 45 inequalities are kept"; VERIFICATION.json geometry.physical_rows'),
+    'geometry.interior_coordinates': (10, MODEL + ': the ten free coordinates'),
+    'geometry.row_form_rank': (25, PRUNING + ': 28 heights, affine lineality three; VERIFICATION.json geometry.gauged_dimension'),
+    'geometry.directions': (42, MODEL + ': "42 distinct oriented primitive normal directions"; VERIFICATION.json geometry.distinct_interior_normals'),
+    'geometry.shared_directions': (3, MODEL + ': "Three directions have two physical row preimages"'),
+    'geometry.max_rows_per_direction': (2, MODEL + ': two physical row preimages at most'),
+    'geometry.group_order': (6, PRUNING + ': the six barycentric coordinate permutations; VERIFICATION.json geometry.integral_isometries'),
+    'geometry.rows_match_paper_formulas': (True, 'paper, proof of Theorem "Legal realization" (thm:realization): the A, B, C rhombi'),
+    'geometry.interior_order_matches_paper': (True, MODEL + ': (1,1),(1,2),(1,3),(1,4),(2,1),(2,2),(2,3),(3,1),(3,2),(4,1)'),
+    'geometry.directions_primitive': (True, MODEL + ': primitive normal directions'),
+    'geometry.group_closed': (True, PRUNING + ': a six-element group'),
+    'geometry.group_distinct': (True, PRUNING + ': a six-element group'),
+    'geometry.group_isometric': (True, PRUNING + ': the permutations preserve the lattice and its metric'),
+    'geometry.group_acts_on_rows': (True, PRUNING + ': the permutations preserve physical rows'),
     # Part one: literal independent q-subsets of the 42 directions.
-    'literal.q1': (42, 'paper Section 6.2 (p. 13) and its table (p. 12, c9); VERIFICATION.json c7_c8_c9.independent_literal_supports.c9'),
-    'literal.q2': (849, 'paper Section 6.2 (p. 13) and its table (p. 12, c8); VERIFICATION.json c7_c8_c9.independent_literal_supports.c8'),
-    'literal.q3': (10994, 'paper Section 6.2 (p. 13) and its table (p. 12, c7); VERIFICATION.json c7_c8_c9.independent_literal_supports.c7'),
-    'literal.q4': (102297, 'paper table (p. 12, c6); VERIFICATION.json c6.independent_literal_supports; c6/verify.py:80'),
+    'literal.q1': (42, HIGHER + ' and the table (c9); VERIFICATION.json c7_c8_c9.independent_literal_supports.c9'),
+    'literal.q2': (849, HIGHER + ' and the table (c8); VERIFICATION.json c7_c8_c9.independent_literal_supports.c8'),
+    'literal.q3': (10994, HIGHER + ' and the table (c7); VERIFICATION.json c7_c8_c9.independent_literal_supports.c7'),
+    'literal.q4': (102297, 'the table (c6); VERIFICATION.json c6.independent_literal_supports; c6/verify.py:80; COEFFICIENTS topology.q5.independent_four_supports'),
+    'literal.q5': (725697, 'COEFFICIENTS topology.q5.independent'),
+    'literal.q6': (4050197, 'COEFFICIENTS topology.q6.independent'),
     'literal.q7': (17989332, 'lower/c3-core-field/field.json original_subsets_by_supplied_stabilizers'),
     'literal.q8': (62868270, 'c1.py:91 original_q8; VERIFICATION.json c1.q8_original_supports'),
     'literal.q9': (163364983, 'c1.py:91 original_q9; VERIFICATION.json c1.q9_original_supports'),
     # Part one: dependent q-subsets, C(42,q) minus the literal count.
-    'dependent.q1': (0, 'paper Section 6.2 (p. 13); VERIFICATION.json c7_c8_c9.dependent_complements.q1'),
-    'dependent.q2': (12, 'paper Section 6.2 (p. 13); VERIFICATION.json c7_c8_c9.dependent_complements.q2'),
-    'dependent.q3': (486, 'paper Section 6.2 (p. 13); VERIFICATION.json c7_c8_c9.dependent_complements.q3'),
+    'dependent.q1': (0, HIGHER + '; VERIFICATION.json c7_c8_c9.dependent_complements.q1'),
+    'dependent.q2': (12, HIGHER + '; VERIFICATION.json c7_c8_c9.dependent_complements.q2'),
+    'dependent.q3': (486, HIGHER + '; VERIFICATION.json c7_c8_c9.dependent_complements.q3'),
     'dependent.q4': (9633, 'VERIFICATION.json c6.dependent_complement; c6/verify.py:80'),
+    'dependent.q5': (124971, 'COEFFICIENTS topology.q5.dependent'),
+    'dependent.q6': (1195589, 'COEFFICIENTS topology.q6.dependent'),
     # Part one: orbits under the six-element group.
-    'orbits.q5': (121241, 'paper table (p. 12, c5); VERIFICATION.json c4_c5.orbit_domains.c5'),
-    'orbits.q6': (675721, 'paper table (p. 12, c4); VERIFICATION.json c4_c5.orbit_domains.c4'),
-    'orbits.q7': (2999563, 'the seven-normal roster: paper table (p. 12, c3); VERIFICATION.json c1.q7_orbit_rows; lower/replay.py:360-363'),
-    'orbits.q8': (10480218, 'paper table (p. 12, c2); VERIFICATION.json c1.q8_orbit_rows'),
-    'orbits.q9': (27230728, 'paper Section 6.1 (p. 12); c1.py:87-88; VERIFICATION.json c1.orbit_domain_rows'),
-    # Part two: the closure certificate (paper Theorem 4.4, p. 9) and the retained total.
-    'closure.heights': (166, 'paper Theorem 4.4 proof (p. 9): 166 feasible integral heights; VERIFICATION.json geometry.complete_rays'),
+    'orbits.q1': (9, FIRST_HERE.format(q='q1')),
+    'orbits.q2': (153, FIRST_HERE.format(q='q2')),
+    'orbits.q3': (1873, FIRST_HERE.format(q='q3')),
+    'orbits.q4': (17165, 'COEFFICIENTS topology.q5.four_support_orbits and topology.matrix5.saturated_kernels_checked'),
+    'orbits.q5': (121241, 'the table (c5); VERIFICATION.json c4_c5.orbit_domains.c5'),
+    'orbits.q6': (675721, 'the table (c4); VERIFICATION.json c4_c5.orbit_domains.c4'),
+    'orbits.q7': (2999563, 'the seven-normal roster: the table (c3); VERIFICATION.json c1.q7_orbit_rows; lower/replay.py:360-363'),
+    'orbits.q8': (10480218, 'the table (c2); VERIFICATION.json c1.q8_orbit_rows'),
+    'orbits.q9': (27230728, LINEAR + '; c1.py:87-88; VERIFICATION.json c1.orbit_domain_rows'),
+    # Part two: the closure certificate and the retained total.
+    'closure.heights': (166, CALCULUS + ': 166 feasible integral heights; VERIFICATION.json geometry.complete_rays'),
     'closure.slacks_checked': (7470, 'VERIFICATION.json geometry.feasible_height_slacks'),
-    'closure.identities': (103, 'paper Theorem 4.4 (p. 9); VERIFICATION.json geometry.positive_identities'),
-    'closure.identities_2_2': (30, 'paper Theorem 4.4 (p. 9); VERIFICATION.json geometry.short_identity_populations'),
-    'closure.identities_3_3': (72, 'paper Theorem 4.4 (p. 9); VERIFICATION.json geometry.short_identity_populations'),
-    'closure.identities_other': (1, 'paper Theorem 4.4 (p. 9): the displayed six-row identity'),
+    'closure.identities': (103, CALCULUS + '; VERIFICATION.json geometry.positive_identities'),
+    'closure.identities_2_2': (30, CALCULUS + '; VERIFICATION.json geometry.short_identity_populations'),
+    'closure.identities_3_3': (72, CALCULUS + '; VERIFICATION.json geometry.short_identity_populations'),
+    'closure.identities_other': (1, CALCULUS + ': the displayed six-row identity'),
     'closure.identity_coordinate_checks': (2884, 'VERIFICATION.json geometry.identity_coordinate_checks'),
-    'closure.horn_clauses': (564, 'paper Theorem 4.4 (p. 9): 564 single-conclusion Horn clauses; VERIFICATION.json geometry.Horn_clauses'),
-    'closure.representatives': (27230728, 'paper Section 6.1 (p. 12); VERIFICATION.json c1.orbit_domain_rows'),
-    'closure.branches': (46327714, 'paper Section 6.1 (p. 12); c1.py:87 branches_checked; VERIFICATION.json c1.physical_branches'),
-    'closure.retained_upper': (13325662, 'paper table (p. 12, c1) and Section 6.1; c1.py:87,89; VERIFICATION.json c1.retained_orbit_rows'),
-    'closure.retained_lower': (13325662, 'paper table (p. 12, c1) and Section 6.1; c1.py:87,89; VERIFICATION.json c1.retained_orbit_rows'),
-    'closure.retained_originals_upper': (79940357, 'paper Section 6.1 (p. 12); VERIFICATION.json c1.retained_original_supports'),
-    'closure.retained_originals_lower': (79940357, 'paper Section 6.1 (p. 12); VERIFICATION.json c1.retained_original_supports'),
-    'closure.branch_disagreements': (0, 'paper Theorem 4.4: the two bounds must agree'),
-    'closure.orbit_disagreements': (0, 'paper Theorem 4.4: the two bounds must agree'),
+    'closure.horn_clauses': (564, CALCULUS + ': 564 single-conclusion Horn clauses; VERIFICATION.json geometry.Horn_clauses'),
+    'closure.representatives': (27230728, LINEAR + '; VERIFICATION.json c1.orbit_domain_rows'),
+    'closure.branches': (46327714, LINEAR + '; c1.py:87 branches_checked; VERIFICATION.json c1.physical_branches'),
+    'closure.retained_upper': (13325662, 'the table (c1) and ' + LINEAR + '; c1.py:87,89; VERIFICATION.json c1.retained_orbit_rows'),
+    'closure.retained_lower': (13325662, 'the table (c1) and ' + LINEAR + '; c1.py:87,89; VERIFICATION.json c1.retained_orbit_rows'),
+    'closure.retained_originals_upper': (79940357, LINEAR + '; VERIFICATION.json c1.retained_original_supports'),
+    'closure.retained_originals_lower': (79940357, LINEAR + '; VERIFICATION.json c1.retained_original_supports'),
+    'closure.branch_disagreements': (0, CALCULUS + ': the two bounds must give the same retention decision'),
+    'closure.orbit_disagreements': (0, CALCULUS + ': the two bounds must give the same retention decision'),
 }
 PART_TWO = 'closure.'
 
@@ -132,12 +153,13 @@ def computed_numbers(record):
     return values
 
 
-def compare(values, expected=None):
+def compare(values, expected=None, part_two=True):
     """Compare computed numbers with the recorded ones.
 
     Args:
         values: The output of computed_numbers.
         expected: The table to compare with; EXPECTED when omitted.
+        part_two: Whether to compare the closure part (false for the geometry control).
 
     Returns:
         A list of rows, one per expected number, each with the computed value,
@@ -146,6 +168,8 @@ def compare(values, expected=None):
     expected = EXPECTED if expected is None else expected
     rows = []
     for key, (value, source) in expected.items():
+        if not part_two and key.startswith(PART_TWO):
+            continue
         got = values.get(key)
         rows.append({'name': key, 'computed': got, 'expected': value, 'source': source,
                      'agrees': got == value and type(got) is type(value)})
@@ -163,23 +187,47 @@ def mismatch_message(rows):
                      for r in bad)
 
 
+def verified_inputs(manifest=None):
+    """Read the pinned inputs and refuse any whose bytes differ from INPUTS.json.
+
+    Args:
+        manifest: The pin file; INPUTS.json beside this wrapper when omitted.
+
+    Returns:
+        The verified bytes of each input, by its path below tooling/whole_rank_six.
+
+    Raises:
+        ValueError: The declaration is incomplete, or an input is missing, not a
+            regular file, or changed.
+    """
+    pins = json.loads((INPUTS if manifest is None else manifest).read_text(encoding='utf-8'))
+    need(pins.get('schema') == 'rank-six-roster-count-inputs-v1'
+         and set(pins.get('files', {})) == {SOURCE_NAME, CERTIFICATE_NAME}, 'complete roster-count input declaration')
+    data = {}
+    for name, pin in pins['files'].items():
+        path = PACKAGE / name
+        need(path.is_file() and not path.is_symlink(), 'missing or nonregular input: ' + name)
+        raw = path.read_bytes()
+        need(len(raw) == pin['bytes'] and hashlib.sha256(raw).hexdigest() == pin['sha256'], 'changed input: ' + name)
+        data[name] = raw
+    return data
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out', type=Path, required=True, help='fresh output directory with an existing parent')
     parser.add_argument('--cc', default='cc', help='C compiler (default: cc)')
     parser.add_argument('--control', choices=['none', 'perturb-row'], default='none',
-                        help='perturb-row: alter one rhombus row and run part one only; the check must fail')
+                        help='perturb-row: alter one rhombus row and compare part one only; the check must refuse')
     args = parser.parse_args()
     need(not sys.flags.optimize, 'Python assertions must be enabled; omit -O and PYTHONOPTIMIZE')
     out = args.out.resolve()
     need(not out.exists() and out.parent.is_dir(), 'output must be a fresh directory with an existing parent')
     need(out != HERE and HERE not in out.parents and out != PACKAGE and PACKAGE not in out.parents,
          'keep generated output outside the source tree')
-    certificate_bytes = None
-    if args.control == 'none':
-        certificate_bytes = CERTIFICATE.read_bytes()
-        need(hashlib.sha256(certificate_bytes).hexdigest() == CERTIFICATE_SHA256,
-             'closure certificate differs from the recorded SHA-256: ' + str(CERTIFICATE))
+    control = args.control != 'none'
+    wrapper_sha256 = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+    inputs = verified_inputs()
     out.mkdir()
     started = time.monotonic()
     records = []
@@ -200,23 +248,32 @@ def main():
 
     status, reason, rows, values = 'FAILED', None, None, None
     try:
+        # The compiler sees only the verified bytes, copied into the output directory.
+        snapshot = out / 'roster_count.c'
+        snapshot.write_bytes(inputs[SOURCE_NAME])
         command = [str(out / 'roster_count')]
-        if certificate_bytes is not None:
-            _write_closure_input(json.loads(certificate_bytes), out / 'closure-input.txt')
-            command += ['--closure', str(out / 'closure-input.txt')]
-        if args.control == 'perturb-row':
+        if control:
             command += ['--perturb-row', '0']
-        run('compile', [args.cc, '-std=c99', '-O2', str(SOURCE), '-o', str(out / 'roster_count')], 300)
+        else:
+            _write_closure_input(json.loads(inputs[CERTIFICATE_NAME]), out / 'closure-input.txt')
+            command += ['--closure', str(out / 'closure-input.txt')]
+        run('compile', [args.cc, '-std=c99', '-O2', str(snapshot), '-o', str(out / 'roster_count')], 300)
         run('count', command, 3600)
         record = json.loads((out / 'count.stdout').read_text(encoding='utf-8'))
-        need(record.get('schema') == 'rank-six-roster-count-v1', 'unexpected counting report')
+        need(type(record) is dict and record.get('schema') == 'rank-six-roster-count-v1', 'unexpected counting report')
         values = computed_numbers(record)
-        rows = compare(values)
+        rows = compare(values, part_two=not control)
         message = mismatch_message(rows)
+        if control:
+            if not message:
+                status = 'FAILED_CONTROL_UNDETECTED'
+                raise ValueError('control undetected: the perturbed geometry agreed with every part-one number')
+            raise ValueError('mismatch (perturbed-geometry control, refused as it must be): ' + message)
         if values.get('closure.first_disagreement'):
             message += '; first disagreement of the two closure bounds: ' + json.dumps(values['closure.first_disagreement'])
         need(not message, 'mismatch: ' + message)
-        need(hashlib.sha256(CERTIFICATE.read_bytes()).hexdigest() == CERTIFICATE_SHA256, 'certificate changed during the run')
+        need(hashlib.sha256(snapshot.read_bytes()).hexdigest() == hashlib.sha256(inputs[SOURCE_NAME]).hexdigest(),
+             'compiled source snapshot changed during the run')
         status = STATUS
     except BaseException as error:
         reason = repr(error)
@@ -225,6 +282,8 @@ def main():
         usage = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
 
         def part_status(two):
+            if two and control:
+                return 'NOT_RUN'
             if rows is None:
                 return None
             agree = all(r['agrees'] for r in rows if r['name'].startswith(PART_TWO) == two)
@@ -239,15 +298,15 @@ def main():
                      'closure certificate, bounded above by its feasible heights and below by its identities (part two). '
                      'It does not read or validate the roster files of the numerical data release.',
             'part_one_counts_from_definitions': None if rows is None else [r for r in rows if not r['name'].startswith(PART_TWO)],
-            'part_two_retained_total_from_closure_certificate': None if rows is None else [r for r in rows if r['name'].startswith(PART_TWO)],
+            'part_two_retained_total_from_closure_certificate': None if rows is None or control else
+                [r for r in rows if r['name'].startswith(PART_TWO)],
             'computed_without_public_record': None if values is None else
                 {k: values[k] for k in sorted(values) if k.startswith(('literal.', 'orbits.', 'dependent.')) and k not in EXPECTED},
             'whole_rank_six_verified': False,
-            'source_sha256': hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
-            'wrapper_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
-            'closure_certificate': None if certificate_bytes is None else {
-                'path': 'tooling/whole_rank_six/closure/CLOSURE-CERTIFICATE.json', 'sha256': CERTIFICATE_SHA256,
-                'bytes': len(certificate_bytes)},
+            'verified_inputs': {name: {'bytes': len(raw), 'sha256': hashlib.sha256(raw).hexdigest()}
+                                for name, raw in inputs.items()},
+            'compiled_source': 'roster_count.c in this directory, a copy of the verified bytes of ' + SOURCE_NAME,
+            'wrapper_sha256': wrapper_sha256,
             'seconds': time.monotonic() - started,
             'largest_child_max_rss': usage, 'largest_child_max_rss_unit': 'bytes' if sys.platform == 'darwin' else 'kilobytes',
             'all_completed_command_groups_exited': all(r['owned_process_group_exited'] for r in records),
