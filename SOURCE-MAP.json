@@ -814,8 +814,8 @@
       ]
     },
     {
-      "included_bytes": 42902,
-      "included_sha256": "348d60aa93169ca8052cd9ab23cc66e5df9c23e8fbbe43b136121d92cfd1b421",
+      "included_bytes": 42925,
+      "included_sha256": "b5a672cfa6f001ef90623fd06527ab60585f2fb35afa299e6062ec7a6c7c9e12",
       "path": "PUBLICATION-CHECKS.json",
       "provenance": "New September 13 authored exposition, verification adapter or source-projected mathematical input; module/source maps state the exact dependencies.",
       "publication_refresh_history": [
@@ -828,7 +828,7 @@
         {
           "date": "2026-12-12",
           "previous_included_sha256": "dda870bcd8a048ceadff0cd9614c3a558bba56cb870fa94dec437630a4d6ef68",
-          "current_included_sha256": "348d60aa93169ca8052cd9ab23cc66e5df9c23e8fbbe43b136121d92cfd1b421",
+          "current_included_sha256": "b5a672cfa6f001ef90623fd06527ab60585f2fb35afa299e6062ec7a6c7c9e12",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
         }
       ]
@@ -839,8 +839,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "a216b7595b82f3eb5164babd01f9c34f5fceab9b52949bda389ca20d82eb7102"
       },
-      "included_bytes": 9634,
-      "included_sha256": "dd30ed6e90d1dbc408003e579477f383b3cf246ec416dfc4dfb08962e7e75401",
+      "included_bytes": 9744,
+      "included_sha256": "6912ed1fdff44002d82836359747bfb58afefa304e850ae03840ce03972b49ee",
       "path": "PUBLICATION-CHECKS.md",
       "provenance": "New September 13 authored exposition, verification adapter or source-projected mathematical input; module/source maps state the exact dependencies.",
       "publication_refresh_history": [
@@ -853,7 +853,7 @@
         {
           "date": "2026-12-12",
           "previous_included_sha256": "74dcce7d03c666edaf522345f813da907aedebeb2711c32aac29b4553345a6cc",
-          "current_included_sha256": "dd30ed6e90d1dbc408003e579477f383b3cf246ec416dfc4dfb08962e7e75401",
+          "current_included_sha256": "6912ed1fdff44002d82836359747bfb58afefa304e850ae03840ce03972b49ee",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
         }
       ]
@@ -1257,8 +1257,8 @@
     },
     {
       "path": "papers/rank-six/BUILD.json",
-      "included_bytes": 9660,
-      "included_sha256": "5507b14e7afc96d4fa6cb0348ffa32669a5f99be0816c7ce4fd1007e75f99307",
+      "included_bytes": 9714,
+      "included_sha256": "c39455bf6508c12a0d0a82f17ef6c2ce96c883e8fb224682dc596816c8ee42e6",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -1273,7 +1273,7 @@
         {
           "date": "2026-12-12",
           "previous_included_sha256": "5bb35ddcc49f68a55245d21fa3c5b301a06eaaefe65f4b4f2887a34ab7b9b684",
-          "current_included_sha256": "5507b14e7afc96d4fa6cb0348ffa32669a5f99be0816c7ce4fd1007e75f99307",
+          "current_included_sha256": "c39455bf6508c12a0d0a82f17ef6c2ce96c883e8fb224682dc596816c8ee42e6",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
         }
       ]
@@ -1301,7 +1301,7 @@
     {
       "path": "papers/rank-six/SOURCE-MAP.json",
       "included_bytes": 5882,
-      "included_sha256": "da81cb4be5570cd9b12c66d67757b778b6c70245f5de36de36b8240fa1956e88",
+      "included_sha256": "7c0f5646932290dacec076c2266a3e012f925cec3dcd4d67de5fc5cce879b5f9",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -1322,7 +1322,7 @@
         {
           "date": "2026-12-12",
           "previous_included_sha256": "f8a1170d7d598a7ddbd0a84488c81557bea059cbca197143a4329954cda159e9",
-          "current_included_sha256": "da81cb4be5570cd9b12c66d67757b778b6c70245f5de36de36b8240fa1956e88",
+          "current_included_sha256": "7c0f5646932290dacec076c2266a3e012f925cec3dcd4d67de5fc5cce879b5f9",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
         }
       ]
@@ -1652,13 +1652,13 @@
     {
       "path": "results/external-counterexample-check/README.md",
       "provenance": "Final edition, December 2026: dated record page or record-only module metadata. The module map binds the exact bytes; no mathematical verification is asserted by the map.",
-      "included_sha256": "7f42768e39f5a651fdd4e3569dd9f1815a09750d2341ae287cdae25aef880dfe",
-      "included_bytes": 13134,
+      "included_sha256": "007fae7a2f872f2e5e7245fe30043ad35c222a91d77e0251cac1fc619bd65722",
+      "included_bytes": 13238,
       "publication_refresh_history": [
         {
           "date": "2026-12-12",
           "previous_included_sha256": "72af466e6d1b1a3cf20e1f627091a79c453d0fb8e87c7eb307e534557d0b9a85",
-          "current_included_sha256": "7f42768e39f5a651fdd4e3569dd9f1815a09750d2341ae287cdae25aef880dfe",
+          "current_included_sha256": "007fae7a2f872f2e5e7245fe30043ad35c222a91d77e0251cac1fc619bd65722",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
         }
       ]
@@ -1666,13 +1666,13 @@
     {
       "path": "results/external-counterexample-check/SOURCE-MAP.json",
       "provenance": "Final edition, December 2026: dated record page or record-only module metadata. The module map binds the exact bytes; no mathematical verification is asserted by the map.",
-      "included_sha256": "a3baf57b7019a69286b67eef0a655d91990b73ce5aaa217361ae3ccfc8e3eacf",
+      "included_sha256": "60f17b087e6cd35dc058a6499e707f8fa65e4ac7e43ec60c6693af6273292654",
       "included_bytes": 2225,
       "publication_refresh_history": [
         {
           "date": "2026-12-12",
           "previous_included_sha256": "d8250d4f54dcf65be32327ea2a37b7d04b436827d2981eb4544423a37241f628",
-          "current_included_sha256": "a3baf57b7019a69286b67eef0a655d91990b73ce5aaa217361ae3ccfc8e3eacf",
+          "current_included_sha256": "60f17b087e6cd35dc058a6499e707f8fa65e4ac7e43ec60c6693af6273292654",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
         }
       ]
@@ -22103,7 +22103,7 @@
     "papers/rank-six": {
       "path": "papers/rank-six/SOURCE-MAP.json",
       "bytes": 5882,
-      "sha256": "da81cb4be5570cd9b12c66d67757b778b6c70245f5de36de36b8240fa1956e88",
+      "sha256": "7c0f5646932290dacec076c2266a3e012f925cec3dcd4d67de5fc5cce879b5f9",
       "publication_refresh_history": [
         {
           "date": "2026-12-03",
@@ -22113,7 +22113,7 @@
         {
           "date": "2026-12-12",
           "previous_included_sha256": "f8a1170d7d598a7ddbd0a84488c81557bea059cbca197143a4329954cda159e9",
-          "current_included_sha256": "da81cb4be5570cd9b12c66d67757b778b6c70245f5de36de36b8240fa1956e88",
+          "current_included_sha256": "7c0f5646932290dacec076c2266a3e012f925cec3dcd4d67de5fc5cce879b5f9",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
         }
       ]
@@ -22544,12 +22544,12 @@
     "results/external-counterexample-check": {
       "path": "results/external-counterexample-check/SOURCE-MAP.json",
       "bytes": 2225,
-      "sha256": "a3baf57b7019a69286b67eef0a655d91990b73ce5aaa217361ae3ccfc8e3eacf",
+      "sha256": "60f17b087e6cd35dc058a6499e707f8fa65e4ac7e43ec60c6693af6273292654",
       "publication_refresh_history": [
         {
           "date": "2026-12-12",
           "previous_included_sha256": "d8250d4f54dcf65be32327ea2a37b7d04b436827d2981eb4544423a37241f628",
-          "current_included_sha256": "a3baf57b7019a69286b67eef0a655d91990b73ce5aaa217361ae3ccfc8e3eacf",
+          "current_included_sha256": "60f17b087e6cd35dc058a6499e707f8fa65e4ac7e43ec60c6693af6273292654",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
         }
       ]

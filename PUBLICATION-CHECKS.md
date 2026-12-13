@@ -86,7 +86,7 @@ exited successfully.
 
 | Check | Actual completed scope |
 |---|---|
-| Source maps | All 2,457 tracked files other than the root map match their rows, the rows are exactly the tracked files, and all 44 module-map entries match; the 1,716 rows of the module maps that list files by path, size and SHA-256 match, with 794 rows in other forms skipped and 7 maps without such a list; every one of the 3,261 pins beside a file path in the 1,216 tracked JSON files matches its file, histories and source records aside; about 6 seconds |
+| Source maps | By a check script that is not part of this repository: all 2,457 tracked files other than the root map match their rows, the rows are exactly the tracked files, and all 44 module-map entries match; the 1,716 rows of the module maps that list files by path, size and SHA-256 match, with 794 rows in other forms skipped and 7 maps without such a list; every one of the 3,261 pins beside a file path in the 1,216 tracked JSON files matches its file, histories and source records aside; about 6 seconds |
 | Module source maps | `verification/check_recent_sources.py` passes for all 13 listed modules, each in under a second; its 9 unit tests pass |
 | Rank-eight data | `tooling/check_rank8_data.py`: 253 coefficient identities against the recorded data; about 2 seconds |
 | Five established modules | `reproduce.py` reproduced all five; about 12 seconds |
@@ -95,7 +95,7 @@ exited successfully.
 | Repacked source archive | From the extracted archive: the closure certificate, the minimum-six exhaustion, the constructive controls and the complete c6–c9 finite premises passed (about 3, 2, 1 and 36 seconds); its two TeX files built with pdfLaTeX in three passes, 26 pages, with no warning on the third pass |
 | Publication failure controls | The three test files match their pins in `tests/VERIFICATION.json`; 6, 8 and 5 tests pass (about 4, 3 and 13 seconds) |
 | Whitespace | `git diff --check` against the final edition's tag `final-edition-2026-12-08` is clean |
-| Links | 424 relative links and heading anchors in the 15 Markdown files changed since the final edition resolve |
+| Links | By a check script that is not part of this repository: 424 relative links and heading anchors in the 15 Markdown files changed since the final edition resolve |
 | Markers | No editorial marker remains in any tracked Markdown or JSON file; the search's own exit code is judged, so a search error fails |
 
 The full set of checks was run again after this record was written, through

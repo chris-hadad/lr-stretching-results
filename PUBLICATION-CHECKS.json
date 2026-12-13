@@ -524,11 +524,11 @@
     "date": "2026-12-12",
     "starting_source_commit": "7a0e12850d9a923b07b243f2cc417029426b2df8",
     "checked_commit": "c671865fe6ef6af28c8b7856886fe2a4f8995c8b",
-    "scope": "The amended edition of December 2026 (tag rank-six-2026-12-v2): the repository's self-checks, the changed modules' own checks and the repacked source archive's ancillary checks, run on 12 December 2026 (US Eastern) on the content of the checked commit, from the repository root, each through the session's slot wrapper under a 600-second wall limit and a 4,096 MB memory cap; elapsed seconds are measured around each wrapper call. No new science; no finite-box or rank-six scientific replay beyond the ancillary checks named.",
+    "scope": "The amended edition of December 2026 (tag rank-six-2026-12-v2): the repository's self-checks, the changed modules' own checks and the repacked source archive's ancillary checks, run on 12 December 2026 (US Eastern) on the content of the checked commit, from the repository root, each through a wrapper that ran it under a 600-second wall limit and a 4,096 MB memory cap; elapsed seconds are measured around each wrapper call. No new science; no finite-box or rank-six scientific replay beyond the ancillary checks named.",
     "checks": [
       {
         "name": "source-maps",
-        "command": "Session check outside the repository: the root map's rows against every tracked file and its 44 module-map entries; every module map's path/bytes/sha256 rows; and a walk of every pin beside a file path in every tracked JSON file (histories and source records excluded), failing on any stale pin of a file this update changed",
+        "command": "A check script that is not part of this repository: the root map's rows against every tracked file and its 44 module-map entries; every module map's path/bytes/sha256 rows; and a walk of every pin beside a file path in every tracked JSON file (histories and source records excluded), failing on any stale pin of a file this update changed",
         "exit_code": 0,
         "elapsed_seconds": 5.623,
         "output_sha256": "f935b6900a1e3e39c38c3e9ea29799def156fd4d58eb863d3df8f3e9724a529c",
@@ -778,7 +778,7 @@
       },
       {
         "name": "links-anchors",
-        "command": "Session check outside the repository: every relative link and heading anchor, editorial markers and whitespace in the Markdown files this update changes",
+        "command": "A check script that is not part of this repository: every relative link and heading anchor, editorial markers and whitespace in the Markdown files this update changes",
         "exit_code": 0,
         "elapsed_seconds": 0.541,
         "output_sha256": "bcf0ff71366c2f7d5be4a188df913b0ddaaa98934749b7266ab42a6997bcccb5",

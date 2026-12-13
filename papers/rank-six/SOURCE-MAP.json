@@ -4,14 +4,14 @@
   "files": [
     {
       "path": "BUILD.json",
-      "bytes": 9660,
-      "sha256": "5507b14e7afc96d4fa6cb0348ffa32669a5f99be0816c7ce4fd1007e75f99307",
+      "bytes": 9714,
+      "sha256": "c39455bf6508c12a0d0a82f17ef6c2ce96c883e8fb224682dc596816c8ee42e6",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
           "date": "2026-12-12",
           "previous_included_sha256": "5bb35ddcc49f68a55245d21fa3c5b301a06eaaefe65f4b4f2887a34ab7b9b684",
-          "current_included_sha256": "5507b14e7afc96d4fa6cb0348ffa32669a5f99be0816c7ce4fd1007e75f99307",
+          "current_included_sha256": "c39455bf6508c12a0d0a82f17ef6c2ce96c883e8fb224682dc596816c8ee42e6",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
         }
       ]
