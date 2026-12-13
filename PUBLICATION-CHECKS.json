@@ -708,7 +708,7 @@
       },
       {
         "name": "roster-count",
-        "command": "python3 -B tooling/whole_rank_six/roster_count/verify.py --out /Volumes/SLR-Research/slr-lab/sessions/2026-12-12-S2143-lean-U/verification/wi-1-103-pages/pubchecks-1/roster-count-run",
+        "command": "python3 -B tooling/whole_rank_six/roster_count/verify.py --out <fresh directory>",
         "exit_code": 0,
         "elapsed_seconds": 43.079,
         "output_sha256": "6b0f4e8ad217c41ca66605308f6c5ab8622df8c65a3e508f1cf1e167e0991529",

@@ -33,7 +33,7 @@
   "computational_replay": "None in this module.",
   "independent_review": "Internal AI review and internal computation only. This is not a proof, a formal verification or an external review.",
   "exclusions": [
-    "The preprint's Theorems 2-4, its other examples and the rest of its appendices (the 84-row example's printed values, in Appendix B, p. 78, were compared)",
+    "The preprint's Theorems 2-5, its other examples and the rest of its appendices (the 84-row example's printed values, in Appendix B, p. 78, were compared) (corrected 12 December 2026: this entry said \"Theorems 2-4\"; the preprint states five theorems)",
     "The preprint's section 1.4 evaluation at Cases A and B, its p. 10 interval-integral sum term by term, and its code",
     "Polynomiality, which is cited",
     "Any counting certificate for the claimed triples"
