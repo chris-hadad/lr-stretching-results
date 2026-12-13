@@ -210,7 +210,7 @@ a second model. Four internal AI readings of the preprint's proof, by two
 model families, located no defect, and nothing computed in either check
 contradicts the claim. These checks are internal: they are not a proof, a
 formal verification or an external review. The checks described here
-concern the preprint's Theorem~1; its Theorems~2--4 were not checked.
+concern the preprint's Theorem~1; its Theorems~2--5 were not checked.
 
 What the present paper contributes to this question is a lower bound: by
 Theorem~\ref{thm:main}, a triple with a negative coefficient has rank at
@@ -225,10 +225,11 @@ the shape, the dimension of its polytope and the sign of the value deposited
 with the preprint; it did not recompute that value. For two other examples
 of the preprint, with 84 and 96 rows, one program written in the
 verification work computes the whole polynomial and finds the linear
-coefficient negative, about \(-20.758\) and \(-643.537\), agreeing with every
-value the preprint prints for them; this is one program, not yet checked by
-a second method \cite{checkrecord}, and these examples are kept apart from
-Theorem~1.
+coefficient negative, about \(-20.758\) and \(-643.537\). The degrees,
+coefficient signs and other printed quantities compared in the check record
+agree with the preprint. These polynomial computations have not yet been
+checked by a second method \cite{checkrecord}, and these examples are kept
+apart from Theorem~1.
 Section~\ref{sec:forced} explains which parts of the argument hold at every
 rank, and why positivity through rank six is forced by a finite certificate
 even though the linear coefficient is reported negative at high rank.
@@ -693,6 +694,8 @@ the factor in the denominator span is homogeneous of negative degree; by the
 two properties above, \(R_Q\) of the term is zero.
 
 An independent implementation uses the full Euler--Maclaurin recurrence.
+The lower analytic checks of the distributed verification rest on the same
+recurrence, as described after its proof below.
 For \(T\) a row subset, write \(I_T=[\Z^T:N_T\Z^{10}]\) and
 \(G_T=N_TN_T^T\), with \(I_\varnothing=\alpha_\varnothing=1\).
 Choose a common generic vector \(w\), and set
@@ -718,8 +721,11 @@ the coordinates in \(J\) maps \(\Z^T\) onto \(\Z^J\) with kernel \(\Z^U\), and
 \(\Lambda_T\) onto \(\Lambda_J\) with kernel \(\Lambda_T\cap\R^U\), so
 \([\Z^U:\Lambda_T\cap\R^U]=I_T/I_J\). With the Lebesgue measure on \(\R^U\)
 normalized by \(\Lambda_T\cap\R^U\), as in \cite{bv}, the integral of
-\(e^{\langle\xi,x\rangle}\) over \(F_U\) is therefore
-\((-1)^{|U|}I_J/(I_T\prod_{i\in U}\xi_i)\). The transverse cone of \(\mathcal O_T\)
+\(e^{\langle\xi,x\rangle}\) over \(F_U\), for \(\operatorname{Re}\xi_i<0\)
+with \(i\in U\), is therefore
+\((-1)^{|U|}I_J/(I_T\prod_{i\in U}\xi_i)\), and this expression gives its
+meromorphic continuation, the function \(I(F_U)\) of
+\cite[Proposition~5]{bv}. The transverse cone of \(\mathcal O_T\)
 along \(F_U\) is its projection, the orthant of \(\R^J\) with the image
 lattice \(\Lambda_J\); its dual space \((\R^U)^\perp\) carries the restriction
 \(G_J\) of \(G_T\), so its local function is \(\phi_J\), extended to all
@@ -733,11 +739,14 @@ makes every \(c_{T,i}\) nonzero. Each \(\phi_T\) is analytic near zero
 \cite[Proposition~18]{bv}, so \(\mu_T\) is analytic in \(s\), the negative
 Laurent coefficients on the right of \eqref{eq:forward} cancel, and
 \(\alpha_T=\mu_T(0)\). The constants are thus given both by \eqref{eq:direct}
-and by \eqref{eq:forward}. The lower analytic checks of the distributed
-verification compute through \eqref{eq:forward}: for each support of at most
-eight normals they subtract the contributions of its proper subsets,
-evaluated at the projected covectors, from the series coefficients, and the
-check of the nine-normal constants rests on those lower tables. The two
+and by \eqref{eq:forward}. The lower analytic verification of the
+distributed package uses \eqref{eq:forward} by scalar type: it checks the
+required homogeneous coefficients of the forward identity through seven
+normals and the additional degree-eight layers, then computes the
+eight-normal constants by subtracting the contributions of the proper
+faces. The topology checks transport the resulting values to the original
+supports, and the check of the nine-normal constants rests on these lower
+tables. The two
 formulas are compared directly in the small top-coefficient calculation of
 Section~\ref{sec:finite}. Multiplying by \(s^{|T|}\)
 reduces scalar extraction to finite polynomial arithmetic. Higher Taylor
@@ -786,14 +795,18 @@ decomposition defining \(R_Q\) is preserved by \(c\mapsto-c\), so the
 constant term of \(R_Q(S(-c))\) is \(\alpha_T\). On the other side,
 \(-e^{\ell(c)}S(c)=-\sum_Je^{\ell(c)}\phi_J(c)\theta_{T\setminus J}(c)\).
 The term \(J=T\) is holomorphic with constant term \(-\alpha_T\). For
-\(J\subsetneq T\), write \(\ell(c)=\langle c,p_U\rangle+\langle c,r_U\rangle\),
+\(J\subsetneq T\), take the summand \(e^{\ell(c)}\phi_J(c)\theta_U(c)\)
+before the overall minus sign, and
+write \(\ell(c)=\langle c,p_U\rangle+\langle c,r_U\rangle\),
 where \(p_U\) is the \(Q\)-orthogonal projection of \(\mathbf1\) onto the span
 of the \(e_i\) with \(i\in U\), so that
 \(\langle c,p_U\rangle=\sum_{i\in U}a_i(U)c_i\), and \(r_U\) is orthogonal to
-that span. By multiplicativity, \(R_Q\) of the term is
-\(e^{\langle c,r_U\rangle}\phi_J(c)\,R_Q(e^{\langle c,p_U\rangle}\theta_U(c))\),
-and the last factor is holomorphic, since \(R_Q\) kills its parts of
-negative degree. So the constant term of the product is \(\alpha_J\) times
+that span. By multiplicativity, \(R_Q\) of this summand is
+\(e^{\langle c,r_U\rangle}\phi_J(c)\,R_Q(e^{\langle c,p_U\rangle}\theta_U(c))\).
+The last factor is holomorphic by the definition of \(R_Q\); since \(R_Q\)
+preserves degree, it kills the parts of negative degree, and the constant
+term comes from the term of degree \(|U|\) of the exponential. So the
+constant term of the product is \(\alpha_J\) times
 \((-1)^{|U|}(I_J/I_T)R_Q\bigl((\sum_{i\in U}a_i(U)c_i)^{|U|}/\prod_{i\in U}c_i\bigr)/|U|!\).
 That value of \(R_Q\) is \(K(U)\): writing one factor of the power as
 \(\sum_{i\in U}a_i(U)c_i\) cancels \(c_i\), and in the remaining power the
@@ -801,7 +814,7 @@ form \(\sum_{l\in U}a_l(U)c_l\) differs from \(\sum_{l\in U\setminus\{i\}}a_l(U\
 by a form \(Q\)-orthogonal to the \(c_l\) with \(l\in U\setminus\{i\}\), since
 projecting \(p_U\) onto the smaller span gives \(p_{U\setminus\{i\}}\); every
 term containing that form is killed by \(R_Q\). This is the recurrence for
-\(K\). Comparing constant terms gives
+\(K\). Restoring the overall minus sign and comparing constant terms gives
 \(\alpha_T=-\alpha_T-\sum_{J\subsetneq T}(-1)^{|T\setminus J|}(I_J/I_T)\alpha_J
 K(T\setminus J)/|T\setminus J|!\), which is \eqref{eq:odd}.
 
@@ -860,14 +873,30 @@ coordinates: on each representative \((q-1)\)-support \(J\) it lists the
 coordinates, in the basis \(M_J\), of an integral functional \(\nu_J\); \(D\)
 is a fixed positive integer (\(D=10^{10}\) for \(c_1\), as
 below); and \(B_I\) is the integer row for which
-\(B_In=\sum_g\sum_J\nu_J(u_{gI/J})\), over the six isometries \(g\) and the
-facet supports \(J\) of \(gI\) that are representatives. Reindexing by
-\(J=gJ'\) shows that \eqref{eq:field} is \eqref{eq:beta} for the single
-rational field \(h_{J'}=(6D)^{-1}\sum_{g:\,gJ'\text{ a representative}}\nu_{gJ'}\circ g\),
-the average over the six-element group of the seeded fields, so
-Proposition~\ref{prop:identity} applies to it.
-Formula~\eqref{eq:field} is the orbit-averaged convention for the
-\(c_1,\ldots,c_5\) fields. The \(c_6\) certificate instead lists its
+\[
+ B_In=\sum_g\sum_J m_J\,\nu_J(u_{gI/J}),
+\]
+over the six isometries \(g\) and the facet supports \(J\) of \(gI\) that
+are representatives, where \(m_J\) is a positive integer weight attached
+to each representative. The certificates use two weights. The \(c_1\),
+\(c_2\) and \(c_3\) checks take \(m_J=1\). The \(c_4\) and \(c_5\) checks
+take \(m_J=6/|\operatorname{Stab}(J)|\), where \(\operatorname{Stab}(J)\) is
+the subgroup of isometries carrying \(J\) to itself: they assemble the row
+over the facets \(F\) of \(I\), sum the generators over the
+\(|\operatorname{Stab}(J)|\) isometries \(g\) with \(gF=J\), and multiply
+that sum by \(6/|\operatorname{Stab}(J)|\), which is the same row. In both
+cases, reindexing by \(J=gJ'\) shows that \eqref{eq:field} is
+\eqref{eq:beta} for the single rational field
+\[
+ h_{J'}=(6D)^{-1}\sum_{g:\,gJ'\text{ a representative}}m_{gJ'}\,\nu_{gJ'}\circ g,
+\]
+the average over the six-element group of the seeded fields
+\(m_J\nu_J\), so Proposition~\ref{prop:identity} applies to it. Because
+\(m\) and \(\nu\) are attached to representatives, substituting \(gk\) for
+\(g\) gives \(h_{kJ'}\circ k=h_{J'}\) for every isometry \(k\): the averaged
+field is equivariant. The weight changes which field a certificate
+certifies, not the identity, and each certificate's bound is computed
+under its own weight. The \(c_6\) certificate instead lists its
 381 literal support functionals directly, with denominator \(10^{12}\),
 and uses \eqref{eq:beta} without an additional averaging factor.
 The orbit reduction rests on an invariance: for each of the six coordinate
@@ -931,10 +960,12 @@ The full roster is generated from every independent eight-support orbit:
 extend by each absent normal, test independence in its saturated two-coordinate
 kernel, and canonicalize under all six actions. Conversely, every independent
 nine-support has an independent deleted eight-face, so some extension
-produces its orbit. The verifier checks the eight-domain, every
-extension, duplicate identity, multiplicity and source join; a separate
-check of each deleted face is not made, since the weighted incidence
-identities below imply it. A row count by itself would not prove coverage.
+produces its orbit. The coverage pass checks the eight-domain, every
+extension, duplicate identity, multiplicity and source join; it makes no
+separate check of each deleted face, since the weighted incidence
+identities below imply it. The complete nine-normal scalar check, a
+separate pass, looks up every deleted eight-face of every nine-normal row
+explicitly. A row count by itself would not prove coverage.
 The chain starts at seven normals, and the shipped programs establish the
 following. The \(c_3\) verification enumerates all \(\binom{42}{q}\) subsets of
 the 42 directions for every \(1\leq q\leq7\), checks independence at each
@@ -942,8 +973,10 @@ orbit's canonical representative and transports it to every subset of the
 orbit; and it checks that each of the 2,999,563 rows of the seven-normal
 roster, the domain of \(c_3\), is the canonical representative of an
 independent seven-support orbit, in increasing order. The check of the
-linear certificate reads the seven-normal roster from files whose recorded
-SHA-256 digests are those the \(c_3\) verification reads. On that roster it
+linear certificate reads the seven-normal roster \code{q7.join}, its orbit
+map, the direction file \code{atlas.txt} and the seven-normal kernel files
+from files whose recorded SHA-256 digests are those the \(c_3\) and \(c_2\)
+verifications read. On that roster it
 checks that every independent extension of a seven-normal row lies in the
 eight-normal roster (the domain of \(c_2\)), and every independent extension
 of an eight-normal row in the nine-normal roster, together with the weighted
@@ -951,9 +984,26 @@ incidence identities: counted with orbit multiplicities, the extensions
 number eight times the literal eight-normal supports of the eight-normal
 roster, and nine times the literal nine-normal supports of the nine-normal
 roster. It compares those numbers of literal supports, 62,868,270 and
-163,364,983, with stored totals. No shipped program compares the
-enumeration's count of independent seven-normal orbits with the roster's
-2,999,563 rows.
+163,364,983, with stored totals.
+
+This edition's package adds a roster-count check
+(Section~\ref{sec:verification}) that computes these numbers from the
+definitions of Section~\ref{sec:model}, reading no data file. It builds the
+hive, counts for each \(q\) from 1 to 9 the independent \(q\)-sets of the 42
+directions and their orbits under the six isometries, and compares the
+counts with the numbers the package rests on: among them the 2,999,563
+seven-normal orbits, the roster's row count; the 10,480,218 and 27,230,728
+eight- and nine-normal orbits; and the 62,868,270 and 163,364,983 literal
+supports above. Every one agrees. Together with the \(c_3\) checks above,
+which find the roster's 2,999,563 rows to be distinct canonical
+representatives of independent orbits, the count shows that the roster
+lists every independent seven-normal orbit. The roster-count check does not
+itself read or validate the roster files: its counts meet the files through
+the \(c_3\) verification and the digests above, not within one program. A
+second part of the check reads the closure certificate and finds that the
+lower closure (the 103 identities) and the upper closure (the 166 heights)
+retain the same orbits on every one of the 46,327,714 physical branches,
+13,325,662 in total.
 
 \subsection{The higher certificates and a small strengthening}
 For \(c_2,\ldots,c_6\), the rational fields constrain every independent
@@ -1043,7 +1093,13 @@ verification records document a complete \(c_6\)--\(c_9\) check run again
 under the corrected driver, which passes, and an exact refolding of the
 recorded \(c_2\) range results; the \(c_2\) sweep was not repeated under the
 new gate, and these records document no further complete phase run again
-under the corrected checks. The first edition's
+under the corrected checks. The package also adds the roster-count check
+described with the linear certificate (Section~\ref{sec:finite}),
+\code{tooling/whole\_rank\_six/roster\_count/}, written after a reading of
+the paper found that no shipped program computed those counts. It needs
+Python and a C compiler, took 42 seconds on the publication host, and
+prints \code{PASS\_COMPLETE\_ROSTER\_COUNT} only when every compared number
+agrees. The first edition's
 package, release
 \href{https://github.com/chris-hadad/lr-stretching-results/releases/tag/rank-six-2026-09-25-v1}{rank-six-2026-09-25-v1},
 carries the earlier verifier.
@@ -1104,10 +1160,11 @@ only the standard axioms \code{propext}, \code{Classical.choice} and
 \code{Quot.sound}, and MODULO its four hypotheses: given proofs of
 \code{HBeta 1} through \code{HBeta 4} it proves \code{Statement}, and it has
 no further hypotheses. The library's support test is not the retention
-condition~\eqref{eq:retained}; the formal records state that the supports
-it admits form a set narrower than or equal to the retained set. For
-\code{HBeta 6} that containment was computed over every support, with no
-exception; for \code{HBeta 1} to \code{HBeta 5} the records rest on samples. \code{Statement} counts
+condition~\eqref{eq:retained}: it is a predicate on physical row sets. The
+formal records compare the two by sending each admitted row set to its
+direction support, by the map \code{dirSet}, and state that every such
+image is a retained support. For \code{HBeta 6} that comparison was
+computed over every support, with no exception; for \code{HBeta 1} to \code{HBeta 5} the records rest on samples. \code{Statement} counts
 Littlewood--Richardson tableaux, and identifying that count with the Schur
 structure constant is the Littlewood--Richardson rule, which the library
 does not prove; and \code{Statement} assumes \(|\lambda|=|\mu|+|\nu|\) and
@@ -1163,7 +1220,8 @@ polynomiality statement as such \\
 Degree equal to dimension, constant term one & yes & leading coefficient
 equal to volume \\
 Local formula (first equality of \eqref{eq:identity}) & the library's
-identity \code{chain\_identity}, with the local value defined directly; no
+identity \code{chain\_identity}, on the fixed lexicographic relaxation,
+with algebraic weights and the local value defined directly; no
 Berline--Vergne statement is used & the cited
 Berline--Vergne statements \\
 Refined normal fan (Lemma~\ref{lem:fan}) & not formalized: replaced by a
@@ -1213,8 +1271,8 @@ replayed.
 is on record, and no reading in the formalization located a step of this
 paper that is wrong as written. It found the four verifier defects described
 above, and about twenty steps that the first edition used without stating
-or citing them; this edition makes those mathematical steps explicit
-(Appendix~\ref{app:amendments}).
+or citing them; this edition makes the mathematical steps listed in
+Appendix~\ref{app:amendments} explicit.
 The first edition named Lean's standard-library LRAT checker as a first
 target for the closure certificate. That route does not give a kernel check:
 at Lean 4.34.1 the kernel's reduction stops at an opaque platform operation
@@ -1376,10 +1434,10 @@ review. Established mathematics and the named researchers retain their
 explicit attribution.
 
 The amended edition continues this practice. The Lean formalization of
-Section~\ref{sec:formal} and its audits were produced by AI models, in
-Claude-based and Codex sessions, under Chris Hadad's direction; he set its
-goals and made its decisions, and its audits were made by sessions that had
-not written the code they audited. This amendment was likewise drafted by an
+Section~\ref{sec:formal} and the audits named in its repository's README
+were produced by AI models, in Claude-based and Codex sessions, under Chris
+Hadad's direction; he set its goals and made its decisions, and those audits
+were made by sessions that had not written the code they audited. This amendment was likewise drafted by an
 AI model under his direction. Before its release, its changed mathematical
 sentences and its citations were read by fresh AI readers of two model
 families, Opus and Codex, and every change made after those readings was
@@ -1393,7 +1451,7 @@ The author thanks Alper Ferudun for correspondence on the rank-six result.
 
 \appendix
 \section{What this edition changes}\label{app:amendments}
-This edition is the text of 25 September 2026 with the following additions,
+This edition is the text of 25 September 2026 with the following changes,
 made in December 2026. No theorem's statement, hypothesis or constant and no
 step of a proof was changed; where a proof used a step without stating it,
 the step is now stated, with a citation, a pointer to its proof in the paper,
@@ -1402,9 +1460,9 @@ or a short argument.
 \item The status of the general conjecture: Xin's preprint and the project's
 two checks of it (Section~\ref{sec:status}), with the abstract and the
 introduction brought into line.
-\item An account of why positivity is forced through rank six, separating
-what holds at every rank from the finite rank-six data, with one conditional
-remark on the reported counterexamples (Section~\ref{sec:forced}).
+\item An account of which parts of the argument hold at every rank and
+which rest on the finite rank-six data, with one conditional remark on the
+reported counterexamples (Section~\ref{sec:forced}).
 \item Steps the first edition used without stating or citing them: the
 Ehrhart facts and hive boundedness (Section~\ref{sec:model}); the precise
 statements of \cite{bv}, \cite{bvasym}, \cite{gpz}, \cite{rassart},
@@ -1415,13 +1473,18 @@ identification of the computed primitive generators, and the summation step
 test (Section~\ref{sec:pruning}); the induced metric, the two properties of
 \(R_Q\), derivations of the scalar formulas
 \eqref{eq:direct}--\eqref{eq:characters}, and closed/open reciprocity
-(Section~\ref{sec:scalar}); the definition of the terms of~\eqref{eq:field},
-the orbit invariance and the base of the coverage chain
-(Section~\ref{sec:finite}); and Hadamard's
+(Section~\ref{sec:scalar}); the definition of the terms of~\eqref{eq:field}
+for each certificate, the orbit invariance and the base of the coverage
+chain (Section~\ref{sec:finite}); and Hadamard's
 inequality in the proof of Theorem~\ref{thm:realization}.
-\item The verification section points to this edition's package and its
-corrected verifier, and names the four defects found in the first edition's
-verifier (Section~\ref{sec:verification}).
+\item One sentence of the first edition, on what the coverage verifier
+checks, is made exact: the coverage pass infers the coverage of deleted
+faces from the weighted incidence identities, and the complete nine-normal
+scalar check looks up every deleted eight-face (Section~\ref{sec:finite}).
+\item The verification section points to this edition's package, its
+corrected verifier and its new roster-count check, and names the four
+defects found in the first edition's verifier
+(Section~\ref{sec:verification}).
 \item The formal-verification subsection is rewritten from the status of
 record of the Lean formalization (Section~\ref{sec:formal}).
 \item The statement on AI assistance, and the acknowledgments.
