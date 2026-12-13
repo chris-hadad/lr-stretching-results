@@ -137,8 +137,8 @@
     },
     {
       "path": "VERIFYING.md",
-      "bytes": 12814,
-      "sha256": "79f77cdc82861ef78e11fcb32e41f2f5bba2348345f71b9f48087c9991253ea5",
+      "bytes": 12804,
+      "sha256": "0ac8629974a541166689beb99e1b460ab5718e527ff3de20d90b7c774a85fa6e",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_update_note": "GitHub rendering compatibility: replace thirteen unsupported operatorname commands with upright function names via mathrm; use native fenced math and protected inline math so original TeX escapes survive. Mathematical expression tokens otherwise unchanged; no executable, numerical, PDF or TeX-source change.",
       "publication_refresh_history": [
@@ -154,7 +154,7 @@
         {
           "date": "2026-12-12",
           "previous_included_sha256": "9df602807b5b058fe6b1bfb935aae0a017db598fcec7e9c5d1bafc9be8c6c940",
-          "current_included_sha256": "79f77cdc82861ef78e11fcb32e41f2f5bba2348345f71b9f48087c9991253ea5",
+          "current_included_sha256": "0ac8629974a541166689beb99e1b460ab5718e527ff3de20d90b7c774a85fa6e",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
         }
       ]

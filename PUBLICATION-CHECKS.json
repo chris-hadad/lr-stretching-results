@@ -518,5 +518,338 @@
       "json_pins_walked": 5959,
       "json_files_walked": 1215
     }
+  },
+  "amended_edition": {
+    "schema": "researcher-edition-checks-v1",
+    "date": "2026-12-12",
+    "starting_source_commit": "7a0e12850d9a923b07b243f2cc417029426b2df8",
+    "checked_commit": "c671865fe6ef6af28c8b7856886fe2a4f8995c8b",
+    "scope": "The amended edition of December 2026 (tag rank-six-2026-12-v2): the repository's self-checks, the changed modules' own checks and the repacked source archive's ancillary checks, run on 12 December 2026 (US Eastern) on the content of the checked commit, from the repository root, each through the session's slot wrapper under a 600-second wall limit and a 4,096 MB memory cap; elapsed seconds are measured around each wrapper call. No new science; no finite-box or rank-six scientific replay beyond the ancillary checks named.",
+    "checks": [
+      {
+        "name": "source-maps",
+        "command": "Session check outside the repository: the root map's rows against every tracked file and its 44 module-map entries; every module map's path/bytes/sha256 rows; and a walk of every pin beside a file path in every tracked JSON file (histories and source records excluded), failing on any stale pin of a file this update changed",
+        "exit_code": 0,
+        "elapsed_seconds": 5.623,
+        "output_sha256": "f935b6900a1e3e39c38c3e9ea29799def156fd4d58eb863d3df8f3e9724a529c",
+        "output_bytes": 531,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-two-row-inner",
+        "command": "python3 -B verification/check_recent_sources.py --module two-row-inner",
+        "exit_code": 0,
+        "elapsed_seconds": 0.564,
+        "output_sha256": "fb2119720516f0c96ba17645dd6d2d9caef07a4ba8111b666d3f4dc505e50655",
+        "output_bytes": 105,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-transportation-developments",
+        "command": "python3 -B verification/check_recent_sources.py --module transportation-developments",
+        "exit_code": 0,
+        "elapsed_seconds": 0.554,
+        "output_sha256": "7d5cd8a28b2d21009771ed82507221734e7feb7f81d0b75f2f648c4441148381",
+        "output_bytes": 120,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-overlap-families",
+        "command": "python3 -B verification/check_recent_sources.py --module overlap-families",
+        "exit_code": 0,
+        "elapsed_seconds": 0.568,
+        "output_sha256": "b1ee853a797998a361d159e4fe2e229f112887f9fc7e0a1bbbdab73e99212394",
+        "output_bytes": 110,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-root-square",
+        "command": "python3 -B verification/check_recent_sources.py --module root-square",
+        "exit_code": 0,
+        "elapsed_seconds": 0.569,
+        "output_sha256": "cc9cd108aaabb0b1154e2b784bb5993d2a7978f5d432d1f6ef0b6c771659eb89",
+        "output_bytes": 105,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-four-letter",
+        "command": "python3 -B verification/check_recent_sources.py --module four-letter",
+        "exit_code": 0,
+        "elapsed_seconds": 0.561,
+        "output_sha256": "00b27209efd914b0941e81e7620f6ecb946a6651de91dd33a7845421cdb48f18",
+        "output_bytes": 105,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-research-progress",
+        "command": "python3 -B verification/check_recent_sources.py --module research-progress",
+        "exit_code": 0,
+        "elapsed_seconds": 0.559,
+        "output_sha256": "b20064dbc02ff69f784e8eadc316a95797fa0e231f5d9f23ff44892f2a13eccc",
+        "output_bytes": 111,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-numerator-counterexample",
+        "command": "python3 -B verification/check_recent_sources.py --module numerator-counterexample",
+        "exit_code": 0,
+        "elapsed_seconds": 0.57,
+        "output_sha256": "e3ac714adb45e83de937a449d939c343f2602b522efb829bb85782130259f76f",
+        "output_bytes": 117,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-classical-stretching",
+        "command": "python3 -B verification/check_recent_sources.py --module classical-stretching",
+        "exit_code": 0,
+        "elapsed_seconds": 0.56,
+        "output_sha256": "024a1e229092902b31eae464cf02e24a5aa5ed5263a3f288dbaf6b9a706f6ab5",
+        "output_bytes": 113,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-compensation-examples",
+        "command": "python3 -B verification/check_recent_sources.py --module compensation-examples",
+        "exit_code": 0,
+        "elapsed_seconds": 0.557,
+        "output_sha256": "438b8fd88417a8515a0f7c4da9576f9e4b7e5c0ddb644b092ae3d2fc361f9bfc",
+        "output_bytes": 113,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-hive-identification",
+        "command": "python3 -B verification/check_recent_sources.py --module hive-identification",
+        "exit_code": 0,
+        "elapsed_seconds": 0.56,
+        "output_sha256": "b947ca5fe84f54f8386500d901d093fedae06cbd8fafd5864062dd66cc23f4e2",
+        "output_bytes": 112,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-near-highest",
+        "command": "python3 -B verification/check_recent_sources.py --module near-highest",
+        "exit_code": 0,
+        "elapsed_seconds": 0.567,
+        "output_sha256": "37c488347f3847276068e5578a997464c31b3ce9a53243b912f586bc47218428",
+        "output_bytes": 104,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-research-record",
+        "command": "python3 -B verification/check_recent_sources.py --module research-record",
+        "exit_code": 0,
+        "elapsed_seconds": 0.562,
+        "output_sha256": "359635cdb7c30396e3bd1b67a737c58784e7cf690d4f92918a1e43322010a1d7",
+        "output_bytes": 107,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "module-external-counterexample-check",
+        "command": "python3 -B verification/check_recent_sources.py --module external-counterexample-check",
+        "exit_code": 0,
+        "elapsed_seconds": 0.563,
+        "output_sha256": "c8f57fc10c0d2baa874fbfe2958c1736844d1f9de0eeec0d66e6b4b22bf80bf7",
+        "output_bytes": 121,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "unit-check-recent-sources",
+        "command": "cd verification && python3 -B -m unittest -q test_check_recent_sources",
+        "exit_code": 0,
+        "elapsed_seconds": 0.572,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output_bytes": 0,
+        "error_output_sha256": "2d7ed453c1936d7e31a7327b250db943387be15123cfcb1c4b2f46df44443d5b",
+        "error_output_bytes": 97
+      },
+      {
+        "name": "rank8-data",
+        "command": "python3 -B tooling/check_rank8_data.py",
+        "exit_code": 0,
+        "elapsed_seconds": 1.591,
+        "output_sha256": "f679ed5f149e41c299a7182e3e9871a46059251b66559b6a2396afa9bb77af2c",
+        "output_bytes": 273,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "reproduce",
+        "command": "python3 -B reproduce.py",
+        "exit_code": 0,
+        "elapsed_seconds": 11.712,
+        "output_sha256": "83f21e6dc45a8a8c595f208b3ecdf5dda768eb8686bb72f39bf51f2af4c66e65",
+        "output_bytes": 1673,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "sign-completion",
+        "command": "python3 -B examples/sign_completion.py",
+        "exit_code": 0,
+        "elapsed_seconds": 0.566,
+        "output_sha256": "5ce789b6a283f70d9ac777f5038d9a018383aae4bbc862af041a42dbec69868c",
+        "output_bytes": 189,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "roster-count",
+        "command": "python3 -B tooling/whole_rank_six/roster_count/verify.py --out /Volumes/SLR-Research/slr-lab/sessions/2026-12-12-S2143-lean-U/verification/wi-1-103-pages/pubchecks-1/roster-count-run",
+        "exit_code": 0,
+        "elapsed_seconds": 43.079,
+        "output_sha256": "6b0f4e8ad217c41ca66605308f6c5ab8622df8c65a3e508f1cf1e167e0991529",
+        "output_bytes": 27,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "roster-count-tests",
+        "command": "python3 -B tooling/whole_rank_six/roster_count/test_roster_count.py",
+        "exit_code": 0,
+        "elapsed_seconds": 105.869,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output_bytes": 0,
+        "error_output_sha256": "595da4648dc6cdfb475c7f306c8a7b4548f444fdda518178763c4187ad7ae936",
+        "error_output_bytes": 120
+      },
+      {
+        "name": "tests-pin",
+        "command": "python3 -B: compare the sha256 of the three test files with tests/VERIFICATION.json",
+        "exit_code": 0,
+        "elapsed_seconds": 0.535,
+        "output_sha256": "3fb2bca9a1089f70006a315c3b1172993e3e5a1c6b9aecdbad358f4830b6e76f",
+        "output_bytes": 28,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "test-entrypoints",
+        "command": "python3 -B tests/test_publication_entrypoints.py -q",
+        "exit_code": 0,
+        "elapsed_seconds": 3.617,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output_bytes": 0,
+        "error_output_sha256": "faae896456ff01ca317f120154eba744d8cd14c0259a757d37b9079e9b600876",
+        "error_output_bytes": 97
+      },
+      {
+        "name": "test-runtime",
+        "command": "python3 -B tests/test_publication_runtime.py -q",
+        "exit_code": 0,
+        "elapsed_seconds": 2.605,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output_bytes": 0,
+        "error_output_sha256": "3edc7e72186c3da8a958df4eb11d67db9b95a09db7a10dde31b8390ac9ecb665",
+        "error_output_bytes": 97
+      },
+      {
+        "name": "test-signal-paths",
+        "command": "python3 -B tests/test_publication_signal_paths.py -q",
+        "exit_code": 0,
+        "elapsed_seconds": 12.706,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output_bytes": 0,
+        "error_output_sha256": "ae3daeccc61241cf5d90718e3ddcf88e62c8d7cee5366fa18491e5e4bc505933",
+        "error_output_bytes": 98
+      },
+      {
+        "name": "diff-check",
+        "command": "git diff --check final-edition-2026-12-08",
+        "exit_code": 0,
+        "elapsed_seconds": 0.545,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output_bytes": 0,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "links-anchors",
+        "command": "Session check outside the repository: every relative link and heading anchor, editorial markers and whitespace in the Markdown files this update changes",
+        "exit_code": 0,
+        "elapsed_seconds": 0.541,
+        "output_sha256": "bcf0ff71366c2f7d5be4a188df913b0ddaaa98934749b7266ab42a6997bcccb5",
+        "output_bytes": 1618,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      },
+      {
+        "name": "marker-grep",
+        "command": "git grep for TODO, FIXME, XXX and TBD as words in every tracked Markdown and JSON file; exit 1 of the search (no match) passes, a match or a search error fails",
+        "exit_code": 0,
+        "elapsed_seconds": 1.725,
+        "output_sha256": "cdbcc73a3b9853af001eccd43dc60c986d8ba5a66b6a4042619ad4ba7091ae14",
+        "output_bytes": 10,
+        "error_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "error_output_bytes": 0
+      }
+    ],
+    "archive_ancillary_checks": [
+      {
+        "name": "archive-anc-closure",
+        "command": "from the extracted repacked source archive's anc/: python3 -B verify_closure.py --certificate CLOSURE-CERTIFICATE.json --atlas atlas.json --out <fresh>",
+        "exit_code": 0,
+        "elapsed_seconds": 2.622,
+        "result": "PASS_COMPLETE_POSITIVE_CLOSURE_CERTIFICATE"
+      },
+      {
+        "name": "archive-anc-minimum-six",
+        "command": "c++ -std=c++17 -O3 minimum_six.cpp, then the program on the closure check's EXHAUSTION.txt",
+        "exit_code": 0,
+        "elapsed_seconds": 1.578,
+        "result": "PASS_COMPLETE_MINIMUM_SIX_EXHAUSTION, 1,385,980 seeds"
+      },
+      {
+        "name": "archive-anc-constructive",
+        "command": "python3 -B test_constructive_hive_closure.py --certificate CLOSURE-CERTIFICATE.json --atlas atlas.json --verification-receipt <closure RESULT.json>",
+        "exit_code": 0,
+        "elapsed_seconds": 0.665,
+        "result": "PASS"
+      },
+      {
+        "name": "archive-anc-small",
+        "command": "python3 -B small_rank_six/verify.py small --out <fresh>",
+        "exit_code": 0,
+        "elapsed_seconds": 36.367,
+        "result": "PASS_COMPLETE_SMALL_COMPONENTS; c7, c8, c9 minima 1/144, 1/9, 1/2 equal to their bounds"
+      },
+      {
+        "name": "archive-pdflatex",
+        "command": "the two TeX files extracted from the repacked archive: pdflatex -interaction=nonstopmode -halt-on-error, three passes (TeX Live 2026)",
+        "exit_code": 0,
+        "elapsed_seconds": 2.574,
+        "result": "26 pages, no error, rerun request, undefined reference or warning on the third pass"
+      }
+    ],
+    "not_run": {
+      "results/research-progress/methods-current/reproduce.py": "Its scientific steps need Sage, and its module is unchanged by this update.",
+      "results/numerator-counterexample/reproduce.py, results/hive-identification checks": "Their modules are unchanged by this update; the final edition ran them.",
+      "the rank-six complete field checks and scalar regeneration": "They need the numerical data release, which is unchanged; the code they run changed only by the corrections of 28 October 2026, made before the final edition."
+    },
+    "counts": {
+      "tracked_files_bound": 2457,
+      "module_map_entries": 44,
+      "modules_checked": 13,
+      "module_map_rows_compared": 1716,
+      "module_map_rows_skipped_other_form": 794,
+      "json_files_walked": 1216,
+      "json_pins_compared": 3261,
+      "changed_markdown_files": 15,
+      "relative_links_and_anchors": 424
+    },
+    "external_human_review_inferred": false
   }
 }

@@ -73,3 +73,36 @@ Not run: the methods supplement's scientific replay, which needs Sage.
 These are byte, membership, software and recorded-data checks. They do not
 replace the mathematical verification routes of each module, and they are
 distinct from external human mathematical review.
+
+## Amended edition, December 2026
+
+The checks below were run on 12 December 2026 (US Eastern) on the content of
+the amended edition (tag `rank-six-2026-12-v2`), before publication, from the
+repository root on the same 24-GiB Apple Silicon host. Each command ran under a
+600-second wall limit and a 4,096 MB memory cap. The `amended_edition` entry of
+[the exact check record](PUBLICATION-CHECKS.json) lists each command, its exit
+code, elapsed time and output hashes, and the commit checked. Every check below
+exited successfully.
+
+| Check | Actual completed scope |
+|---|---|
+| Source maps | All 2,457 tracked files other than the root map match their rows, the rows are exactly the tracked files, and all 44 module-map entries match; the 1,716 rows of the module maps that list files by path, size and SHA-256 match, with 794 rows in other forms skipped and 7 maps without such a list; every one of the 3,261 pins beside a file path in the 1,216 tracked JSON files matches its file, histories and source records aside; about 6 seconds |
+| Module source maps | `verification/check_recent_sources.py` passes for all 13 listed modules, each in under a second; its 9 unit tests pass |
+| Rank-eight data | `tooling/check_rank8_data.py`: 253 coefficient identities against the recorded data; about 2 seconds |
+| Five established modules | `reproduce.py` reproduced all five; about 12 seconds |
+| Quintic illustration | `examples/sign_completion.py`; under a second |
+| Roster-count check | `tooling/whole_rank_six/roster_count/verify.py` printed `PASS_COMPLETE_ROSTER_COUNT`, both parts agreeing with the recorded numbers (about 43 seconds); its 19 tests pass (about 106 seconds) |
+| Repacked source archive | From the extracted archive: the closure certificate, the minimum-six exhaustion, the constructive controls and the complete c6–c9 finite premises passed (about 3, 2, 1 and 36 seconds); its two TeX files built with pdfLaTeX in three passes, 26 pages, with no warning on the third pass |
+| Publication failure controls | The three test files match their pins in `tests/VERIFICATION.json`; 6, 8 and 5 tests pass (about 4, 3 and 13 seconds) |
+| Whitespace | `git diff --check` against the final edition's tag `final-edition-2026-12-08` is clean |
+| Links | 424 relative links and heading anchors in the 15 Markdown files changed since the final edition resolve |
+| Markers | No editorial marker remains in any tracked Markdown or JSON file; the search's own exit code is judged, so a search error fails |
+
+Not run: the methods supplement's scientific replay, which needs Sage, and the
+checks of the numerator-witness and identification modules, which this update
+does not change; the rank-six complete field checks and scalar regeneration,
+which need the unchanged numerical data release.
+
+These are byte, membership, software and recorded-data checks. They do not
+replace the mathematical verification routes of each module, and they are
+distinct from external human mathematical review.
