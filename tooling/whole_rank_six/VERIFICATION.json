@@ -303,5 +303,57 @@
     "lower_controller_sha256": "27ccd765a631c508ecda84be2729c3613546cbdc9b9ee86dc21722b4d079c76b",
     "scope": "Current execution and continuation boundaries; expensive complete mathematical engines retain the separately recorded full runs. Legacy unbound H8 outputs were not relabeled as fresh signed records.",
     "regression_commands": "tests/README.md"
+  },
+  "roster_count": {
+    "added": "2026-12-12",
+    "added_because": "A reading of the amended paper found that no shipped program computed the seven-normal orbit count compared with the roster row count, or the eight- and nine-normal totals c1.py requires; each was held by matching printed numbers.",
+    "command": "python3 -B tooling/whole_rank_six/roster_count/verify.py --out <fresh directory>",
+    "status": "PASS_COMPLETE_ROSTER_COUNT",
+    "scope": "Part one builds the rank-six hive model from the paper's definitions with no stored data and counts exactly, for q = 1..9, the independent q-subsets of the 42 interior normal directions and their orbits under the six barycentric permutations. Part two reads closure/CLOSURE-CERTIFICATE.json, checks its heights and identities, and counts the retained nine-normal orbits with the closure bounded above by the heights and below by the identities. The roster files of the numerical data release are not read.",
+    "recorded_numbers_compared": 47,
+    "internal_identities_checked": [
+      "orbit sizes sum to the literal count",
+      "Burnside: stabilizer orders sum to six times the orbit count"
+    ],
+    "independent_literal_supports": {
+      "q1": 42,
+      "q2": 849,
+      "q3": 10994,
+      "q4": 102297,
+      "q5": 725697,
+      "q6": 4050197,
+      "q7": 17989332,
+      "q8": 62868270,
+      "q9": 163364983
+    },
+    "orbit_rows": {
+      "q1": 9,
+      "q2": 153,
+      "q3": 1873,
+      "q4": 17165,
+      "q5": 121241,
+      "q6": 675721,
+      "q7": 2999563,
+      "q8": 10480218,
+      "q9": 27230728
+    },
+    "retained_total": {
+      "closure_certificate_sha256": "b7bf252262130fab5b98047df8ef37b2a59da42b19708650b9048f403acd460c",
+      "feasible_heights_checked": 166,
+      "positive_identities_checked": 103,
+      "physical_branches": 46327714,
+      "retained_orbit_rows_upper_bound": 13325662,
+      "retained_orbit_rows_lower_bound": 13325662,
+      "retained_original_supports": 79940357,
+      "branch_disagreements": 0
+    },
+    "source_sha256": {
+      "roster_count/roster_count.c": "2aa217834e1edd7702df089366077f10054ece285381f9c75a7068f3f808d57e",
+      "roster_count/verify.py": "a5928057ebc4fda366eec906f4763db48cc25786e107e3f96d25b38797b8c921"
+    },
+    "elapsed_seconds": 42.25,
+    "counting_program_peak_rss_bytes": 1835008,
+    "host": "the host recorded under host; Python 3.14.8, Apple Clang 21",
+    "whole_rank_six_verified": false
   }
 }

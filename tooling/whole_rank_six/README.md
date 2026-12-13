@@ -9,6 +9,7 @@ the depth of computation you want. All commands run locally and install nothing.
 | [Closure calculus and witnesses](closure/README.md) | Exact closure for every physical row set; constructive legal boundaries and edges | Python 3.11+, standard library; about 5 seconds |
 | Original cone and boundary examples | All 45 rhombi, 166 rays and six isometries; edge, padded interval, empty and point examples | Python 3.11+, standard library; about 3.5 seconds |
 | Small coefficient components | Complete c6–c9 finite premises, with independent scalar algorithms | Python, C++17, GMP; about 96 seconds |
+| [Support roster counts](#count-the-support-roster-from-the-definitions) | Every count of independent normal sets and their orbits, from the definitions; the retained total of the linear certificate | Python and a C compiler; about 42 seconds |
 | Complete supplied-scalar fields | Geometry, original primitive action and exact inequalities for c1–c5 | Versioned numerical data plus Python/C++17/GMP; tens of minutes |
 | [Complete scalar regeneration](scalars/README.md) and [lower chain](lower/README.md) | Every analytic scalar premise and its complete lower dependencies | Same data and tools; substantial computation, with measured costs below |
 
@@ -46,6 +47,80 @@ bounds under `margins` in `RESULT.json`. Dependent complements are included.
 `python3 -B tooling/whole_rank_six/test_small_margins.py` checks that gate on
 synthetic receipts, without compiling or running the components.
 `PASS_COMPLETE_SMALL_COMPONENTS` covers c6–c9; c10 is the volume term.
+
+## Count the support roster from the definitions
+
+The lower bound for the linear coefficient is a sum over supports: independent
+sets of the hive's 42 interior normal directions. The c1 command below checks
+that every eight- and nine-normal support is reached from a stored roster of
+2,999,563 seven-normal orbit rows; its coverage status,
+`PASS_COMPLETE_EXTENSIONS_GIVEN_COMPLETE_Q7`, means complete, given that the
+roster is. The lower chain enumerates every set of up to seven directions, but
+its wrapper checks only that enumeration's status and range, and `c1.py`
+compares the eight- and nine-normal totals with printed constants. This check
+computes those numbers from the paper's definitions, with no stored data:
+
+```sh
+python3 -B tooling/whole_rank_six/roster_count/verify.py --out /path/to/new-roster-count
+```
+
+It needs Python and a C compiler (`cc`, or `--cc /path/to/compiler`), with no
+GMP and no download. It took 42 seconds on the publication host, with a peak
+of about 2 MB for the counting program. It compiles
+[roster_count.c](roster_count/roster_count.c), which builds the hive of the
+paper's Section 2: the 28 heights of the triangle, its 45 rhombus inequalities
+(two unit triangles sharing an edge, obtuse corners minus acute corners, checked
+against the paper's explicit A, B and C rhombi), the ten interior coordinates,
+the 42 interior normal directions (three of them carried by two rows each) and
+the six permutations of the barycentric coordinates. For each q from 1 to 9 it
+counts exactly the independent q-sets of directions and their orbits under the
+six permutations. Rank is decided in 64-bit integers with every operation
+checked for overflow, and the orbit counts are confirmed by the
+orbit–stabilizer theorem and Burnside's lemma.
+
+The wrapper compares the counts with the numbers the package rests on: 2,999,563
+seven-normal orbits (the roster's row count); 62,868,270 and 163,364,983
+eight- and nine-normal supports (the totals `c1.py` requires); 10,480,218 and
+27,230,728 eight- and nine-normal orbits; and the smaller counts the paper and
+[VERIFICATION.json](VERIFICATION.json) record, such as 42, 849 and 10,994
+supports of one, two and three normals. A table in
+[verify.py](roster_count/verify.py) gives each compared number beside the line
+that records it, and `RESULT.json` lists every comparison with the computed
+value. Any difference refuses; `PASS_COMPLETE_ROSTER_COUNT` means every number
+agrees.
+
+A second part, reported separately, reads one small file: the
+[closure certificate](closure/CLOSURE-CERTIFICATE.json). The counting program
+first checks that each of its 166 heights satisfies all 45 rhombus inequalities
+and that each of its 103 identities is an exact equality. Then, for each of the
+27,230,728 nine-normal orbits and each of the 46,327,714 physical branches over
+them, it decides retention (the closure's normals have rank nine) twice: with
+the closure bounded above by the heights and below by the identities. The two
+bounds must retain the same rows on every branch, and their total must be
+13,325,662; a disagreement is reported with its first instance.
+
+The check does not read or validate the roster files of the numerical data
+release. It establishes the numbers that the roster's row count and the
+coverage check's totals are compared with. It computes no scalar and no field.
+[test_roster_count.py](roster_count/test_roster_count.py) runs the full check,
+a control with one recorded number changed, a control with one rhombus row
+altered, an independent slow Python enumeration of the sets of at most three
+directions, and the wrapper's refusals; it takes about a minute. The check was
+added in the amended edition of December 2026, after a reading of the paper
+found that no shipped program computed these counts.
+
+The c1 run's receipt, which [VERIFICATION.json](VERIFICATION.json) cites under
+`evidence.c1_full` by its path in the project's research archive, is now
+included as a byte copy, [c1-complete/RESULT.json](c1-complete/RESULT.json)
+(2,418 bytes, SHA-256
+`944a6cb1488cb56aa7a0959be7668ffd1ca5779a54d71ff8644836c9c07d44c4`, the digest
+that entry records). It gives the exit status, duration and peak memory of each
+step of the complete run of 25 September 2026, not the counts or the exact
+minimum. Its status, `PASS_COMPLETE_C1_GEOMETRY_FIELD_AND_EXTENSIONS`, is the
+name used by the driver of that run, whose step names and fields the receipt
+carries; the shipped `c1.py` runs the same classification, field and coverage
+programs and names its success `PASS_COMPLETE_C1_SUPPLIED_SCALAR_CERTIFICATE`.
+This repository's records do not say why the two names differ.
 
 ## Restore the complete numerical data
 

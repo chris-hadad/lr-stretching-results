@@ -2690,14 +2690,19 @@
     },
     {
       "path": "whole_rank_six/README.md",
-      "bytes": 9014,
-      "sha256": "45a0c0e8f752c7d753ee8372b315e4b3ee12f1a102dca6c1c7f281a0ff9f5836",
+      "bytes": 14245,
+      "sha256": "1a91f8184bdf64f16249af373c896fb5245eac57db3f0a8d3edd0c62c43bd311",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
           "previous_included_sha256": "89edf2dae73dcfa35588f5b64759469db3ca53d6124a0cd2cb5985093c7da02b",
           "current_included_sha256": "45a0c0e8f752c7d753ee8372b315e4b3ee12f1a102dca6c1c7f281a0ff9f5836",
           "date": "2026-10-28"
+        },
+        {
+          "previous_included_sha256": "45a0c0e8f752c7d753ee8372b315e4b3ee12f1a102dca6c1c7f281a0ff9f5836",
+          "current_included_sha256": "1a91f8184bdf64f16249af373c896fb5245eac57db3f0a8d3edd0c62c43bd311",
+          "date": "2026-12-12"
         }
       ]
     },
@@ -2739,8 +2744,8 @@
     },
     {
       "path": "whole_rank_six/VERIFICATION.json",
-      "bytes": 14638,
-      "sha256": "8e4ba41c97855b60bcf0840ba01af9c39eca0dfb51ecf8e6131922141066001c",
+      "bytes": 17087,
+      "sha256": "eb9065066348477673e0a358df73de0df160c2bdaeba4754a811fee1fd8f633d",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -2766,6 +2771,11 @@
           "previous_included_sha256": "17a3b93fa71cc9c03db4c60d6416c3967fd9577207319229d5c28f63e6e0b09c",
           "current_included_sha256": "8e4ba41c97855b60bcf0840ba01af9c39eca0dfb51ecf8e6131922141066001c",
           "date": "2026-10-28"
+        },
+        {
+          "previous_included_sha256": "8e4ba41c97855b60bcf0840ba01af9c39eca0dfb51ecf8e6131922141066001c",
+          "current_included_sha256": "eb9065066348477673e0a358df73de0df160c2bdaeba4754a811fee1fd8f633d",
+          "date": "2026-12-12"
         }
       ]
     },
@@ -2774,6 +2784,12 @@
       "bytes": 20229,
       "sha256": "69872685131cfbdab8c1ac3acd2b92b551f2abfee562b8cc5c717dbd30b52885",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
+    },
+    {
+      "path": "whole_rank_six/c1-complete/RESULT.json",
+      "bytes": 2418,
+      "sha256": "944a6cb1488cb56aa7a0959be7668ffd1ca5779a54d71ff8644836c9c07d44c4",
+      "provenance": "Byte copy of the c1 complete-run receipt of the publication run SLR-PUB-RANK-SIX-20260925-001, stretched-lr-research results/runs/SLR-PUB-RANK-SIX-20260925-001/c1-complete-001/RESULT.json; that run output is untracked there, and its bytes and SHA-256 are bound by the committed custody manifests results/manifests/SLR-PUB-RANK-SIX-20260925-001-ALL.json, -ALL-V2.json (commit 756f625e95a73a422dcfb03bf55b8081b1085c8b) and -ALL-V3.json (commit 869b6314fc81e4c3753806368af6abceb0395401)."
     },
     {
       "path": "whole_rank_six/c1.py",
@@ -3686,6 +3702,27 @@
       "bytes": 5679,
       "sha256": "975afb671c588ca2eb871a0ada6de82aa5ac9b51058c09e4c4d5dcfc2a46823d",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
+    },
+    {
+      "path": "whole_rank_six/roster_count/roster_count.c",
+      "bytes": 31554,
+      "sha256": "2aa217834e1edd7702df089366077f10054ece285381f9c75a7068f3f808d57e",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_update_note": "Added in the amended edition of December 2026: the support-roster count check, which computes the independent normal-set and orbit counts from the paper's definitions and the retained nine-normal total from the closure certificate."
+    },
+    {
+      "path": "whole_rank_six/roster_count/test_roster_count.py",
+      "bytes": 13329,
+      "sha256": "dba31e448768cf139664617f4a9ec518f911a65afc8bc7fc25a2f95385ccf4ce",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_update_note": "Added in the amended edition of December 2026: the support-roster count check, which computes the independent normal-set and orbit counts from the paper's definitions and the retained nine-normal total from the closure certificate."
+    },
+    {
+      "path": "whole_rank_six/roster_count/verify.py",
+      "bytes": 17619,
+      "sha256": "a5928057ebc4fda366eec906f4763db48cc25786e107e3f96d25b38797b8c921",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_update_note": "Added in the amended edition of December 2026: the support-roster count check, which computes the independent normal-set and orbit counts from the paper's definitions and the retained nine-normal total from the closure certificate."
     },
     {
       "path": "whole_rank_six/runtime.py",

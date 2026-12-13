@@ -1,0 +1,78 @@
+{
+  "status": "PASS_COMPLETE_C1_GEOMETRY_FIELD_AND_EXTENSIONS",
+  "reason": null,
+  "seconds": 1183.8655490829842,
+  "jobs": [
+    {
+      "label": "compile-classifier",
+      "pid": 58937,
+      "exit": 0,
+      "seconds": 1.0454072089632973,
+      "peak_group_rss_bytes": 147456,
+      "minimum_available_bytes": 9496313856,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "child_waited": true
+    },
+    {
+      "label": "compile-field",
+      "pid": 58945,
+      "exit": 0,
+      "seconds": 4.163953457958996,
+      "peak_group_rss_bytes": 230080512,
+      "minimum_available_bytes": 9628909568,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "child_waited": true
+    },
+    {
+      "label": "compile-coverage",
+      "pid": 58967,
+      "exit": 0,
+      "seconds": 4.157485666917637,
+      "peak_group_rss_bytes": 223952896,
+      "minimum_available_bytes": 9608232960,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "child_waited": true
+    },
+    {
+      "label": "geometry",
+      "pid": 58996,
+      "exit": 0,
+      "seconds": 11.455110042006709,
+      "peak_group_rss_bytes": 284114944,
+      "minimum_available_bytes": 9476096000,
+      "stdout_sha256": "2d312d7709395edd26beb6feb57a9de8a0d724f996059a106501a5bc819e308a",
+      "child_waited": true
+    },
+    {
+      "label": "classification",
+      "pid": 59161,
+      "exit": 0,
+      "seconds": 54.99576291698031,
+      "peak_group_rss_bytes": 246415360,
+      "minimum_available_bytes": 9612394496,
+      "stdout_sha256": "656be12cd62f1e273da4b89d1811f61032c5b47551b7c0f1b3c706c0ab01ba59",
+      "child_waited": true
+    },
+    {
+      "label": "field",
+      "pid": 59463,
+      "exit": 0,
+      "seconds": 540.1664465420181,
+      "peak_group_rss_bytes": 3063349248,
+      "minimum_available_bytes": 8577777664,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "child_waited": true
+    },
+    {
+      "label": "coverage",
+      "pid": 62526,
+      "exit": 0,
+      "seconds": 567.8243492919719,
+      "peak_group_rss_bytes": 1797783552,
+      "minimum_available_bytes": 9630580736,
+      "stdout_sha256": "40ef28ccc334550565ce5d1bf0075fe59480165934696fb716a0962ffb7bb553",
+      "child_waited": true
+    }
+  ],
+  "all_launched_children_waited": true
+}
