@@ -890,8 +890,9 @@ cases, reindexing by \(J=gJ'\) shows that \eqref{eq:field} is
 \[
  h_{J'}=(6D)^{-1}\sum_{g:\,gJ'\text{ a representative}}m_{gJ'}\,\nu_{gJ'}\circ g,
 \]
-the average over the six-element group of the seeded fields
-\(m_J\nu_J\), so Proposition~\ref{prop:identity} applies to it. Because
+the average over the six-element group of the field seeded by
+\(m_J\nu_J/D\) on representatives and by zero elsewhere, so
+Proposition~\ref{prop:identity} applies to it. Because
 \(m\) and \(\nu\) are attached to representatives, substituting \(gk\) for
 \(g\) gives \(h_{kJ'}\circ k=h_{J'}\) for every isometry \(k\): the averaged
 field is equivariant. The weight changes which field a certificate
@@ -972,11 +973,13 @@ the 42 directions for every \(1\leq q\leq7\), checks independence at each
 orbit's canonical representative and transports it to every subset of the
 orbit; and it checks that each of the 2,999,563 rows of the seven-normal
 roster, the domain of \(c_3\), is the canonical representative of an
-independent seven-support orbit, in increasing order. The check of the
-linear certificate reads the seven-normal roster \code{q7.join}, its orbit
-map, the direction file \code{atlas.txt} and the seven-normal kernel files
-from files whose recorded SHA-256 digests are those the \(c_3\) and \(c_2\)
-verifications read. On that roster it
+independent seven-support orbit, in increasing order. The
+linear-certificate driver authenticates the same \code{q7.join},
+seven-normal orbit map and \code{atlas.txt} as the \(c_3\) verification,
+and the same seven-normal kernel files as the \(c_2\) verification, by
+their recorded SHA-256 digests; its coverage pass reads \code{q7.join} and
+the kernel files, and checks each kernel's ordinal against the
+corresponding row of \code{q7.join}. On that roster it
 checks that every independent extension of a seven-normal row lies in the
 eight-normal roster (the domain of \(c_2\)), and every independent extension
 of an eight-normal row in the nine-normal roster, together with the weighted
@@ -987,23 +990,28 @@ roster. It compares those numbers of literal supports, 62,868,270 and
 163,364,983, with stored totals.
 
 This edition's package adds a roster-count check
-(Section~\ref{sec:verification}) that computes these numbers from the
-definitions of Section~\ref{sec:model}, reading no data file. It builds the
-hive, counts for each \(q\) from 1 to 9 the independent \(q\)-sets of the 42
-directions and their orbits under the six isometries, and compares the
-counts with the numbers the package rests on: among them the 2,999,563
-seven-normal orbits, the roster's row count; the 10,480,218 and 27,230,728
-eight- and nine-normal orbits; and the 62,868,270 and 163,364,983 literal
-supports above. Every one agrees. Together with the \(c_3\) checks above,
-which find the roster's 2,999,563 rows to be distinct canonical
-representatives of independent orbits, the count shows that the roster
-lists every independent seven-normal orbit. The roster-count check does not
+(Section~\ref{sec:verification}). Its support enumeration uses the hive
+definitions of Section~\ref{sec:model} and the six coordinate
+permutations, without stored numerical inputs. It counts, for every
+\(1\leq q\leq9\), the independent \(q\)-sets of the 42 directions and their
+orbits, and the wrapper compares the counts with the numbers the package
+records, among them the 2,999,563 seven-normal orbits, the roster's row
+count; the 10,480,218 and 27,230,728 eight- and nine-normal orbits; and the
+62,868,270 and 163,364,983 literal supports above. Every one agrees.
+Together with the \(c_3\) checks above, which find the roster's 2,999,563
+rows to be distinct canonical representatives of independent orbits, the
+count shows that the roster lists every independent seven-normal orbit.
+This inference takes as given that the direction file \code{atlas.txt}
+read by the \(c_3\) verification lists the 42 directions and six isometries
+of Section~\ref{sec:model}; no shipped program compares that file with
+the definitions. The roster-count check does not
 itself read or validate the roster files: its counts meet the files through
 the \(c_3\) verification and the digests above, not within one program. A
-second part of the check reads the closure certificate and finds that the
-lower closure (the 103 identities) and the upper closure (the 166 heights)
-retain the same orbits on every one of the 46,327,714 physical branches,
-13,325,662 in total.
+second part of the check reads the closure certificate. The lower closure
+given by the 103 identities and the upper closure given by the 166 feasible
+heights yield the same retention decision on each of the 46,327,714
+physical branches. An orbit is retained if at least one of its branches is
+retained, giving 13,325,662 retained orbits.
 
 \subsection{The higher certificates and a small strengthening}
 For \(c_2,\ldots,c_6\), the rational fields constrain every independent
@@ -1095,10 +1103,15 @@ recorded \(c_2\) range results; the \(c_2\) sweep was not repeated under the
 new gate, and these records document no further complete phase run again
 under the corrected checks. The package also adds the roster-count check
 described with the linear certificate (Section~\ref{sec:finite}),
-\code{tooling/whole\_rank\_six/roster\_count/}, written after a reading of
-the paper found that no shipped program computed those counts. It needs
-Python and a C compiler, took 42 seconds on the publication host, and
-prints \code{PASS\_COMPLETE\_ROSTER\_COUNT} only when every compared number
+\code{tooling/whole\_rank\_six/roster\_count/}. Earlier programs counted
+supports from stored data, and the lower verification's driver did not
+compare its seven-normal orbit count with the roster's row count; the check
+was added after a reading of the paper found that no shipped program
+computed these counts from the paper's definitions with no stored data and
+compared them with the published numbers. Before compiling, its wrapper
+checks the program's source and the closure certificate against recorded
+SHA-256 digests. It needs Python and a C compiler, took 42 seconds on the
+publication host, and prints \code{PASS\_COMPLETE\_ROSTER\_COUNT} only when every compared number
 agrees. The first edition's
 package, release
 \href{https://github.com/chris-hadad/lr-stretching-results/releases/tag/rank-six-2026-09-25-v1}{rank-six-2026-09-25-v1},
