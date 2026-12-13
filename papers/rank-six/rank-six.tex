@@ -1002,8 +1002,9 @@ Together with the \(c_3\) checks above, which find the roster's 2,999,563
 rows to be distinct canonical representatives of independent orbits, the
 count shows that the roster lists every independent seven-normal orbit.
 This inference takes as given that the direction file \code{atlas.txt}
-read by the \(c_3\) verification lists the 42 directions and six isometries
-of Section~\ref{sec:model}; no shipped program compares that file with
+read by the \(c_3\) verification lists the 42 directions of
+Section~\ref{sec:model} and the six barycentric coordinate permutations of
+Section~\ref{sec:pruning}; no shipped program compares that file with
 the definitions. The roster-count check does not
 itself read or validate the roster files: its counts meet the files through
 the \(c_3\) verification and the digests above, not within one program. A
@@ -1103,10 +1104,11 @@ recorded \(c_2\) range results; the \(c_2\) sweep was not repeated under the
 new gate, and these records document no further complete phase run again
 under the corrected checks. The package also adds the roster-count check
 described with the linear certificate (Section~\ref{sec:finite}),
-\code{tooling/whole\_rank\_six/roster\_count/}. Earlier programs counted
-supports from stored data, and the lower verification's driver did not
-compare its seven-normal orbit count with the roster's row count; the check
-was added after a reading of the paper found that no shipped program
+\code{tooling/whole\_rank\_six/roster\_count/}. Earlier programs computed
+the seven-, eight- and nine-normal counts, which the roster and the coverage
+totals concern, only from stored data, and the lower verification's driver
+did not compare its seven-normal orbit count with the roster's row count;
+the check was added after a reading of the paper found that no shipped program
 computed these counts from the paper's definitions with no stored data and
 compared them with the published numbers. Before compiling, its wrapper
 checks the program's source and the closure certificate against recorded
