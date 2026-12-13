@@ -956,7 +956,42 @@
           "elapsed_seconds": 3.173,
           "result": "26 pages, no error, rerun request, undefined reference or warning on the third pass"
         }
-      ]
+      ],
+      "rerun_after_label_page_note": {
+        "checked_commit": "54b4e360466428aace4ce564bf69db7311524a83",
+        "change": "The opening paragraph of each label page (FORMAL-LABEL-DEGREE-3.md, FORMAL-LABEL-DEGREE-4.md) states that the library's commit ids are given as those of its public repository, except inside the quotation in its section 3.",
+        "checks": "the full set above, through the same wrapper",
+        "result": "Every check exited 0 again. Every output was byte-identical to that of the run recorded above except the test runners' reported times and the links check, which then counted 433 relative links and anchors in the same 16 Markdown files (two links added), all resolving.",
+        "elapsed_seconds": {
+          "source-maps": 10.175,
+          "module-two-row-inner": 1.042,
+          "module-transportation-developments": 1.078,
+          "module-overlap-families": 1.055,
+          "module-root-square": 1.037,
+          "module-four-letter": 1.049,
+          "module-research-progress": 1.043,
+          "module-numerator-counterexample": 1.065,
+          "module-classical-stretching": 1.102,
+          "module-compensation-examples": 1.05,
+          "module-hive-identification": 1.044,
+          "module-near-highest": 1.061,
+          "module-research-record": 1.107,
+          "module-external-counterexample-check": 1.042,
+          "unit-check-recent-sources": 1.061,
+          "rank8-data": 2.084,
+          "reproduce": 22.359,
+          "sign-completion": 1.044,
+          "roster-count": 81.245,
+          "roster-count-tests": 199.057,
+          "tests-pin": 1.07,
+          "test-entrypoints": 5.142,
+          "test-runtime": 3.108,
+          "test-signal-paths": 15.265,
+          "diff-check": 1.091,
+          "links-anchors": 1.048,
+          "marker-grep": 2.179
+        }
+      }
     }
   }
 }

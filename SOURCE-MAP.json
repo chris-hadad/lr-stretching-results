@@ -814,8 +814,8 @@
       ]
     },
     {
-      "included_bytes": 46837,
-      "included_sha256": "a0b7b115670eb039df13fac6db37c8a3e90872b271ffca4e29305147f6da05b8",
+      "included_bytes": 48677,
+      "included_sha256": "913f3def258024c4f9abdfdf18a330a628f80c921f94f7ffbddc5b612e1c8f31",
       "path": "PUBLICATION-CHECKS.json",
       "provenance": "New September 13 authored exposition, verification adapter or source-projected mathematical input; module/source maps state the exact dependencies.",
       "publication_refresh_history": [
@@ -834,7 +834,7 @@
         {
           "date": "2026-12-13",
           "previous_included_sha256": "b5a672cfa6f001ef90623fd06527ab60585f2fb35afa299e6062ec7a6c7c9e12",
-          "current_included_sha256": "a0b7b115670eb039df13fac6db37c8a3e90872b271ffca4e29305147f6da05b8",
+          "current_included_sha256": "913f3def258024c4f9abdfdf18a330a628f80c921f94f7ffbddc5b612e1c8f31",
           "transformation": "December 2026 update, 13 December: the Lean library's commit ids on the formalization pages and in the paper replaced by those of its public repository, the paper rebuilt with its source archive and build record, and the provision on corrections widened to the paper's identifiers; mathematical results keep their stated scopes."
         }
       ]
@@ -845,8 +845,8 @@
         "commit": "a8f62fcb24757f6e5c694cf307880b246f61ba4e",
         "sha256": "a216b7595b82f3eb5164babd01f9c34f5fceab9b52949bda389ca20d82eb7102"
       },
-      "included_bytes": 10497,
-      "included_sha256": "dd09d99756a463bf5380e2bd77ca1302f4aa5ada3c117faf20b149769bdc08dd",
+      "included_bytes": 10893,
+      "included_sha256": "a033072e92eabc77600c483125ab9ded48b355086825f4fbc59f3c7fb9485bcc",
       "path": "PUBLICATION-CHECKS.md",
       "provenance": "New September 13 authored exposition, verification adapter or source-projected mathematical input; module/source maps state the exact dependencies.",
       "publication_refresh_history": [
@@ -865,7 +865,7 @@
         {
           "date": "2026-12-13",
           "previous_included_sha256": "6912ed1fdff44002d82836359747bfb58afefa304e850ae03840ce03972b49ee",
-          "current_included_sha256": "dd09d99756a463bf5380e2bd77ca1302f4aa5ada3c117faf20b149769bdc08dd",
+          "current_included_sha256": "a033072e92eabc77600c483125ab9ded48b355086825f4fbc59f3c7fb9485bcc",
           "transformation": "December 2026 update, 13 December: the Lean library's commit ids on the formalization pages and in the paper replaced by those of its public repository, the paper rebuilt with its source archive and build record, and the provision on corrections widened to the paper's identifiers; mathematical results keep their stated scopes."
         }
       ]

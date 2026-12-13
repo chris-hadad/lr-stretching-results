@@ -113,6 +113,12 @@ check exited successfully, with output byte-identical to the rerun's except the
 test runners' reported times, and the archive's TeX files built to 26 pages with
 no warning on the third pass. The `identifier_update` part of the
 `amended_edition` entry gives the commit checked and each elapsed time.
+After each label page's opening was given a sentence saying that the library's
+commit ids are those of its public repository, the full set was run again
+through the same wrapper: every check exited successfully, with output
+byte-identical except the test runners' reported times and the links check,
+which then counted 433 relative links and anchors in the same 16 Markdown files,
+all resolving.
 
 Not run: the methods supplement's scientific replay, which needs Sage, and the
 checks of the numerator-witness and identification modules, which this update
