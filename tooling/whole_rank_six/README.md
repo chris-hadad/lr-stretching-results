@@ -50,12 +50,17 @@ synthetic receipts, without compiling or running the components.
 
 ## Count the support roster from the definitions
 
-The lower bound for the linear coefficient is a sum over supports: independent
-sets of the hive's 42 interior normal directions. The programs below that
-check it count those supports from stored data. The lower chain's topology step
-counts the independent sets of up to seven directions from the stored atlas and
-support tables, but its wrapper checks only that step's status and range, so
-its seven-normal count is not compared with 2,999,563. The c1 command's
+The paper bounds the linear coefficient below by a constant times the sum of
+the normalized volumes of the hive's actual edges (its equation `eq:bounds`
+with k = 1). The certificate behind that bound is indexed by supports:
+independent sets of the hive's 42 interior normal directions, and for the
+linear coefficient every retained set of nine. The programs below that check
+the certificate count those supports from stored data. The lower chain's
+topology step reports, from the stored atlas and support tables, both the
+independent sets of up to seven directions and the independent orbit
+representatives among them, but its wrapper checks only that step's status and
+range, so its seven-normal orbit total is not compared with the published
+2,999,563. The c1 command's
 coverage step counts the eight- and nine-normal supports from the supplied
 rosters, and `c1.py` compares those totals with the published 62,868,270 and
 163,364,983. It checks that every such support is reached from the stored
@@ -73,8 +78,15 @@ GMP and no download. The program is plain C99; it has been compiled and run
 only with Apple Clang 21 on macOS (Apple Silicon). It took 42 seconds on the
 publication host, with a peak of about 2 MB for the counting program. Before
 compiling, the wrapper checks the program's source and the closure certificate
-against the SHA-256 pins in [INPUTS.json](roster_count/INPUTS.json), refuses
-any difference, and compiles only the verified copy. The program,
+against the SHA-256 pins in [INPUTS.json](roster_count/INPUTS.json), whose own
+digest and pins must equal what [VERIFICATION.json](VERIFICATION.json) records
+for this check and for the certificate; it refuses any difference, writes the
+verified source to a new read-only file in a private directory, and compiles
+that file. The pins catch a change to the program or the certificate, alone or
+together with its pin. They cannot catch the files, the pins and
+VERIFICATION.json all edited together; against that only the release's own tag
+fixes the bytes. The geometry control (`--control perturb-row`) needs only the
+source. The program,
 [roster_count.c](roster_count/roster_count.c), builds the hive of the
 paper's Section 2: the 28 heights of the triangle, its 45 rhombus inequalities
 (two unit triangles sharing an edge, obtuse corners minus acute corners, checked
@@ -82,9 +94,13 @@ against the paper's explicit A, B and C rhombi), the ten interior coordinates,
 the 42 interior normal directions (three of them carried by two rows each) and
 the six permutations of the barycentric coordinates. For each q from 1 to 9 it
 counts exactly the independent q-sets of directions and their orbits under the
-six permutations. Rank is decided in 64-bit integers with every operation
-checked for overflow, and the orbit counts are confirmed by the
-orbit–stabilizer theorem and Burnside's lemma.
+six permutations. Rank is decided in 64-bit integers: the kernel updates, the
+inner products, the height slacks and the rank of the rhombus forms check
+every product, sum and difference for overflow, and the remaining integer
+arithmetic is bounded by construction (rhombus coefficients of magnitude at
+most 2, identity sums over at most 64 rows of them, input values of at most
+1,000,000, counters below 2^32). The orbit
+counts are confirmed by the orbit–stabilizer theorem and Burnside's lemma.
 
 The wrapper compares the counts with the numbers the package rests on: 2,999,563
 seven-normal orbits (the roster's row count); 62,868,270 and 163,364,983

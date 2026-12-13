@@ -2,8 +2,11 @@
 """Checks of the roster count: the full run, its controls, an independent small enumeration, refusals.
 
 Run from the repository root: python3 -B tooling/whole_rank_six/roster_count/test_roster_count.py
-It runs the counting program three times (the full check, the perturbed-geometry
-control and the weakened-identity control), under two minutes on the publication host.
+It runs three full enumerations (the full check, the perturbed-geometry control
+and the weakened-identity control) and nine short runs of the counting program
+on malformed input, which it refuses before enumerating; under two minutes on
+the publication host. The other wrapper tests replay a recorded report in
+process.
 """
 from __future__ import annotations
 
@@ -18,6 +21,7 @@ import signal
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 from unittest.mock import patch
 
@@ -31,27 +35,81 @@ spec.loader.exec_module(driver)
 WRAPPER_DEADLINE = 300 + 3600 + 300
 
 
-def run_wrapper(*arguments, env=None, timeout=WRAPPER_DEADLINE):
-    """Run verify.py as a reader would, returning the completed process.
+def child_groups(pid):
+    """The process groups led by direct children of pid: the wrapper starts each child in its own session."""
+    listing = subprocess.run(['ps', '-A', '-o', 'pid=,ppid=,pgid='], capture_output=True, text=True,
+                             timeout=30, check=True).stdout
+    groups = set()
+    for line in listing.splitlines():
+        fields = line.split()
+        if len(fields) == 3 and int(fields[1]) == pid and fields[0] == fields[2]:
+            groups.add(int(fields[2]))
+    return groups
 
-    At the deadline the wrapper is sent SIGTERM, so that it stops its owned
-    process group and writes its failed receipt, and is waited for before the
-    timeout is raised: no counting process outlives the test.
+
+def group_alive(pgid):
+    try:
+        os.killpg(pgid, 0)
+        return True
+    except ProcessLookupError:
+        return False
+    except PermissionError:
+        return True
+
+
+def supervise(argv, timeout, grace=60, env=None):
+    """Run argv to completion, or stop it and every child group it started.
+
+    At the deadline the process is sent SIGTERM, so that the wrapper stops its
+    owned process group and writes its failed receipt. If it has not exited
+    after the grace period, the groups led by its children are found, killed
+    and confirmed gone before the process itself is killed, and the timeout is
+    raised: no counting process outlives the test.
     """
-    process = subprocess.Popen([sys.executable, '-B', str(VERIFY), *map(str, arguments)],
-                               stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+    process = subprocess.Popen(argv, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
                                env=os.environ.copy() if env is None else env)
     try:
         stdout, stderr = process.communicate(timeout=timeout)
     except subprocess.TimeoutExpired:
         process.send_signal(signal.SIGTERM)
         try:
-            process.communicate(timeout=60)
+            process.communicate(timeout=grace)
         except subprocess.TimeoutExpired:
+            groups = child_groups(process.pid)          # read before the children are reparented
+            for pgid in groups:
+                try:
+                    os.killpg(pgid, signal.SIGKILL)
+                except ProcessLookupError:
+                    pass
             process.kill()
             process.communicate()
+            deadline = time.monotonic() + 30
+            while any(group_alive(pgid) for pgid in groups):
+                if time.monotonic() > deadline:
+                    raise RuntimeError('a child process group outlived the test: ' + repr(sorted(groups)))
+                time.sleep(0.05)
         raise
     return subprocess.CompletedProcess(process.args, process.returncode, stdout, stderr)
+
+
+def run_wrapper(*arguments, env=None, timeout=WRAPPER_DEADLINE):
+    """Run verify.py as a reader would, returning the completed process."""
+    return supervise([sys.executable, '-B', str(VERIFY), *map(str, arguments)], timeout, env=env)
+
+
+def package_copy(root, without=()):
+    """Copy the files verify.py reads below tooling/whole_rank_six into root, for patching PACKAGE."""
+    for name in ('VERIFICATION.json', driver.MANIFEST_NAME, driver.SOURCE_NAME, driver.CERTIFICATE_NAME):
+        if name in without:
+            continue
+        target = root / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes((driver.PACKAGE / name).read_bytes())
+    return root
+
+
+def sha256(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def run_in_process(arguments, fake_run_owned, expected=None, inputs=None):
@@ -125,8 +183,10 @@ class FullCheck(unittest.TestCase):
         self.assertTrue(self.result['all_completed_command_groups_exited'])
         pins = json.loads(driver.INPUTS.read_text(encoding='utf-8'))['files']
         self.assertEqual(self.result['verified_inputs'], pins)
-        compiled = (self.out / 'roster_count.c').read_bytes()
-        self.assertEqual(hashlib.sha256(compiled).hexdigest(), pins[driver.SOURCE_NAME]['sha256'])
+        self.assertEqual(self.result['input_manifest'], {'path': driver.MANIFEST_NAME, 'sha256': sha256(driver.INPUTS)})
+        compiled = list(self.out.glob('verified-source-*/roster_count.c'))
+        self.assertEqual(len(compiled), 1)
+        self.assertEqual(sha256(compiled[0]), pins[driver.SOURCE_NAME]['sha256'])
 
     def test_every_literal_and_orbit_total_is_gated(self):
         for q in range(1, 10):
@@ -212,11 +272,20 @@ class FullCheck(unittest.TestCase):
             'not a number': (lines[:first_point] + ['0 x'] + lines[first_point + 1:], 'REFUSED: point'),
             'height count out of range': ([('heights 100000' if l.startswith('heights ') else l) for l in lines], 'height count'),
         }
+        text = '\n'.join(lines) + '\n'
+        raw = {
+            # One 32-byte token must stay one token: it is read as the single value 0, and the layout then fails.
+            'a long token is not split': (text.replace('\n0 0\n', '\n' + '0' * 32 + '\n', 1).encode(), 'REFUSED:'),
+            'a token over the length limit': (text.replace('\n0 0\n', '\n' + '0' * 64 + ' 0\n', 1).encode(), 'token too long'),
+            'a NUL byte inside a token': (text[:-len('end\n')].encode() + b'end\x00junk\n', 'NUL or control byte'),
+        }
+        self.assertIn('\n0 0\n', text)
         with tempfile.TemporaryDirectory() as scratch:
-            for label, (content, message) in cases.items():
+            for label, (content, message) in [*((k, (('\n'.join(c) + '\n').encode(), m)) for k, (c, m) in cases.items()),
+                                               *raw.items()]:
                 with self.subTest(case=label):
                     path = Path(scratch) / 'closure.txt'
-                    path.write_text('\n'.join(content) + '\n', encoding='utf-8')
+                    path.write_bytes(content)
                     process = subprocess.run([str(self.out / 'roster_count'), '--closure', str(path)],
                                              capture_output=True, text=True, timeout=60)
                     self.assertEqual(process.returncode, 2)
@@ -330,24 +399,97 @@ class Refusals(unittest.TestCase):
         self.assertIn('keep generated output outside the source tree', process.stderr)
         self.assertFalse(out.exists())
 
-    def test_drifted_source_or_certificate_refused(self):
-        """A pin that no longer matches the bytes refuses before anything is written or compiled."""
-        pins = json.loads(driver.INPUTS.read_text(encoding='utf-8'))
-        for name in (driver.SOURCE_NAME, driver.CERTIFICATE_NAME):
-            with self.subTest(name=name), tempfile.TemporaryDirectory() as scratch:
-                changed = json.loads(json.dumps(pins))
-                changed['files'][name]['sha256'] = '0' * 64
-                manifest = Path(scratch) / 'INPUTS.json'
-                manifest.write_text(json.dumps(changed), encoding='utf-8')
+    def test_pins_bound_to_the_record(self):
+        """Each layer of the pins refuses before anything is written or launched."""
+        def edit_source(root):
+            path = root / driver.SOURCE_NAME
+            path.write_bytes(path.read_bytes() + b'\n')
+            return path
+
+        def set_pin(root, name, digest, size=None):
+            manifest = root / driver.MANIFEST_NAME
+            pins = json.loads(manifest.read_text(encoding='utf-8'))
+            pins['files'][name]['sha256'] = digest
+            if size is not None:
+                pins['files'][name]['bytes'] = size
+            manifest.write_text(json.dumps(pins, indent=2) + '\n', encoding='utf-8')
+
+        def record_manifest(root):
+            record = root / 'VERIFICATION.json'
+            data = json.loads(record.read_text(encoding='utf-8'))
+            data['roster_count']['source_sha256'][driver.MANIFEST_NAME] = sha256(root / driver.MANIFEST_NAME)
+            record.write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8')
+
+        def source_only(root):
+            edit_source(root)
+
+        def source_and_pin(root):
+            path = edit_source(root)
+            set_pin(root, driver.SOURCE_NAME, sha256(path), path.stat().st_size)
+
+        def source_pin_and_manifest_record(root):
+            source_and_pin(root)
+            record_manifest(root)
+
+        def certificate_pin(root):
+            set_pin(root, driver.CERTIFICATE_NAME, '0' * 64)
+            record_manifest(root)
+
+        cases = {'source edited': (source_only, 'changed input: ' + driver.SOURCE_NAME),
+                 'source and its pin edited': (source_and_pin, 'is not the manifest VERIFICATION.json records'),
+                 'source, pin and recorded manifest digest edited': (source_pin_and_manifest_record, 'the source pin disagrees'),
+                 'certificate pin edited': (certificate_pin, 'the certificate pin disagrees')}
+        for label, (edit, message) in cases.items():
+            with self.subTest(case=label), tempfile.TemporaryDirectory() as scratch:
+                root = package_copy(Path(scratch) / 'package')
+                edit(root)
                 out = Path(scratch) / 'out'
                 calls = []
-                with patch.object(driver, 'INPUTS', manifest), \
+                with patch.object(driver, 'PACKAGE', root), patch.object(driver, 'INPUTS', root / driver.MANIFEST_NAME), \
                         patch.object(driver, 'run_owned', side_effect=replaying(b'', calls=calls)), \
                         patch.object(sys, 'argv', ['verify.py', '--out', str(out)]):
-                    with self.assertRaisesRegex(ValueError, 'changed input: ' + name):
+                    with self.assertRaisesRegex(ValueError, message):
                         driver.main()
                 self.assertFalse(out.exists())
                 self.assertEqual(calls, [])
+
+    def test_control_runs_without_the_certificate(self):
+        """The geometry control needs only the source; the normal run needs the certificate too."""
+        record = json.loads((Path(__file__).resolve().parent / 'INPUTS.json').read_text(encoding='utf-8'))
+        self.assertIn(driver.CERTIFICATE_NAME, record['files'])
+        perturbed = {'schema': 'rank-six-roster-count-v1',
+                     'geometry': {'points': 28, 'rows': 45, 'rows_match_paper_formulas': False},
+                     'counts': {'literal': [42, 850, 0, 0, 0, 0, 0, 0, 0], 'orbits': None,
+                                'orbit_size_sums': None, 'stabilizer_sums': None}, 'closure': None}
+        with tempfile.TemporaryDirectory() as scratch:
+            root = package_copy(Path(scratch) / 'package', without=(driver.CERTIFICATE_NAME,))
+            with patch.object(driver, 'PACKAGE', root), patch.object(driver, 'INPUTS', root / driver.MANIFEST_NAME):
+                calls = []
+                error, result = run_in_process(['--out', Path(scratch) / 'control', '--control', 'perturb-row'],
+                                               replaying(json.dumps(perturbed).encode(), calls=calls))
+                self.assertIn('refused as it must be', str(error))
+                self.assertEqual(calls, ['cc', 'roster_count'])
+                self.assertEqual((result['part_one_status'], result['part_two_status']), ('DISAGREES', 'NOT_RUN'))
+                self.assertEqual(list(result['verified_inputs']), [driver.SOURCE_NAME])
+                out = Path(scratch) / 'normal'
+                with patch.object(sys, 'argv', ['verify.py', '--out', str(out)]):
+                    with self.assertRaisesRegex(ValueError, 'missing or nonregular input: ' + driver.CERTIFICATE_NAME):
+                        driver.main()
+                self.assertFalse(out.exists())
+
+    def test_hard_timeout_stops_the_child_group(self):
+        """A supervised process that ignores SIGTERM: its child's own process group is killed and confirmed gone."""
+        with tempfile.TemporaryDirectory() as scratch:
+            pid_file = Path(scratch) / 'child.pid'
+            script = ('import signal,subprocess,sys,time\n'
+                      'signal.signal(signal.SIGTERM, signal.SIG_IGN)\n'
+                      'child = subprocess.Popen(["sleep", "600"], start_new_session=True)\n'
+                      'open(sys.argv[1], "w").write(str(child.pid))\n'
+                      'time.sleep(600)\n')
+            with self.assertRaises(subprocess.TimeoutExpired):
+                supervise([sys.executable, '-B', '-c', script, str(pid_file)], timeout=3, grace=1)
+            child = int(pid_file.read_text())
+            self.assertFalse(group_alive(child))
 
     def test_missing_compiler_refused(self):
         with tempfile.TemporaryDirectory() as scratch:

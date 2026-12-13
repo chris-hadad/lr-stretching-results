@@ -9,8 +9,13 @@
  * Then, for q = 1..9, count exactly the independent q-subsets of the
  * directions and their orbits under the six permutations.  Independence is
  * decided by a basis of the rational kernel of the chosen directions, kept as
- * integer vectors and updated by fraction-free elimination, with every
- * product, sum and difference checked for 64-bit overflow (see visit()).
+ * integer vectors and updated by fraction-free elimination (see visit()).
+ * Arithmetic: the kernel update, every inner product, the height slacks and
+ * the rank of the rhombus forms check each product, sum and difference for
+ * 64-bit overflow.  The rest is bounded by construction: rhombus coefficients
+ * have magnitude at most 2, an identity side sums at most 64 rows, input
+ * values are at most 1,000,000 in magnitude, and the counters stay below
+ * 6 * C(42,9) < 2^32 in unsigned 64-bit words.
  *
  * Part 2 (only with --closure FILE).  FILE is a plain transcription, written
  * by verify.py, of the repository's CLOSURE-CERTIFICATE.json: its points, its
@@ -398,17 +403,41 @@ static int CCONC[MAXCLAUSES];            /* conclusion row */
 static long long slacks_checked, identity_coordinate_checks;
 static int nidentities, identities_2_2, identities_3_3, identities_other;
 
-/* Input integers are read as tokens and converted with range checks; no value
-   outside [-INPUT_BOUND, INPUT_BOUND] is accepted, so later products cannot
-   meet an unchecked conversion. */
+/* The closure input is read as whole tokens: maximal runs of non-separator
+   bytes, separated by space, tab, carriage return or newline.  A token longer
+   than TOKEN_MAX bytes, a NUL byte or any other control byte refuses, so a
+   token can neither be split in two nor carry a hidden suffix.  Integers are
+   converted with range checks, against INT_MIN and INT_MAX before narrowing
+   and then against [-INPUT_BOUND, INPUT_BOUND], so later products start from
+   small values. */
+#define TOKEN_MAX 63
 #define INPUT_BOUND 1000000L
 
+static int separator(int c) { return c == ' ' || c == '\t' || c == '\r' || c == '\n'; }
+
+/* Reads the next token into token[0..TOKEN_MAX]; returns 0 at end of input. */
+static int read_token(FILE *f, char *token) {
+    int c, n = 0;
+    while ((c = getc(f)) != EOF && separator(c)) {}
+    while (c != EOF && !separator(c)) {
+        if (c < 32 || c == 127) refuse("closure input holds a NUL or control byte");
+        if (n == TOKEN_MAX) refuse("closure input token too long");
+        token[n++] = (char)c;
+        c = getc(f);
+    }
+    if (ferror(f)) refuse("closure input read error");
+    token[n] = 0;
+    return n > 0;
+}
+
 static void read_int(FILE *f, int *value, const char *what) {
-    char token[32], *end;
-    if (fscanf(f, "%31s", token) != 1) refuse(what);
+    char token[TOKEN_MAX + 1], *end;
+    if (!read_token(f, token)) refuse(what);
     errno = 0;
     long v = strtol(token, &end, 10);
-    if (end == token || *end || errno == ERANGE || v < -INPUT_BOUND || v > INPUT_BOUND) refuse(what);
+    if (end == token || *end || errno == ERANGE) refuse(what);
+    if (v < INT_MIN || v > INT_MAX) refuse(what);
+    if (v < -INPUT_BOUND || v > INPUT_BOUND) refuse(what);
     *value = (int)v;
 }
 
@@ -418,8 +447,8 @@ static void read_count(FILE *f, int *value, int low, int high, const char *what)
 }
 
 static void expect_word(FILE *f, const char *word) {
-    char buffer[64];
-    if (fscanf(f, "%63s", buffer) != 1 || strcmp(buffer, word) != 0) refuse("closure input layout");
+    char token[TOKEN_MAX + 1];
+    if (!read_token(f, token) || strcmp(token, word) != 0) refuse("closure input layout");
 }
 
 static void load_closure(const char *path) {
@@ -528,10 +557,9 @@ static void load_closure(const char *path) {
     }
     expect_word(f, "end");
     {
-        char extra;
-        if (fscanf(f, " %c", &extra) != EOF) refuse("closure input continues after its end marker");
+        char extra[TOKEN_MAX + 1];
+        if (read_token(f, extra)) refuse("closure input continues after its end marker");
     }
-    if (ferror(f)) refuse("closure input read error");
     fclose(f);
     closure_loaded = 1;
 }

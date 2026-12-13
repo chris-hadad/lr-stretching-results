@@ -22,6 +22,7 @@ import os
 import resource
 import signal
 import sys
+import tempfile
 import time
 from pathlib import Path
 
@@ -32,6 +33,7 @@ from runtime import run_owned  # noqa: E402
 
 SOURCE_NAME = 'roster_count/roster_count.c'
 CERTIFICATE_NAME = 'closure/CLOSURE-CERTIFICATE.json'
+MANIFEST_NAME = 'roster_count/INPUTS.json'
 # The pinned inputs, by path below tooling/whole_rank_six: the counting program's
 # source and the closure certificate (whose SHA-256 VERIFICATION.json records as
 # geometry.closure_certificate_sha256). Both are checked before anything runs.
@@ -187,30 +189,52 @@ def mismatch_message(rows):
                      for r in bad)
 
 
-def verified_inputs(manifest=None):
-    """Read the pinned inputs and refuse any whose bytes differ from INPUTS.json.
+def verified_inputs(names, manifest=None):
+    """Read the pinned inputs, refusing a manifest or an input the package's record does not bind.
+
+    The manifest is bound to VERIFICATION.json, which every wrapper of this
+    package treats as its record: the manifest's own SHA-256 and its source pin
+    must equal roster_count.source_sha256, and its certificate pin must equal
+    both roster_count.retained_total.closure_certificate_sha256 and
+    geometry.closure_certificate_sha256. Then each named input is read once and
+    must match its pin.
 
     Args:
+        names: The inputs to read, by path below tooling/whole_rank_six.
         manifest: The pin file; INPUTS.json beside this wrapper when omitted.
 
     Returns:
-        The verified bytes of each input, by its path below tooling/whole_rank_six.
+        The verified bytes of each named input, and the manifest's SHA-256.
 
     Raises:
-        ValueError: The declaration is incomplete, or an input is missing, not a
-            regular file, or changed.
+        ValueError: The manifest is incomplete or disagrees with the record, or
+            an input is missing, not a regular file, or changed.
     """
-    pins = json.loads((INPUTS if manifest is None else manifest).read_text(encoding='utf-8'))
-    need(pins.get('schema') == 'rank-six-roster-count-inputs-v1'
+    manifest_bytes = (INPUTS if manifest is None else manifest).read_bytes()
+    manifest_sha256 = hashlib.sha256(manifest_bytes).hexdigest()
+    pins = json.loads(manifest_bytes)
+    need(type(pins) is dict and pins.get('schema') == 'rank-six-roster-count-inputs-v1'
          and set(pins.get('files', {})) == {SOURCE_NAME, CERTIFICATE_NAME}, 'complete roster-count input declaration')
+    record = json.loads((PACKAGE / 'VERIFICATION.json').read_text(encoding='utf-8'))
+    entry = record.get('roster_count', {})
+    recorded = entry.get('source_sha256', {})
+    need(manifest_sha256 == recorded.get(MANIFEST_NAME),
+         MANIFEST_NAME + ' is not the manifest VERIFICATION.json records (roster_count.source_sha256)')
+    need(pins['files'][SOURCE_NAME]['sha256'] == recorded.get(SOURCE_NAME),
+         'the source pin disagrees with VERIFICATION.json roster_count.source_sha256')
+    certificate_pin = pins['files'][CERTIFICATE_NAME]['sha256']
+    need(certificate_pin == record.get('geometry', {}).get('closure_certificate_sha256')
+         == entry.get('retained_total', {}).get('closure_certificate_sha256'),
+         'the certificate pin disagrees with VERIFICATION.json geometry.closure_certificate_sha256')
     data = {}
-    for name, pin in pins['files'].items():
+    for name in names:
+        pin = pins['files'][name]
         path = PACKAGE / name
         need(path.is_file() and not path.is_symlink(), 'missing or nonregular input: ' + name)
         raw = path.read_bytes()
         need(len(raw) == pin['bytes'] and hashlib.sha256(raw).hexdigest() == pin['sha256'], 'changed input: ' + name)
         data[name] = raw
-    return data
+    return data, manifest_sha256
 
 
 def main():
@@ -227,7 +251,8 @@ def main():
          'keep generated output outside the source tree')
     control = args.control != 'none'
     wrapper_sha256 = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
-    inputs = verified_inputs()
+    # The geometry control never reads the certificate, so it requires only the source.
+    inputs, manifest_sha256 = verified_inputs([SOURCE_NAME] if control else [SOURCE_NAME, CERTIFICATE_NAME])
     out.mkdir()
     started = time.monotonic()
     records = []
@@ -248,9 +273,11 @@ def main():
 
     status, reason, rows, values = 'FAILED', None, None, None
     try:
-        # The compiler sees only the verified bytes, copied into the output directory.
-        snapshot = out / 'roster_count.c'
-        snapshot.write_bytes(inputs[SOURCE_NAME])
+        # The compiler sees only the verified bytes, written to a new read-only
+        # file in a private (mode 0700) directory and checked again after compiling.
+        snapshot = Path(tempfile.mkdtemp(prefix='verified-source-', dir=out)) / 'roster_count.c'
+        with os.fdopen(os.open(snapshot, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o400), 'wb') as handle:
+            handle.write(inputs[SOURCE_NAME])
         command = [str(out / 'roster_count')]
         if control:
             command += ['--perturb-row', '0']
@@ -258,6 +285,8 @@ def main():
             _write_closure_input(json.loads(inputs[CERTIFICATE_NAME]), out / 'closure-input.txt')
             command += ['--closure', str(out / 'closure-input.txt')]
         run('compile', [args.cc, '-std=c99', '-O2', str(snapshot), '-o', str(out / 'roster_count')], 300)
+        need(hashlib.sha256(snapshot.read_bytes()).hexdigest() == hashlib.sha256(inputs[SOURCE_NAME]).hexdigest(),
+             'the verified source copy changed during compilation')
         run('count', command, 3600)
         record = json.loads((out / 'count.stdout').read_text(encoding='utf-8'))
         need(type(record) is dict and record.get('schema') == 'rank-six-roster-count-v1', 'unexpected counting report')
@@ -272,8 +301,6 @@ def main():
         if values.get('closure.first_disagreement'):
             message += '; first disagreement of the two closure bounds: ' + json.dumps(values['closure.first_disagreement'])
         need(not message, 'mismatch: ' + message)
-        need(hashlib.sha256(snapshot.read_bytes()).hexdigest() == hashlib.sha256(inputs[SOURCE_NAME]).hexdigest(),
-             'compiled source snapshot changed during the run')
         status = STATUS
     except BaseException as error:
         reason = repr(error)
@@ -305,7 +332,8 @@ def main():
             'whole_rank_six_verified': False,
             'verified_inputs': {name: {'bytes': len(raw), 'sha256': hashlib.sha256(raw).hexdigest()}
                                 for name, raw in inputs.items()},
-            'compiled_source': 'roster_count.c in this directory, a copy of the verified bytes of ' + SOURCE_NAME,
+            'input_manifest': {'path': MANIFEST_NAME, 'sha256': manifest_sha256},
+            'compiled_source': 'verified-source-*/roster_count.c in this directory, a read-only copy of the verified bytes of ' + SOURCE_NAME,
             'wrapper_sha256': wrapper_sha256,
             'seconds': time.monotonic() - started,
             'largest_child_max_rss': usage, 'largest_child_max_rss_unit': 'bytes' if sys.platform == 'darwin' else 'kilobytes',
