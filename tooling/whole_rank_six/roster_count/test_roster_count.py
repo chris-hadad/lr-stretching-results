@@ -2,8 +2,8 @@
 """Checks of the roster count: the full run, its controls, an independent small enumeration, refusals.
 
 Run from the repository root: python3 -B tooling/whole_rank_six/roster_count/test_roster_count.py
-It compiles and runs the counting program twice (the full check and the
-perturbed-geometry control), about a minute in all on the publication host.
+It runs the counting program three times (the full check, the perturbed-geometry
+control and the weakened-identity control), under two minutes on the publication host.
 """
 from __future__ import annotations
 
@@ -99,6 +99,50 @@ class FullCheck(unittest.TestCase):
             self.assertEqual(result['status'], 'FAILED')
             self.assertEqual(result['part_one_status'], 'DISAGREES')
             self.assertEqual(result['part_two_status'], 'AGREES')
+
+    def test_weakened_lower_bound_reports_first_disagreement(self):
+        """Without the six-row identity the identity closure is too small on some branches; the check must say where."""
+        lines = (self.out / 'closure-input.txt').read_text(encoding='utf-8').splitlines()
+        start = lines.index('identities 103')
+        self.assertEqual(lines[start + 103].split()[0], '6')     # the displayed six-row identity is last
+        weakened = lines[:start] + ['identities 102'] + lines[start + 1:start + 103] + ['end']
+        with tempfile.TemporaryDirectory() as scratch:
+            path = Path(scratch) / 'closure-102.txt'
+            path.write_text('\n'.join(weakened) + '\n', encoding='utf-8')
+            process = subprocess.run([str(self.out / 'roster_count'), '--closure', str(path)],
+                                     capture_output=True, timeout=3600)
+            self.assertEqual(process.returncode, 0, process.stderr)
+            record_bytes = process.stdout
+        closure = json.loads(record_bytes)['closure']
+        self.assertGreater(closure['branch_disagreements'], 0)
+        self.assertEqual(closure['retained_upper'], driver.EXPECTED['closure.retained_upper'][0])
+        self.assertGreater(closure['retained_lower'], closure['retained_upper'])
+        first = closure['first_disagreement']
+        self.assertEqual((first['retained_upper'], first['retained_lower']), (False, True))
+
+        def replay(command, stdout, stderr, timeout, env):
+            if Path(command[0]).name == 'roster_count':
+                stdout.write(record_bytes)
+            return {'argv': command, 'exit': 0, 'owned_process_group_exited': True}
+
+        handlers = {sig: signal.getsignal(sig) for sig in (signal.SIGTERM, signal.SIGINT)}
+        with tempfile.TemporaryDirectory() as scratch:
+            out = Path(scratch) / 'weakened'
+            try:
+                with patch.object(driver, 'run_owned', side_effect=replay), \
+                        patch.object(sys, 'argv', ['verify.py', '--out', str(out)]), \
+                        patch('builtins.print'):
+                    with self.assertRaises(ValueError) as caught:
+                        driver.main()
+            finally:
+                for sig, handler in handlers.items():
+                    signal.signal(sig, handler)
+            message = str(caught.exception)
+            self.assertIn('closure.retained_lower computed', message)
+            self.assertIn('closure.branch_disagreements computed', message)
+            self.assertIn('first disagreement of the two closure bounds: ' + json.dumps(first), message)
+            result = json.loads((out / 'RESULT.json').read_text(encoding='utf-8'))
+            self.assertEqual((result['part_one_status'], result['part_two_status']), ('AGREES', 'DISAGREES'))
 
     def test_small_cases_match_an_independent_enumeration(self):
         """q <= 3 by a slow Python enumeration, built from the paper's A, B, C formulas."""

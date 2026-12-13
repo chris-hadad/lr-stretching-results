@@ -2690,8 +2690,8 @@
     },
     {
       "path": "whole_rank_six/README.md",
-      "bytes": 14245,
-      "sha256": "1a91f8184bdf64f16249af373c896fb5245eac57db3f0a8d3edd0c62c43bd311",
+      "bytes": 14388,
+      "sha256": "48ece0e58f0b07bd25c1bf01020bf9448ff9397bb0f4da67f61b7e6b8c0900d3",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -2702,6 +2702,11 @@
         {
           "previous_included_sha256": "45a0c0e8f752c7d753ee8372b315e4b3ee12f1a102dca6c1c7f281a0ff9f5836",
           "current_included_sha256": "1a91f8184bdf64f16249af373c896fb5245eac57db3f0a8d3edd0c62c43bd311",
+          "date": "2026-12-12"
+        },
+        {
+          "previous_included_sha256": "1a91f8184bdf64f16249af373c896fb5245eac57db3f0a8d3edd0c62c43bd311",
+          "current_included_sha256": "48ece0e58f0b07bd25c1bf01020bf9448ff9397bb0f4da67f61b7e6b8c0900d3",
           "date": "2026-12-12"
         }
       ]
@@ -3712,10 +3717,17 @@
     },
     {
       "path": "whole_rank_six/roster_count/test_roster_count.py",
-      "bytes": 13329,
-      "sha256": "dba31e448768cf139664617f4a9ec518f911a65afc8bc7fc25a2f95385ccf4ce",
+      "bytes": 16150,
+      "sha256": "26d4fcf729e7e84b2de48a5eb601ce638c180ad129fb72288a8d13e79e8d7675",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
-      "publication_update_note": "Added in the amended edition of December 2026: the support-roster count check, which computes the independent normal-set and orbit counts from the paper's definitions and the retained nine-normal total from the closure certificate."
+      "publication_update_note": "Added in the amended edition of December 2026: the support-roster count check, which computes the independent normal-set and orbit counts from the paper's definitions and the retained nine-normal total from the closure certificate.",
+      "publication_refresh_history": [
+        {
+          "previous_included_sha256": "dba31e448768cf139664617f4a9ec518f911a65afc8bc7fc25a2f95385ccf4ce",
+          "current_included_sha256": "26d4fcf729e7e84b2de48a5eb601ce638c180ad129fb72288a8d13e79e8d7675",
+          "date": "2026-12-12"
+        }
+      ]
     },
     {
       "path": "whole_rank_six/roster_count/verify.py",

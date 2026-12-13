@@ -104,8 +104,10 @@ release. It establishes the numbers that the roster's row count and the
 coverage check's totals are compared with. It computes no scalar and no field.
 [test_roster_count.py](roster_count/test_roster_count.py) runs the full check,
 a control with one recorded number changed, a control with one rhombus row
-altered, an independent slow Python enumeration of the sets of at most three
-directions, and the wrapper's refusals; it takes about a minute. The check was
+altered, a control without the six-row identity (the lower bound then retains
+106 orbits the upper bound excludes, and the check reports the first), an
+independent slow Python enumeration of the sets of at most three directions,
+and the wrapper's refusals; it takes under two minutes. The check was
 added in the amended edition of December 2026, after a reading of the paper
 found that no shipped program computed these counts.
 
