@@ -187,7 +187,7 @@ The research program that produced this collection ended in December 2026. The
 collection records its findings at their stated evidence level. Its last planned
 update, in December 2026, brought the amended rank-six paper and the status of
 the Lean formalization at its end. It is no longer updated, except for a dated
-correction to [Current status](README.md#current-status) and the [check record](results/external-counterexample-check/README.md). The rank-six theorem
+correction to [Current status](README.md#current-status), the [check record](results/external-counterexample-check/README.md) and the paper's identifiers. The rank-six theorem
 is published as a computer-assisted proof; its Lean formalization was ended on
 11 December 2026, before it reached an unconditional kernel-checked proof, and
 no journal submission has been made. The regular-weight

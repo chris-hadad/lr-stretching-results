@@ -4,7 +4,7 @@
 
 ## Terms used in this record
 
-- **The library**: the KttRankSix Lean library at commit `19a6ead1b0b7f478f377d3c0edeee43ff704623a`, which defines the statement `KttRankSix.Assembly.HBeta 4` that this certificate proves.
+- **The library**: the KttRankSix Lean library at commit `ac2ad588c86ecca8c5aa52b5a172e3d6645a7700` (development id `19a6ead`, the same files), which defines the statement `KttRankSix.Assembly.HBeta 4` that this certificate proves.
 - **Wire**: the Lean theorem that assembles a certificate's checked modules into a proof of the statement `HBeta 4`. The **wire of record** is the one that carries the label. The **second wire**, `N70.C4.WireA.wire`, is a second, independent wire to the same statement (the laboratory calls it the σ wire).
 - **Server, batch, seal**: the certificate was built on one rented server (the "host"). A **batch** is a set of jobs run there from inputs fixed in advance: its `batch.json` and its `SHA256SUMS` list of inputs are **sealed**, and the batch runs only after its `batch.json` digest is approved in the laboratory's committed ledger of server batches (an `APPROVED` line).
 - **The three batches of this record**: **C**, the production build `lean-20261116-c4prodc`; **D**, the second build `lean-20261116-c4prodd`; and the **audit batch** `lean-20261120-c4audit`, which re-checked C's compiled tree on the server where it lay ("in place").
@@ -15,7 +15,7 @@
 - **Trace**: the file Lean's build tool (Lake) keeps beside each compiled module, which names the `lean` program that built it. **Toolchain link**: each build job's link to the server's shared Lean installation.
 - **Source sweep**: a tool that reads every source file as Lean's lexer reads it, using the table of the 968 tokens the imported modules declare (the **token table**), and lists every occurrence of a dangerous token (`sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe` and the others the tool names). A root is **CERTIFIED** when every listed occurrence outside named files lies in a comment. The package has two source roots, `N70` and `SigmaN`, each swept on its own; a root is certified for the files the sweep certifies, and in `N70` the two wire check files were not certified but read by hand (§4).
 - **Attack and arm**: the Lean runner's names for a family of launches and for one launch in it; they label run-log lines and launch records.
-- **Binding**: the check, read at the laboratory, that the `HBeta` in the package is the library's `HBeta` at `19a6ead`.
+- **Binding**: the check, read at the laboratory, that the `HBeta` in the package is the library's `HBeta` at `ac2ad58`.
 - **Label tool and labels**: the project's label tool (`seam_check.py label-record`, at its fixed version `1fd32c4a…`) writes one of three labels. **KERNEL**: accepted by Lean's kernel with only the standard axioms. **NATIVE**: accepted only by compiled evaluation. **STATED**: stated without a proof. Under the project's rules the server executes and the laboratory's machine decides and labels, and a label requires a passed replay of each module the label record names.
 - **Read plan**: the document, fixed before a batch's return was read, that says what each record must show and how the audit's word is decided (its §8 gives the rule; "the audit's word" is that rule's verdict).
 - **Twins**: altered copies of real records, on which the labelling reader's own programs were shown to refuse.
@@ -26,7 +26,7 @@
 
 The label was written by the formal project's labelling reader for c₄ on 20 November 2026 (clock `2026-11-20T13:06:23Z`, from `date -u`), after the laboratory's dated note "THE AUDIT BATCH IS HOME" (laboratory commit `227e422983`). The reader worked in two phases, A and B; this record is phase B's. The record files named below are that reader's.
 
-**In plain words.** c₄'s main result is the Lean theorem `N70.C4.Wire.wire`. It states `KttRankSix.Assembly.HBeta 4`, built on the KttRankSix library at commit `19a6ead`. It was built on the rented server as batch `lean-20261116-c4prodc` (C), built a second time as `lean-20261116-c4prodd` (D), and then audited in place as `lean-20261120-c4audit`. The labelling reader read every record those runs returned with readers of its own, written without seeing the batch's own readers.
+**In plain words.** c₄'s main result is the Lean theorem `N70.C4.Wire.wire`. It states `KttRankSix.Assembly.HBeta 4`, built on the KttRankSix library at commit `ac2ad58`. It was built on the rented server as batch `lean-20261116-c4prodc` (C), built a second time as `lean-20261116-c4prodd` (D), and then audited in place as `lean-20261120-c4audit`. The labelling reader read every record those runs returned with readers of its own, written without seeing the batch's own readers.
 - **What was checked.** The Lean kernel accepts the theorem. Its statement is exactly the library's `HBeta 4`. It uses only Lean's three standard axioms. Every one of the 9,490 compiled modules it rests on replayed through the kernel, with each file's bytes unchanged. The second build is byte-for-byte the same as the first. The source sweep finds no hidden escape in the 7,254 files it certifies; the remaining two, the check files, are each read by hand.
 - **Agreement.** Every section the audit's read plan names reads the same at the laboratory as it read on the server, and there was no alarm.
 - **The label.** `N70.C4.Wire.wire` carries the label **KERNEL**. The second wire, `N70.C4.WireA.wire`, read the same way and has its record written beside it.
@@ -41,7 +41,7 @@ The label was written by the formal project's labelling reader for c₄ on 20 No
 | **Its statement** | `KttRankSix.Assembly.HBeta 4`, the library's `HBeta`, by the kernel (§2 below) and by the binding read at the laboratory (record `binding-home-1.json`) |
 | **Its axioms** | `propext`, `Classical.choice`, `Quot.sound` (the census row's axiom list and the walk agree; no forbidden dependency) |
 | **The package** | C's returned package, `lean-20261116-c4prodc`. Its `batch.json` is `df2efe943a3ce1c0e3193bd067ed68d217fe00bae79048059bdbcdbd7bca4ee4`, APPROVED in the laboratory's ledger of server batches (line committed at laboratory commit `d2c8a63b5e`). Its `RETURNED.json` manifest is `0cc1bd2b80afa2fabec929bb92828c1c5f2ae90ebd472578a240ed085720611e`, and the package's own manifest, `PACKAGE.json`, is `258eb16863fd3c4f5e4fe513a6c22e77bdd7d1db006fa9840f6667384d794ac6` (held to that receipt) |
-| **Against the library commit** | `19a6ead1b0b7f478f377d3c0edeee43ff704623a` (KttRankSix) |
+| **Against the library commit** | `ac2ad588c86ecca8c5aa52b5a172e3d6645a7700` (KttRankSix) |
 | **The audit's word** | **PASSED**, by the read plan's §8 rule, read at the laboratory and on the server alike (§3 below) |
 | **The record** | the label record `label-record-wire.json` (`141ab8003292ed0d78849139d14bfb593687d76ca5d1387328d8b86f8dd656ab`): one row, `N70.C4.Wire.wire`, `theorem`, `KERNEL` |
 
@@ -132,6 +132,8 @@ Each wire's row is §1 HELD, §2 PASS with the binding HELD, §3 COMPLETE, §4 W
 
 > The post-production audit of c₄ (`lean-20261120-c4audit`, on `lean-20261116-c4prodc` at `df2efe94…`, read in place) for `N70.C4.Wire.wire`: its statement is `HBeta 4` by the kernel, `HBeta` the library's at `19a6ead` by the binding read at the laboratory, with its axioms within `propext`, `Classical.choice`, `Quot.sound` and no forbidden dependency; all 9,490 compiled modules replayed by the kernel in place through the sealed dispatcher, each receipt's `.olean` digest equal to C's build record before and after its replay; its closure (9,485 modules) whole by an independent walker on the launch's search path, against C's 32 build records and both receipt sets; C's folder unchanged between the batch's start and its end, its two listings equal over their declared roots (both project folders whole, C's `out/` and C's jobs' toolchain links); its launch inputs, the shared toolchain and the packages' metadata equal to C's records at both. No record binds the order of each launch's search path, or the packages' bytes, between those two observations.
 
+[The record's sentence names the library's commit by its id in the project's own copy, `19a6ead`; in the public Lean repository that commit is `ac2ad58`.]
+
 For `N70.C4.WireA.wire`, the same sentence with its own name and `<n>` = 9,482.
 
 ## 4. Link 10: the two sentences, and the check files read by hand
@@ -165,7 +167,7 @@ From line 259, column 16, to the end (line 373), each tail was read by hand. The
 
 This section is the original's §6, in full.
 
-- **One declaration.** Only `N70.C4.Wire.wire` (and, beside it, `N70.C4.WireA.wire`) in C's package at `df2efe94…`, against the library at `19a6ead`. No other declaration, package or commit is labelled.
+- **One declaration.** Only `N70.C4.Wire.wire` (and, beside it, `N70.C4.WireA.wire`) in C's package at `df2efe94…`, against the library at `ac2ad58`. No other declaration, package or commit is labelled.
 - **What no record binds** (the audit read plan's §8 sentence): the order of each launch's search path, and the packages' bytes, between the batch's start and end observations. Only the packages' metadata is read (§1).
 - **The pinned upstream build.** Mathlib, Std, Lean and Init are the pinned upstream build, outside the roster: the 76 upstream imports are resolved on the search path but their bytes are not re-hashed.
 - **The second kernel.** A check of the certificate by a second, independent kernel implementation (the laboratory's `kernel2` batch) is a lead, never part of this label. Its first run failed on its own driver (the dated note of 12:38:33Z) and touched nothing here.

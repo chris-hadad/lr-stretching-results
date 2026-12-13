@@ -4,8 +4,8 @@
   "files": [
     {
       "path": "BUILD.json",
-      "bytes": 9714,
-      "sha256": "c39455bf6508c12a0d0a82f17ef6c2ce96c883e8fb224682dc596816c8ee42e6",
+      "bytes": 13144,
+      "sha256": "568395b6118312fea79113aa506a4803cb8cbabb3c8b3cdcf365383324d28263",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -13,13 +13,19 @@
           "previous_included_sha256": "5bb35ddcc49f68a55245d21fa3c5b301a06eaaefe65f4b4f2887a34ab7b9b684",
           "current_included_sha256": "c39455bf6508c12a0d0a82f17ef6c2ce96c883e8fb224682dc596816c8ee42e6",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
+        },
+        {
+          "date": "2026-12-13",
+          "previous_included_sha256": "c39455bf6508c12a0d0a82f17ef6c2ce96c883e8fb224682dc596816c8ee42e6",
+          "current_included_sha256": "568395b6118312fea79113aa506a4803cb8cbabb3c8b3cdcf365383324d28263",
+          "transformation": "December 2026 update, 13 December: the Lean library's commit ids on the formalization pages and in the paper replaced by those of its public repository, the paper rebuilt with its source archive and build record, and the provision on corrections widened to the paper's identifiers; mathematical results keep their stated scopes."
         }
       ]
     },
     {
       "path": "README.md",
       "bytes": 7123,
-      "sha256": "40f636755f4fae29e3d73e3ef66324011e4c097bef1988ccae96c4adae6174b6",
+      "sha256": "07f4da4e926ac237772d24379ac15217b9aa74902ac367883b2a15d5c3f04e82",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -32,6 +38,12 @@
           "previous_included_sha256": "592c3677071ebdb036dbf3b8e92961e02f622320f5e4b1d48f0519eecc8df366",
           "current_included_sha256": "40f636755f4fae29e3d73e3ef66324011e4c097bef1988ccae96c4adae6174b6",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
+        },
+        {
+          "date": "2026-12-13",
+          "previous_included_sha256": "40f636755f4fae29e3d73e3ef66324011e4c097bef1988ccae96c4adae6174b6",
+          "current_included_sha256": "07f4da4e926ac237772d24379ac15217b9aa74902ac367883b2a15d5c3f04e82",
+          "transformation": "December 2026 update, 13 December: the Lean library's commit ids on the formalization pages and in the paper replaced by those of its public repository, the paper rebuilt with its source archive and build record, and the provision on corrections widened to the paper's identifiers; mathematical results keep their stated scopes."
         }
       ]
     },
@@ -52,7 +64,7 @@
     {
       "path": "rank-six-preprint-source.tar.gz",
       "bytes": 3269779,
-      "sha256": "fd25fbc4663ca0e6adda85a5c26ca88379e2dfdf35acb385fa9dda76b827b227",
+      "sha256": "61928e4dd695b5f5087f46f63c67f7fb23c5a992198e7405f68ddb022bc0ec9f",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -60,13 +72,19 @@
           "previous_included_sha256": "e5fedcaf2fe089c711d138f4ddd8378ef53e564dd1b433de0e748917d4c6cb1f",
           "current_included_sha256": "fd25fbc4663ca0e6adda85a5c26ca88379e2dfdf35acb385fa9dda76b827b227",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
+        },
+        {
+          "date": "2026-12-13",
+          "previous_included_sha256": "fd25fbc4663ca0e6adda85a5c26ca88379e2dfdf35acb385fa9dda76b827b227",
+          "current_included_sha256": "61928e4dd695b5f5087f46f63c67f7fb23c5a992198e7405f68ddb022bc0ec9f",
+          "transformation": "December 2026 update, 13 December: the Lean library's commit ids on the formalization pages and in the paper replaced by those of its public repository, the paper rebuilt with its source archive and build record, and the provision on corrections widened to the paper's identifiers; mathematical results keep their stated scopes."
         }
       ]
     },
     {
       "path": "rank-six.pdf",
-      "bytes": 570826,
-      "sha256": "579eaf3c7ea9cc37fbc57350c42482b75274d3c01540ad2271b157428bafd60c",
+      "bytes": 570918,
+      "sha256": "4352a32f91c4a49ac89ade9b58ab58c5b3ce60b282f85030bf7b31712db43b1b",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -74,13 +92,19 @@
           "previous_included_sha256": "743058e010a91d52995b2f8b4d3e1c2cfc64d3791c4fc3ca8768130e0735c1ee",
           "current_included_sha256": "579eaf3c7ea9cc37fbc57350c42482b75274d3c01540ad2271b157428bafd60c",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
+        },
+        {
+          "date": "2026-12-13",
+          "previous_included_sha256": "579eaf3c7ea9cc37fbc57350c42482b75274d3c01540ad2271b157428bafd60c",
+          "current_included_sha256": "4352a32f91c4a49ac89ade9b58ab58c5b3ce60b282f85030bf7b31712db43b1b",
+          "transformation": "December 2026 update, 13 December: the Lean library's commit ids on the formalization pages and in the paper replaced by those of its public repository, the paper rebuilt with its source archive and build record, and the provision on corrections widened to the paper's identifiers; mathematical results keep their stated scopes."
         }
       ]
     },
     {
       "path": "rank-six.tex",
       "bytes": 91604,
-      "sha256": "03403d01184464e75ba9de362cf07a984d7919cbc3cc8d2a972e2656d80b5ebc",
+      "sha256": "c7e3a22544a5c38e4b353ad8144c1580233c423fad763e8b0fbbfe46b2225611",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -88,6 +112,12 @@
           "previous_included_sha256": "979109a7520da2990c0a3d925b43cfbc38493a93d2177f2cff676a60a4e392d2",
           "current_included_sha256": "03403d01184464e75ba9de362cf07a984d7919cbc3cc8d2a972e2656d80b5ebc",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
+        },
+        {
+          "date": "2026-12-13",
+          "previous_included_sha256": "03403d01184464e75ba9de362cf07a984d7919cbc3cc8d2a972e2656d80b5ebc",
+          "current_included_sha256": "c7e3a22544a5c38e4b353ad8144c1580233c423fad763e8b0fbbfe46b2225611",
+          "transformation": "December 2026 update, 13 December: the Lean library's commit ids on the formalization pages and in the paper replaced by those of its public repository, the paper rebuilt with its source archive and build record, and the provision on corrections widened to the paper's identifiers; mathematical results keep their stated scopes."
         }
       ]
     }

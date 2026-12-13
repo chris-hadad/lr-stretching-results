@@ -4,7 +4,7 @@
 
 ## Terms used in this record
 
-- **The library**: the KttRankSix Lean library at commit `19a6ead1b0b7f478f377d3c0edeee43ff704623a`, which defines the statement `KttRankSix.Assembly.HBeta 3` that this certificate proves.
+- **The library**: the KttRankSix Lean library at commit `ac2ad588c86ecca8c5aa52b5a172e3d6645a7700` (development id `19a6ead`, the same files), which defines the statement `KttRankSix.Assembly.HBeta 3` that this certificate proves.
 - **Wire**: the Lean theorem that assembles a certificate's checked modules into a proof of the statement `HBeta 3`. The **wire of record** is the one that carries the label. The **second wire**, `N70.C3.WireA.wire`, is a second, independent wire to the same statement (the laboratory calls it the σ wire).
 - **Server, batch, seal**: the certificate was built on one rented server (the "host"). A **batch** is a set of jobs run there from inputs fixed in advance: its `batch.json` and its `SHA256SUMS` list of inputs are **sealed**, and the batch runs only after its `batch.json` digest is approved in the laboratory's committed ledger of server batches (an `APPROVED` line).
 - **The three batches of this record**: **C**, the production build `lean-20261123-c3prodc`; **D**, the second build `lean-20261123-c3prodd`; and the **audit batch** `lean-20261129-c3audit`, which re-checked C's compiled tree on the server where it lay ("in place"). In the original, `<R>` names C's return and `<Q>` the audit batch's. **The front** is the batch that finished on the server just before the audit batch was admitted.
@@ -17,7 +17,7 @@
 - **Attack and arm**: the Lean runner's names for a family of launches and for one launch in it; they label run-log lines and launch records.
 - **Grade**: the certificate's degree; "grade 3" is the degree-three certificate.
 - **The walk record's forms**: a launch's record of its walk over a sibling batch's folders comes in two forms. Form (a) is a launch onto one of the production's projects: its walk covers exactly that project's folders, any folder it found absent being one of seven shared packages. Form (b) is a launch's walk of its own dispatcher build.
-- **Binding**: the check, read at the laboratory, that the `HBeta` in the package is the library's `HBeta` at `19a6ead`.
+- **Binding**: the check, read at the laboratory, that the `HBeta` in the package is the library's `HBeta` at `ac2ad58`.
 - **Label tool and labels**: the project's label tool (`seam_check.py label-record`, at its fixed version `1fd32c4a…`) writes one of three labels. **KERNEL**: accepted by Lean's kernel with only the standard axioms. **NATIVE**: accepted only by compiled evaluation. **STATED**: stated without a proof. Under the project's rules the server executes and the laboratory's machine decides and labels, and a label requires a passed replay of each module the label record names.
 - **The Lean runner and its forms**: every Lean process of the project runs through one program, `lean_run.py`. Its successive versions are its numbered **forms**; C was built under the sixth form (`4c9f2f82…`), and the live file at labelling time was the ninth (`df926d9a…`).
 - **Read plan**: the document, fixed before a batch's return was read, that says what each record must show and how the audit's word is decided. C's production read plan has a §7 (the label chain) and an Addendum 1; the audit's word follows the degree-four plan's §8 as changed by the degree-three plan.
@@ -29,7 +29,7 @@
 
 The label was written by the formal project's labelling reader for c₃, in its phase B, on 30 November 2026 (clock `2026-11-30T15:46:21Z`, from `date -u`), after the laboratory's dated note "c₃'s audit batch is HOME" (laboratory commit `21e7565ef3d`). The record files named below are that reader's.
 
-**In plain words.** c₃'s main result is the Lean theorem `N70.C3.Wire.wire`. It states `KttRankSix.Assembly.HBeta 3`, built on the KttRankSix library at commit `19a6ead`. It is the third of the four finite-certificate leaves the rank-six positivity theorem rests on. How it was built and audited:
+**In plain words.** c₃'s main result is the Lean theorem `N70.C3.Wire.wire`. It states `KttRankSix.Assembly.HBeta 3`, built on the KttRankSix library at commit `ac2ad58`. It is the third of the four finite-certificate leaves the rank-six positivity theorem rests on. How it was built and audited:
 - It was built on the rented server as batch `lean-20261123-c3prodc` (C).
 - It was built a second time as `lean-20261123-c3prodd` (D).
 - It was then audited in place as `lean-20261129-c3audit`.
@@ -59,7 +59,7 @@ The labelling reader read every record those runs returned with readers of its o
 | **Its statement** | `KttRankSix.Assembly.HBeta 3`, the library's `HBeta`. Held by the kernel (§3, job `a01-check`) and by the binding read at the laboratory (record `binding-home-1.json`, `242dc2eb…`) |
 | **Its axioms** | `propext`, `Classical.choice`, `Quot.sound`. The census row's axiom list and the walk agree, and there is no forbidden dependency |
 | **The package** | C's returned package, `lean-20261123-c3prodc`:<br>- `batch.json` `b1a14be0c907291178d1f1aa03fa4abead68a2559be9844b4978094374d018da`, APPROVED in the laboratory's ledger of server batches (line 390);<br>- `RETURNED.json` manifest `e68076047bcfbb3a25ce24be4aaea4177855a32e779bfdae00a398eaa8947713`;<br>- the package's own manifest, `PACKAGE.json`, `dd95b139ae8b619b3debd388395ec2e2fe85afa5c3b02e0337fc8360ee44afed`, held to that receipt |
-| **Against the library commit** | `19a6ead1b0b7f478f377d3c0edeee43ff704623a` (KttRankSix) |
+| **Against the library commit** | `ac2ad588c86ecca8c5aa52b5a172e3d6645a7700` (KttRankSix) |
 | **The audit's word** | **PASSED**, by the degree-four plan's §8 as changed by the degree-three plan. The laboratory's reading and the server's reading agree (§3 below) |
 | **The record** | the label record `label-record-wire.json` (`2b5595407b9a6c4e826c3073f684154d5916887e5f45ea4360d08d3388e8a29f`): one row, `N70.C3.Wire.wire`, `theorem`, `KERNEL`, its axioms the three |
 
@@ -179,6 +179,8 @@ Each wire's row:
 
 > The post-production audit of c₃ (`lean-20261129-c3audit`, on `lean-20261123-c3prodc` at `b1a14be0…`, read in place) for `N70.C3.Wire.wire`: its statement is `HBeta 3` by the kernel, `HBeta` the library's at `19a6ead` by the binding read at the laboratory, with its axioms within `propext`, `Classical.choice`, `Quot.sound` and no forbidden dependency; all 22,972 compiled modules replayed by the kernel in place through the sealed dispatcher, each receipt's `.olean` digest equal to C's build record before and after its replay; its closure (22,967 modules) whole by an independent walker on the launch's search path, against C's 51 build records and both receipt sets; C's folder unchanged between the batch's start and its end, its two listings equal over their declared roots (both project folders whole, C's `out/` and C's jobs' toolchain links); its launch inputs, the shared toolchain and the packages' metadata equal to C's records at both. No record binds the order of each launch's search path, or the packages' bytes, between those two observations.
 
+[The record's sentence names the library's commit by its id in the project's own copy, `19a6ead`; in the public Lean repository that commit is `ac2ad58`.]
+
 For `N70.C3.WireA.wire`, the same sentence with its own name and `<n>` = 22,964.
 
 **On check 3, what is independent and what is not.** At c₃ the exact replay is the sealed mechanism byte for byte: the dispatcher (driver `9392349f…`, C's own), `exact_replay.py` and the runner (`4c9f2f82…`, C's own). It is a second kernel replay by the same sealed dispatcher, read by independent tools. What is independent of the sealed tools is the replay's readers and every other check: the statement and axiom checks, the walk, the re-hash, the roster and link 10.
@@ -224,7 +226,7 @@ From line 259, column 16, to the end (line 373), each tail was read by hand. The
 
 This section is the original's §6, in full.
 
-- **One declaration.** Only `N70.C3.Wire.wire` (and, beside it, `N70.C3.WireA.wire`) in C's package at `b1a14be0…`, against the library at `19a6ead`. No other declaration, package or commit is labelled.
+- **One declaration.** Only `N70.C3.Wire.wire` (and, beside it, `N70.C3.WireA.wire`) in C's package at `b1a14be0…`, against the library at `ac2ad58`. No other declaration, package or commit is labelled.
 - **What no record binds** (the degree-four plan's §8 sentence): the order of each launch's search path, and the packages' bytes, between the batch's start and end observations. Only the packages' metadata is read (§1).
 - **The pinned upstream build.** Mathlib, Std, Lean and Init are outside the roster. The 76 upstream imports are resolved on the search path, but their bytes are not re-hashed.
 - **A second kernel.** None is part of this label. Check 3 is a second replay by the same sealed dispatcher (§3, on check 3).

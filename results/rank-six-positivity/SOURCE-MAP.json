@@ -16,20 +16,36 @@
     },
     {
       "path": "FORMAL-LABEL-DEGREE-3.md",
-      "bytes": 39952,
-      "sha256": "05006e7c8836ff7b4d6fe991008d522b679fa2f9a55cfdc60723fc7bdb7dd5df",
-      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
+      "bytes": 40151,
+      "sha256": "c5d5809538320b9e8808fa502dd84f696a592657db538ff7b44216f050126f21",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-13",
+          "previous_included_sha256": "05006e7c8836ff7b4d6fe991008d522b679fa2f9a55cfdc60723fc7bdb7dd5df",
+          "current_included_sha256": "c5d5809538320b9e8808fa502dd84f696a592657db538ff7b44216f050126f21",
+          "transformation": "December 2026 update, 13 December: the Lean library's commit ids on the formalization pages and in the paper replaced by those of its public repository, the paper rebuilt with its source archive and build record, and the provision on corrections widened to the paper's identifiers; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "FORMAL-LABEL-DEGREE-4.md",
-      "bytes": 31349,
-      "sha256": "21392b2af1212f61dcfa62d8ed5f31ec681ef33d374b5a8a7ed7c467b25bdaa1",
-      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted."
+      "bytes": 31548,
+      "sha256": "171254e77924e6318e9481e44562760622d0cc3cf34c6c7171b71e6eee6e9f19",
+      "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
+      "publication_refresh_history": [
+        {
+          "date": "2026-12-13",
+          "previous_included_sha256": "21392b2af1212f61dcfa62d8ed5f31ec681ef33d374b5a8a7ed7c467b25bdaa1",
+          "current_included_sha256": "171254e77924e6318e9481e44562760622d0cc3cf34c6c7171b71e6eee6e9f19",
+          "transformation": "December 2026 update, 13 December: the Lean library's commit ids on the formalization pages and in the paper replaced by those of its public repository, the paper rebuilt with its source archive and build record, and the provision on corrections widened to the paper's identifiers; mathematical results keep their stated scopes."
+        }
+      ]
     },
     {
       "path": "FORMALIZATION.md",
-      "bytes": 44852,
-      "sha256": "ae7f7f8eb9e1d6e8d080d10c6013d183e7707254bf9db4f2a88d71bf9b373081",
+      "bytes": 45492,
+      "sha256": "e4253085936a388fc21d9482b87ae65e6d4bade16836e026303f21c2d1e6b686",
       "provenance": "Current publication artifact inventory only; no original-source byte equivalence or mathematical verification is asserted.",
       "publication_refresh_history": [
         {
@@ -69,6 +85,12 @@
           "previous_included_sha256": "c8f55742a601ac1af3d621212d462e1f2bacf914f38dd4d3f25d48e0cea60248",
           "current_included_sha256": "ae7f7f8eb9e1d6e8d080d10c6013d183e7707254bf9db4f2a88d71bf9b373081",
           "transformation": "December 2026 update: the amended rank-six paper and its source archive and build record, the public pages at the end of the Lean formalization, the roster-count check and the linear certificate's run receipt; mathematical results keep their stated scopes."
+        },
+        {
+          "date": "2026-12-13",
+          "previous_included_sha256": "ae7f7f8eb9e1d6e8d080d10c6013d183e7707254bf9db4f2a88d71bf9b373081",
+          "current_included_sha256": "e4253085936a388fc21d9482b87ae65e6d4bade16836e026303f21c2d1e6b686",
+          "transformation": "December 2026 update, 13 December: the Lean library's commit ids on the formalization pages and in the paper replaced by those of its public repository, the paper rebuilt with its source archive and build record, and the provision on corrections widened to the paper's identifiers; mathematical results keep their stated scopes."
         }
       ]
     },

@@ -201,7 +201,7 @@ the final record of a research program that ended in December 2026. Its last
 planned update, in December 2026, brought the amended rank-six paper and the
 status of the rank-six theorem's Lean formalization at its end. It is no longer
 updated, except for a dated correction to the
-[current status](#current-status) paragraph and the [check record](results/external-counterexample-check/README.md). Dated documents in this collection record what was known on their date; where one says that unrestricted KTT positivity is open, that no negative coefficient is known, or which research directions come next, [Current status](#current-status) supersedes it. See [versions and citation](SHARING.md) for citing a precise
+[current status](#current-status) paragraph, the [check record](results/external-counterexample-check/README.md) and the paper's identifiers. Dated documents in this collection record what was known on their date; where one says that unrestricted KTT positivity is open, that no negative coefficient is known, or which research directions come next, [Current status](#current-status) supersedes it. See [versions and citation](SHARING.md) for citing a precise
 research note, source snapshot or dataset.
 
 
